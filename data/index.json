@@ -1,6 +1,27 @@
 {
   "days": [
     {
+      "date": "2026-11-29",
+      "poster": [
+        "AI servers",
+        "held back"
+      ],
+      "headline": "Report: Nvidia halts servers to Southeast Asia",
+      "ids": [
+        "report-nvidia-halts-servers-to-southeast-asia",
+        "openai-tests-always-on-agents-on-20-dollar-plan",
+        "sub-agents-only-when-work-splits",
+        "plan-as-results-come-in",
+        "india-bots-make-two-in-three-collection-calls",
+        "us-bank-examiners-sort-ai-by-what-it-can-break",
+        "indonesia-pindar-business-lending-misses-goal",
+        "india-gold-loans-lift-securitisation-to-record",
+        "vietnam-bad-debts-rise-loan-exchange-planned",
+        "planning-and-sub-agents",
+        "orchestrator"
+      ]
+    },
+    {
       "date": "2026-11-28",
       "poster": [
         "AI agents",

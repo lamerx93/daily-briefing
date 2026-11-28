@@ -1,0 +1,640 @@
+{
+ "date": "2026-11-29",
+ "line": {
+  "line": "Nvidia has reportedly stopped AI server shipments to Singapore, Malaysia, Thailand and Indonesia. Check where your AI runs.",
+  "backup": "The Financial Times reported on 26 November that Nvidia told server makers including Dell and Supermicro to stop shipping machines with its chips to the four countries, after a US export licence rule took effect on 19 November. Nvidia has not confirmed it, and it is unclear whether the halt is temporary."
+ },
+ "terms": [
+  {
+   "term": "Export licence",
+   "meaning": "Government permission to ship a controlled product abroad. Since 19 November the US has reportedly required one for advanced AI chips going to several Southeast Asian countries."
+  },
+  {
+   "term": "Sub-agent",
+   "meaning": "A second copy of the AI, started by the main agent to do one piece of a job in its own fresh context window and report back."
+  },
+  {
+   "term": "Orchestrator",
+   "meaning": "The lead agent that splits a job into pieces, hands them to sub-agents and puts their results together."
+  },
+  {
+   "term": "PTC",
+   "meaning": "Pass-through certificate: the Indian name for a securitisation note. Investors receive the payments collected on a pool of loans."
+  },
+  {
+   "term": "Direct assignment",
+   "meaning": "In India, selling a pool of loans straight to another lender, usually a bank, without issuing notes."
+  },
+  {
+   "term": "Pindar",
+   "meaning": "Pinjaman daring, Indonesia's official term for licensed online lending platforms that match lenders with borrowers."
+  },
+  {
+   "term": "NPL coverage",
+   "meaning": "Loan-loss reserves divided by bad loans. At 100% a bank has set aside enough to absorb all its recognised bad loans."
+  },
+  {
+   "term": "Crore",
+   "meaning": "Indian unit for ten million. ₹1 lakh crore is ₹1 trillion."
+  }
+ ],
+ "articles": [
+  {
+   "id": "report-nvidia-halts-servers-to-southeast-asia",
+   "time": "06:56",
+   "kind": "story",
+   "section": "agents",
+   "lead": true,
+   "poster": [
+    "AI servers",
+    "held back"
+   ],
+   "headline": "Report: Nvidia halts servers to Southeast Asia",
+   "dek": "Nvidia has told server makers to stop shipping machines with its chips to Singapore, Malaysia, Thailand and Indonesia, the Financial Times reported. Nvidia has not confirmed it.",
+   "body": [
+    "Nvidia, the American company whose chips run most of the world's advanced AI, has told its manufacturing partners to stop shipping servers containing those chips to Malaysia, Singapore, Thailand and Indonesia. The Financial Times (FT), the London business newspaper, reported this on Thursday 26 November, citing three people familiar with the matter. Dell and Supermicro, two American firms that build Nvidia chips into finished servers, told buyers in the four countries that their orders would not ship. We read the report as carried by Reuters, The Edge Malaysia and The Next Web, not the FT's own article.",
+    "The cause is a new American rule. The US Commerce Department now requires an export licence for advanced AI chips going to several Southeast Asian countries. The Next Web, a technology news site, says it took effect on 19 November and also covers Brazil. The concern behind such rules is diversion: chips bought in the region and passed on to China. The FT's sources said it was unclear whether the halt is temporary. Nvidia, Dell and Supermicro did not respond to Reuters' requests for comment.",
+    "The reaction so far is second-hand. An unnamed cloud executive told the FT the halt was causing chaos in the region. The Next Web reports that Singapore wants a trusted route for its companies to keep buying, and that Malaysia's trade minister told data-centre operators to comply. Nothing has been reported from the Thai or Indonesian governments.",
+    "It comes in an unsettled month for Nvidia. Its chief executive, Jensen Huang, resigned on 12 November and was reinstated by the board on 23 November. S&P Global Ratings, a credit rating agency, is reviewing Nvidia's AA rating for a possible one-notch cut."
+   ],
+   "soWhat": "You rent AI, you do not buy servers, so nothing stops working tomorrow. The exposure is indirect. If new capacity in Singapore, Malaysia and Indonesia stalls, local cloud regions get tighter and dearer first. Ask each AI supplier which country its models run in for you. Check any requirement that says data must stay in one country: that is the clause a regional shortage would test.",
+   "sources": [
+    {
+     "title": "Nvidia said to halt server shipments to Malaysia, Singapore, Thailand and Indonesia",
+     "publisher": "The Edge Malaysia (Reuters)",
+     "url": "https://theedgemalaysia.com/node/827396"
+    },
+    {
+     "title": "Nvidia reportedly stops server shipments to Malaysia, Singapore, Thailand, and Indonesia",
+     "publisher": "The Next Web",
+     "url": "https://thenextweb.com/news/nvidia-halts-server-shipments-southeast-asia"
+    },
+    {
+     "title": "Nvidia halts server sales to 4 SE Asian nations: 'FT'",
+     "publisher": "Taipei Times (Reuters)",
+     "url": "https://taipeitimes.com/News/biz/archives/2026/11/27/2003868455"
+    }
+   ],
+   "background": [
+    {
+     "name": "Nvidia",
+     "about": "An American chip designer. Its graphics processors are the standard hardware for training and running large AI models, so its shipping decisions set how much AI capacity a region can build. Its Singapore subsidiary booked $104 billion of revenue in 2025, according to The Next Web, though much of what is billed there is delivered elsewhere.",
+     "source": {
+      "publisher": "The Next Web",
+      "url": "https://thenextweb.com/news/nvidia-halts-server-shipments-southeast-asia"
+     }
+    },
+    {
+     "name": "Dell and Supermicro",
+     "about": "Two American makers of servers. Nvidia sells chips; firms like these build them into the finished machines that data centres buy. That is why an instruction to them, and not to end customers, is enough to stop deliveries to a whole country."
+    },
+    {
+     "name": "Export licence rule",
+     "about": "A US Commerce Department rule that makes sellers obtain government permission before shipping advanced AI chips to named countries. It reportedly took effect on 19 November 2026 and covers Indonesia, Malaysia, Singapore, Thailand and Brazil. A licence requirement is not a ban, but it adds delay and the risk of refusal to every order."
+    },
+    {
+     "name": "Financial Times",
+     "about": "A London-based daily business newspaper with a long record of reporting on export controls and the chip trade. Today's story rests on its report, sourced to three unnamed people, as relayed by Reuters and others. No company involved has confirmed it on the record."
+    },
+    {
+     "name": "Jensen Huang",
+     "about": "Nvidia's co-founder and chief executive. He resigned on 12 November 2026 and the board reinstated him on 23 November, according to Reuters and The Next Web. The export rule was published in the days between, which is why rating agencies cite governance as well as regulation when they assess the company."
+    }
+   ]
+  },
+  {
+   "id": "openai-tests-always-on-agents-on-20-dollar-plan",
+   "time": "06:56",
+   "kind": "story",
+   "section": "agents",
+   "headline": "OpenAI tests always-on agents on its $20 plan",
+   "dek": "OpenAI is trying its Dots agents, which keep working on tasks without being asked, with a small number of users on its cheapest paid tier.",
+   "body": [
+    "OpenAI, the American company behind ChatGPT, has started testing its Dots agents with a small number of subscribers to ChatGPT Plus, its $20-a-month plan. Engadget, a technology news site, reported this on 20 November, citing a post the day before by Thibault Sottiaux, who leads ChatGPT engineering. Dots also reached every customer on the ChatGPT Business Standard plan from the same day.",
+    "Dots are what the industry calls always-on agents. An ordinary chatbot waits for a question. A Dot is given a standing task and works on it in the background, unsupervised, then reports back. According to Engadget, Dots can use more than 4,000 apps through OpenAI's plugin system and can connect to the user's own computer. They launched first on the dearer Pro tiers. They ran on a model called GPT-6 Astra and can now also run on GPT-6.1 Terra.",
+    "Two things are not yet known. OpenAI has not said whether Plus access will become permanent. It is also unclear whether Dots count against the usage limits of Plus and Business Standard customers, as they do not for most tasks on the higher tiers."
+   ],
+   "soWhat": "A $20 plan is what staff buy for themselves. Agents that act unprompted, connect to thousands of apps and reach into a PC will turn up on work laptops whether or not anyone approved them. Ask what your firm's policy says about personal AI subscriptions on work devices and accounts, and whether anyone could tell if such an agent were connected to company email or files.",
+   "sources": [
+    {
+     "title": "OpenAI is testing Dots personal agents on its $20 per month Plus tier",
+     "publisher": "Engadget",
+     "url": "https://www.engadget.com/2322656/openai-is-testing-dots-personal-agents-on-its-20-per-month-plus-tier/"
+    }
+   ],
+   "background": [
+    {
+     "name": "OpenAI",
+     "about": "The American AI company that makes ChatGPT, the most widely used AI assistant, and the GPT family of models. What it puts in its consumer plans matters to employers because staff bring those tools to work. Features it launches for individuals often reach offices before any corporate decision has been made."
+    },
+    {
+     "name": "Dots",
+     "about": "OpenAI's name for personal agents that stay switched on and work on tasks without waiting to be asked. They are new, were first limited to OpenAI's most expensive plans, and are still described as a test on the $20 tier. How reliably they finish real work has not been independently measured."
+    },
+    {
+     "name": "ChatGPT Plus",
+     "about": "OpenAI's entry-level paid subscription for individuals, at $20 a month. It sits below the Pro tiers and the Business plans sold to companies. Because individuals pay for it themselves, it is the plan most likely to appear inside a firm without the technology team knowing."
+    },
+    {
+     "name": "Engadget",
+     "about": "A long-established American consumer technology news site. Its report rests on a public post by an OpenAI engineering lead, which we did not open ourselves, so treat the detail on limits and models as reported, not confirmed."
+    }
+   ]
+  },
+  {
+   "id": "sub-agents-only-when-work-splits",
+   "time": "06:56",
+   "kind": "story",
+   "section": "techniques",
+   "headline": "Sub-agents only when work splits",
+   "dek": "A study finds that teams of AI agents beat a single agent on jobs with separable parts, and lose to it on jobs where every step depends on the last.",
+   "body": [
+    "Splitting a job among several AI agents is often sold as an upgrade. A paper from researchers at Nanjing University and Shanghai Jiao Tong University, two Chinese universities, tests that claim and finds it holds only for some kinds of work. The paper, titled Rethinking Multi-Agent Collaboration: When More Is Less, is on arXiv, the open archive for research papers, under a September 2026 number. It compares one agent working alone with three published multi-agent methods and the authors' own, all running on the same model, DeepSeek-V4-Pro.",
+    "On two benchmarks where the parts of a task lean heavily on each other, the lone agent won. On Terminal Bench 2.1, a set of command-line engineering tasks, it solved 76.71%. The three existing multi-agent methods solved between 67.47% and 71.49%. On benchmarks made of more separable work the result reversed. On AgentIF-OneDay, which simulates a day of mixed office tasks, the lone agent scored 53.57 and the authors' method 71.80.",
+    "The failures differ by design. Teams tended to stall when one agent waited on something another had not produced. Lone agents tended to stop early with part of the work undone. Adding agents did not help: the best results came with at most four agents and one level of delegation, and raising either limit generally lowered scores and raised cost.",
+    "The limits are real. Everything was run on one model, the failure categories were assigned by that same model, and the authors' method is one of the contestants."
+   ],
+   "soWhat": "Do not accept 'multi-agent' as a feature. Ask what in the task is truly independent. Checking forty loan files against the same rules is. Running a payment waterfall, where each step uses the last step's output, is not. In a requirement, state which steps may be delegated, cap the number of sub-agents and the depth, and ask for the single-agent result alongside as a baseline.",
+   "sources": [
+    {
+     "title": "Rethinking Multi-Agent Collaboration: When More Is Less",
+     "publisher": "arXiv",
+     "url": "https://arxiv.org/abs/2609.19759"
+    }
+   ],
+   "background": [
+    {
+     "name": "Sub-agent",
+     "about": "A separate run of the AI model, started by a main agent to handle one piece of a job. It gets its own instructions and a fresh context window, does the work and sends back a summary. It saves the main agent's attention but costs extra model calls, and anything left out of the hand-over is lost."
+    },
+    {
+     "name": "When More Is Less (paper)",
+     "about": "A research paper by eight authors led by Yishuo Yuan of Nanjing University, with a co-author at Shanghai Jiao Tong University. It has not been through journal review as far as the arXiv page shows. Its value is the side-by-side comparison on four public benchmarks with the model held constant.",
+     "source": {
+      "publisher": "arXiv",
+      "url": "https://arxiv.org/abs/2609.19759"
+     }
+    },
+    {
+     "name": "Terminal Bench and AgentIF-OneDay",
+     "about": "Two public test sets for agents. Terminal Bench gives engineering tasks to be done at a computer's command line, where steps build on each other. AgentIF-OneDay strings together a day of varied office tasks. They are research benchmarks, useful for comparing designs, and neither resembles financial operations closely."
+    },
+    {
+     "name": "DeepSeek-V4-Pro",
+     "about": "A large language model from DeepSeek, a Chinese AI lab known for capable models at low prices. The study used it for every system tested, which makes the comparison fair but means the results may not carry over unchanged to models from other labs."
+    }
+   ]
+  },
+  {
+   "id": "plan-as-results-come-in",
+   "time": "06:56",
+   "kind": "story",
+   "section": "techniques",
+   "headline": "Plan as results come in",
+   "dek": "A Singapore-linked research team gets better results when the agent plans one stage at a time and throws the plan away once if it is failing.",
+   "body": [
+    "An agent given a big question can write its whole plan at the start, or plan the next stage only when the earlier results are in. A paper called HTN-Orchestrate, posted to arXiv, the open archive for research papers, on 16 October 2026, argues for the second. Its nine authors are from Nanyang Technological University in Singapore and Apodex, an AI company where the main contributors were interns.",
+    "The design has two layers. A planner breaks the job into sub-tasks, but only expands a sub-task once the results it depends on have arrived. Each sub-task goes to an orchestrator that sends out worker agents. If the plan is plainly not working, the system may rebuild it once, keeping the evidence already gathered. Hard limits apply throughout: two levels of plan, at most four sub-tasks under any task, three workers at a time and twelve rounds.",
+    "On BrowseComp, a benchmark of hard-to-find facts on the web, the system scored 89.73%, against 73.93% for a plain single agent on the same model. The more useful numbers come from switching features off on a 200-question sample. The full system got 92.0%. Planning everything up front got 90.5%. Removing the rebuild step got 89.5%. Wrong answers were also visible in the logs: questions the system got wrong used 47.5 worker runs on average, against 21 for those it got right, and half of them had triggered a rebuild.",
+    "Two cautions. The gains from each feature are one to three points on one sample. And one baseline it beats is Apodex's own product, so the authors are not neutral."
+   ],
+   "soWhat": "Two ideas are worth lifting. First, a plan should be allowed to change when results arrive, within stated limits on depth, breadth and rounds. Second, effort is a warning sign: a task that has used twice the usual number of steps, or has re-planned, is more likely to be wrong. Ask for those counts to be logged and for outliers to go to a person.",
+   "sources": [
+    {
+     "title": "HTN-Orchestrate: A Hierarchical Task Network Framework for Multi-Agent Orchestration",
+     "publisher": "arXiv",
+     "url": "https://arxiv.org/abs/2610.22195"
+    }
+   ],
+   "background": [
+    {
+     "name": "Hierarchical task network (HTN)",
+     "about": "An old idea from planning research: describe a job as a tree, with the goal at the top, tasks beneath it and smaller tasks beneath those, until each leaf is something that can simply be done. The paper applies it to AI agents, letting the tree grow as results arrive."
+    },
+    {
+     "name": "Nanyang Technological University",
+     "about": "One of Singapore's two large public research universities, with a strong record in computer science and AI. The paper's senior author, Bo An, is a professor there. Its involvement makes this a serious research group, though the paper itself is a preprint and has not been peer reviewed."
+    },
+    {
+     "name": "Apodex",
+     "about": "An AI company that makes an agent system called Agent Team, one of the baselines in this paper. The paper says the work was done during the main contributors' internships there. We found no reliable figures on its size, so treat it as a small, little-known firm with an interest in the result."
+    },
+    {
+     "name": "BrowseComp",
+     "about": "A public benchmark of questions whose answers are hard to find on the web and need many searches to pin down. The full set used here has 1,266 questions. It measures persistence in research, which is close to the document-hunting an analyst does, but it is not a finance test.",
+     "source": {
+      "publisher": "arXiv",
+      "url": "https://arxiv.org/abs/2610.22195"
+     }
+    }
+   ]
+  },
+  {
+   "id": "india-bots-make-two-in-three-collection-calls",
+   "time": "06:56",
+   "kind": "story",
+   "section": "field",
+   "headline": "India: bots make two in three collection calls",
+   "dek": "Two listed Indian digital lenders told investors that AI voice agents now make most of their collection calls, and recover nearly as much as human callers.",
+   "body": [
+    "Indian digital lenders are now giving investors hard numbers on AI in collections. Business Standard, an Indian business daily, gathered them on 25 November from company calls on the quarter to September 2026.",
+    "Moneyview, an app-based personal lender, said AI voice bots trained on its best human callers make 65% to 70% of its collection calls. Its results presentation puts the figure at 67%, according to Multibagg AI, a stock research site. The same presentation says AI assists with 80% of the code its engineers write and resolves 78% of customer queries. Moneyview manages loans of ₹23,892 crore, about ₹239 billion, and reported collection efficiency of 98.64% in September.",
+    "Kissht, a lender of personal loans, gave the comparison that matters. Its voice agents now recover more than 85% of what a human caller recovers, up from 70% two quarters earlier. It also said its credit models have improved: their AUC, a score from 50 for guessing to 100 for perfect ranking of good and bad borrowers, rose to 75 from 66 in 2023. Its chief executive, Ranvir Singh, told investors that AI is easy to talk about and much harder to put to work.",
+    "The same article shows agents reaching payments. Cashfree, an Indian payments company, launched a wallet on 24 November that lets a person authorise an AI agent to pay within a budget and rules they set. Amrish Rau, chief executive of the payments firm Pine Labs, said consumers are still very uncomfortable handing card and bank details to an agent."
+   ],
+   "soWhat": "These are the first public benchmarks for AI collections in an Asian unsecured book. Use them. If a servicer says it uses voice AI, ask for its recovery rate against human callers on the same type of account, the share of calls automated, and complaint rates. The 85% figure cuts both ways: cheaper calls, but 15% less recovered per call unless people still take the harder cases.",
+   "sources": [
+    {
+     "title": "From loan calls to checkout, fintechs put AI at the core of operations",
+     "publisher": "Business Standard",
+     "url": "https://business-standard.com/technology/artificial-intelligence/from-loan-calls-to-checkout-fintechs-put-ai-at-the-core-of-operations-126112501184_1.html"
+    },
+    {
+     "title": "Moneyview says AI assists 80% of code and 67% of collection calls",
+     "publisher": "Multibagg AI",
+     "url": "https://www.multibagg.ai/market-pulse/articles/moneyview-ai-code-collection-calls-ppt-cmw3jgzf0001p2kqqdxa269jn"
+    },
+    {
+     "title": "Kissht Q2: Profit Doubles To ₹125 Cr, Revenue Jumps 45% YoY",
+     "publisher": "Inc42",
+     "url": "https://inc42.com/buzz/kissht-q2-profit-doubles-to-₹125-cr-revenue-jumps-45-yoy/"
+    }
+   ],
+   "background": [
+    {
+     "name": "Moneyview",
+     "about": "An Indian digital lender that offers personal loans through an app, partly from its own non-bank finance arm and mostly on behalf of partner lenders. It managed ₹23,892 crore of loans at the end of September 2026, with about three-quarters held off its own balance sheet. That makes it one of India's larger app lenders.",
+     "source": {
+      "publisher": "Multibagg AI",
+      "url": "https://www.multibagg.ai/market-pulse/articles/moneyview-ai-code-collection-calls-ppt-cmw3jgzf0001p2kqqdxa269jn"
+     }
+    },
+    {
+     "name": "Kissht",
+     "about": "An Indian digital lender founded in 2015, run by OnEMI Technology Solutions. It makes small unsecured personal loans, with a newer line of loans against property. Loans under management were ₹9,317 crore at the end of September 2026, up 68% in a year, and 55% of that sits with partner lenders.",
+     "source": {
+      "publisher": "Inc42",
+      "url": "https://inc42.com/buzz/kissht-q2-profit-doubles-to-₹125-cr-revenue-jumps-45-yoy/"
+     }
+    },
+    {
+     "name": "AUC",
+     "about": "Area under the curve, a standard score for a credit model. It measures how well the model ranks borrowers from safest to riskiest. A score of 50 is no better than tossing a coin and 100 is perfect. A move from 66 to 75 is a large improvement for consumer lending."
+    },
+    {
+     "name": "Cashfree and Pine Labs",
+     "about": "Two Indian payments companies. Cashfree processes online payments for businesses. Pine Labs is best known for the card machines on shop counters. Both are building ways for AI agents to pay on a person's behalf, which matters to lenders because repayments could one day be made by a borrower's agent."
+    },
+    {
+     "name": "Business Standard",
+     "about": "One of India's main English-language business newspapers. Its article draws on company earnings calls, which are public statements to investors. Companies choose what to disclose on such calls, so the figures are real but selected, and none has been independently audited."
+    }
+   ]
+  },
+  {
+   "id": "us-bank-examiners-sort-ai-by-what-it-can-break",
+   "time": "06:56",
+   "kind": "story",
+   "section": "field",
+   "headline": "US bank examiners sort AI by what it can break",
+   "dek": "A US regulator's guide for examiners ranks AI uses in four tiers. Real-time credit decisions sit in the top tier, AI-assisted underwriting in the second.",
+   "body": [
+    "This is not new this week, but it is the clearest official ranking of AI risk in lending so far. On 4 November 2026 the Office of the Comptroller of the Currency (OCC), which supervises America's national banks, issued Bulletin 2026-54 with a framework telling its examiners how to assess generative and agentic AI. The OCC's own page would not open for us. This account rests on two readings of it: one dated 16 November from Crowell, an American law firm, and one dated 13 November from the Cloud Security Alliance, an industry security body.",
+    "Both say the framework sorts uses into four illustrative tiers by consequence, not by how clever the technology is. Tier 1, critical, includes an autonomous payment agent, real-time credit decisions and the release of fraud holds. Tier 2, high, includes AI-assisted underwriting, messages an agent sends to customers on its own initiative and the handling of money-laundering alerts. Tier 3 includes summarising documents for credit memos. Tier 4 is internal productivity tools.",
+    "The Cloud Security Alliance lists seven factors behind the sorting: whether the system informs, decides or acts; whether the result can be reversed; the impact on customers or money; how autonomous it is; how sensitive the data is; whether it can be explained; and whether the origin of its inputs can be traced. It also says examiners look for a tested way to stop an agent. Both readings say human review must be more than a nominal click.",
+    "By the OCC's own words, as both quote them, the document sets no new requirements for banks."
+   ],
+   "soWhat": "The seven factors make a ready checklist for your own requirements, wherever you are regulated. For each AI feature, write down: does it inform, decide or act? Can the action be undone? Who can stop it, and has the stop been tested? An agent that drafts an investor report is a different class from one that releases a payment. Say which class each one is.",
+   "sources": [
+    {
+     "title": "OCC's AI Examiner Framework: How Banks' AI Use Can Trigger Legal Liability and Supervisory Exposure",
+     "publisher": "Crowell",
+     "url": "https://www.crowell.com/en/insights/client-alerts/occs-ai-examiner-framework-how-banks-ai-use-can-trigger-legal-liability-and-supervisory-exposure"
+    },
+    {
+     "title": "OCC Bulletin 2026-54: Examiner Framework for Agentic AI in Banking",
+     "publisher": "Cloud Security Alliance",
+     "url": "https://labs.cloudsecurityalliance.org/research/csa-research-note-occ-bulletin-2026-54-ai-supervision-202611/"
+    }
+   ],
+   "background": [
+    {
+     "name": "Comptroller of the Currency (OCC)",
+     "about": "The Office of the Comptroller of the Currency is the US federal agency that licenses and examines national banks and federal savings associations, a group that includes the country's largest lenders. Its examiners visit banks and write up weaknesses. What it tells them to look for becomes, in practice, what large American banks prepare for."
+    },
+    {
+     "name": "Bulletin 2026-54",
+     "about": "An OCC bulletin dated 4 November 2026 that publishes a framework for examiners on what it calls super intelligence, its label for generative and agentic AI. It is described as a resource for examiners that creates no enforceable standards. Guides like this still shape practice, because banks organise their evidence around the questions examiners will ask."
+    },
+    {
+     "name": "Crowell",
+     "about": "Crowell & Moring, a large American law firm with a financial services practice. Its client alert is a lawyer's reading written for banks, with attention to legal liability. It is a careful secondary source, but a law firm also has an interest in clients seeking advice."
+    },
+    {
+     "name": "Cloud Security Alliance",
+     "about": "A non-profit industry body that publishes security guidance for cloud computing and, more recently, AI. Its research note mixes a summary of the OCC framework with its own recommendations. We have kept to the parts it presents as the framework's content."
+    },
+    {
+     "name": "Human in the loop, on the loop",
+     "about": "Two levels of oversight. In the loop means a person approves each action before it happens. On the loop means the system acts and a person watches and can step in. Regulators increasingly ask firms to say which one applies, and to show the person has time and information to judge."
+    }
+   ]
+  },
+  {
+   "id": "indonesia-pindar-business-lending-misses-goal",
+   "time": "06:56",
+   "kind": "story",
+   "section": "market",
+   "headline": "Indonesia: pindar business lending misses goal",
+   "dek": "A third of Indonesia's online lending goes to businesses, well short of the 40% to 50% the regulator set for 2026, and the share is slipping.",
+   "body": [
+    "Indonesia's online lending platforms, known as pindar, are ending the year well short of a target their regulator set for them. The Otoritas Jasa Keuangan (OJK), the financial regulator, wants 40% to 50% of pindar lending to go to productive use, meaning loans to businesses and not for household spending, across 2025 and 2026. In September 2026 the figure was 33.14%, or Rp35.29 trillion, Kontan, an Indonesian business daily, reported on 16 November. In June it was 33.41%. The source is Agusman, the OJK executive who supervises the sector, in written answers dated that day.",
+    "He did not say the target would be dropped. He said progress on the roadmap would be evaluated against economic conditions, the state of the industry and the funding needs of the public and small firms. Total pindar lending outstanding was Rp106.48 trillion in September, up 17.02% on the year, so roughly two-thirds of the book is consumer credit.",
+    "The consumer side is where the strain shows. As this briefing reported on 25 November, loans more than 90 days overdue reached 5.36% in September, above OJK's 5% line. Nailul Huda, digital economy director at Celios, a Jakarta research institute, told Kontan on 24 November that he expects lending to keep growing to the year's end but more slowly, with earnings under pressure as bad loans rise.",
+    "Capital is a second weak spot. In October, 85 of the 94 licensed platforms met the minimum equity of Rp12.5 billion and nine did not, Antara, the state news agency, reported on 5 November. OJK sanctioned 11 platforms that month."
+   ],
+   "soWhat": "The policy goal and the market are pulling apart: the regulator wants business lending, the growth is in consumer loans, and that is where arrears are. Watch what OJK does when the 2026 deadline passes. A firmer push toward business loans would change what platforms originate and so what is available to fund. Ask any platform for its own productive share and whether it meets the equity minimum.",
+   "sources": [
+    {
+     "title": "Porsi Pembiayaan Fintech Lending ke Sektor Produktif Masih Jauh dari Target Roadmap",
+     "publisher": "Kontan",
+     "url": "https://keuangan.kontan.co.id/news/porsi-pembiayaan-fintech-lending-ke-sektor-produktif-masih-jauh-dari-target-roadmap"
+    },
+    {
+     "title": "Pembiayaan Fintech Lending Tumbuh Tinggi, OJK Terus Pantau Berkala Perkembangannya",
+     "publisher": "Kontan",
+     "url": "https://keuangan.kontan.co.id/news/pembiayaan-fintech-lending-tumbuh-tinggi-ojk-terus-pantau-berkala-perkembangannya"
+    },
+    {
+     "title": "OJK tekankan kualitas pendanaan saat pinjaman daring tumbuh",
+     "publisher": "Antara",
+     "url": "https://www.antaranews.com/berita/5835391/ojk-tekankan-kualitas-pendanaan-saat-pinjaman-daring-tumbuh"
+    }
+   ],
+   "background": [
+    {
+     "name": "Otoritas Jasa Keuangan (OJK)",
+     "about": "Indonesia's Financial Services Authority, the single regulator for banks, insurers, finance companies and online lenders. It licenses every pindar platform and sets the rules on pricing, capital and bad-loan limits. Its monthly statements are the main official source of data on Indonesian consumer credit."
+    },
+    {
+     "name": "Pindar",
+     "about": "Short for pinjaman daring, online lending. It is OJK's term for licensed platforms that match lenders, mostly banks and institutions, with borrowers. There were 94 of them in October 2026, with Rp106.48 trillion outstanding in September, making this the largest digital lending market in Southeast Asia.",
+     "source": {
+      "publisher": "Antara",
+      "url": "https://www.antaranews.com/berita/5835391/ojk-tekankan-kualitas-pendanaan-saat-pinjaman-daring-tumbuh"
+     }
+    },
+    {
+     "name": "The pindar roadmap",
+     "about": "OJK's development plan for online lending for 2023 to 2028. Among its goals is a productive-sector share of 40% to 50% for 2025 and 2026. The share was 30.19% in December 2024, so it has risen only about three points in the period the target covers.",
+     "source": {
+      "publisher": "Kontan",
+      "url": "https://keuangan.kontan.co.id/news/ojk-lakukan-upaya-ini-untuk-capai-porsi-pembiayaan-produktif-fintech-lending-40-50"
+     }
+    },
+    {
+     "name": "Agusman",
+     "about": "The OJK chief executive who supervises financing institutions, venture capital, microfinance and online lenders. He is the official who signs off the rules for pindar and paylater, so his written answers to the press are the closest thing to a running commentary on policy for the sector."
+    },
+    {
+     "name": "Celios",
+     "about": "The Center of Economic and Law Studies, an independent research institute in Jakarta. Indonesian media often quote its economists on digital finance. It is a commentator, not a data source: its view that lending growth will slow is a forecast, and it has no supervisory role."
+    }
+   ]
+  },
+  {
+   "id": "india-gold-loans-lift-securitisation-to-record",
+   "time": "06:56",
+   "kind": "story",
+   "section": "market",
+   "headline": "India: gold loans lift securitisation to record",
+   "dek": "Indian securitisation hit a half-year record on a surge of gold-loan deals. Since then the gold price has fallen by nearly a third.",
+   "body": [
+    "India's securitisation market had its biggest half-year on record, and gold loans were the reason. Lenders sold ₹1.47 trillion of loans through securitisation in the six months from April to September 2026, up 42% on a year earlier, ICRA, an Indian credit rating agency, estimated on 12 October, as reported by Business Standard. Gold-loan volumes rose to nearly one and a half times the year-earlier level. Vehicle loans made up a third of the total. Mortgages, small business loans and microloans each made up 12% to 15%.",
+    "The volume was split evenly between two routes. One is pass-through certificates, India's version of securitisation notes. The other is direct assignment, in which a lender sells a pool of loans outright, usually to a bank. ICRA expects at least ₹2.6 trillion to ₹2.7 trillion for the full year to March 2027, which would be another record.",
+    "The collateral behind the fastest-growing part has since lost value. Gold has fallen from about ₹1.80 lakh per 10 grams at its January peak to about ₹1.25 lakh in late November, according to Daily Financial, an Indian finance site, on 28 November. It cites TransUnion CIBIL, a credit bureau, as showing the bad-loan rate on gold loans rising from 0.16% in March to 0.30% in August. The same article says the central bank's leadership met non-bank lenders on 23 November and urged monthly interest collection on longer gold loans. That rests on unnamed sources and no official statement has appeared.",
+    "Not everyone is alarmed. Crisil, another rating agency, does not expect a significant rise in losses from the price fall, Daily Financial reports."
+   ],
+   "soWhat": "This is a live lesson in collateral that moves. A gold-loan pool written when gold was at ₹1.80 lakh looks different at ₹1.25 lakh, even with low arrears. If you ever model secured consumer pools, the questions are the same: at what price was the collateral valued, how often is it revalued, and what does the deal do when cover falls? Watch ICRA's December-quarter numbers for a slowdown.",
+   "number": {
+    "value": "₹1.47tn",
+    "caption": "Loans securitised in India from April to September 2026, a half-year record and 42% more than a year earlier, as estimated by the rating agency ICRA.",
+    "source": {
+     "title": "Securitisation volume hits record ₹1.47 trillion in H1 FY27: ICRA",
+     "publisher": "Business Standard",
+     "url": "https://www.business-standard.com/amp/industry/news/securitisation-volume-hits-record-1-47-trillion-in-h1-fy27-icra-126101201067_1.html"
+    }
+   },
+   "sources": [
+    {
+     "title": "Securitisation volume hits record ₹1.47 trillion in H1 FY27: ICRA",
+     "publisher": "Business Standard",
+     "url": "https://www.business-standard.com/amp/industry/news/securitisation-volume-hits-record-1-47-trillion-in-h1-fy27-icra-126101201067_1.html"
+    },
+    {
+     "title": "Securitisation volumes surge 42 pc to record high of Rs 1.47 trillion in H1 FY27: Report",
+     "publisher": "The Hans India (IANS)",
+     "url": "https://www.thehansindia.com/business/securitisation-volumes-surge-42-pc-to-record-high-of-rs-147-trillion-in-h1-fy27-report-1131692"
+    },
+    {
+     "title": "RBI's Gold Loan Warning To NBFCs: Monthly Interest, Tighter LTV Checks And What It Means For Your Pledged Jewellery",
+     "publisher": "Daily Financial",
+     "url": "https://dailyfinancial.in/rbis-gold-loan-warning-to-nbfcs-monthly-interest-tighter-ltv-checks-and-what-it-means-for-your-pledged-jewellery/"
+    }
+   ],
+   "background": [
+    {
+     "name": "ICRA",
+     "about": "One of India's main credit rating agencies and an affiliate of Moody's, the American rating group. It rates many Indian securitisation deals and publishes the market's most-quoted volume estimates each quarter. Its figure for April to September 2026 was ₹1.47 trillion.",
+     "source": {
+      "publisher": "Business Standard",
+      "url": "https://www.business-standard.com/amp/industry/news/securitisation-volume-hits-record-1-47-trillion-in-h1-fy27-icra-126101201067_1.html"
+     }
+    },
+    {
+     "name": "Gold loan",
+     "about": "A loan secured on gold jewellery that the borrower hands to the lender. It is a huge product in India. Losses are normally tiny because the lender can sell the gold, but that protection depends on the gold price. Indian rules cap the loan at 75% to 85% of the gold's value, depending on loan size."
+    },
+    {
+     "name": "Pass-through certificate (PTC)",
+     "about": "The Indian form of a securitisation note. A lender sells a pool of loans to a trust, the trust issues certificates, and investors receive the borrowers' payments as they come in. Half of India's securitisation volume takes this route. The other half is direct assignment, a plain sale of the pool."
+    },
+    {
+     "name": "Reserve Bank of India (RBI)",
+     "about": "India's central bank and the regulator of both banks and non-bank finance companies. It writes the securitisation rules and the limits on gold lending. Its governor, Sanjay Malhotra, has publicly urged non-bank lenders this month to lend responsibly, which gives the reported private warning some plausibility."
+    },
+    {
+     "name": "Daily Financial",
+     "about": "A small Indian personal finance news site. Its article gathers figures from other outlets and from credit bureau data, and says itself that the central bank meeting was held behind closed doors with no circular issued. We use it for the gold price and bad-loan figures and flag the rest as unconfirmed."
+    }
+   ]
+  },
+  {
+   "id": "vietnam-bad-debts-rise-loan-exchange-planned",
+   "time": "06:56",
+   "kind": "story",
+   "section": "market",
+   "headline": "Vietnam: bad debts rise, loan exchange planned",
+   "dek": "Third-quarter accounts show bad loans climbing and reserves thinning at several Vietnamese banks, while the state bad-debt company prepares a market for trading them.",
+   "body": [
+    "Bad loans are rising at Vietnamese banks, and the cushions against them are shrinking. Vietnam Investment Review, a state-run English-language business paper, set out the picture from banks' third-quarter 2026 accounts. The article carries no date that we could see. It was written after those accounts and refers to a rule that took effect on 6 November.",
+    "It gives three examples. At PGBank, a small lender, bad loans rose 78.4% from the end of 2025 to nearly $77.9 million, or 3.93% of lending, up from 2.36%. Its reserves cover only 30.5% of them. At Techcombank, one of the largest private banks, the bad-loan ratio rose to 1.36% from 1.13% and coverage fell to 107% from 128%. At LPBank the ratio rose to 1.87% from 1.68%, and loans one step short of bad rose by more than 72%. Across the system, the paper says, reserves cover less than 80% of bad loans.",
+    "The policy answer is a market. Decree 359, in force since 6 November, reshapes the Vietnam Asset Management Company (VAMC), the state body that takes bad loans off banks. Its chairman, Tran Trung Dung, said it will move toward running an exchange where bad debts are bought and sold, expected to open in late 2027 or early 2028. It is working with South Korean agencies on the technology.",
+    "The central bank is pushing the other way on price. In a letter dated 18 October the State Bank of Vietnam told banks to cut lending rates without loosening credit standards."
+   ],
+   "soWhat": "Vietnam is on your map but not yet in your book, so this is one to file. A working exchange for bad loans is a building block for securitisation: it gives soured consumer loans a price and a buyer. Watch three things: whether the exchange opens on time, whether foreign buyers may take part, and whether the consumer finance companies, not only banks, will be allowed to sell through it.",
+   "sources": [
+    {
+     "title": "Banks face rising bad debts amid push for debt market development",
+     "publisher": "Vietnam Investment Review",
+     "url": "https://vir.com.vn/banks-face-rising-bad-debts-amid-push-for-debt-market-development-164322.html"
+    }
+   ],
+   "background": [
+    {
+     "name": "Vietnam Asset Management Company",
+     "about": "VAMC is a state-owned company set up in 2013 under the central bank to buy bad loans from Vietnamese banks, which keeps them off bank balance sheets while they are worked out. It is the centre of Vietnam's bad-debt system. A debt exchange run by it would be the country's first organised market for such loans."
+    },
+    {
+     "name": "State Bank of Vietnam (SBV)",
+     "about": "Vietnam's central bank. It sets interest rate policy and also licenses and supervises banks and consumer finance companies, so it is the regulator that matters for any consumer credit business there. It steers lending rates by instruction as well as by policy rate, as its October letter shows."
+    },
+    {
+     "name": "PGBank, Techcombank and LPBank",
+     "about": "Three Vietnamese commercial banks. Techcombank is among the country's largest private lenders and is usually seen as one of the best capitalised. LPBank is mid-sized. PGBank is small. The paper chose them as examples; they do not represent the whole system, and PGBank's figures are the extreme case."
+    },
+    {
+     "name": "NPL coverage",
+     "about": "The money a bank has set aside for losses, divided by its non-performing loans, those on which payment has stopped. Above 100% means recognised bad loans are fully reserved. PGBank's 30.5% means that for every $100 of bad loans it has put aside about $30.",
+     "source": {
+      "publisher": "Vietnam Investment Review",
+      "url": "https://vir.com.vn/banks-face-rising-bad-debts-amid-push-for-debt-market-development-164322.html"
+     }
+    },
+    {
+     "name": "Vietnam Investment Review",
+     "about": "A state-run English-language business newspaper in Vietnam. It is useful for official policy and bank results, and it is close to the government's view. The figures here come from banks' published accounts, which we did not read ourselves."
+    }
+   ]
+  },
+  {
+   "id": "planning-and-sub-agents",
+   "time": "06:56",
+   "kind": "deepdive",
+   "headline": "Planning and sub-agents",
+   "dek": "So far: the loop, tools, the context window, memory and retrieval. All of that describes one agent. Today is about what happens when a job is too big for one pass: the agent makes a plan, and may hand parts of it to helpers. Both are useful. Both are oversold.",
+   "steps": [
+    {
+     "title": "Why plan at all",
+     "body": "Left alone, an agent takes the next sensible-looking step, then the next. On a long job it drifts, repeats itself or stops early. A plan is a short written list of steps the agent makes first and keeps in view. It is also something a person can read and approve before any work is done."
+    },
+    {
+     "title": "Plans should bend",
+     "body": "A plan written before any work is a guess. Good designs plan the next stage when the earlier results are in, and allow a re-plan when the evidence says the first plan was wrong. Today's Singapore paper found both helped. Bending needs limits: how many stages, how many re-plans."
+    },
+    {
+     "title": "What a sub-agent is",
+     "body": "A sub-agent is a second run of the model, started by the main agent for one piece of the job. It gets a written brief and a clean context window, does its piece and returns a summary. The main agent, now called the orchestrator, never sees the helper's working, only its report."
+    },
+    {
+     "title": "The hand-over is the weak point",
+     "body": "The helper knows only what the brief says. If the brief omits the reporting month or the pool, the helper will guess. The summary coming back is also a filter: details that mattered may be dropped. Most multi-agent failures are hand-over failures, exactly as between departments."
+    },
+    {
+     "title": "When helpers pay off",
+     "body": "Helpers earn their cost when pieces are truly independent and can run side by side, or when one piece would flood the main agent's window. They hurt when each step needs the last step's result. Today's study found a lone agent beat teams on tightly linked work. Helpers also multiply cost."
+    },
+    {
+     "title": "Control it like a team",
+     "body": "Give each helper the least access its piece needs. Cap how many there are and how deep delegation goes. Log every brief and every report, so a wrong answer can be traced to the hand-over that caused it. Keep one accountable agent that checks the pieces before anything leaves."
+    }
+   ],
+   "example": {
+    "title": "Checking a month's investor reports across four loan pools",
+    "rows": [
+     {
+      "actor": "Person",
+      "text": "Asks: reconcile October's investor reports for Pools A to D against the servicer tapes."
+     },
+     {
+      "actor": "Model",
+      "text": "Plans: one check per pool, run side by side, then a single summary. Shows the plan for approval."
+     },
+     {
+      "actor": "Person",
+      "text": "Approves the plan."
+     },
+     {
+      "actor": "Model",
+      "text": "Starts four sub-agents. Each brief names one pool, the month, the two files and the tolerance."
+     },
+     {
+      "actor": "Harness",
+      "text": "Gives each sub-agent read access to its own pool's files only. A request for Pool B data from A is refused.",
+      "state": "held"
+     },
+     {
+      "actor": "Model",
+      "text": "Three reports come back clean. Pool C reports a $12,400 gap in collections."
+     },
+     {
+      "actor": "Model",
+      "text": "Re-plans once: sends one sub-agent to trace the Pool C gap. It finds a late-posted payment batch."
+     },
+     {
+      "actor": "Harness",
+      "text": "Logs four briefs, five reports and one re-plan. Summary goes to the person with Pool C flagged.",
+      "state": "done"
+     }
+    ]
+   },
+   "forRequirements": [
+    "For any task above a stated size, the agent produces a written plan that a person can view, and approve where the task changes data.",
+    "The agent may revise its plan when results require it, up to a stated number of revisions, and each revision is logged with its reason.",
+    "Sub-agents are used only for steps marked as independent. Steps that depend on an earlier step's output run in sequence in one agent.",
+    "Each sub-agent receives only the data access and tools its step needs, and cannot start further sub-agents beyond a stated depth.",
+    "Every brief sent to a sub-agent and every result returned is stored and linked to the final output.",
+    "The system records steps, sub-agents and re-plans per task and flags tasks that exceed a set multiple of the usual count for human review."
+   ],
+   "quiz": {
+    "question": "Which job is the best fit for sub-agents?",
+    "options": [
+     "Running a payment waterfall, where each tier uses what the tier above left",
+     "Checking 40 loan files against the same eligibility rules",
+     "Writing a one-paragraph email",
+     "Converting one cash balance from rupiah to dollars"
+    ],
+    "answer": 1,
+    "explanation": "The 40 files do not depend on each other, so helpers can check them side by side and report back. A waterfall is a chain: each step needs the previous result, so splitting it only adds hand-overs that can go wrong. The other two are too small to be worth a helper."
+   },
+   "sources": [
+    {
+     "title": "Rethinking Multi-Agent Collaboration: When More Is Less",
+     "publisher": "arXiv",
+     "url": "https://arxiv.org/abs/2609.19759"
+    },
+    {
+     "title": "HTN-Orchestrate: A Hierarchical Task Network Framework for Multi-Agent Orchestration",
+     "publisher": "arXiv",
+     "url": "https://arxiv.org/abs/2610.22195"
+    }
+   ],
+   "background": [
+    {
+     "name": "The two papers behind this lesson",
+     "about": "Both are research preprints on arXiv, the open archive, and are covered in today's techniques section. One, from Nanjing University, compares lone agents with teams. The other, from Nanyang Technological University in Singapore, tests planning in stages. Neither has been peer reviewed, and neither was tested on financial work."
+    }
+   ]
+  },
+  {
+   "id": "orchestrator",
+   "time": "06:56",
+   "kind": "plain",
+   "headline": "Orchestrator",
+   "jargon": "The coordinating agent in a multi-agent system, which decomposes a task, dispatches sub-tasks to worker agents and aggregates their outputs.",
+   "stair": "An orchestrator is the lead agent that splits the job, briefs the helpers and checks what returns.",
+   "simple": "It does little of the detailed work itself. Its skill is in dividing a job sensibly, writing a clear brief for each helper and spotting when a report that comes back is thin or wrong. When a multi-agent system gives a bad answer, look first at what the orchestrator asked for and what it accepted.",
+   "analogy": "The deal manager on a new transaction. She does not review every loan file or draft every clause. She splits the work between legal, the data team and the modellers, tells each exactly what she needs and by when, and reads what they send back before anything goes to the investor. If her brief to the data team left out the cut-off date, the tape will be wrong, and it will be her brief that was at fault."
+  }
+ ]
+}
