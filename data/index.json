@@ -1,6 +1,30 @@
 {
   "days": [
     {
+      "date": "2026-11-30",
+      "poster": [
+        "AI prompts",
+        "were stolen"
+      ],
+      "headline": "Stolen prompts: the 'no retention' label fails",
+      "ids": [
+        "stolen-prompts-no-retention-label-fails",
+        "singapore-cannot-confirm-nvidia-server-halt",
+        "anthropic-tests-passed-live-traffic-disagreed",
+        "judge-the-steps-not-the-reply",
+        "calibrate-the-ai-judge",
+        "hide-the-answer-key",
+        "santander-lab-compliant-agents-unfair-total",
+        "singapore-banks-test-a-leash-on-payment-agents",
+        "indonesia-bi-keeps-rupiah-first-into-2027",
+        "philippines-digital-lender-bad-loans-hit-11-9",
+        "india-rbi-strikes-off-49-non-bank-lenders",
+        "asia-private-credit-69bn-banks-hold-88pc",
+        "evaluation-and-test-sets",
+        "golden-set"
+      ]
+    },
+    {
       "date": "2026-11-29",
       "poster": [
         "AI servers",
