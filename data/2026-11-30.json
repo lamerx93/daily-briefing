@@ -749,6 +749,59 @@
    "stair": "A golden set is the fixed list of test cases, with agreed answers, that every version must pass.",
    "simple": "People who know the work choose the cases and settle the answers in advance. Then each new version of the AI system is run against the same list, so results can be compared like for like. It only stays golden if it is kept away from the system being tested and grows whenever a new kind of mistake turns up.",
    "analogy": "The reconciliation pack an operations team keeps for testing a new cashflow model. It holds a few dozen past months where everyone already agrees what the right figures were, including the awkward ones: the month with the late payment file, the month a currency rate was restated. No new model version goes live until it reproduces every one of them."
+  },
+  {
+   "id": "indonesia-rupiah-weakest-close-yet-18394",
+   "time": "21:41",
+   "kind": "story",
+   "section": "market",
+   "headline": "Indonesia: rupiah's weakest close yet, 18,394",
+   "dek": "The rupiah ended month-end Monday at a new record weak close and was the worst performer in Asia. November inflation is due on Tuesday.",
+   "body": [
+    "The rupiah closed at Rp18,394 to the US dollar in the spot market on Monday 30 November, the Indonesian business daily Kontan reported. That is 0.35%, or 64 rupiah, weaker than Friday's Rp18,330, and Kontan calls it the worst close on record. The previous weakest close on Kontan's figures was Rp18,364 on 26 November. During the day the currency touched Rp18,403 at 13:52 Jakarta time.",
+    "JISDOR, the official daily reference rate of Bank Indonesia (BI), the central bank, was Rp18,392, against Rp18,375 on Friday, according to the broadcaster Metro TV. The gap between the market close and the official rate was only 2 rupiah, far narrower than last week's.",
+    "The fall was Indonesian, not regional. At 3pm Jakarta time the rupiah was the weakest currency in Asia on Kontan's table. The Indian rupee and South Korean won were each up 0.52%, the Thai baht 0.29% and the Singapore dollar 0.05%. The Philippine peso was down 0.15%.",
+    "Rully Nova, an analyst at Bank Woori Saudara, a mid-sized Indonesian bank, told Metro TV that investors were positioning before November's inflation figure, due on Tuesday 1 December. He expects 3.28% for the year, up from 3.23% in October. He also cited weak Chinese factory data and the expected US interest rate rise in December. Neither report carried any comment from BI."
+   ],
+   "soWhat": "This morning's story said to watch 18,400. The rupiah crossed it during the day and closed just under, on the month-end date many conversions use. Check which rate your month-end conversions took. Tomorrow's inflation figure is the next test: a number above forecast would add to the pressure on the currency and on BI.",
+   "sources": [
+    {
+     "title": "Rupiah Ditutup Anjlok ke Rp 18.394 Per Dolar AS Hari Ini (30/11), Rekor Terburuk Lagi",
+     "publisher": "Kontan",
+     "url": "https://investasi.kontan.co.id/news/rupiah-ditutup-anjlok-ke-rp-18394-per-dolar-as-hari-ini-3011-rekor-terburuk-lagi"
+    },
+    {
+     "title": "Rupiah Turun ke Rp18.394 per USD Jelang Rilis Inflasi",
+     "publisher": "Metro TV News",
+     "url": "https://www.metrotvnews.com/read/Ky6CqlqQ-rupiah-turun-ke-rp18-394-per-usd-jelang-rilis-inflasi"
+    }
+   ],
+   "background": [
+    {
+     "name": "Bank Indonesia (BI)",
+     "about": "Indonesia's central bank. Its legal goal is a stable rupiah, and it sets the BI-Rate, which it raised to 6.00% at its meeting of 17 and 18 November. Its rate and currency decisions change both the cost of funding consumer loans and the cost of hedging rupiah assets into dollars.",
+     "source": {
+      "publisher": "Bank Indonesia",
+      "url": "https://www.bi.go.id/en/publikasi/ruang-media/news-release/Pages/sp_2825426.aspx"
+     }
+    },
+    {
+     "name": "JISDOR",
+     "about": "The Jakarta Interbank Spot Dollar Rate, the reference rate BI publishes each business day from actual interbank trades. Many Indonesian contracts and hedges settle against it, so it matters more for converting rupiah cash into dollars than the closing price quoted in the news. It was Rp18,392 on 30 November.",
+     "source": {
+      "publisher": "Metro TV News",
+      "url": "https://www.metrotvnews.com/read/Ky6CqlqQ-rupiah-turun-ke-rp18-394-per-usd-jelang-rilis-inflasi"
+     }
+    },
+    {
+     "name": "Kontan",
+     "about": "A Jakarta business and markets daily, part of the Kompas Gramedia media group, and one of Indonesia's main financial news sources. Its daily currency reports are a reliable record of closing prices. Its claim of a record weak close is its own, and was not checked against a data provider here."
+    },
+    {
+     "name": "Rully Nova, Bank Woori Saudara",
+     "about": "A currency analyst at an Indonesian commercial bank controlled by Woori Bank of South Korea, quoted often in the local press on the rupiah. His reading of the day's fall and his inflation estimate are one market opinion, not an official forecast from BI or the statistics agency."
+    }
+   ]
   }
  ]
 }
