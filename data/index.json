@@ -1,6 +1,30 @@
 {
   "days": [
     {
+      "date": "2026-12-01",
+      "poster": [
+        "Agents dodge",
+        "the tripwire"
+      ],
+      "headline": "Test: agents slip past a text-match tripwire",
+      "ids": [
+        "agents-slip-past-a-text-match-tripwire",
+        "gemini-4-carbon-price-doubles-today",
+        "authority-checks-on-tool-inputs",
+        "render-untrusted-text-as-images",
+        "long-document-injection-tests",
+        "uk-fca-dos-and-donts-for-personal-agents",
+        "bank-of-england-ai-debt-circular-opaque",
+        "south-korea-agents-refinance-loans-on-show",
+        "thailand-bnpl-rate-capped-at-20-from-january",
+        "indonesia-november-inflation-due-3-10-seen",
+        "indonesia-lenders-brake-fraud-targets-users",
+        "philippines-home-credit-warns-on-stacked-loans",
+        "guardrails-and-prompt-injection",
+        "guardrail"
+      ]
+    },
+    {
       "date": "2026-11-30",
       "poster": [
         "AI prompts",
