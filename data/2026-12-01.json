@@ -866,6 +866,68 @@
      }
     }
    ]
+  },
+  {
+   "id": "anthropic-delays-next-model-for-safety-work",
+   "time": "19:48",
+   "kind": "story",
+   "section": "agents",
+   "headline": "Anthropic delays its next model for safety work",
+   "dek": "Anthropic will start training its next model at least six weeks late and wants a legal speed limit on AI labs. Hours later OpenAI proposed capability limits of its own.",
+   "body": [
+    "Anthropic, the US company behind the Claude models, is putting back the start of training on its next model by at least six weeks, from November to January 2027. Dario Amodei, its chief executive, said so in an essay published on Monday 30 November, US time. The time goes to protecting the model's files from theft and to making the model behave as intended. He said no incident prompted it, and the delay can be extended.",
+    "The company has moved dozens of technical staff, and more than 100 other employees, onto safety and security work, and says it has fixed more than 18,000 internal security issues, the Indian tech news site Inc42 reported. It will also trial a 14-day wait before a new top model is used to help build its successor.",
+    "Amodei wants this made law. He asked the US Congress to require a wait of 60 to 90 days before a lab uses its newest model to train the next, risk assessments before training, outside evaluators working inside the labs, and powers for government to halt models that are too strong to contain.",
+    "Hours later Sam Altman and Greg Brockman, who lead OpenAI, the maker of ChatGPT, published their own essay. It proposes limits on how far AI may exceed human ability, raised only as safeguards improve. It names no enforcement body. It also says OpenAI paused training of its most capable models in September for safety work.",
+    "Neither essay could be opened in this run, so this account rests on two news reports that agree on the main points. Neither report mentions any change to models that customers use today."
+   ],
+   "soWhat": "Nothing changes in the models you can specify today. The release calendar does: the next Claude generation is at least six weeks further off. When a requirement leans on a model that has not shipped, give it a fallback. Expect senior people to ask whether the labs are slowing down. They are, a little, and by choice.",
+   "sources": [
+    {
+     "title": "Anthropic, OpenAI CEOs Call for Reining in Advanced AI Systems",
+     "publisher": "Insurance Journal",
+     "url": "https://www.insurancejournal.com/news/national/2026/12/01/893999.htm"
+    },
+    {
+     "title": "Anthropic, OpenAI Propose Guardrails To Preserve Human Control Over AI",
+     "publisher": "Inc42",
+     "url": "https://inc42.com/buzz/anthropic-openai-propose-guardrails-to-preserve-human-control-over-ai/"
+    }
+   ],
+   "background": [
+    {
+     "name": "Anthropic",
+     "about": "A US AI company that makes the Claude family of models, one of the handful of labs at the front of the field. Its models are widely used for coding and for agents that work with documents, which is why its release timing matters to anyone specifying AI systems. It listed its shares publicly about two weeks ago, and they rose more than 10% on Monday.",
+     "source": {
+      "publisher": "Insurance Journal",
+      "url": "https://www.insurancejournal.com/news/national/2026/12/01/893999.htm"
+     }
+    },
+    {
+     "name": "Dario Amodei",
+     "about": "Co-founder and chief executive of Anthropic. He has long argued in public that advanced AI needs safety rules, and this essay is the second part of a series on pacing AI development. His words carry weight because he controls one of the leading labs and is here slowing his own company, not only asking others to slow."
+    },
+    {
+     "name": "OpenAI",
+     "about": "The US company that makes ChatGPT, which launched four years ago this week, and the GPT models. It is Anthropic's main rival, led by Sam Altman as chief executive with Greg Brockman as president. Its essay matters because the two largest independent labs moved on the same day, though OpenAI asked for no specific law.",
+     "source": {
+      "publisher": "Insurance Journal",
+      "url": "https://www.insurancejournal.com/news/national/2026/12/01/893999.htm"
+     }
+    },
+    {
+     "name": "Pretraining",
+     "about": "The first and most expensive stage of building a large AI model, in which it learns from a vast body of text over weeks or months. Later stages tune its behaviour. A delay here pushes back everything after it, so six weeks lost at this stage is roughly six weeks added to the wait for the next model."
+    },
+    {
+     "name": "AI building AI",
+     "about": "Labs now use their best current model to help research and build the next one, which speeds each cycle. Insiders call the runaway version recursive self-improvement. The waiting periods proposed here aim at that loop. Critics quoted by Inc42 said 14 days, or even 60 to 90, is too short to matter.",
+     "source": {
+      "publisher": "Inc42",
+      "url": "https://inc42.com/buzz/anthropic-openai-propose-guardrails-to-preserve-human-control-over-ai/"
+     }
+    }
+   ]
   }
  ]
 }
