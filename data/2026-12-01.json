@@ -794,6 +794,78 @@
    "stair": "A guardrail is a check outside the AI that stops an action whatever the AI decides.",
    "simple": "It sits in the software around the model, not in the model's instructions. Some guardrails scan text for trouble. The stronger ones look at what the agent is about to do, such as a payment or a change to a record, and refuse it if it breaks a fixed rule. The agent cannot talk its way past, because nothing is listening.",
    "analogy": "The payment limit in a banking system. A junior analyst can be flattered, rushed or deceived into keying a large transfer. The system does not care how convincing the story was: above the limit it stops and asks for a second approver. The staff handbook says the same thing, and the handbook is not what prevents the payment."
+  },
+  {
+   "id": "indonesia-inflation-eases-to-3-01-below-poll",
+   "time": "13:46",
+   "kind": "story",
+   "section": "market",
+   "headline": "Indonesia: inflation eases to 3.01%, below poll",
+   "dek": "November prices rose 3.01% on the year, down from 3.23% in October and under the 3.10% economists expected. Prices fell slightly on the month. The rupiah barely moved.",
+   "body": [
+    "Indonesia's annual inflation slowed to 3.01% in November, from 3.23% in October. BPS, the national statistics agency, gave the figure in Jakarta today, 1 December. Ateng Hartono, its deputy for distribution and services statistics, presented it.",
+    "That is below the 3.10% in the poll of 14 institutions by CNBC Indonesia, a business news site, which this morning's edition reported. Prices fell 0.04% on the month, where the poll expected a rise of 0.04%. The consumer price index slipped to 112.51 from 112.56. Inflation for the year to date is 2.36%.",
+    "Core inflation, which leaves out volatile food and government-set prices, was 2.41% on the year, the news site Suara.com reported. The poll expected 2.53%, and October's figure was 2.56%.",
+    "Food still drives the annual rate. Food, drink and tobacco prices are 4.52% higher than a year ago and account for 1.32 points of the 3.01%, the news site Okezone reported, with bird's-eye chilli, rice, fresh fish and cooking oil the main items. On the month, though, the same group pulled prices down. Transport added 0.57 points to the annual rate. The spread across the country is wide: 7.47% in North Sulawesi province, 2.26% in Jakarta.",
+    "The rupiah hardly reacted. It traded at Rp18,390 to the dollar at midday, the business daily Kontan reported, against Monday's record weak close of Rp18,394. The BPS release page could not be opened for this update, so every figure here comes from Indonesian press reports of the briefing."
+   ],
+   "soWhat": "This is the soft number the morning story described, and softer than forecast. Falling core inflation shows little sign yet of the weak rupiah feeding into shop prices. Bank Indonesia can keep its 6% rate aimed at the currency. For borrowers, slower price rises help a little, but the rupiah did not recover on the news, so hedging costs stay the pressure point.",
+   "sources": [
+    {
+     "title": "BPS Ungkap Inflasi Tahunan 3,01 Persen per November 2026, Cabai-Beras Jadi Pemicu",
+     "publisher": "iNews",
+     "url": "https://www.inews.id/news/nasional/bps-ungkap-inflasi-tahunan-301-persen-per-november-2026-cabai-beras-jadi-pemicu"
+    },
+    {
+     "title": "BPS Catat Inflasi Bulan November 2026 3,01 Persen, Sulawesi Utara Jadi Provinsi Termahal",
+     "publisher": "Suara.com",
+     "url": "https://www.suara.com/bisnis/2026/12/01/114843/bps-catat-inflasi-bulan-november-2026-301-persen-sulawesi-utara-jadi-provinsi-termahal"
+    },
+    {
+     "title": "Inflasi 2026 Capai 3,01 Persen, Beras hingga BBM Jadi Penyumbang",
+     "publisher": "Okezone",
+     "url": "https://economy.okezone.com/read/2026/12/01/320/3257256/inflasi-2026-capai-3-01-persen-beras-hingga-bbm-jadi-penyumbang"
+    },
+    {
+     "title": "Rupiah Menguat Tipis ke Rp 18.390 Per Dolar AS di Tengah Hari Ini (1/12)",
+     "publisher": "Kontan",
+     "url": "https://investasi.kontan.co.id/news/rupiah-menguat-tipis-ke-rp-18390-per-dolar-as-di-tengah-hari-ini-112"
+    }
+   ],
+   "background": [
+    {
+     "name": "BPS",
+     "about": "Badan Pusat Statistik, Statistics Indonesia, the government agency that publishes the official consumer price index at the start of each month. Its inflation figure is the one Bank Indonesia targets and the one markets trade on. November's index stood at 112.51, against 109.22 a year earlier.",
+     "source": {
+      "publisher": "iNews",
+      "url": "https://www.inews.id/news/nasional/bps-ungkap-inflasi-tahunan-301-persen-per-november-2026-cabai-beras-jadi-pemicu"
+     }
+    },
+    {
+     "name": "Bank Indonesia (BI)",
+     "about": "Indonesia's central bank. Its legal goal is a stable rupiah, and it sets the BI-Rate, which it raised to 6.00% at its meeting of 17 and 18 November. Its rate and currency decisions change both the cost of funding consumer loans and the cost of hedging rupiah assets into dollars.",
+     "source": {
+      "publisher": "Bank Indonesia",
+      "url": "https://www.bi.go.id/en/publikasi/ruang-media/news-release/Pages/sp_2825426.aspx"
+     }
+    },
+    {
+     "name": "Core inflation",
+     "about": "The rise in prices after removing items that swing sharply, such as fresh food, and prices the government sets, such as fuel. Central banks watch it as the guide to underlying pressure, and it is where a weak currency should eventually show up. November's figure was 2.41%, as reported by one outlet.",
+     "source": {
+      "publisher": "Suara.com",
+      "url": "https://www.suara.com/bisnis/2026/12/01/114843/bps-catat-inflasi-bulan-november-2026-301-persen-sulawesi-utara-jadi-provinsi-termahal"
+     }
+    },
+    {
+     "name": "CNBC Indonesia poll",
+     "about": "A regular survey of bank and brokerage economists that CNBC Indonesia, a Jakarta business news site, runs before each data release. It is the usual yardstick for whether an Indonesian figure surprised the market. The November poll covered 14 institutions and pointed to 3.10%.",
+     "source": {
+      "publisher": "CNBC Indonesia",
+      "url": "https://www.cnbcindonesia.com/research/20261130141148-128-789752/siap-siap-besok-ada-pengumuman-penting-ini-bocorannya"
+     }
+    }
+   ]
   }
  ]
 }
