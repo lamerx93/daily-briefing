@@ -1,0 +1,795 @@
+{
+ "date": "2026-12-02",
+ "line": {
+  "line": "A human approval step is only a control if the human has time to look.",
+  "backup": "Amazon's cloud arm launched a service on 1 December that checks every agent action against fixed rules, and says it should cut how many approvals people have to give. A 2026 preprint on agent guards found that removing every missed danger meant flagging almost every action, which no reviewer can keep up with. Both point the same way: let code handle the routine and save people for the few decisions that need them."
+ },
+ "terms": [
+  {
+   "term": "Automated reasoning",
+   "meaning": "Using mathematical logic, not testing, to prove that a rule always holds. The proof covers only what was written into the rule."
+  },
+  {
+   "term": "Temporal logic",
+   "meaning": "Rules about the order of events, such as 'after reading customer data, never open an internet connection'."
+  },
+  {
+   "term": "Escalation",
+   "meaning": "Passing an agent's proposed action to a person to approve or refuse before it runs."
+  },
+  {
+   "term": "Compaction",
+   "meaning": "Replacing an agent's long working history with a short summary so it can carry on within a small context window."
+  },
+  {
+   "term": "Neocloud",
+   "meaning": "A newer cloud company whose main business is renting out AI chips, as opposed to the big general cloud providers."
+  },
+  {
+   "term": "Repo rate",
+   "meaning": "The rate at which India's central bank lends to banks. It sets the floor for borrowing costs across the economy."
+  },
+  {
+   "term": "JISDOR",
+   "meaning": "Bank Indonesia's daily reference rate for the rupiah against the US dollar, based on actual interbank trades."
+  },
+  {
+   "term": "TWP90",
+   "meaning": "The share of Indonesian online loans that are more than 90 days overdue. The regulator's line is 5%."
+  }
+ ],
+ "articles": [
+  {
+   "id": "aws-agent-rules-now-checked-by-proof",
+   "time": "06:55",
+   "kind": "story",
+   "section": "agents",
+   "lead": true,
+   "poster": [
+    "Agent rules",
+    "get proofs"
+   ],
+   "headline": "AWS: agent rules now checked by proof",
+   "dek": "Amazon's cloud arm has launched Greenlight, which turns plain-English rules into logic and blocks any agent action that breaks them. It is in public preview.",
+   "body": [
+    "Amazon Web Services, known as AWS, the cloud computing arm of Amazon, launched a service called Greenlight on 1 December at re:Invent, its annual conference. It is in public preview. SiliconANGLE, a US technology news site, and LavX, a technology news site that drew on a report by The Register, described how it works. No price or list of regions was given.",
+    "A firm writes its rules for an agent in ordinary language. Greenlight converts them into formal rules and, the reports say, suggests more from the firm's data and the agent's past behaviour. The rules are written in Dogwood, an open-source policy language, and can depend on what the agent did earlier. LavX gives the example that an agent which has read a database of confidential customer data may not then reach the internet. Before the rules go live, the service looks for gaps and conflicts between them, according to Forbes.",
+    "At run time the rules sit in an enforcement engine outside the agent, in an AWS sandbox called Strands Box. Every tool call is intercepted and checked, and a call that breaks a rule is blocked. The agent cannot see or change the rules. AWS says the service also proposes refinements so that fewer actions need a person's approval over time.",
+    "Delta Air Lines has been trying it and ServiceNow, a workflow software company, plans to use it, SiliconANGLE reports. Forbes adds that LoanLogics, a US mortgage audit firm, is testing it against thousands of lending policies.",
+    "The limits are stated plainly. Matt Garman, chief executive of AWS, told SiliconANGLE that it ensures the guardrails are followed, not that the answer is right. A proof covers only the rules someone wrote. Work shared between several agents is not yet supported."
+   ],
+   "soWhat": "This is yesterday's lesson turned into a product: checks at the tool call, outside the model. Use it as a benchmark for any supplier. Ask where their rules live, whether the agent can see them, and whether rules can depend on earlier steps in a run. Then ask who writes and reviews the rules, because the maths proves obedience, not good judgement.",
+   "sources": [
+    {
+     "title": "AWS gives the green light for autonomous AI agents to take control",
+     "publisher": "SiliconANGLE",
+     "url": "https://siliconangle.com/2026/12/01/aws-gives-the-green-light-for-autonomous-ai-agents-to-take-control/"
+    },
+    {
+     "title": "Exclusive: AWS CEO Matt Garman reveals the next cloud platform shift: AI agents become the new customers",
+     "publisher": "SiliconANGLE",
+     "url": "https://siliconangle.com/2026/12/01/exclusive-aws-ceo-matt-garman-reveals-the-next-cloud-platform-shift-ai-agents-become-the-new-customers/"
+    },
+    {
+     "title": "AWS unveils Greenlight to constrain AI agents with automated reasoning",
+     "publisher": "LavX",
+     "url": "https://news.lavx.hu/article/aws-unveils-greenlight-to-constrain-ai-agents-with-automated-reasoning"
+    },
+    {
+     "title": "Amazon Has A New Primary Customer, And It Isn't Human",
+     "publisher": "Forbes",
+     "url": "https://www.forbes.com/sites/johnkoetsier/2026/12/01/amazon-has-a-new-primary-customer-and-it-isnt-human/"
+    }
+   ],
+   "background": [
+    {
+     "name": "Amazon Web Services (AWS)",
+     "about": "The cloud computing business of Amazon and one of the handful of firms that rent computing power to most of the world's companies, banks included. Many lenders and servicers already run on it, so what it builds into its agent tools tends to become a default. We checked no market-share figure today."
+    },
+    {
+     "name": "Greenlight",
+     "about": "A new AWS service that turns written rules into formal logic and blocks agent actions that break them. It matters to anyone writing agent requirements because it puts the control outside the model. It is one day old, in preview, without published prices, and has no independent test results yet."
+    },
+    {
+     "name": "Automated reasoning",
+     "about": "A branch of computer science that proves statements with mathematical logic instead of testing examples. AWS says it has used it for more than ten years to check its own security settings. Its strength is certainty about a stated rule. Its weakness is that it says nothing about rules nobody wrote down."
+    },
+    {
+     "name": "Matt Garman",
+     "about": "Chief executive of AWS. He set out the company's agent strategy in an interview before the conference, saying AWS now treats agents themselves as customers of its cloud. His comments are a company's account of its own product, not an independent assessment."
+    },
+    {
+     "name": "LoanLogics",
+     "about": "A US company that audits mortgages against the rules of government agencies, investors and banks. It is the closest named tester to structured finance. Its use is reported only by Forbes, and we read that article in summary form, so treat the detail as unconfirmed."
+    },
+    {
+     "name": "SiliconANGLE, LavX and Forbes",
+     "about": "SiliconANGLE is a US enterprise technology news site with close access to AWS executives. LavX is a small technology news site whose piece rewrites a report by The Register, a British technology publication we did not read. Forbes is a US business magazine. We could not open AWS's own announcement page."
+    }
+   ]
+  },
+  {
+   "id": "nvidia-foreign-clouds-must-track-chips",
+   "time": "06:55",
+   "kind": "story",
+   "section": "agents",
+   "headline": "Nvidia: foreign clouds must track chips",
+   "dek": "The chip maker says cloud firms outside the United States that rent out its AI chips will have to prove where those chips are.",
+   "body": [
+    "Nvidia, the US company whose chips run most large AI systems, set out a tighter export compliance programme on 30 November. The Next Web, a technology news site, reported it the same day.",
+    "Cloud companies outside the United States that rent out Nvidia chips, known as neoclouds, will be required to use Fleet Intelligence. This is Nvidia software, introduced in 2025, that lets a customer prove the identity and location of its chips. The records feed audits by the Bureau of Industry and Security, the US Commerce Department office that runs export controls. The tool already covers more than 100,000 data centre chips, and Nvidia will keep checking customer sites after delivery. The report gives no start date.",
+    "Nvidia is also creating a chief compliance officer for export and trade who answers to both the chief executive, Jensen Huang, and the board. Its chief security officer now reports straight to Mr Huang, as does a new vice president for global intelligence and national security. No names were given.",
+    "The timing is political. Mr Huang was due to be questioned in private by three House committees on 1 December and to testify in public to the Senate Banking Committee on Thursday. The article is about chips reaching China and does not mention Southeast Asia. This briefing reported on 29 November that Nvidia had reportedly paused server shipments to Singapore, Malaysia, Thailand and Indonesia, and on 30 November that Singapore could not confirm it."
+   ],
+   "soWhat": "If your AI runs on rented chips in Singapore or elsewhere in the region, your provider may soon have to report chip locations to Nvidia and, through it, to a US agency. Ask providers whether they fall under the requirement and whether it changes capacity or contract terms. Watch Thursday's Senate hearing for any word on Southeast Asia.",
+   "sources": [
+    {
+     "title": "Nvidia adds GPU tracking and a compliance chief before Huang faces Congress",
+     "publisher": "The Next Web",
+     "url": "https://thenextweb.com/news/nvidia-export-compliance-fleet-intelligence-huang-congress"
+    }
+   ],
+   "background": [
+    {
+     "name": "Nvidia",
+     "about": "A US chip designer whose graphics processors, or GPUs, are the standard hardware for training and running AI models. Access to its chips decides where AI services can be hosted and at what cost. We checked no revenue or market-share figure today."
+    },
+    {
+     "name": "Fleet Intelligence",
+     "about": "Nvidia software, introduced in 2025, that lets the owner of its chips prove which chips it has and where they are. It covers more than 100,000 data centre chips. Until now it was optional. It is becoming a condition for cloud firms outside the United States.",
+     "source": {
+      "publisher": "The Next Web",
+      "url": "https://thenextweb.com/news/nvidia-export-compliance-fleet-intelligence-huang-congress"
+     }
+    },
+    {
+     "name": "Neocloud",
+     "about": "A newer kind of cloud company whose main business is renting out AI chips by the hour. Many AI services in Asia run on them because they are cheaper or closer than the largest providers. They are the group Nvidia's new requirement names."
+    },
+    {
+     "name": "Bureau of Industry and Security",
+     "about": "The office in the US Commerce Department that writes and enforces export controls, including the limits on advanced AI chips. Its rules reach beyond US borders because they attach to US technology wherever it is shipped. Its audits are what Nvidia's tracking records are meant to serve."
+    },
+    {
+     "name": "Jensen Huang",
+     "about": "Co-founder and chief executive of Nvidia. He is appearing before Congress this week over reports that restricted chips reached China. What he concedes there will shape how strictly chips are tracked in third countries, including in Southeast Asia."
+    }
+   ]
+  },
+  {
+   "id": "budget-the-reviewers-attention",
+   "time": "06:55",
+   "kind": "story",
+   "section": "techniques",
+   "headline": "Budget the reviewer's attention",
+   "dek": "A preprint argues that sending every doubtful agent action to a person makes things less safe once the person is overloaded.",
+   "body": [
+    "An agent guard is the check that decides whether an action runs, is blocked or goes to a person. A preprint by Emre Turan, an independent researcher, asks how much that person can take. It is on arXiv, the open archive for research papers, stamped June 2026 with a paper date of 24 August. It is not peer reviewed.",
+    "The test set is 125 hand-labelled actions by a coding agent, chosen to be hard. A guard built from fixed rules and an AI model gives each action a risk score from 0 to 100. Three AI stand-ins for human reviewers, one cautious, one pragmatic and one compliance-minded, then label the same actions. They disagree a good deal: the pragmatic one called 87 actions safe and the cautious one 45.",
+    "Two findings matter. First, setting the guard so that it missed no dangerous action meant flagging almost every action. Second, the paper models a reviewer who gets less reliable as requests pile up. In that simulation, escalating everything did worse than escalating a moderate share, and an attacker could wear the reviewer down by flooding the queue with harmless requests before the real one.",
+    "The limits are large and the author states them: one small data set, labels by one person, AI stand-ins and not real reviewers, and a fatigue curve that was assumed, not measured."
+   ],
+   "soWhat": "Treat reviewer attention as a budget in your requirements. State the expected number of approval requests per reviewer per day and what happens when the queue exceeds it. Ask suppliers for their guard's false-alarm rate at the setting they propose, not only its miss rate. A flood of trivial approvals should itself raise an alert.",
+   "sources": [
+    {
+     "title": "Oversight Has a Capacity: Calibrating Agent Guards to a Subjective, Fatiguing Human",
+     "publisher": "arXiv",
+     "url": "https://arxiv.org/abs/2606.08919"
+    }
+   ],
+   "background": [
+    {
+     "name": "Emre Turan",
+     "about": "The paper's sole author, listed as an independent researcher with no institution. He published his code and data and says the underlying ideas come from earlier work by others. A single unaffiliated author and no peer review mean the result is a prompt for your own testing, not settled evidence."
+    },
+    {
+     "name": "Agent guard",
+     "about": "The component that looks at each action an agent proposes and decides to allow it, block it or ask a person. Every agent that touches money or records needs one. How strictly it is set decides both how much risk gets through and how many requests land on staff."
+    },
+    {
+     "name": "False alarm and miss",
+     "about": "The two ways a guard can be wrong. A false alarm flags a harmless action and costs a reviewer's time. A miss lets a harmful one through. Lowering one raises the other, so a requirement that names only one of them can always be met on paper."
+    },
+    {
+     "name": "arXiv",
+     "about": "An open online archive where researchers post papers before, or instead of, journal review. Most AI research appears there first. Posting is not a quality check, so each paper's method and limits need reading before its numbers are used."
+    }
+   ]
+  },
+  {
+   "id": "compaction-briefs",
+   "time": "06:55",
+   "kind": "story",
+   "section": "techniques",
+   "headline": "Compaction briefs",
+   "dek": "A preprint finds agents can work in a small context window if they regularly replace their history with a well-written brief. A follow-up asks what gets lost.",
+   "body": [
+    "Long tasks fill an agent's context window, the text it can hold in view at once. One answer is a bigger window. A preprint titled 'You don't need long context', by Peter Belcak and eleven co-authors, argues for the opposite: keep the window small and compact often. Compaction means replacing the working history with a short summary and carrying on. The paper is on arXiv, the open research archive, numbered for November 2026. The part we read did not show the authors' institutions.",
+    "On SWE-bench Verified, a standard test of fixing real software bugs, Claude Opus 4.5, an Anthropic model, scored 74.8 with their compaction method at a limit of about 24,000 tokens, against 70.0 for the baseline. The live context under their method peaked at a median of 7,000 to 9,000 tokens. They estimate that each generated token costs 3.6 to 7 times more with a 256,000-token window than with a 16,000 one.",
+    "What makes it work is the content of the summary. A good one is a brief for whoever continues the work: the task copied nearly word for word, the current state, the next steps, the plan, the test for being finished and pointers to files.",
+    "There is a counterpoint. A second arXiv paper this week, as summarised by AI News Brief, an aggregator, looked at real coding sessions by four engineers and found that after compaction the context could answer only 6% of questions about the agent's own past exactly, and 40% in gist. It recommends keeping a separate permanent record. We could not open that paper itself."
+   ],
+   "soWhat": "The two papers agree more than they differ: a short working memory is fine for doing the task, and useless as an audit trail. Require both. The agent may compact freely, and the harness must keep the complete, unedited record of every step outside the context. Ask suppliers what their compaction summary contains and where the full history is stored.",
+   "sources": [
+    {
+     "title": "You don't need long context",
+     "publisher": "arXiv",
+     "url": "https://arxiv.org/pdf/2611.05306"
+    },
+    {
+     "title": "You Don't Need Long Context, You Need the Record",
+     "publisher": "AI News Brief",
+     "url": "https://www.ai-news-brief.info/you-dont-need-long-context-you-need-the-record/"
+    }
+   ],
+   "background": [
+    {
+     "name": "Compaction",
+     "about": "Replacing an agent's long working history with a short summary so the task can continue in a small context window. Every long-running agent does it in some form. It matters in finance because whatever the summary drops, the agent no longer knows, including why an earlier decision was made."
+    },
+    {
+     "name": "SWE-bench Verified",
+     "about": "A widely used benchmark that asks an AI system to fix real bugs from open-source software, with each task checked by people. It is the usual yardstick for coding agents. It says little about document or finance work, so read the scores as evidence about the technique, not about your use case."
+    },
+    {
+     "name": "Peter Belcak and co-authors",
+     "about": "Twelve researchers who tested compaction across two leading closed models and seven open-weight ones on more than a dozen benchmarks. The breadth is the paper's strength. It is a preprint, its cost figures are estimates, and the authors say some tasks may still need long context.",
+     "source": {
+      "publisher": "arXiv",
+      "url": "https://arxiv.org/pdf/2611.05306"
+     }
+    },
+    {
+     "name": "AI News Brief",
+     "about": "An automated news aggregator that indexes and trims other publications and arXiv abstracts. It is our only source for the second paper's 6% and 40% figures, which come from just four engineers' sessions. Treat those numbers as unconfirmed until the paper is read.",
+     "source": {
+      "publisher": "AI News Brief",
+      "url": "https://www.ai-news-brief.info/you-dont-need-long-context-you-need-the-record/"
+     }
+    }
+   ]
+  },
+  {
+   "id": "friction-at-the-approval-step",
+   "time": "06:55",
+   "kind": "story",
+   "section": "techniques",
+   "headline": "Friction at the approval step",
+   "dek": "Three researchers argue that supervising agents wears down the supervisor, and list design choices that keep the approval step meaningful.",
+   "body": [
+    "A paper titled 'AI Agents Push Humans Out of the Loop' argues that human oversight of agents weakens the more it is used. The authors are Margaret Mitchell and Avijit Ghosh of Hugging Face, a company that hosts open AI models, and Samir Passi of Data & Society, a US research institute. The fourth version was posted on arXiv, the open research archive, on 12 November 2026. It is a position paper: it reviews existing research and reports no experiments of its own.",
+    "The argument rests on an old finding from automation research. The more a system does by itself, the less practice its operator gets, and the worse the operator becomes at catching the rare failure. Agents add speed and volume. A person asked to approve many actions quickly learns to click yes, and over months loses the skill to judge them.",
+    "The useful part is the list of remedies. For builders: deliberate friction at the moment of approval, such as making the reviewer state what they expect before seeing the agent's answer, a short delay, or a question that tests they have read the action. Limits on what an agent may do alone. Reviewing in batches. Automatic checks before a person is asked. For the firms using agents: rotation, enforced breaks, training on fatigue and regular practice at doing the task by hand.",
+    "The authors say no single measure is enough, and note that some users dislike tools that slow them down."
+   ],
+   "soWhat": "A requirement that says 'a person approves' is incomplete. Add how the screen makes the person look: the exact action shown, a reason required for high-value approvals, and no approve-all button. Track approval time and refusal rate per reviewer. A reviewer who approves everything in two seconds is a finding for audit, not a sign the agent is good.",
+   "sources": [
+    {
+     "title": "AI Agents Push Humans Out of the Loop",
+     "publisher": "arXiv",
+     "url": "https://arxiv.org/abs/2608.23642"
+    }
+   ],
+   "background": [
+    {
+     "name": "Margaret Mitchell and co-authors",
+     "about": "Mitchell and Avijit Ghosh work at Hugging Face and Samir Passi at Data & Society. Their paper is an argument built on other people's studies, with no new data. Its value to a requirements writer is the checklist of design measures, which is practical and can be tested."
+    },
+    {
+     "name": "Hugging Face",
+     "about": "A company that runs the main public library where open AI models and data sets are shared. Most open-weight models a firm might run in-house are downloaded from it. Its researchers are frequent voices on AI ethics and oversight. We checked no size figure today."
+    },
+    {
+     "name": "Data & Society",
+     "about": "An independent research institute in the United States that studies the social effects of technology and automation. It has no commercial product to sell, which makes it a useful counterweight to vendor claims about human oversight. It is a policy voice, not a standards body."
+    },
+    {
+     "name": "Strategic friction",
+     "about": "A deliberate small obstacle in a workflow that makes a person stop and think before confirming. Banks already use it, for example retyping an amount on a large payment. In agent oversight it is the difference between an approval that was considered and one that was clicked."
+    }
+   ]
+  },
+  {
+   "id": "loanpro-agent-offers-hardship-plans",
+   "time": "06:55",
+   "kind": "story",
+   "section": "field",
+   "headline": "LoanPro agent offers hardship plans",
+   "dek": "A US loan-servicing platform will show an agent that talks to overdue borrowers and takes payments, with the lender's policy and the borrower's consent fixed outside the model.",
+   "body": [
+    "LoanPro, a US software platform that lenders use to run loans from origination to payoff, said on 1 December that it has built an AI agent for borrowers who are behind on payments. The news came in a company press release. The agent will be shown on 3 December at re:Invent, the annual conference of Amazon Web Services, or AWS. It is a demonstration. No release date was given.",
+    "The flow is laid out step by step. The agent reviews the borrower's accounts and offers a hardship programme. Which programmes a borrower qualifies for, and what payment fits, is decided by the lender's policy. The company's wording is that the agent can explain and offer options and cannot invent them. The borrower picks a programme and approves each payment, and that approval is signed and stored. Card details are typed into a secure form run by Stripe, a payments company, so neither the chat nor the model sees them. Every action goes to the audit trail. The agent confirms the payment went through before telling the borrower the account is up to date.",
+    "Lenders set what the agent can reach with the same role-based access controls they use for staff. The consent and payment plumbing comes from AgentCore payments, an AWS service for agents that AWS expanded on 29 November.",
+    "LoanPro says more than 450 lenders use its platform and that an earlier AI assistant for servicing staff has cut call times by up to 15%. The release describes no review by lender staff before a plan is agreed."
+   ],
+   "soWhat": "This is a clean reference design for a collections agent: policy decides eligibility, the model only explains, the customer's signed consent releases money, and payment data never enters the prompt. Borrow the structure for your own requirements. Then add what it lacks for your market: a staff check on restructuring terms, and local rules on contacting borrowers.",
+   "sources": [
+    {
+     "title": "LoanPro Builds AI Agent That Helps Past-Due Borrowers Get Current, Built on Amazon Bedrock AgentCore payments",
+     "publisher": "LoanPro via Business Wire",
+     "url": "https://www.financialcontent.com/article/bizwire-2026-12-1-loanpro-builds-ai-agent-that-helps-past-due-borrowers-get-current-built-on-amazon-bedrock-agentcore-payments"
+    }
+   ],
+   "background": [
+    {
+     "name": "LoanPro",
+     "about": "A US lending and credit software platform founded in 2015. Lenders use it to service loans, take payments and keep records. It says more than 450 lenders use it and that their loans reach about 31% of US households. Those are the company's own figures. It has no known presence in Asia.",
+     "source": {
+      "publisher": "LoanPro via Business Wire",
+      "url": "https://www.financialcontent.com/article/bizwire-2026-12-1-loanpro-builds-ai-agent-that-helps-past-due-borrowers-get-current-built-on-amazon-bedrock-agentcore-payments"
+     }
+    },
+    {
+     "name": "Hardship programme",
+     "about": "A lender's set of options for a borrower who cannot keep up, such as a lower payment for a few months or a longer term. In a securitised pool each such change alters the cash the investors receive, so who may grant one, and on what terms, is usually tightly defined."
+    },
+    {
+     "name": "AgentCore payments",
+     "about": "A service from Amazon Web Services that lets an agent take a payment while recording the customer's signed approval and keeping card details away from the model. It is part of AgentCore, the AWS toolkit for running agents. It is new, and LoanPro describes itself as among the first lending platforms to build on it."
+    },
+    {
+     "name": "Stripe",
+     "about": "A large US payments company whose software handles card and bank payments for online businesses. Here it supplies the secure form that collects card details. Keeping that step with a specialist is a standard way to keep sensitive data out of an AI system's reach."
+    },
+    {
+     "name": "Role-based access control",
+     "about": "The standard way to limit what a user of a system can see and do, by assigning permissions to roles such as 'collections officer'. Applying the same scheme to an agent means it can never do more than a named class of staff could, which makes its powers easy to audit."
+    }
+   ]
+  },
+  {
+   "id": "uk-regulator-says-test-the-basics-now",
+   "time": "06:55",
+   "kind": "story",
+   "section": "field",
+   "headline": "UK regulator: test the basics now",
+   "dek": "The head of Britain's financial conduct regulator says firms are waiting to be told what to do about cyber risk, and names three questions each must be able to answer.",
+   "body": [
+    "Nikhil Rathi, chief executive of the Financial Conduct Authority, or FCA, the UK regulator for financial firms' conduct, gave a speech on 1 December at a defence investment summit. The FCA published the text the same day under the title 'The danger of waiting for certainty'.",
+    "His comparison was with March 1939, when a British minister told Parliament that industry was slow to prepare for war because businesses were waiting to be told their responsibilities. Mr Rathi said the same habit is visible now. Among today's threats he listed break-ins and data theft made faster and larger by artificial intelligence.",
+    "He asked firms to be clear on three basics and then to test them: who has access to systems, what the firm depends on suppliers for, and how it would recover if critical systems failed. He gave one figure to explain the second. More than 40% of the cyber incidents reported to the FCA in 2025 involved a third party.",
+    "On rules, he said new requirements for reporting operational incidents and third-party arrangements take effect next year. The FCA does not propose to make cyber insurance compulsory, but he sees a case for asking the boards of significant businesses to make an active decision on it. Firms will soon receive a self-assessment tool."
+   ],
+   "soWhat": "The three questions map directly onto an agent deployment: what can the agent access, which model and cloud suppliers does it depend on, and how do you run the process if it is switched off. Write the answers into the design, including a manual fallback for each agent-run step. International investors with UK links will increasingly ask for exactly this.",
+   "sources": [
+    {
+     "title": "The danger of waiting for certainty",
+     "publisher": "Financial Conduct Authority",
+     "url": "https://www.fca.org.uk/news/speeches/danger-waiting-certainty"
+    }
+   ],
+   "background": [
+    {
+     "name": "Financial Conduct Authority (FCA)",
+     "about": "The UK regulator for the conduct of financial firms and markets, including asset managers and banks that buy securitised debt. It does not regulate Asian lenders, but its expectations travel through UK investors' due diligence. Its guidance on AI and operational resilience is among the most detailed anywhere."
+    },
+    {
+     "name": "Nikhil Rathi",
+     "about": "Chief executive of the Financial Conduct Authority. His speeches signal where supervision will press next, and this one puts supplier dependence and recovery at the top. He was describing expectations and upcoming reporting rules, not announcing a new rule on AI."
+    },
+    {
+     "name": "Third-party risk",
+     "about": "The danger that a firm fails because a supplier does: a cloud provider, a software vendor, a model provider. The regulator says more than 40% of cyber incidents reported to it in 2025 involved one. An AI agent adds at least two such suppliers, the model maker and the host.",
+     "source": {
+      "publisher": "Financial Conduct Authority",
+      "url": "https://www.fca.org.uk/news/speeches/danger-waiting-certainty"
+     }
+    },
+    {
+     "name": "Operational incident reporting",
+     "about": "Rules that oblige a firm to tell its regulator promptly when a system failure or attack disrupts its services. The UK's updated rules, which also cover registers of supplier arrangements, start in 2027. Regulators elsewhere, including in Asia, have been moving in the same direction."
+    }
+   ]
+  },
+  {
+   "id": "indonesia-lenders-launch-a-literacy-chatbot",
+   "time": "06:55",
+   "kind": "story",
+   "section": "field",
+   "headline": "Indonesia: lenders launch a literacy chatbot",
+   "dek": "The fintech industry association has put out a free AI assistant that answers borrowers' questions about online loans. It is not a complaints channel.",
+   "body": [
+    "Indonesia's fintech industry now has a shared AI assistant for borrowers. AFTECH, the Indonesian Fintech Association, and its digital lending arm launched Chatpindar on 28 November at a national fintech event in Jakarta. Industry.co.id, an Indonesian business news site, reported it on 1 December.",
+    "Chatpindar is free, runs around the clock and is available as an Android app. It answers questions about online lending, known in Indonesia as pindar: how to tell a licensed lender from an illegal one, how interest is worked out, how to check a platform's legal status, how to protect personal data and a credit record. It handles formal Indonesian, everyday speech and regional languages.",
+    "Its scope is deliberately narrow. The association describes it as an education tool and a first point of reference. It is not a complaints service and not a legal authority on any one lender's terms. The report does not say which AI model it uses or how its answers are checked.",
+    "The association says the assistant has answered more than 12,000 questions since February 2026 from users in more than 160 cities and districts. It also cites its own member survey of 141 firms, in which 71% named low financial literacy as a main obstacle and about 59% of reported fraud cases involved exploiting user behaviour."
+   ],
+   "soWhat": "This is the lowest-risk kind of AI in lending: it informs, and it cannot change an account. Note the two things the launch left out, the model and the checking of answers. If a borrower-facing assistant is ever proposed on your side, those are the first two requirements to write, followed by a clear handover to a human complaints channel.",
+   "sources": [
+    {
+     "title": "AFTECH Rilis Chatpindar, AI Gratis Penangkal Pinjol Ilegal",
+     "publisher": "Industry.co.id",
+     "url": "https://industry.co.id/read/160169/aftech-rilis-chatpindar-ai-gratis-penangkal-pinjol-ilegal"
+    }
+   ],
+   "background": [
+    {
+     "name": "AFTECH",
+     "about": "The Indonesian Fintech Association, the industry body for payment, lending and other financial technology firms. Its lending arm speaks for licensed online lenders. Its survey for 2025 to 2026 covered 141 member companies. It represents the industry, so its tools and figures serve the industry's case as well as borrowers.",
+     "source": {
+      "publisher": "Industry.co.id",
+      "url": "https://industry.co.id/read/160169/aftech-rilis-chatpindar-ai-gratis-penangkal-pinjol-ilegal"
+     }
+    },
+    {
+     "name": "Chatpindar",
+     "about": "A free AI question-and-answer assistant about online lending, built by the industry association. It reports more than 12,000 questions answered since February 2026, a modest number for a national tool. Its model and accuracy are undisclosed, so it is unproven as a source of advice.",
+     "source": {
+      "publisher": "Industry.co.id",
+      "url": "https://industry.co.id/read/160169/aftech-rilis-chatpindar-ai-gratis-penangkal-pinjol-ilegal"
+     }
+    },
+    {
+     "name": "Pindar",
+     "about": "Short for pinjaman daring, online lending. It is the official term in Indonesia for licensed platforms that match lenders with borrowers, chosen to separate them from illegal apps, which people call pinjol. Outstanding loans were Rp106.48 trillion in September 2026, according to the regulator's figures cited in the report.",
+     "source": {
+      "publisher": "Industry.co.id",
+      "url": "https://industry.co.id/read/160169/aftech-rilis-chatpindar-ai-gratis-penangkal-pinjol-ilegal"
+     }
+    }
+   ]
+  },
+  {
+   "id": "indonesia-minister-declares-pinjol-emergency",
+   "time": "06:55",
+   "kind": "story",
+   "section": "market",
+   "headline": "Indonesia: minister declares pinjol emergency",
+   "dek": "A coordinating minister says President Prabowo has ordered that online loan debt traps be stopped. No rule, deadline or agency has been named.",
+   "body": [
+    "A senior Indonesian minister said on 1 December that the country is in an online lending emergency and that the president wants it stopped. Muhaimin Iskandar, the coordinating minister for community empowerment, made the statement in an Instagram post around midday. CNN Indonesia, a national news site, reported it that evening.",
+    "He wrote that President Prabowo Subianto had instructed that the problem be stopped immediately, and that debt traps threaten the country's future, above all for the young and the poor. He used the word pinjol, the everyday term for online loans, and also spoke of loan sharks.",
+    "His figures were the regulator's. Online lending debt had reached Rp106.48 trillion, about 60% of it taken by young people, with 5.36% in arrears as of September 2026. CNN Indonesia set these beside comments from the chair of the Financial Services Authority, known as OJK, who gave outstanding loans of Rp106.46 trillion, growth of 17.02% over a year and the same 5.36%. This briefing reported that arrears figure on 25 November. It is above OJK's 5% line.",
+    "What is missing matters more than what was said. The president's instruction is reported only through the minister's post, with no statement from the palace. No deadline, legal instrument or responsible agency was named. The report does not say whether the target is illegal lenders only or licensed platforms as well. Pinjol is used loosely for both."
+   ],
+   "soWhat": "Treat this as political risk that has just become explicit, not yet as a rule change. The scenarios to prepare are tighter limits on rates, tenors or borrower eligibility for licensed platforms. Watch for a statement from the palace or OJK that defines the scope. Check how any Indonesian pool would perform if new lending to younger borrowers were restricted.",
+   "sources": [
+    {
+     "title": "Imin Sebut RI Darurat Pinjol: Presiden Prabowo Minta Harus Disetop",
+     "publisher": "CNN Indonesia",
+     "url": "https://www.cnnindonesia.com/nasional/20261201211841-32-1433872/imin-sebut-ri-darurat-pinjol-presiden-prabowo-minta-harus-disetop"
+    }
+   ],
+   "background": [
+    {
+     "name": "Muhaimin Iskandar",
+     "about": "Indonesia's coordinating minister for community empowerment, widely known as Cak Imin. A coordinating minister steers several ministries on a theme, here poverty and welfare. He does not regulate lenders, which is OJK's job, but his claim to speak for the president gives the statement weight."
+    },
+    {
+     "name": "Pinjol and pindar",
+     "about": "Pinjol is everyday Indonesian for online loans and is often used for illegal apps. Pindar is the official word for licensed platforms. Licensed lending stood at about Rp106 trillion in September 2026. Which of the two a politician means decides whether a crackdown touches the assets behind securitisations.",
+     "source": {
+      "publisher": "CNN Indonesia",
+      "url": "https://www.cnnindonesia.com/nasional/20261201211841-32-1433872/imin-sebut-ri-darurat-pinjol-presiden-prabowo-minta-harus-disetop"
+     }
+    },
+    {
+     "name": "OJK",
+     "about": "Otoritas Jasa Keuangan, Indonesia's Financial Services Authority. It licenses and supervises banks, finance companies and online lenders, and sets their rate caps and arrears limits. Any real change to online lending would come as an OJK regulation, which is the document to wait for."
+    },
+    {
+     "name": "TWP90",
+     "about": "The share of online loans more than 90 days overdue, OJK's main measure of credit quality for the sector. It was 5.36% in September 2026, above the 5% level OJK treats as the limit. It is the number that politicians now quote.",
+     "source": {
+      "publisher": "CNN Indonesia",
+      "url": "https://www.cnnindonesia.com/nasional/20261201211841-32-1433872/imin-sebut-ri-darurat-pinjol-presiden-prabowo-minta-harus-disetop"
+     }
+    },
+    {
+     "name": "CNN Indonesia",
+     "about": "A large Indonesian news site and television channel operating under licence from the US network. It reported the minister's post directly and added the regulator's figures. It did not obtain confirmation from the presidential palace, so the instruction rests on one account."
+    }
+   ]
+  },
+  {
+   "id": "indonesia-rupiah-up-to-18370-surplus-halves",
+   "time": "06:55",
+   "kind": "story",
+   "section": "market",
+   "headline": "Indonesia: rupiah up to 18,370, surplus halves",
+   "dek": "The rupiah had Asia's best day on 1 December, a day after its weakest close. October's trade surplus fell to $1.65 billion as imports outran exports.",
+   "body": [
+    "The rupiah closed at 18,370 to the US dollar on Tuesday 1 December, up 0.13% from Monday's 18,394, which was its weakest close on record. Kontan, an Indonesian business daily, gave the figure from Bloomberg data and said the rupiah was the strongest currency in Asia on the day. CNBC Indonesia, using Refinitiv data, put the close at 18,360. JISDOR, Bank Indonesia's daily reference rate, was unchanged at 18,392.",
+    "The day's data pulled both ways. Annual inflation eased to 3.01% in November, as reported here yesterday. A survey of factory activity rose to 54.8 from 54.0, where anything above 50 means growth. Against that, the trade surplus for October shrank to $1.65 billion from $3.36 billion in September. Exports were $27.83 billion and imports $26.18 billion. Kontan reports imports grew 20.03% and exports 15.08%.",
+    "A smaller surplus means fewer dollars coming in to support the currency. CNBC Indonesia reports that the central bank's incentives for hedging brought in about $14.1 billion between June and November, and that the bank points to a firmer dollar and oil back above $96 a barrel as pressures outside its control.",
+    "For Wednesday, an analyst at ICDX, an Indonesian commodities and derivatives exchange, expects a range of 18,320 to 18,420, with US jobs data the main driver. Another forecaster quoted by Journal Arta, a news site, expects the rupiah to weaken, citing the trade figures and year-end demand for dollars."
+   ],
+   "soWhat": "One good day does not change the picture: the rupiah is within 0.2% of its record low and the trade cushion has halved. Keep hedge cost assumptions conservative into year-end, when corporate demand for dollars usually rises. Watch whether November's trade figures confirm the import surge, and this week's US jobs data.",
+   "number": {
+    "value": "$1.65bn",
+    "caption": "Indonesia's trade surplus in October 2026, down from $3.36 billion in September, as reported by CNBC Indonesia from statistics agency data.",
+    "source": {
+     "title": "Nilai Tukar Rupiah Ditutup Rp18.360 per Dolar AS 1 Desember 2026",
+     "publisher": "CNBC Indonesia",
+     "url": "https://www.cnbcindonesia.com/market/20261201150402-17-790155/nilai-tukar-rupiah-ditutup-rp18360-per-dolar-as-1-desember-2026"
+    }
+   },
+   "sources": [
+    {
+     "title": "Rupiah Rebound, Ditutup Menguat ke Rp 18.370 Per Dolar AS Hari Ini (1/12)",
+     "publisher": "Kontan",
+     "url": "https://investasi.kontan.co.id/news/rupiah-rebound-ditutup-menguat-ke-rp-18370-per-dolar-as-hari-ini-112"
+    },
+    {
+     "title": "Rupiah Ditutup Menguat Tipis, Data Tenaga Kerja AS Jadi Penentu Arah Kurs Rabu (2/12)",
+     "publisher": "Kontan",
+     "url": "https://investasi.kontan.co.id/news/rupiah-ditutup-menguat-tipis-data-tenaga-kerja-as-jadi-penentu-arah-kurs-rabu-212"
+    },
+    {
+     "title": "Nilai Tukar Rupiah Ditutup Rp18.360 per Dolar AS 1 Desember 2026",
+     "publisher": "CNBC Indonesia",
+     "url": "https://www.cnbcindonesia.com/market/20261201150402-17-790155/nilai-tukar-rupiah-ditutup-rp18360-per-dolar-as-1-desember-2026"
+    },
+    {
+     "title": "USD Hari Ini: Rupiah Ditutup Rp 18.370, Ini Prediksi 2 Des",
+     "publisher": "Journal Arta",
+     "url": "https://journalarta.com/news/2026/12/01/usd-hari-ini-rupiah-menguat-ke-rp-18370/"
+    }
+   ],
+   "background": [
+    {
+     "name": "Rupiah",
+     "about": "Indonesia's currency. Consumer loans there are made and repaid in rupiah while foreign investors are paid in dollars or euros, so its level and the cost of hedging it feed straight into deal economics. It closed at a record weak 18,394 to the dollar on 30 November.",
+     "source": {
+      "publisher": "Kontan",
+      "url": "https://investasi.kontan.co.id/news/rupiah-rebound-ditutup-menguat-ke-rp-18370-per-dolar-as-hari-ini-112"
+     }
+    },
+    {
+     "name": "JISDOR",
+     "about": "The Jakarta Interbank Spot Dollar Rate, Bank Indonesia's official daily reference rate, calculated from actual trades between banks. Contracts and hedges are often settled against it. It can differ slightly from the closing prices quoted by Bloomberg or Refinitiv, as it did on 1 December at 18,392.",
+     "source": {
+      "publisher": "Kontan",
+      "url": "https://investasi.kontan.co.id/news/rupiah-ditutup-menguat-tipis-data-tenaga-kerja-as-jadi-penentu-arah-kurs-rabu-212"
+     }
+    },
+    {
+     "name": "Trade surplus",
+     "about": "Exports minus imports. A surplus brings foreign currency into the country and supports the rupiah. Indonesia's fell to $1.65 billion in October 2026 from $3.36 billion a month earlier, the kind of drop that currency traders notice.",
+     "source": {
+      "publisher": "CNBC Indonesia",
+      "url": "https://www.cnbcindonesia.com/market/20261201150402-17-790155/nilai-tukar-rupiah-ditutup-rp18360-per-dolar-as-1-desember-2026"
+     }
+    },
+    {
+     "name": "Bank Indonesia",
+     "about": "Indonesia's central bank. It sets interest rates and manages the rupiah by trading in the currency market and by offering incentives for hedging. Its choices decide what a currency hedge costs, which is a direct input to any cross-border funding of rupiah loans."
+    },
+    {
+     "name": "Kontan and CNBC Indonesia",
+     "about": "Kontan is a long-established Indonesian business daily. CNBC Indonesia is a business news site and channel under licence from the US network. Both report daily currency closes from data vendors, and they differ by 10 rupiah here because Bloomberg and Refinitiv record the close differently."
+    }
+   ]
+  },
+  {
+   "id": "india-rate-rise-expected-on-friday",
+   "time": "06:55",
+   "kind": "story",
+   "section": "market",
+   "headline": "India: rate rise expected on Friday",
+   "dek": "The Reserve Bank of India's rate committee meets from today. Forecasters expect a second rise in two months, of a quarter or a half point.",
+   "body": [
+    "The Reserve Bank of India, the central bank, begins a three-day meeting of its Monetary Policy Committee today. The governor, Sanjay Malhotra, is expected to announce the decision on Friday 4 December at 10am India time, which is 12.30pm in Singapore. Upstox, an Indian brokerage that runs a news service, set out the expectations on 1 December, and Deccan Herald, an Indian daily, on 30 November.",
+    "A rise is widely expected. The bank lifted its main rate, the repo rate, by a quarter of a percentage point in October, its first increase in nearly four years. Retail inflation was 6.09% in October, above the 6% top of the bank's tolerance band for the first time in two years. Wholesale inflation was 12.29%.",
+    "The argument is over size. Most economists expect another quarter point, Upstox reports. SBI Research, the economics unit of State Bank of India, said on 29 November that a half point now looks certain, and Nomura, a Japanese bank, moved to the same view, citing food prices. JPMorgan expects a quarter point at each of the next three meetings.",
+    "The two reports disagree on where the rate stands. Deccan Herald says October's move took it to 5.5%. Upstox says 5.75%. Deccan Herald's figure fits its own report that a half-point rise would take the rate to 6%."
+   ],
+   "soWhat": "Indian non-bank lenders borrow at floating rates and lend at fixed ones, so each rise squeezes their margin and makes selling loans through securitisation more attractive. A half-point move would be a signal that funding costs for Indian consumer assets are heading up through 2027. Check the decision at 12.30pm on Friday, and the wording on what comes next.",
+   "sources": [
+    {
+     "title": "RBI December MPC: 25 or 50 bps? What the rate decision could mean for your EMIs, loans and savings",
+     "publisher": "Upstox",
+     "url": "https://upstox.com/news/personal-finance/latest-updates/rbi-december-mpc-25-or-50-bps-what-the-rate-decision-could-mean-for-your-em-is-loans-and-savings/article-204211/"
+    },
+    {
+     "title": "RBI likely to hike policy interest rates; home, auto loan EMIs to go up",
+     "publisher": "Deccan Herald",
+     "url": "https://www.deccanherald.com/business/rbi-likely-to-hike-policy-interest-rates-home-auto-loan-emis-to-go-up-4235785"
+    }
+   ],
+   "background": [
+    {
+     "name": "Reserve Bank of India (RBI)",
+     "about": "India's central bank and its regulator of banks and non-bank lenders. It sets interest rates through its Monetary Policy Committee and treats 6% as the upper limit for inflation. Its rate decisions set funding costs for India's non-bank lenders, which are heavy users of securitisation.",
+     "source": {
+      "publisher": "Deccan Herald",
+      "url": "https://www.deccanherald.com/business/rbi-likely-to-hike-policy-interest-rates-home-auto-loan-emis-to-go-up-4235785"
+     }
+    },
+    {
+     "name": "Repo rate",
+     "about": "The rate at which the Reserve Bank of India lends to commercial banks. Bank loan rates are tied to it, so it moves the cost of funding for every lender in India. It was raised in October 2026 for the first time in nearly four years.",
+     "source": {
+      "publisher": "Upstox",
+      "url": "https://upstox.com/news/personal-finance/latest-updates/rbi-december-mpc-25-or-50-bps-what-the-rate-decision-could-mean-for-your-em-is-loans-and-savings/article-204211/"
+     }
+    },
+    {
+     "name": "Sanjay Malhotra",
+     "about": "Governor of the Reserve Bank of India. He chairs the rate committee and announces its decisions, and his statement on the day is read closely for hints about later moves. The October rise under him ended a long period without increases."
+    },
+    {
+     "name": "SBI Research",
+     "about": "The economics team of State Bank of India, a major state-owned bank, led by its group chief economic adviser, Soumya Kanti Ghosh. Its forecasts are widely quoted in India. It is at the aggressive end this time, calling for a half-point rise to 6%.",
+     "source": {
+      "publisher": "Deccan Herald",
+      "url": "https://www.deccanherald.com/business/rbi-likely-to-hike-policy-interest-rates-home-auto-loan-emis-to-go-up-4235785"
+     }
+    }
+   ]
+  },
+  {
+   "id": "philippines-watchdogs-turn-to-non-banks",
+   "time": "06:55",
+   "kind": "story",
+   "section": "market",
+   "headline": "Philippines: watchdogs turn to non-bank lenders",
+   "dek": "The country's financial stability council says banks are well cushioned, and that it will now track how much non-bank lenders lean on bank funding.",
+   "body": [
+    "Philippine regulators are widening their watch from banks to the lenders outside the banking system. The Financial Stability Coordination Council, a body that brings together the central bank, the finance department, the securities regulator, the insurance regulator and the deposit insurer, said so after its 47th meeting on 27 November. Context.ph, a Philippine news site, reported it on 1 December.",
+    "On banks the message was calm. The council said they hold more than enough cash and capital to meet the rules, and that stress tests show they could absorb losses on their bond holdings even if interest rates rose sharply. Eli Remolona, governor of Bangko Sentral ng Pilipinas, the central bank, and chair of the council, said banks have the buffers for continued headwinds but there is no room for complacency.",
+    "The new attention is on non-bank lenders: financing companies, pawnshops and savings and loan associations. Together they now hold more assets than the country's thrift banks, the council said. Regulators plan to track two things: how heavily these lenders rely on bank loans for their own funding, and how concentrated their assets are among a few large players. Mr Remolona said better data and stronger analysis are needed.",
+    "The report gives no figures, no deadline and no sign of a new rule. It does not say which agency will lead. This briefing reported on 30 November that bad loans at digital lenders had reached 11.9%."
+   ],
+   "soWhat": "The first step is data collection, so expect non-bank lenders in the Philippines to face new reporting on their funding sources. For anyone lending to or buying assets from them, the regulators' two questions are good diligence questions too: how dependent is this originator on a few bank lines, and what happens to it if one is pulled?",
+   "sources": [
+    {
+     "title": "Non-bank lenders draw sharper regulatory as high rates, inflation test debt quality",
+     "publisher": "Context.ph",
+     "url": "https://context.ph/2026/12/01/non-bank-lenders-draw-sharper-regulatory-as-high-rates-inflation-test-debt-quality/"
+    }
+   ],
+   "background": [
+    {
+     "name": "Financial Stability Coordination Council",
+     "about": "The Philippines' interagency body for spotting risks to the financial system as a whole. It joins the central bank, the Department of Finance, the Securities and Exchange Commission, the Insurance Commission and the deposit insurer. It coordinates and does not itself write rules, so its statements signal where member agencies will act."
+    },
+    {
+     "name": "Eli Remolona",
+     "about": "Governor of Bangko Sentral ng Pilipinas and chair of the stability council. He speaks for both the central bank and the wider group of regulators. His call for better data on non-bank lenders is the clearest sign yet that they will be asked to report more."
+    },
+    {
+     "name": "Bangko Sentral ng Pilipinas (BSP)",
+     "about": "The Philippine central bank. It supervises banks and some non-bank institutions such as pawnshops, while financing and lending companies answer to the securities regulator. That split is why a joint council, and not one agency, is leading the look at non-bank lending."
+    },
+    {
+     "name": "Non-bank lenders",
+     "about": "Financing companies, lending companies, pawnshops and savings and loan associations. They lend to consumers and small firms that banks often do not serve, and include most app-based lenders. The council says they now hold more assets than thrift banks, without giving a number."
+    },
+    {
+     "name": "Context.ph",
+     "about": "A Philippine online news site covering business and policy. Its article is the only one on this meeting that we could open. A Manila Bulletin report on the same statement could not be read, and we did not find the council's own release, so no figures are available."
+    }
+   ]
+  },
+  {
+   "id": "human-approval-patterns",
+   "time": "06:55",
+   "kind": "deepdive",
+   "headline": "Human approval patterns",
+   "dek": "So far: the loop, tools, context, memory, retrieval, planning, evaluation and guardrails. Today is the person in the process. 'A human approves' sounds like a control, and often is not. Whether it works depends on which actions reach the person, what they are shown, whether they are independent, and how many requests they get in a day.",
+   "steps": [
+    {
+     "title": "Sort actions by what they risk",
+     "body": "Do not send everything to a person. Sort each kind of action by two questions: can it be undone, and how much could it cost? Reading data and drafting need no approval. Reversible, low-value changes can run and be reviewed later. Anything that moves money, changes a record of title or balance, or goes to an investor or borrower waits for a yes."
+    },
+    {
+     "title": "Pick one of three positions",
+     "body": "A person can stand in three places. Before the action, approving each one: human in the loop. Beside it, watching a dashboard and sampling results, able to stop the run: human on the loop. Or after it, called only when a rule trips: exception handling. Each kind of action should be assigned one position on purpose, in writing."
+    },
+    {
+     "title": "Show the action, not the story",
+     "body": "The model's explanation of why it wants to act is persuasive by design. The reviewer needs the facts: the exact call that will run, each value in it, where each value came from, and what will change, shown as before and after. If a reviewer can only see a summary written by the agent, the agent is in effect approving itself."
+    },
+    {
+     "title": "Keep maker and checker apart",
+     "body": "Finance already has the rule: whoever prepares an instruction does not release it. The agent is a maker. So the approver must not be the person who asked the agent to do the task, and never another copy of the same agent. For the largest actions, ask for two people. The system, not the agent, decides who the approver is."
+    },
+    {
+     "title": "Protect the reviewer's attention",
+     "body": "A person asked a hundred times a day stops reading. Set a budget for requests per reviewer and design to stay under it: let code rules clear the routine, group similar items into one batch, and rotate reviewers. Remove any approve-all button. Treat a sudden flood of requests as an alert, since it can be a way to hide one bad action."
+    },
+    {
+     "title": "Bind the approval and log it",
+     "body": "An approval must attach to one exact action. If the agent changes an amount or a payee after the yes, the approval is void and the request goes back. Approvals expire. No answer means no. The record keeps who approved, what they were shown, when, and how long they took, so that an auditor can replay the decision."
+    }
+   ],
+   "example": {
+    "title": "A monthly payment run with two approvals",
+    "rows": [
+     {
+      "actor": "Person",
+      "text": "An analyst asks the agent to prepare the month's payment run for a loan pool from the collections file."
+     },
+     {
+      "actor": "Model",
+      "text": "Reads the file, runs the waterfall tool and drafts 14 payment instructions totalling 4.2m."
+     },
+     {
+      "actor": "Harness",
+      "text": "Lets the drafts be saved. Holds release: payments need two approvers, neither of them the analyst.",
+      "state": "held"
+     },
+     {
+      "actor": "Harness",
+      "text": "Shows the first approver each payee and amount, its source line, and last month's value beside it."
+     },
+     {
+      "actor": "Person",
+      "text": "The approver spots a fee 30% above last month's and refuses that line with a written reason."
+     },
+     {
+      "actor": "Model",
+      "text": "Finds a duplicated fee row in the file, corrects it and resubmits. The run now totals 4.1m."
+     },
+     {
+      "actor": "Harness",
+      "text": "Voids the earlier approvals because the amounts changed. Both approvers see the new run in full.",
+      "state": "held"
+     },
+     {
+      "actor": "Person",
+      "text": "Both approve within the hour. The second approver samples three lines back to the source file."
+     },
+     {
+      "actor": "Harness",
+      "text": "Releases 14 payments. Logs what each approver saw, their decisions and the time each took.",
+      "state": "done"
+     }
+    ]
+   },
+   "forRequirements": [
+    "Every action the agent can take is classified as free, review-after or approve-before, by reversibility and value. The classification is held in configuration outside the model and cannot be changed by the agent.",
+    "An approval request shows the exact action, every input value, the source of each value and the before-and-after effect. The agent's own explanation is shown separately and labelled as such.",
+    "The approver is assigned by the system, is not the person who started the task and is not an AI model. Actions above a stated value require two approvers.",
+    "An approval is bound to the exact action approved. Any change to the action voids it. Approvals expire after a stated time, and an unanswered request is treated as a refusal.",
+    "The system limits approval requests per reviewer per day to a stated number, offers no bulk-approve function for approve-before actions, and raises an alert when request volume rises sharply.",
+    "For every approval the system records the reviewer, what was displayed, the decision, any reason given and the time taken. Approval and refusal rates per reviewer are reported monthly."
+   ],
+   "quiz": {
+    "question": "An agent sends 300 approval requests a day to one operations officer, who approves 99.7% of them in a few seconds each. What is the best reading?",
+    "options": [
+     "The agent is highly accurate, so approvals can be removed",
+     "The control is working, because every action has a human approval on record",
+     "The approval step has stopped being a control and should be redesigned",
+     "The officer needs to work faster to keep up"
+    ],
+    "answer": 2,
+    "explanation": "Nobody can weigh 300 decisions a day in seconds each, so the record shows clicks, not judgement. The fix is to cut the volume: let code rules clear routine actions, batch the similar ones and send the person only the few that carry real risk. Removing approval altogether throws away the check on the actions that matter."
+   },
+   "sources": [
+    {
+     "title": "AI Agents Push Humans Out of the Loop",
+     "publisher": "arXiv",
+     "url": "https://arxiv.org/abs/2608.23642"
+    },
+    {
+     "title": "Oversight Has a Capacity: Calibrating Agent Guards to a Subjective, Fatiguing Human",
+     "publisher": "arXiv",
+     "url": "https://arxiv.org/abs/2606.08919"
+    },
+    {
+     "title": "AWS gives the green light for autonomous AI agents to take control",
+     "publisher": "SiliconANGLE",
+     "url": "https://siliconangle.com/2026/12/01/aws-gives-the-green-light-for-autonomous-ai-agents-to-take-control/"
+    }
+   ],
+   "background": [
+    {
+     "name": "The sources behind this lesson",
+     "about": "Two research preprints on arXiv, the open archive, and a news report on a new Amazon Web Services product. All three are covered in today's edition. One preprint is an argument without experiments and the other is a simulation without real reviewers. The payment run above is illustrative and its numbers are invented."
+    }
+   ]
+  },
+  {
+   "id": "human-in-the-loop",
+   "time": "06:55",
+   "kind": "plain",
+   "headline": "Human in the loop",
+   "jargon": "A control pattern in which an autonomous system's execution is suspended at defined decision points pending explicit authorisation from a human operator.",
+   "stair": "Human in the loop means the AI must stop and wait for a person's yes.",
+   "simple": "The person sits inside the process, and nothing happens until they decide. That is different from a person who watches from the side and can step in, which is called human on the loop. The phrase promises less than it sounds. It says a person was asked. It does not say they had the information, the independence or the time to judge.",
+   "analogy": "The second signature on a payment instruction. It is a real control when the signer reads the instruction against the invoice. It is a ritual when a stack of fifty lands on the desk at five o'clock and each gets two seconds. The signature looks the same on paper either way, which is why auditors ask how long the signing took."
+  }
+ ]
+}
