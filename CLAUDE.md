@@ -26,11 +26,17 @@ briefing exists so that they are the best-informed person in the room on four th
    coverage for now; AI news from Chinese labs still belongs in the AI sections.
 
 Readability is the top priority. An article that is accurate but a chore to read has failed.
+Depth comes second and is never traded for it: every article goes past what happened into how
+it works, how it got here, who doubts it and what to do next, in short labelled parts the
+reader can stop after (see "Depth" below).
 
 ## How the app is organised
 
-- Home lists every day. A day opens its front page. A front-page row opens one article. The
-  reader marks each article as read.
+- The app opens on the feed: every unread article, one screen each, newest edition first, and
+  older editions follow without end. A card shows the headline, the `dek` and the first three
+  `keyPoints`, so those three fields decide whether an article gets opened. Reaching the end
+  of an article marks it read and offers the next one.
+- "Editions" lists every day. A day opens its front page. A front-page row opens one article.
 - `data/YYYY-MM-DD.json` holds one day: `{ "date", "line", "terms", "articles": [...] }`.
   Dates and times are Asia/Singapore.
 - `data/index.json` is generated. Never edit it by hand: run `python3 scripts/build_index.py`.
@@ -53,7 +59,7 @@ There are two kinds of run. Both end the same way:
 
 Leave `index.html`, `styles.css`, `app.js`, `sw.js`, the manifest and `scripts/` alone unless
 you are fixing a bug in them. If you change a file the app loads, bump `VERSION` in `sw.js`;
-phones then update themselves and show the new number at the foot of the home screen.
+phones then update themselves and show the new number at the foot of the Editions screen.
 
 ### The morning set (first run of the day)
 
@@ -95,8 +101,25 @@ most, never changed once published), `time` ("HH:MM") and `kind`.
   start with the country when the story is about one market.
 - `dek` (optional): one sentence, 32 words at most, shown under the headline and on the
   front page. Without it the front page shows the opening sentence of the body.
-- `body`: 1 to 5 short paragraphs, 30 to 320 words in all. Say what happened, with dates and
-  figures exactly as the source gives them.
+- `body`: 2 to 7 short paragraphs, 150 to 600 words in all, none over 110 words. Say what
+  happened, with dates and figures exactly as the source gives them.
+- `keyPoints`: 3 to 5 lines of 26 words at most, shown as "In brief" above the body and on the
+  feed card. Each is a complete fact that stands alone: the event, the figure that matters,
+  what changes. Never a teaser.
+- `deeper`: 1 to 4 parts of `{ "title", "body" }`, shown as "Go deeper" (the lead has at least
+  2). `title` is 40 characters at most and names the part plainly ("How the proof works",
+  "Why the rupiah matters here"). `body` is one paragraph or a list of paragraphs, 50 to 220
+  words. See "Depth" below for what belongs here.
+- `timeline` (optional): 3 to 7 rows of `{ "date", "event" }`, oldest first, shown as "How we
+  got here". `date` is 14 characters at most ("Aug 2025", "1 Dec 2026"); `event` is 30 words
+  at most. Use it when the story is one step in a longer sequence.
+- `counter`: 15 to 90 words, shown as "The other side". The strongest real objection, caveat or
+  rival reading, and who holds it. Required on the lead; elsewhere add it whenever one exists.
+  Leave it out sooner than invent a critic.
+- `watch`: 1 to 4 lines of 30 words at most, shown as "What to watch": the dated events,
+  releases and decisions that will show where this goes next.
+- `ask` (optional): 2 to 4 questions of 30 words at most, each ending in a question mark, that
+  the reader could put to a supplier, a colleague or a regulator this week.
 - `soWhat`: 70 words at most, addressed to the reader. What to do, ask or watch. No generic
   "this shows AI is growing" lines.
 - `sources`: at least one `{ "title", "publisher", "url" }`.
@@ -116,9 +139,14 @@ most, never changed once published), `time` ("HH:MM") and `kind`.
 
 **`kind: "deepdive"`** is the daily lesson: one concept explained properly.
 
-- `headline` 34 characters at most, `dek` (the introduction), 3 to 6 ordered `steps` (`title`
-  34 characters at most, `body`), and `forRequirements`: 3 to 6 lines the reader could lift
-  into a requirements document.
+- `headline` 34 characters at most, `dek` (the introduction), 4 to 7 ordered `steps` (`title`
+  34 characters at most, `body` of 70 to 160 words), and `forRequirements`: 3 to 6 lines the
+  reader could lift into a requirements document. A step explains the mechanism, gives one
+  concrete case from the reader's world and says what breaks without it.
+- `pitfalls`: 3 to 5 entries of `{ "title", "body" }`, shown as "Where it goes wrong". `title`
+  is 34 characters at most; `body` is 12 to 60 words on how the mistake shows up in practice.
+- `further` (optional): 1 to 4 entries of `{ "title", "publisher", "url", "why" }`, shown as
+  "Read further": the primary sources worth an hour, each with a line on why.
 - `example`: a worked run that makes the concept concrete. 4 to 9 rows, each with an `actor`
   (one word: Person, Model, Harness, Tool) and a `text` of 110 characters at most. Mark a row
   `"state": "held"` where a control stops something and `"state": "done"` on the outcome. Set
@@ -147,6 +175,25 @@ most, never changed once published), `time` ("HH:MM") and `kind`.
 - `terms`: `[{ "term", "meaning" }]`, 2 to 8 terms that appeared that day.
 
 Text is plain. The only markup the app understands is `**bold**`.
+
+## Depth
+
+Stories from 3 December 2026 carry the depth fields above, and the validator enforces them.
+An update published later in the day follows the same rules as the morning set. Depth means
+more understanding, not more words, so:
+
+- `body` reports. `deeper` explains. Do not repeat the body in `deeper`; pick from: how the
+  thing actually works, step by step; the numbers behind it and what they are measured
+  against; what it replaces and why that fell short; who gains and who pays; how it would
+  reach a securitisation, a servicer or a lender in Asia; what is still unknown.
+- Every claim in a depth field is sourced like the body. If a part needs a source the body
+  did not use, add it to `sources`. Never fill a part from memory or guesswork: a missing
+  part is better than an unsourced one, and "not disclosed" is a finding worth stating.
+- Compare. A figure gets its denominator, its previous value or a peer ("3.2%, against 2.4% a
+  year earlier and an industry figure of 2.9%").
+- Keep each part readable on its own: one idea, short paragraphs, the conclusion first.
+- The lead is the day's most thorough piece: full `body`, at least two `deeper` parts, a
+  `timeline` where there is a history, and a `counter`.
 
 ## Writing rules
 

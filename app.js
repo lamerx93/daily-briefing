@@ -1,8 +1,9 @@
 (() => {
   "use strict";
 
-  /* Three views, addressed by the hash:
-       #/                    home: every edition, newest first
+  /* Four views, addressed by the hash:
+       #/                    the feed: every unread article, one screen each, newest first, without end
+       #/editions            every edition, newest first
        #/2026-11-24          the front page for one day
        #/2026-11-24/slug     one article
      Each day is one file in data/. Articles can be added to a day at any hour. */
@@ -13,6 +14,8 @@
   const notice = document.getElementById("notice");
   const navUp = document.getElementById("navUp");
   const navSearch = document.getElementById("navSearch");
+  const navEditions = document.getElementById("navEditions");
+  const fresh = document.getElementById("fresh");
   const readBtn = document.getElementById("readToggle");
   const sheet = document.getElementById("sheet");
   const sheetTitle = document.getElementById("sheetTitle");
@@ -120,7 +123,8 @@
     return cut ? cut[0] : first.slice(0, 160);
   }
   function minutes(a) {
-    const words = JSON.stringify([a.headline, a.dek, a.body, a.soWhat, a.steps, a.forRequirements, a.example, a.stair, a.simple, a.analogy, a.background]).split(/\s+/).length;
+    const words = JSON.stringify([a.headline, a.dek, a.body, a.soWhat, a.steps, a.forRequirements, a.example, a.stair, a.simple, a.analogy, a.background,
+      a.keyPoints, a.deeper, a.timeline, a.counter, a.watch, a.ask, a.pitfalls]).split(/\s+/).length;
     return Math.max(1, Math.round(words / 220));
   }
   function whereOf(a) { return a.kind === "story" ? SECTION_NAME[a.section] || "News" : KIND_NAME[a.kind] || "Article"; }
@@ -142,9 +146,52 @@
         const set = this.all();
         if (read) set.add(date + "/" + id); else set.delete(date + "/" + id);
         localStorage.setItem("briefing.read.v2", JSON.stringify([...set].sort().slice(-4000)));
+        if (read) streak.mark();
       } catch (e) { /* private mode: nothing is kept between visits */ }
     }
   };
+
+  // The days on which something was read, for the run of days in a row.
+  function isoOf(d) { return d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0"); }
+  function keptList(key) {
+    try {
+      const v = JSON.parse(localStorage.getItem(key) || "[]");
+      return Array.isArray(v) ? v : [];
+    } catch (e) {
+      return [];
+    }
+  }
+  function keepIn(key, value, max) {
+    try {
+      const set = new Set(keptList(key));
+      set.add(value);
+      localStorage.setItem(key, JSON.stringify([...set].sort().slice(-max)));
+    } catch (e) { /* private mode */ }
+  }
+  const streak = {
+    mark() { keepIn("briefing.days.v1", isoOf(new Date()), 400); },
+    count() {
+      const set = new Set(keptList("briefing.days.v1"));
+      const d = new Date();
+      d.setHours(12, 0, 0, 0);
+      if (!set.has(isoOf(d))) d.setDate(d.getDate() - 1);
+      let n = 0;
+      while (set.has(isoOf(d))) { n += 1; d.setDate(d.getDate() - 1); }
+      return n;
+    }
+  };
+  const answered = {
+    has(date, id) { return keptList("briefing.quiz.v1").includes(date + "/" + id); },
+    add(date, id) { keepIn("briefing.quiz.v1", date + "/" + id, 400); }
+  };
+  // "6 of 14 today. 3 days in a row."
+  function tally() {
+    const today = index && (index.days || [])[0];
+    if (!today) return "";
+    const total = today.ids.length;
+    const run = streak.count();
+    return (total - unreadCount(today.date, today.ids)) + " of " + total + " today" + (run > 1 ? ". " + run + " days in a row" : "") + ".";
+  }
   function unreadCount(date, ids) {
     const set = store.all();
     return (ids || []).filter((id) => !set.has(date + "/" + id)).length;
@@ -210,16 +257,20 @@
 
   function parseRoute() {
     const h = location.hash.replace(/^#\/?/, "");
+    if (h === "editions") return { view: "home", key: "/editions" };
     const m = h.match(/^(\d{4}-\d{2}-\d{2})(?:\/([a-z0-9-]+))?$/);
-    if (!m) return { view: "home", key: "/" };
+    if (!m) return { view: "feed", key: "/" };
     return m[2] ? { view: "article", date: m[1], id: m[2], key: "/" + m[1] + "/" + m[2] } : { view: "day", date: m[1], key: "/" + m[1] };
   }
   let swReg = null;
   let reloadDue = false;
-  const depth = { home: 0, day: 1, article: 2 };
+  const depth = { feed: 0, home: 1, day: 2, article: 3 };
   const scrolls = {};
   let route = null;
   let rendering = 0;
+  let origin = "feed";   // where the article on screen was opened from: the feed or a front page
+  let feedDays = 1;      // how many editions the feed has unrolled so far
+  let scrolled = false;  // whether the reader has moved this view
 
   function go(path) {
     if (location.hash === "#" + path) show();
@@ -232,11 +283,19 @@
     if (route) scrolls[route.key] = window.scrollY;
     const back = route && (depth[next.view] < depth[route.view] || next.key === route.key);
     const mine = ++rendering;
+    // Coming back to the feed from an article lands on whatever follows it.
+    const anchor = route && route.view === "article" && next.view === "feed" ? route.date + "/" + route.id : null;
+    if (next.view === "article" && route && route.view !== "article") origin = route.view === "day" ? "day" : "feed";
+    if (next.view === "article" && !route) origin = "feed";
     closeSheet();
     try {
       await loadIndex();
       let nodes;
-      if (next.view === "home") {
+      if (next.view === "feed") {
+        await fillFeed(anchor);
+        if (mine !== rendering) return;
+        nodes = feed(anchor);
+      } else if (next.view === "home") {
         const first = (index.days || [])[0];
         const today = first ? await loadDay(first.date).catch(() => null) : null;
         if (mine !== rendering) return;
@@ -261,16 +320,22 @@
       if (mine !== rendering) return;
       route = next;
       app.className = next.view === "day" ? "front" : next.view;
+      // The feed stops on each card; every other view scrolls freely.
+      document.documentElement.classList.remove("snap");
       app.replaceChildren(...nodes);
       chrome();
-      window.scrollTo(0, back && scrolls[next.key] ? scrolls[next.key] : 0);
+      fresh.hidden = true;
+      scrolled = false;
       fitAll();
+      const resume = anchor && app.querySelector("[data-resume]");
+      window.scrollTo(0, resume ? resume.offsetTop : back && scrolls[next.key] ? scrolls[next.key] : 0);
+      if (next.view === "feed") document.documentElement.classList.add("snap");
       buildBar();
       entrances();
       say(offline ? "You're offline. This is what was saved on this phone." : "");
       keepRecent();
     } catch (err) {
-      if (next.view !== "home" && index) { location.replace("#/"); return; }
+      if (next.view !== "feed" && index) { location.replace("#/"); return; }
       const sub = app.querySelector(".hero-sub");
       if (sub) sub.textContent = "The briefing couldn't load. Connect to the internet and open it again.";
     }
@@ -287,36 +352,43 @@
   /* ---------- the bar at the top ---------- */
 
   function chrome() {
-    if (route.view === "home") {
+    if (route.view === "feed") {
       navUp.textContent = "Daily Briefing";
       document.title = "Daily Briefing";
+    } else if (route.view === "home") {
+      navUp.textContent = "Feed";
+      document.title = "Every edition";
     } else if (route.view === "day") {
       navUp.textContent = "All editions";
       document.title = "Briefing, " + shortDate(route.date);
     } else {
-      navUp.textContent = midDate(route.date);
+      navUp.textContent = origin === "day" ? midDate(route.date) : "Feed";
       const a = (days[route.date].articles || []).find((x) => x.id === route.id);
       document.title = a ? a.headline : "Briefing";
     }
+    navEditions.hidden = route.view !== "feed";
     readBtn.hidden = route.view !== "article";
     syncRead();
   }
   navUp.addEventListener("click", () => {
-    if (!route || route.view === "home") window.scrollTo({ top: 0, behavior: reduced.matches ? "auto" : "smooth" });
-    else if (route.view === "day") go("/");
-    else go("/" + route.date);
+    if (!route || route.view === "feed") toTop();
+    else if (route.view === "home") go("/");
+    else if (route.view === "day") go("/editions");
+    else go(origin === "day" ? "/" + route.date : "/");
   });
+  navEditions.addEventListener("click", () => go("/editions"));
+  function toTop() {
+    // A smooth scroll and a snapping page fight each other, so the feed jumps.
+    window.scrollTo({ top: 0, behavior: reduced.matches || (route && route.view === "feed") ? "auto" : "smooth" });
+  }
 
   function syncRead() {
     if (!route || route.view !== "article") return;
     const isRead = store.has(route.date, route.id);
     readBtn.setAttribute("aria-pressed", String(isRead));
     readBtn.textContent = isRead ? "Read" : "Mark read";
-    const done = app.querySelector(".end .done");
-    if (done) {
-      done.setAttribute("aria-pressed", String(isRead));
-      done.textContent = isRead ? "Read. Back to the front page" : "Mark as read";
-    }
+    const status = app.querySelector(".end .streak");
+    if (status) status.textContent = (isRead ? "Marked as read. " : "") + tally();
   }
   readBtn.addEventListener("click", () => {
     if (!route || route.view !== "article") return;
@@ -324,7 +396,235 @@
     syncRead();
   });
 
-  /* ---------- home: every edition ---------- */
+  /* ---------- the feed: one screen per unread article, newest first, without end ---------- */
+
+  // The order a day is read in. Anything published after the morning set comes first, then the
+  // lead, then the four sections taken in turn so no two neighbours look alike. The lesson, its
+  // question, the line for the room and the plain term are dealt in between.
+  function sequence(day) {
+    const arts = day.articles || [];
+    const stories = arts.filter((a) => a.kind === "story");
+    const first = stories.reduce((t, a) => (a.time < t ? a.time : t), "99:99");
+    const late = stories.filter((a) => !a.lead && a.time > first).sort((x, y) => (x.time < y.time ? 1 : x.time > y.time ? -1 : 0));
+    const rest = SECTIONS.map(([id]) => stories.filter((a) => a.section === id && !a.lead && !late.includes(a)));
+    const turn = [];
+    for (let i = 0; rest.some((r) => r[i]); i += 1) rest.forEach((r) => { if (r[i]) turn.push(r[i]); });
+    const items = [...late, ...stories.filter((a) => a.lead), ...turn].map((a) => ({ type: "article", a }));
+    const dive = arts.find((a) => a.kind === "deepdive");
+    const plain = arts.find((a) => a.kind === "plain");
+    const put = (at, item) => items.splice(Math.min(at, items.length), 0, item);
+    if (plain) put(9, { type: "article", a: plain });
+    if (day.line && day.line.line) put(7, { type: "line" });
+    if (dive) put(5, { type: "article", a: dive });
+    if (dive && dive.quiz && Array.isArray(dive.quiz.options)) put(3, { type: "quiz", a: dive });
+    return items;
+  }
+
+  // The unread article that follows this one: later in its own day, then earlier in it, then older days.
+  function nextUnread(date, id) {
+    const set = store.all();
+    const open = (day) => sequence(day).filter((it) => it.type === "article" && !set.has(day.date + "/" + it.a.id) && !(day.date === date && it.a.id === id));
+    const day = days[date];
+    if (day) {
+      const seq = sequence(day).filter((it) => it.type === "article");
+      const at = seq.findIndex((it) => it.a.id === id);
+      const after = seq.slice(at + 1).find((it) => !set.has(date + "/" + it.a.id));
+      if (after) return { date, a: after.a };
+      const before = open(day)[0];
+      if (before) return { date, a: before.a };
+    }
+    for (const d of (index.days || [])) {
+      if (d.date === date || !days[d.date]) continue;
+      const hit = open(days[d.date])[0];
+      if (hit) return { date: d.date, a: hit.a };
+    }
+    return null;
+  }
+
+  function fieldOf(a) { return a.lead ? "on-moss" : a.kind === "story" ? FIELD[a.section] || "" : FIELD[a.kind] || ""; }
+
+  function card(date, a) {
+    const field = fieldOf(a);
+    const m = minutes(a);
+    let main;
+    if (a.kind === "plain") {
+      main = [
+        el("h2", { class: "card-h", text: a.headline }),
+        el("p", { class: "card-dek jargon", text: a.jargon }),
+        el("p", { class: "steps-stmt" }, splitLines(a.stair || a.simple, 4).map((line, i) => {
+          const span = el("span", { text: line + " " });
+          span.style.setProperty("--i", i);
+          return span;
+        }))];
+    } else if (a.kind === "deepdive") {
+      main = [
+        el("h2", { class: "card-h", text: a.headline }),
+        el("p", { class: "card-dek", text: a.dek }),
+        el("ol", { class: "card-steps" }, (a.steps || []).slice(0, 5).map((st) => el("li", { text: st.title })))];
+    } else {
+      const poster = a.lead && a.poster && a.poster.length === 2 ? a.poster : null;
+      const points = Array.isArray(a.keyPoints) ? a.keyPoints.slice(0, 3) : [];
+      const dek = a.dek || teaser(a);
+      const opening = bodyOf(a)[0] || "";
+      main = [
+        poster ? el("h2", { class: "poster fit", "aria-label": a.headline }, poster.map((l) => el("span", { text: l }))) : el("h2", { class: "card-h", text: a.headline }),
+        el("p", { class: "card-dek", text: poster ? a.headline + "." : dek }),
+        a.number && a.number.value ? el("div", { class: "card-num" }, el("p", { class: "total", text: a.number.value }), el("p", { class: "note" }, rich(a.number.caption)))
+          : points.length ? el("ul", { class: "card-points" }, points.map((p) => el("li", null, rich(p))))
+          : poster ? el("p", { class: "card-hook" }, rich(dek))
+          : a.dek && opening ? el("p", { class: "card-hook" }, rich(opening)) : null];
+    }
+    return el("a", { class: "sec card " + field + (a.lead ? " lead-card" : "") + " kind-" + a.kind, href: "#/" + date + "/" + a.id, "data-ink": INK[field], "data-key": date + "/" + a.id },
+      el("div", { class: "card-main" }, main),
+      el("div", { class: "card-foot" },
+        el("span", { class: "small", text: whereOf(a) + ". " + midDate(date) + (a.time ? ", " + a.time : "") + "." }),
+        el("span", { class: "btn", text: "Read, " + m + " min" })));
+  }
+
+  // The lesson's question, answered where it stands.
+  function quizCard(date, a) {
+    const quiz = a.quiz;
+    const more = el("a", { class: "btn", href: "#/" + date + "/" + a.id, text: "Read the lesson", hidden: true });
+    const explain = el("p", { class: "explain", hidden: true }, rich(quiz.explanation));
+    const buttons = quiz.options.map((opt, i) => {
+      const b = el("button", { type: "button", text: opt });
+      b.addEventListener("click", () => {
+        buttons.forEach((other, j) => {
+          other.disabled = true;
+          if (j === quiz.answer) other.dataset.state = "right";
+        });
+        if (i !== quiz.answer) b.dataset.state = "wrong";
+        explain.prepend(el("strong", { text: i === quiz.answer ? "Correct. " : "Not this one. " }));
+        explain.hidden = false;
+        more.hidden = false;
+        answered.add(date, a.id);
+      });
+      return b;
+    });
+    return el("section", { class: "sec card on-surface quiz quiz-card", "data-ink": "dark" },
+      el("div", { class: "card-main" },
+        el("h2", { class: "card-h", text: "Check yourself" }),
+        el("p", { class: "question", text: quiz.question }),
+        el("div", { class: "answers", "data-ui": true }, el("div", { class: "options" }, buttons), explain)),
+      el("div", { class: "card-foot" },
+        el("span", { class: "small", text: "From the lesson, " + a.headline + ". " + midDate(date) + "." }),
+        more));
+  }
+
+  function lineCard(day) {
+    return el("section", { class: "sec card line-card", "data-ink": "light" },
+      el("div", { class: "card-main" },
+        el("h2", { class: "card-h", text: "A line for the room" }),
+        el("blockquote", { text: "“" + day.line.line + "”" })),
+      el("div", { class: "card-foot" },
+        day.line.backup ? el("p", { class: "backup" }, el("strong", { text: "If challenged. " }), rich(day.line.backup)) : null,
+        el("span", { class: "small", text: midDate(day.date) + "." })));
+  }
+
+  // One day's cards: only what is still unread. `state.after` carries the article just left, so
+  // the card that follows it can be marked as the place to land.
+  function dayCards(day, state, heading) {
+    const date = day.date;
+    const set = store.all();
+    const total = (day.articles || []).length;
+    const left = unreadCount(date, (day.articles || []).map((a) => a.id));
+    const out = [];
+    sequence(day).forEach((it) => {
+      let node = null;
+      if (it.type === "article") {
+        const key = date + "/" + it.a.id;
+        if (!set.has(key)) node = card(date, it.a);
+        if (key === state.anchor) state.after = true;
+      } else if (it.type === "quiz") {
+        if (!answered.has(date, it.a.id)) node = quizCard(date, it.a);
+      } else if (it.type === "line" && left) {
+        node = lineCard(day);
+      }
+      if (node && state.after) { node.setAttribute("data-resume", ""); state.after = false; }
+      if (node) out.push(node);
+    });
+    if (!out.length) return out;
+    state.cards += out.length;
+    if (heading) {
+      out.unshift(el("header", { class: "card-day", "data-ink": "light" },
+        el("h2", { class: "head", text: longDate(date) }),
+        el("p", { text: left + " of " + total + " still to read." }),
+        el("a", { class: "btn", href: "#/" + date, text: "Open the front page" })));
+    }
+    out.push(plate(dayNumber(date)));
+    return out;
+  }
+
+  // Unroll enough editions to give the reader something to scroll into.
+  async function fillFeed(anchor) {
+    const list = index.days || [];
+    const set = store.all();
+    let open = 0;
+    let n = 0;
+    while (n < list.length && (n < feedDays || open < 6)) {
+      open += list[n].ids.filter((id) => !set.has(list[n].date + "/" + id)).length;
+      n += 1;
+    }
+    if (anchor) n = Math.max(n, list.findIndex((d) => d.date === anchor.slice(0, 10)) + 1);
+    feedDays = Math.max(1, n);
+    await Promise.all(list.slice(0, feedDays).map((d) => loadDay(d.date).catch(() => null)));
+  }
+
+  function feedEnd() {
+    const more = feedDays < (index.days || []).length;
+    return el("footer", { class: "foot feed-end", id: "end", "data-ink": "light" },
+      el("div", { class: "top" },
+        el("div", { class: "finish" },
+          el("h2", { class: "head", text: more ? "Older editions" : "All caught up" }),
+          el("p", { text: more ? "Loading the edition before this one." : "Everything published so far has been read. New articles arrive through the day, Singapore time." }),
+          el("a", { class: "btn", href: "#/editions", text: "Every edition" }))),
+      el("div"),
+      el("div", null, el("p", { class: "wordmark fit", text: "Briefing" })));
+  }
+
+  function feed(anchor) {
+    const list = (index.days || []).slice(0, feedDays);
+    const state = { anchor, after: false, cards: 0 };
+    const out = [];
+    const today = list[0];
+    if (today && !unreadCount(today.date, today.ids)) {
+      out.push(el("header", { class: "card-day done-day", "data-ink": "light" },
+        el("h1", { class: "head", text: "Today is read" }),
+        el("p", { text: tally() + " Older editions follow." }),
+        el("a", { class: "btn", href: "#/" + today.date, text: "Open today's front page" })));
+    }
+    list.forEach((d, i) => { if (days[d.date]) out.push(...dayCards(days[d.date], state, i > 0)); });
+    out.push(feedEnd());
+    return out;
+  }
+
+  // Near the end of the feed, the edition before the last one shown is added underneath.
+  let growing = false;
+  async function growFeed() {
+    const list = (index && index.days) || [];
+    if (growing || !route || route.view !== "feed" || feedDays >= list.length) return;
+    const end = app.querySelector(".feed-end");
+    if (!end || end.getBoundingClientRect().top > window.innerHeight * 2.5) return;
+    growing = true;
+    const mine = rendering;
+    try {
+      const d = list[feedDays];
+      const day = await loadDay(d.date);
+      if (mine !== rendering) return;
+      feedDays += 1;
+      const nodes = dayCards(day, { anchor: null, after: false, cards: 0 }, true);
+      end.before(...nodes);
+      end.replaceWith(feedEnd());
+      fitAll();
+      chapters = [...app.querySelectorAll("[data-ink]")];
+      plates = [...app.querySelectorAll(".plate img")];
+      enter(nodes);
+    } catch (e) { /* offline, or the day is not saved: the feed ends here for now */ }
+    growing = false;
+    growFeed();
+  }
+
+  /* ---------- every edition ---------- */
 
   function footer(extra) {
     return el("footer", { class: "foot", id: "end", "data-ink": "light" },
@@ -585,7 +885,7 @@
     const step = (label, d) => d ? el("a", { class: "btn", href: "#/" + d.date, text: label }) : null;
     out.push(footer(el("div", { class: "finish" },
       el("h2", { class: "head", text: unread ? unread + " left to read" : "All read" }),
-      el("div", { class: "pair" }, step("Older edition", list[at + 1]), step("Newer edition", list[at - 1]), el("a", { class: "btn", href: "#/", text: "All editions" })))));
+      el("div", { class: "pair" }, step("Older edition", list[at + 1]), step("Newer edition", list[at - 1]), el("a", { class: "btn", href: "#/editions", text: "All editions" })))));
     return out;
   }
 
@@ -639,13 +939,41 @@
         el("h1", { class: "art-h1", text: a.headline }),
         a.kind === "plain" ? el("p", { class: "dek jargon", text: a.jargon }) : a.dek ? el("p", { class: "dek", text: a.dek }) : null,
         el("p", { class: "small meta", text: meta }),
+        story && lines(a.keyPoints).length ? el("ul", { class: "brief", "aria-label": "In brief" }, lines(a.keyPoints).map((p) => el("li", null, rich(p)))) : null,
         story ? el("div", { class: "body" }, paras.map((p, i) => i === paras.length - 1 ? withSources(p, a.sources) : el("p", null, rich(p)))) : null)));
 
     if (story) {
+      // Depth, for the reader who wants more than what happened: the mechanics, the history, the doubt.
+      const deeper = (Array.isArray(a.deeper) ? a.deeper : []).filter((d) => d && d.title && d.body);
+      if (deeper.length) {
+        out.push(el("section", { class: "sec on-surface deeper", id: "deeper", "data-ink": "dark" },
+          el("div", { class: "grid" },
+            el("h2", { class: "head", text: "Go deeper" }),
+            el("div", { class: "parts" }, deeper.map((d) => el("div", { class: "part" },
+              el("h3", { class: "title", text: d.title }),
+              lines(d.body).map((p) => el("p", null, rich(p)))))))));
+      }
+      const timeline = (Array.isArray(a.timeline) ? a.timeline : []).filter((t) => t && t.date && t.event);
+      if (timeline.length) {
+        out.push(el("section", { class: "sec history", id: "history", "data-ink": "dark" },
+          el("div", { class: "grid" },
+            el("h2", { class: "head", text: "How we got here" }),
+            el("ol", { class: "when-list", "data-ui": true }, timeline.map((t) =>
+              el("li", null, el("span", { class: "who", text: t.date }), el("span", null, rich(t.event))))))));
+      }
       out.push(backgroundBlock(a));
+      if (a.counter) {
+        out.push(el("section", { class: "sec on-moss matters other", id: "other", "data-ink": "light" },
+          el("div", { class: "grid" }, el("h2", { class: "head", text: "The other side" }), el("p", null, rich(a.counter)))));
+      }
       if (a.soWhat) {
+        const list = (title, items) => items.length ? el("div", { class: "reqs" },
+          el("h3", { class: "title", text: title }),
+          el("ul", null, items.map((r) => el("li", null, rich(r))))) : null;
         out.push(el("section", { class: "sec on-surface matters", id: "matters", "data-ink": "dark" },
-          el("div", { class: "grid" }, el("h2", { class: "head", text: "So what" }), el("p", null, rich(a.soWhat)))));
+          el("div", { class: "grid" }, el("h2", { class: "head", text: "So what" }), el("p", null, rich(a.soWhat))),
+          list("Questions to ask", lines(a.ask)),
+          list("What to watch", lines(a.watch))));
       }
       if (a.number && a.number.value) {
         out.push(el("section", { class: "sec on-moss figure", id: "number", "data-ink": "light" }, numberBlock(a.number, "The number")));
@@ -662,6 +990,8 @@
         a.forRequirements && a.forRequirements.length ? el("div", { class: "reqs" },
           el("h3", { class: "title", text: "What to put in the requirement" }),
           el("ul", null, a.forRequirements.map((r) => el("li", null, rich(r))))) : null,
+        pitfalls(a),
+        further(a),
         sourceLinks(a.sources).length ? el("p", { class: "small" }, "From ", sourceLinks(a.sources), ".") : null));
       if (a.quiz && Array.isArray(a.quiz.options)) out.push(quizBlock(a.quiz));
     } else if (a.kind === "plain") {
@@ -681,27 +1011,52 @@
     if (!story) out.push(backgroundBlock(a));
     out.push(plate(dayNumber(date) + 2 + arts.indexOf(a)));
 
-    const next = arts.find((x) => x.id !== a.id && !store.has(date, x.id));
-    const done = el("button", { class: "btn done", type: "button", "aria-pressed": "false", text: "Mark as read" });
-    done.addEventListener("click", () => {
-      store.set(date, a.id, true);
-      go("/" + date);
-    });
+    // Reaching the end marks the article read, and the next unread one is already waiting there.
+    const up = nextUnread(date, a.id);
+    let upNext = null;
+    if (up) {
+      upNext = el("a", { class: "upnext", href: "#/" + up.date + "/" + up.a.id },
+        el("span", { class: "head", text: up.a.headline }),
+        el("span", { class: "tease", text: teaser(up.a) }),
+        el("span", { class: "small", text: whereOf(up.a) + (up.date !== date ? ". " + midDate(up.date) : "") + "." }),
+        el("span", { class: "btn", text: "Keep reading, " + minutes(up.a) + " min" }));
+      upNext.addEventListener("click", () => store.set(date, a.id, true));
+    }
     out.push(el("footer", { class: "foot end", id: "end", "data-ink": "light" },
       el("div", { class: "top" },
         el("div", { class: "finish" },
-          el("h2", { class: "head", text: "Finished?" }), done),
+          el("h2", { class: up ? "title" : "head", text: up ? "Up next" : "All caught up" }),
+          upNext,
+          el("p", { class: "streak", role: "status" })),
         el("div", { class: "cols" },
-          next ? el("div", null,
-            el("h3", { text: "Next unread" }),
-            el("a", { class: "next", href: "#/" + date + "/" + next.id }, el("span", { class: "what", text: next.headline }), el("span", { class: "small", text: whereOf(next) }))) : null,
           el("div", null,
-            el("h3", { text: "This edition" }),
+            el("h3", { text: "Or go back" }),
+            el("a", { class: "next", href: "#/" }, el("span", { class: "what", text: "The feed" })),
             el("a", { class: "next", href: "#/" + date }, el("span", { class: "what", text: "Front page, " + midDate(date) })),
-            el("a", { class: "next", href: "#/" }, el("span", { class: "what", text: "All editions" }))))),
+            el("a", { class: "next", href: "#/editions" }, el("span", { class: "what", text: "All editions" }))))),
       el("div"),
       el("div", null, el("p", { class: "wordmark fit", text: "Briefing" }))));
     return out;
+  }
+
+  function lines(v) { return (Array.isArray(v) ? v : v ? [v] : []).filter((x) => typeof x === "string" && x.trim()); }
+
+  function pitfalls(a) {
+    const list = (Array.isArray(a.pitfalls) ? a.pitfalls : []).filter((p) => p && p.title && p.body);
+    if (!list.length) return null;
+    return el("div", { class: "reqs pits" },
+      el("h3", { class: "title", text: "Where it goes wrong" }),
+      el("ul", null, list.map((p) => el("li", null, el("strong", { text: p.title + ". " }), rich(p.body)))));
+  }
+  function further(a) {
+    const list = (Array.isArray(a.further) ? a.further : []).filter((f) => f && safeUrl(f.url) && (f.title || f.publisher));
+    if (!list.length) return null;
+    return el("div", { class: "reqs more-reading" },
+      el("h3", { class: "title", text: "Read further" }),
+      el("ul", null, list.map((f) => el("li", null,
+        el("a", { href: safeUrl(f.url), target: "_blank", rel: "noopener" }, f.title || f.publisher),
+        f.title && f.publisher ? ", " + f.publisher + ". " : ". ",
+        f.why ? rich(f.why) : null))));
   }
 
   /* ---------- type fitted to the measure ---------- */
@@ -739,13 +1094,14 @@
     dockOn = null;
     chapters = [...app.querySelectorAll("[data-ink]")];
     plates = [...app.querySelectorAll(".plate img")];
-    if (route.view === "day") {
-      // One segment per article, filled once it has been read.
-      const arts = days[route.date].articles || [];
+    const barDay = route.view === "day" ? route.date : route.view === "feed" && (index.days || [])[0] ? index.days[0].date : null;
+    if (barDay && days[barDay]) {
+      // One segment per article, filled once it has been read. The feed shows today's.
+      const arts = days[barDay].articles || [];
       segs = [];
       paydown.replaceChildren(...arts.map((a) => {
         const i = el("i");
-        i.style.setProperty("--read", store.has(route.date, a.id) ? 1 : 0);
+        i.style.setProperty("--read", store.has(barDay, a.id) ? 1 : 0);
         return i;
       }));
       paydown.hidden = false;
@@ -771,6 +1127,14 @@
       paydown.firstElementChild.style.setProperty("--read", done.toFixed(3));
     }
     paydown.setAttribute("aria-valuenow", String(Math.round(done * 100)));
+    if (route && route.view === "article" && scrolled && !store.has(route.date, route.id)) {
+      const end = document.getElementById("end");
+      if (end && end.getBoundingClientRect().top < window.innerHeight * 0.8) {
+        store.set(route.date, route.id, true);
+        syncRead();
+      }
+    }
+    if (route && route.view === "feed") growFeed();
     let ink = "dark";
     let under = chapters[0];
     chapters.forEach((c) => {
@@ -799,6 +1163,7 @@
   }
 
   window.addEventListener("scroll", () => {
+    if (window.scrollY > 40) scrolled = true;
     if (!ticking) { ticking = true; requestAnimationFrame(paintBar); }
   }, { passive: true });
   window.addEventListener("resize", () => { fitAll(); paintBar(); });
@@ -809,7 +1174,7 @@
   // Each part waits just below the fold, hidden only while it is about to be scrolled into view,
   // then rises as it crosses the line. Nothing far down the page is ever hidden.
   let parts = [];
-  const PARTS = ".poster span, .hero-sub, .hero .btn, .hero-meta, .art-h1, .dek, .meta, .head, .body, .row, .day-row, .bar li, .run .title, .trace li, .reqs .title, .reqs li, .note, .total, .caption, .slip, .steps-stmt span, .more, blockquote, .who p, .question, .options button, details, figcaption, .matters p, .bg-list > div, .done, .next, .pair .btn, .wordmark";
+  const PARTS = ".card-h, .card-dek, .card-hook, .card-points li, .card-steps li, .card-num, .card-foot, .card-day p, .card-day .btn, .backup, .brief li, .part, .when-list li, .upnext, .poster span, .hero-sub, .hero .btn, .hero-meta, .art-h1, .dek, .meta, .head, .body, .row, .day-row, .bar li, .run .title, .trace li, .reqs .title, .reqs li, .note, .total, .caption, .slip, .steps-stmt span, .more, blockquote, .who p, .question, .options button, details, figcaption, .matters p, .bg-list > div, .done, .next, .pair .btn, .wordmark";
 
   function stage(first) {
     if (!parts.length) return;
@@ -834,17 +1199,25 @@
     });
   }
 
+  function enter(nodes) {
+    if (reduced.matches) return;
+    nodes.forEach((root) => {
+      const chapters = root.matches && root.matches("[data-ink]") ? [root] : [...root.querySelectorAll("[data-ink]")];
+      chapters.forEach((chapter) => {
+        let within = 0;
+        chapter.querySelectorAll(PARTS).forEach((node) => {
+          node.style.setProperty("--d", Math.min(within++, 5));
+          parts.push({ node, state: "idle" });
+        });
+      });
+    });
+  }
+
   function entrances() {
     parts = [];
     if (reduced.matches) return;
     document.documentElement.classList.add("motion");
-    app.querySelectorAll("[data-ink]").forEach((chapter) => {
-      let within = 0;
-      chapter.querySelectorAll(PARTS).forEach((node) => {
-        node.style.setProperty("--d", Math.min(within++, 5));
-        parts.push({ node, state: "idle" });
-      });
-    });
+    enter([app]);
     stage(true);
     requestAnimationFrame(() => requestAnimationFrame(() => stage(false)));
   }
@@ -871,7 +1244,9 @@
       docs.push({
         date: day.date, id: a.id, where: whereOf(a), title: a.headline,
         text: [a.dek, bodyOf(a), a.soWhat, (a.steps || []).map((s) => s.title + ". " + s.body), a.forRequirements,
-          ((a.example || {}).rows || []).map((r) => r.text), a.jargon, a.stair, a.simple, a.analogy, (a.background || []).map((b) => b.name + ". " + b.about)].flat().filter(Boolean).join(" ")
+          ((a.example || {}).rows || []).map((r) => r.text), a.jargon, a.stair, a.simple, a.analogy, (a.background || []).map((b) => b.name + ". " + b.about),
+          a.keyPoints, (a.deeper || []).map((d) => [d.title + ".", d.body]), (a.timeline || []).map((t) => t.date + ": " + t.event), a.counter, a.ask, a.watch,
+          (a.pitfalls || []).map((p) => p.title + ". " + p.body)].flat(Infinity).filter(Boolean).join(" ")
       });
     }));
     corpus = docs;
@@ -943,9 +1318,19 @@
       if (JSON.stringify(index) === before) return;
       corpus = null;
       (index.days || []).slice(0, 2).forEach((d) => { delete days[d.date]; });
-      if (route && route.view !== "article") show();
+      if (!route || route.view === "article") return;
+      // Deep in the feed, offer the new articles instead of pulling the page out from under a thumb.
+      if (route.view === "feed" && window.scrollY > window.innerHeight * 0.5) fresh.hidden = false;
+      else show();
     } catch (e) { /* offline: keep what is on screen */ }
   }
+  fresh.addEventListener("click", async () => {
+    document.documentElement.classList.remove("snap");
+    window.scrollTo(0, 0);
+    scrolls["/"] = 0;
+    await show();
+    window.scrollTo(0, 0);
+  });
 
   if ("scrollRestoration" in history) history.scrollRestoration = "manual";
   window.addEventListener("hashchange", show);

@@ -62,6 +62,7 @@ def check_number(num, where):
             problems.append(f"{where}: number.rows and number.total must be plain numbers so the slip can be checked")
 
 
+DEPTH_FROM = "2026-12-03"  # articles from this day on carry the depth fields: in brief, go deeper, what to watch
 BACKGROUND_FROM = "2026-11-25"  # stories from this day on must explain the names and terms they use
 
 
@@ -82,6 +83,55 @@ def check_background(a, where, required):
         need(15 <= words(about) <= 70, f"{where} background {n}: about is 15 to 70 words (it is {words(about)}): what it is, why it matters to the reader, how big or important it is")
 
 
+def lines_of(a, key, where, lo, hi, max_words, required):
+    """A list of short plain lines, such as keyPoints or watch."""
+    val = a.get(key)
+    if val is None:
+        need(not required, f"{where}: needs '{key}' ({lo} to {hi} lines)")
+        return []
+    ok = isinstance(val, list) and lo <= len(val) <= hi and all(isinstance(x, str) and x.strip() for x in val)
+    need(ok, f"{where}: '{key}' is a list of {lo} to {hi} lines")
+    for n, x in enumerate(val if ok else [], 1):
+        need(words(x) <= max_words, f"{where}: {key} line {n} is {words(x)} words; the limit is {max_words}")
+    return val if ok else []
+
+
+def check_depth(a, where, required):
+    """The fields that take a story past what happened. Checked whenever present; required from DEPTH_FROM."""
+    lines_of(a, "keyPoints", where, 3, 5, 26, required)
+    lines_of(a, "watch", where, 1, 4, 30, required)
+    for n, q in enumerate(lines_of(a, "ask", where, 2, 4, 30, False), 1):
+        need(q.strip().endswith("?"), f"{where}: ask line {n} must be a question")
+
+    deeper = a.get("deeper")
+    low = 2 if a.get("lead") else 1
+    if deeper is None:
+        need(not required, f"{where}: needs 'deeper', {low} to 4 parts that explain how it works, the numbers, the history or what is unknown")
+    else:
+        need(isinstance(deeper, list) and (low if required else 1) <= len(deeper) <= 4, f"{where}: deeper has {low} to 4 parts")
+        for n, part in enumerate(deeper if isinstance(deeper, list) else [], 1):
+            title = text(part, "title", f"{where} deeper {n}")
+            need(len(title) <= 40, f"{where} deeper {n}: title is 40 characters at most")
+            body = part.get("body") if isinstance(part, dict) else None
+            shaped = (isinstance(body, str) and body.strip()) or (isinstance(body, list) and body and all(isinstance(p, str) and p.strip() for p in body))
+            need(shaped, f"{where} deeper {n}: body is a paragraph or a list of paragraphs")
+            if shaped:
+                need(50 <= words(body) <= 220, f"{where} deeper {n}: body is 50 to 220 words (it is {words(body)})")
+
+    timeline = a.get("timeline")
+    if timeline is not None:
+        need(isinstance(timeline, list) and 3 <= len(timeline) <= 7, f"{where}: timeline has 3 to 7 rows, oldest first")
+        for n, row in enumerate(timeline if isinstance(timeline, list) else [], 1):
+            need(0 < len(text(row, "date", f"{where} timeline {n}")) <= 14, f"{where} timeline {n}: date is 14 characters at most")
+            need(words(text(row, "event", f"{where} timeline {n}")) <= 30, f"{where} timeline {n}: event is 30 words at most")
+
+    counter = a.get("counter")
+    if counter is None:
+        need(not (required and a.get("lead")), f"{where}: the lead needs 'counter', the strongest real objection and who holds it")
+    else:
+        need(isinstance(counter, str) and 15 <= words(counter) <= 90, f"{where}: counter is 15 to 90 words")
+
+
 def check_story(a, where, date=""):
     need(a.get("section") in SECTIONS, f"{where}: 'section' must be one of {', '.join(SECTIONS)}")
     limit = 36 if a.get("section") == "techniques" else 48
@@ -91,8 +141,16 @@ def check_story(a, where, date=""):
     if a.get("dek") is not None:
         need(isinstance(a["dek"], str) and 0 < words(a["dek"]) <= 32, f"{where}: dek is one sentence, 32 words at most")
     body = a.get("body")
-    need(isinstance(body, list) and 1 <= len(body) <= 5 and all(isinstance(p, str) and p.strip() for p in body), f"{where}: body is a list of 1 to 5 paragraphs")
-    need(30 <= words(body) <= 320, f"{where}: body should be 30 to 320 words (it is {words(body)})")
+    deep = date >= DEPTH_FROM
+    if deep:
+        need(isinstance(body, list) and 2 <= len(body) <= 7 and all(isinstance(p, str) and p.strip() for p in body), f"{where}: body is a list of 2 to 7 paragraphs")
+        need(150 <= words(body) <= 600, f"{where}: body should be 150 to 600 words (it is {words(body)})")
+        for n, p in enumerate(body if isinstance(body, list) else [], 1):
+            need(words(p) <= 110, f"{where}: body paragraph {n} is {words(p)} words; split it at 110")
+    else:
+        need(isinstance(body, list) and 1 <= len(body) <= 5 and all(isinstance(p, str) and p.strip() for p in body), f"{where}: body is a list of 1 to 5 paragraphs")
+        need(30 <= words(body) <= 320, f"{where}: body should be 30 to 320 words (it is {words(body)})")
+    check_depth(a, where, required=deep)
     need(0 < words(text(a, "soWhat", where)) <= 70, f"{where}: soWhat is 70 words at most")
     check_sources(a, where)
     check_background(a, where, required=date >= BACKGROUND_FROM)
@@ -104,14 +162,32 @@ def check_story(a, where, date=""):
         check_number(a["number"], where)
 
 
-def check_deepdive(a, where):
+def check_deepdive(a, where, date=""):
+    deep = date >= DEPTH_FROM
     need(len(text(a, "headline", where)) <= 34, f"{where}: headline over 34 characters")
     text(a, "dek", where)
     steps = a.get("steps")
-    need(isinstance(steps, list) and 3 <= len(steps) <= 6, f"{where}: 3 to 6 steps")
+    lo, hi = (4, 7) if deep else (3, 6)
+    need(isinstance(steps, list) and lo <= len(steps) <= hi, f"{where}: {lo} to {hi} steps")
     for n, st in enumerate(steps or [], 1):
         need(len(text(st, "title", f"{where} step {n}")) <= 34, f"{where} step {n}: title over 34 characters")
-        text(st, "body", f"{where} step {n}")
+        body = text(st, "body", f"{where} step {n}")
+        if deep:
+            need(70 <= words(body) <= 160, f"{where} step {n}: body is 70 to 160 words (it is {words(body)}): the mechanism, one concrete case, what breaks without it")
+    pits = a.get("pitfalls")
+    if pits is None:
+        need(not deep, f"{where}: needs 'pitfalls', 3 to 5 ways this goes wrong in practice")
+    else:
+        need(isinstance(pits, list) and 3 <= len(pits) <= 5, f"{where}: 3 to 5 pitfalls")
+        for n, pit in enumerate(pits if isinstance(pits, list) else [], 1):
+            need(len(text(pit, "title", f"{where} pitfall {n}")) <= 34, f"{where} pitfall {n}: title over 34 characters")
+            need(12 <= words(text(pit, "body", f"{where} pitfall {n}")) <= 60, f"{where} pitfall {n}: body is 12 to 60 words")
+    more = a.get("further")
+    if more is not None:
+        need(isinstance(more, list) and 1 <= len(more) <= 4, f"{where}: 'further' has 1 to 4 entries")
+        for n, f in enumerate(more if isinstance(more, list) else [], 1):
+            need(isinstance(f, dict) and re.match(r"^https?://\S+$", f.get("url", "") or "") and (f.get("title") or f.get("publisher")),
+                 f"{where} further {n}: needs a title or publisher and an http(s) url")
     reqs = a.get("forRequirements")
     need(isinstance(reqs, list) and 3 <= len(reqs) <= 6, f"{where}: 3 to 6 'forRequirements' lines")
     ex = a.get("example")
@@ -170,7 +246,7 @@ def main():
         if kind == "story":
             check_story(a, where, date)
         elif kind == "deepdive":
-            check_deepdive(a, where)
+            check_deepdive(a, where, date)
             check_background(a, where, required=False)
         elif kind == "plain":
             check_plain(a, where)
