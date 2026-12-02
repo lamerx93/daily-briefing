@@ -1,6 +1,30 @@
 {
   "days": [
     {
+      "date": "2026-12-03",
+      "poster": [
+        "AI rules hit",
+        "servicers"
+      ],
+      "headline": "Colorado AI rules reach servicing and collection",
+      "ids": [
+        "colorado-ai-rules-reach-servicing-and-collection",
+        "salesforce-opens-its-data-to-chatgpt-agents",
+        "tests-agent-cheating-ranges-from-0-8-to-63",
+        "telemetry-sufficiency-tests",
+        "rank-the-failing-step-first",
+        "standard-span-names-for-agents",
+        "socgen-expects-tighter-ai-data-centre-loans",
+        "uk-agents-work-a-lenders-complaint-backlog",
+        "indonesia-ojk-tells-pindar-to-widen-funding",
+        "indonesia-rupiah-sets-new-low-past-18400",
+        "indonesia-finance-firms-bond-sales-down-33-5",
+        "philippines-small-firm-bank-loans-hit-a-record",
+        "observability-and-tracing",
+        "trace"
+      ]
+    },
+    {
       "date": "2026-12-02",
       "poster": [
         "Agent rules",
