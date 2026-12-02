@@ -148,8 +148,9 @@ def check_story(a, where, date=""):
         for n, p in enumerate(body if isinstance(body, list) else [], 1):
             need(words(p) <= 110, f"{where}: body paragraph {n} is {words(p)} words; split it at 110")
     else:
-        need(isinstance(body, list) and 1 <= len(body) <= 5 and all(isinstance(p, str) and p.strip() for p in body), f"{where}: body is a list of 1 to 5 paragraphs")
-        need(30 <= words(body) <= 320, f"{where}: body should be 30 to 320 words (it is {words(body)})")
+        # Earlier days were written short; an update added to one now may run to the new length.
+        need(isinstance(body, list) and 1 <= len(body) <= 7 and all(isinstance(p, str) and p.strip() for p in body), f"{where}: body is a list of 1 to 7 paragraphs")
+        need(30 <= words(body) <= 600, f"{where}: body should be 30 to 600 words (it is {words(body)})")
     check_depth(a, where, required=deep)
     need(0 < words(text(a, "soWhat", where)) <= 70, f"{where}: soWhat is 70 words at most")
     check_sources(a, where)
