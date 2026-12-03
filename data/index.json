@@ -1,6 +1,31 @@
 {
   "days": [
     {
+      "date": "2026-12-04",
+      "poster": [
+        "Agents now",
+        "run attacks"
+      ],
+      "headline": "CISA: AI agent toolkits now run real attacks",
+      "ids": [
+        "cisa-ai-agent-toolkits-now-run-real-attacks",
+        "amazon-releases-ergo-an-open-weight-model",
+        "salesforce-gives-each-agent-its-own-identity",
+        "timeout-cascades",
+        "cache-friendly-context-trimming",
+        "budget-aware-early-stopping",
+        "india-rbi-model-risk-rules-name-agentic-ai",
+        "data-centre-bonds-sit-outside-us-abs-rules",
+        "singapore-one-score-for-credit-and-fraud",
+        "indonesia-rupiah-second-record-close-18433",
+        "indonesia-pindar-costs-eat-90-of-income",
+        "india-gold-lenders-seek-six-month-grace",
+        "philippines-governor-flags-december-rate-rise",
+        "cost-and-latency",
+        "prompt-caching"
+      ]
+    },
+    {
       "date": "2026-12-03",
       "poster": [
         "AI rules hit",

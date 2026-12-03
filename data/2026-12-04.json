@@ -1,0 +1,1544 @@
+{
+ "date": "2026-12-04",
+ "line": {
+  "line": "An agent's bill is mostly the cost of rereading its own notes, not of thinking.",
+  "backup": "In a September 2026 study from Carnegie Mellon University and Bosch, rereading stored context made up 78% of the cost of an untrimmed agent run. Trimming that context once, by fixed rules, cut the total bill by 51% with no loss of accuracy at the right setting. The tests were coding tasks, not finance work."
+ },
+ "terms": [
+  {
+   "term": "Agent attack framework",
+   "meaning": "Software that turns a plain-language goal into a cyberattack carried out by several coordinated AI agents. The US cyber agency's own term is agentic offensive framework."
+  },
+  {
+   "term": "Open weights",
+   "meaning": "A trained AI model published for download, so a firm can run it on its own machines. The licence may still restrict how it is used."
+  },
+  {
+   "term": "Cascade",
+   "meaning": "Trying a small, cheap model first and passing the task to a larger one only when a check on the answer fails."
+  },
+  {
+   "term": "Time to first token",
+   "meaning": "How long a user waits before the first word of a model's answer appears. Often shortened to TTFT."
+  },
+  {
+   "term": "Model risk management",
+   "meaning": "Listing, ranking, independently testing and monitoring every model a firm relies on, so that a wrong model is caught before it does harm."
+  },
+  {
+   "term": "Risk retention",
+   "meaning": "The rule that a securitisation's sponsor keeps at least 5% of its credit risk, so it shares any losses with investors."
+  },
+  {
+   "term": "BOPO",
+   "meaning": "Operating costs as a share of operating income, Indonesia's standard measure of a lender's efficiency. Higher means less left over."
+  },
+  {
+   "term": "LTV",
+   "meaning": "Loan-to-value: the loan divided by the value of the collateral behind it. A cap on it leaves a margin for the lender."
+  }
+ ],
+ "articles": [
+  {
+   "id": "cisa-ai-agent-toolkits-now-run-real-attacks",
+   "time": "06:59",
+   "kind": "story",
+   "section": "agents",
+   "lead": true,
+   "poster": [
+    "Agents now",
+    "run attacks"
+   ],
+   "headline": "CISA: AI agent toolkits now run real attacks",
+   "dek": "The US cyber agency says it has responded to numerous break-ins driven by AI agent toolkits, and a UK test shows one model breaching a hard practice network unaided.",
+   "keyPoints": [
+    "On 30 November the US cyber agency CISA and its Canadian counterpart published an alert on toolkits that let AI agents run cyberattacks.",
+    "CISA says it has responded to numerous such incidents at government bodies and critical infrastructure. It gave no count, victims or attribution.",
+    "On 1 December the UK AI Security Institute said OpenAI's GPT-6.2 Astra breached its hardest practice network in all 12 runs. Median cost: $168.",
+    "CISA's own point is that the techniques are old. What the agents add is speed and scale, so the defence is basic hygiene done faster.",
+    "Microsoft says state-linked groups are using one toolkit, ARTEX, against financial institutions, cloud environments and software supply chains."
+   ],
+   "body": [
+    "Attacks run by AI agents have moved from demonstrations to case files. On 30 November the Cybersecurity and Infrastructure Security Agency, the US government's civilian cyber defence body known as CISA, published an alert with the Canadian Centre for Cyber Security. Its subject is what the agencies call agentic offensive frameworks: software that takes a goal in plain language and sets several AI agents to scan a target, try ways in and adapt when they fail.",
+    "CISA says that as of November it had responded to numerous incidents involving these tools at US federal civilian agencies, at state and local governments and at operators of critical infrastructure. The alert names five frameworks: ARTEX, Cairn, PentAGI, HexStrike and CyberStrikeAI. CyberScoop, a US security news site, reports that ARTEX is the one most often tied to recent incidents. CISA declined to give a number of incidents, name victims or say who was behind them, according to The Record and The Register, two technology news sites. We could not open CISA's own page and rely on those reports.",
+    "The same day the FBI began a campaign called Countershift, and Canada said it might take some public-facing services offline while it patches flaws being exploited with AI.",
+    "A day later, on 1 December, the UK's AI Security Institute, a government body that tests advanced models, published results from its hardest practice network, called Zero Energy. It was built over about five months with the UK's National Cyber Security Centre and has no planted route in. OpenAI's GPT-6.2 Astra broke in on all 12 runs. The fastest took 5 hours 18 minutes and cost about $50; the median cost was $168. The earlier GPT-6 Astra succeeded in all 11 completed runs at a median of $429. GPT-5.6 Sol failed every time. The models' safeguards were switched off for the test.",
+    "CISA's central message is restrained. The frameworks do not use new techniques or target new kinds of flaw. They do the same work faster and against more targets at once. Its advice is therefore familiar: fewer systems exposed to the internet, prompt patching, sign-in methods that resist phishing, minimal access rights, separated networks, logs kept off the machine they describe, and a rehearsed response with containment steps approved in advance."
+   ],
+   "deeper": [
+    {
+     "title": "What one campaign looked like",
+     "body": [
+      "The fullest public account comes from Amazon. On 20 November its security chief, CJ Moses, described a 48-hour campaign that began on 8 September against universities in East Asia outside mainland China, run with the Cairn framework.",
+      "The agents did not win quickly. They gave up on one target after about 16 hours and 148 actions. They failed on another after more than 30,000 attempts at passwords. Then they found a previously unknown flaw in an open-source medical-imaging application and gained the ability to write files in about 11 minutes.",
+      "Two details matter. A person stepped in at least once, so this was not fully unattended. And Amazon attributes the campaign to a China-linked actor with only moderate confidence. The lesson is persistence: an agent can afford to fail for 16 hours because its time costs almost nothing."
+     ]
+    },
+    {
+     "title": "The numbers, and what they lack",
+     "body": "The figures in circulation come from agencies and security suppliers, and none has been independently confirmed. The FBI said in mid-November that some ARTEX intrusions reached privileged access in under three hours, as The Register reports it. Reuters, relayed by The Record, says incident-response firms handled 30% to 100% more breaches in the past month than a year earlier. Gambit Security, a threat-intelligence firm, ties one Chinese-speaking operator to at least 105 attacks and at least 27 compromised companies. Microsoft says Chinese and North Korean state groups use ARTEX against cloud environments, financial institutions and software supply chains. What is not disclosed: how many incidents CISA handled, which bodies were hit, what was lost and who builds ARTEX. Treat the direction as established and the scale as unknown."
+    },
+    {
+     "title": "How this reaches a lender or servicer",
+     "body": "Finance is already named among the targets. The Asian Banker, a trade publication, reported on 9 October that research by CrowdStrike, a US security company, linked ARTEX to attacks on South Korean financial firms after a breach at Shinhan Bank on 30 September; the scale was not confirmed. For a firm that holds borrower data and moves investor cash, the change is in the clock. Controls that assumed days between a flaw becoming known and its being exploited now face hours. A system that grants its own AI agents wide access gives an intruder the same reach. CISA's list maps directly to requirements: minimal rights for every agent identity, logs the agent cannot touch, and containment steps that do not wait for a meeting."
+    }
+   ],
+   "timeline": [
+    {
+     "date": "Apr 2026",
+     "event": "The UK AI Security Institute reports that Claude Mythos Preview was the first model to finish its earlier practice network, The Last Ones."
+    },
+    {
+     "date": "8 Sep 2026",
+     "event": "Amazon observes a 48-hour campaign run with the Cairn framework against East Asian universities."
+    },
+    {
+     "date": "7 Oct 2026",
+     "event": "CrowdStrike research links ARTEX to attacks on South Korean financial firms."
+    },
+    {
+     "date": "Mid-Nov 2026",
+     "event": "The FBI warns that some ARTEX intrusions reached privileged access in under three hours."
+    },
+    {
+     "date": "20 Nov 2026",
+     "event": "Amazon publishes its account of the Cairn campaign."
+    },
+    {
+     "date": "30 Nov 2026",
+     "event": "CISA and Canada's cyber centre publish their alert. The FBI launches Countershift."
+    },
+    {
+     "date": "1 Dec 2026",
+     "event": "The UK institute reports GPT-6.2 Astra breached its hardest practice network in 12 of 12 runs."
+    }
+   ],
+   "counter": "The caution comes from the sources themselves. CISA says nothing in the techniques is new. The UK institute says its network had no defenders watching, was smaller than a real company's, had no cloud systems and was misconfigured in a way that gave the model more starting access than intended. Ian Gray of Flashpoint, a threat-intelligence firm, told CyberScoop that criminals are still learning to run the free toolkits. We found no named expert calling the warning overblown.",
+   "watch": [
+    "The UK institute's next version of the test, with the misconfiguration fixed and two starting positions. No date has been given.",
+    "Whether CISA publishes incident counts or a binding directive for federal agencies. One aggregator mentions a directive; we could not confirm it.",
+    "Singapore's central bank plans to consult on agentic AI guidance in 2027, and its AI risk guidelines apply from 7 October 2027, The Asian Banker reports."
+   ],
+   "ask": [
+    "How many hours pass between a critical patch being released and it being applied on our internet-facing systems?",
+    "Which containment steps can the security team take without further approval, and when were they last rehearsed?",
+    "If an AI agent's credentials were stolen, what could the holder read or change, and would the logs survive?"
+   ],
+   "soWhat": "Do not treat this as a new kind of threat needing a new product. Treat it as a shorter deadline for controls you already specify. In any requirement for an agent, state its access rights as the minimum for the task, put its logs out of its reach, and name the person who can cut it off at once.",
+   "sources": [
+    {
+     "title": "CISA says 'numerous' attacks on governments involved agentic offensive frameworks",
+     "publisher": "The Record",
+     "url": "https://therecord.media/cisa-says-numerous-attacks-on-govs-artex-cairn-aofs"
+    },
+    {
+     "title": "CISA guide on agentic offensive frameworks",
+     "publisher": "CyberScoop",
+     "url": "https://cyberscoop.com/cisa-guide-agentic-offensive-frameworks-ai-cyberattacks/"
+    },
+    {
+     "title": "CISA warns on ARTEX and agentic frameworks",
+     "publisher": "Cybersecurity Dive",
+     "url": "https://cybersecuritydive.com/news/cisa-ai-artex-agentic-frameworks-warning/875989"
+    },
+    {
+     "title": "CISA alert on agentic offensive frameworks",
+     "publisher": "The Register",
+     "url": "https://www.theregister.com/a/5313752"
+    },
+    {
+     "title": "GPT-6 Astra and GPT-6.2 Astra solve Zero Energy, our hardest cyber range to date",
+     "publisher": "UK AI Security Institute",
+     "url": "https://aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date"
+    },
+    {
+     "title": "Chinese-nexus actors' Cairn AI agents found a zero-day on their own",
+     "publisher": "AWS Security Blog",
+     "url": "https://aws.amazon.com/blogs/security/chinese-nexus-actors-cairn-ai-agents-found-a-zero-day-on-their-own/"
+    },
+    {
+     "title": "Singapore sets AI risk deadlines as banks expand autonomous systems",
+     "publisher": "The Asian Banker",
+     "url": "https://www.theasianbanker.com/updates-and-articles/singapore-sets-ai-risk-deadlines-as-banks-expand-autonomous-systems"
+    }
+   ],
+   "background": [
+    {
+     "name": "CISA",
+     "about": "The Cybersecurity and Infrastructure Security Agency, the US government body that defends civilian federal networks and advises operators of critical infrastructure, banks included. Its alerts set the baseline that auditors and regulators elsewhere tend to borrow. We did not find a figure for its size."
+    },
+    {
+     "name": "Agentic offensive framework",
+     "about": "CISA's term for software that turns a plain-language goal into a coordinated attack by several AI agents, which scan, try exploits and adapt. Most began as tools for legitimate security testing. They matter to a lender because they make persistent attacks cheap."
+    },
+    {
+     "name": "ARTEX and Cairn",
+     "about": "Two of the five toolkits CISA names. ARTEX is an open-source security-testing tool that reports tie to the most incidents; who maintains it was not found. Cairn is an open-source framework for automated testing, used in the campaign Amazon described. Both are free to download."
+    },
+    {
+     "name": "UK AI Security Institute",
+     "about": "A UK government body that tests advanced AI models for dangerous capabilities before and after release. Its practice networks are among the few public measures of what models can do in cyber attacks without help. Its budget was not found.",
+     "source": {
+      "publisher": "UK AI Security Institute",
+      "url": "https://aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date"
+     }
+    },
+    {
+     "name": "GPT-6.2 Astra",
+     "about": "A current top model from OpenAI, the US company behind ChatGPT. The UK institute says its results support OpenAI's own rating of the model's cyber capability as critical. It solved the test in 12 of 12 runs with safeguards turned off.",
+     "source": {
+      "publisher": "UK AI Security Institute",
+      "url": "https://aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date"
+     }
+    },
+    {
+     "name": "The press reports we relied on",
+     "about": "The Record, CyberScoop, Cybersecurity Dive and The Register are specialist security and technology news sites. We read their accounts of the alert, not CISA's original page, which would not open. The figures from Gambit Security, Microsoft and the FBI reach us through them."
+    }
+   ]
+  },
+  {
+   "id": "amazon-releases-ergo-an-open-weight-model",
+   "time": "06:59",
+   "kind": "story",
+   "section": "agents",
+   "headline": "Amazon releases Ergo, an open-weight model",
+   "dek": "Amazon's first downloadable model is built for long agent tasks and priced at $1 per million input tokens, with a licence that asks for human oversight in credit decisions.",
+   "keyPoints": [
+    "Amazon released Ergo on 1 December. It is the company's first open-weight model, meaning the trained model can be downloaded and run privately.",
+    "On Amazon's cloud it costs $1 per million input tokens and $3 per million output tokens, which VentureBeat puts 67% below two leading closed models.",
+    "Amazon claims more than 400 output tokens a second on its own chips, against 115 for Claude Opus 5.5 as measured by Artificial Analysis.",
+    "Results are mixed: 74.2% on one coding test, ahead of two closed rivals, but 20.5% against 60.1% on Amazon's own test of very long tasks.",
+    "The licence says deployers must keep human oversight for consequential decisions, with credit among the areas named."
+   ],
+   "body": [
+    "Amazon has released a large AI model that customers can download and run themselves. Ergo was announced on 1 December at re:Invent, the yearly conference of Amazon Web Services, the company's cloud business. It is the first open-weight model from Amazon: the weights, the numbers that make up a trained model, are published, so a firm can run it on its own machines and keep its data in-house.",
+    "Ergo is built for coding agents and long multi-step work. VentureBeat, a US technology news site, reports that it has 1.1 trillion parameters, of which about 55 billion are active for any one token, and can take in 1 million tokens at once. It handles text only. TechCrunch says it was built in roughly six months.",
+    "The pitch is speed and price. Amazon says Ergo writes more than 400 tokens a second on Trainium3, its in-house AI chip. A turbo mode on a newer system reaches about 2,200 a second in limited preview. For comparison, Artificial Analysis, an independent benchmarking firm, measures Claude Opus 5.5 at 115 tokens a second and GPT-6 Astra at 49. On Bedrock, Amazon's service for renting models, Ergo costs $1 per million input tokens, $0.03 for cached input and $3 for output.",
+    "Quality is uneven, on the published numbers. On DeepSWE, a test of software fixes, Ergo scores 74.2%, ahead of Opus 5.5 at 71.3% but behind Kimi K3.1 Pro, from the Chinese lab Moonshot AI, at 77.9%. On Amazon's own test of very long tasks it manages 20.5% against 60.1% for Opus 5.5. Most of these figures are Amazon's and have not been independently checked."
+   ],
+   "deeper": [
+    {
+     "title": "What the licence allows",
+     "body": "Open-weight is not the same as open source, and the terms matter. Ergo comes under Amazon's own licence, which VentureBeat notes is not an approved open-source licence. A firm may use the model internally for free. A business that sells access to the model as a service, and has more than $20 million of gross revenue in any 12 months, needs a separate agreement with Amazon. The model is described as not intended for uses the European Union's AI Act classes as high-risk. And deployers must keep human oversight for consequential decisions in areas that include credit. Self-hosting is also heavy: the smallest downloadable version is 626 gigabytes, according to Unite.AI as cited by VentureBeat. Pricing for turbo mode, the training data and the training cost are not disclosed."
+    },
+    {
+     "title": "Why fast and cheap is not the whole bill",
+     "body": "Amazon's own model card is frank about the trade. Ergo's first attempt is right less often than the best closed models, and its fixed reasoning effort inflates the number of output tokens it writes. Amazon's advice is to wire it into loops that test and verify its work. That shifts the comparison from price per token to cost per finished task. In Amazon's internal test a task took 14.3 minutes and $1.41 with Ergo, against 21.7 minutes and $1.58 with Kimi K3.1 Pro. Those are the supplier's figures on the supplier's test. Today's lesson on cost and latency explains why the per-token price is the wrong number to compare."
+    }
+   ],
+   "counter": "Julie Bort of TechCrunch reads the data-privacy argument for running models privately as good marketing for companies that sell cloud capacity. Corey Noles of eWeek, a technology publication, argues that the real cost is what it takes to get a change through review, retries included. VentureBeat says independent verification of Amazon's results is incomplete.",
+   "watch": [
+    "Turbo mode pricing and capacity, which Amazon says will come over the next few months.",
+    "Independent benchmark results for Ergo, especially on long tasks where Amazon's own numbers are weak.",
+    "Amazon plans to sell Trainium3 chips outside its own cloud in 2027, GeekWire reports."
+   ],
+   "ask": [
+    "If we ran a model on our own machines, which data would that let us use that we cannot send to a supplier today?",
+    "Does the licence of any open-weight model we test restrict its use in credit decisions?"
+   ],
+   "soWhat": "A capable model you can run privately widens the options for work on borrower data. Note two things before anyone gets excited: the licence itself demands human oversight in credit, and a model that is cheap per token but wrong more often can cost more per finished job. Ask for cost per completed task.",
+   "sources": [
+    {
+     "title": "Amazon debuts open-weights AI model Ergo, running at up to 2,200 tokens per second on its Trainium chips",
+     "publisher": "VentureBeat",
+     "url": "https://venturebeat.com/technology/amazon-debuts-open-weights-ai-model-ergo-running-at-up-to-2-200-tokens-per-second-on-its-trainium-chips"
+    },
+    {
+     "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise 'exhaust'",
+     "publisher": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"
+    },
+    {
+     "title": "Amazon shifts AI strategy with new open-weights Ergo model and faster Trainium3SR system",
+     "publisher": "GeekWire",
+     "url": "https://geekwire.com/2026/amazon-shifts-ai-strategy-with-new-open-weights-ergo-model-and-faster-trainium3sr-system"
+    },
+    {
+     "title": "AWS re:Invent 2026 keynote",
+     "publisher": "eWeek",
+     "url": "https://www.eweek.com/news/aws-reinvent-2026-keynote-ai/"
+    },
+    {
+     "title": "AWS re:Invent 2026 AI news updates",
+     "publisher": "About Amazon",
+     "url": "https://www.aboutamazon.com/md/news/aws/aws-re-invent-2026-ai-news-updates"
+    }
+   ],
+   "background": [
+    {
+     "name": "Amazon Web Services and Bedrock",
+     "about": "Amazon's cloud business, and its service for renting AI models from several makers through one account. Amazon says Bedrock had more than 300,000 active customers in October 2026, over 2.5 times the number a year earlier. Many financial firms reach AI models this way.",
+     "source": {
+      "publisher": "About Amazon",
+      "url": "https://www.aboutamazon.com/md/news/aws/aws-re-invent-2026-ai-news-updates"
+     }
+    },
+    {
+     "name": "Open-weight model",
+     "about": "A model whose trained numbers are published so anyone can download and run it, under whatever licence the maker sets. It lets a firm keep sensitive data on its own machines. It is not necessarily open source, which also requires freedom to reuse and resell."
+    },
+    {
+     "name": "Trainium",
+     "about": "Amazon's line of in-house chips for running and training AI models, an alternative to buying from Nvidia. Ergo's speed claims are measured on Trainium3, so they describe Amazon's cloud and not a firm's own hardware."
+    },
+    {
+     "name": "Kimi K3.1 Pro and Moonshot AI",
+     "about": "Moonshot AI is a Chinese AI lab and Kimi K3.1 Pro is its top model. It beats Ergo on the coding tests quoted here and is cheaper than Western closed models, which is the competition Amazon is answering. We did not find a size for the company."
+    },
+    {
+     "name": "Artificial Analysis and DeepSWE",
+     "about": "Artificial Analysis is an independent firm that measures the speed, price and quality of AI models. DeepSWE is a test of software-fixing tasks used in Amazon's comparison. We found no independent description of DeepSWE, so its scores carry less weight than better-known tests."
+    }
+   ]
+  },
+  {
+   "id": "salesforce-gives-each-agent-its-own-identity",
+   "time": "06:59",
+   "kind": "story",
+   "section": "agents",
+   "headline": "Salesforce gives each agent its own identity",
+   "dek": "Salesforce says an agent acting for an employee will carry its own identity and can never hold more rights than that employee, with a shared, governed memory behind it.",
+   "keyPoints": [
+    "Salesforce announced Agent Identity and Agent Memory on 3 December. Agent Identity for agents acting for one employee is due on 8 December.",
+    "Each agent gets a distinct identity. A setting called Scoped Access limits it to what the employee it serves is allowed to do, and no more.",
+    "Agent Memory keeps facts agents have learned in one governed store. Each agent is handed only what its identity allows and its task needs.",
+    "Salesforce reports 32% higher task success and 22% more cost savings on an internal test. It has not disclosed the baseline or the test set."
+   ],
+   "body": [
+    "Salesforce, the US maker of customer-records software, has announced two pieces of plumbing for AI agents: an identity for each agent, and a shared memory with access rules. The announcement on 3 December is separate from the link with ChatGPT that we reported in the 3 December edition.",
+    "Agent Identity gives every agent a distinct identity of its own, so that its actions are not hidden behind a shared system account. A control called Scoped Access sets what the agent may do when it acts for an employee, and the company says the agent can never exceed that employee's permissions. Outside agents are tied to the customer's own data rules through what Salesforce calls the Headless Toolkit.",
+    "Agent Memory sits on Data 360, the company's data platform. It combines a map of how the customer's records relate with a governed store of facts and preferences that agents pick up as they work. A function called Context Assembly gives each agent only what its identity permits and its task requires. Salesforce says this works with its own Agentforce agents, with custom agents and with Claude, ChatGPT, Copilot and Gemini.",
+    "Agent Memory and Context Assembly are available now. Agent Identity and Scoped Access for agents acting for an individual follow on 8 December. The version for agents acting for the whole organisation is promised for early 2027. Pricing was not disclosed. Amazon announced similar identity controls for agents at its conference this week, in preview, with little detail."
+   ],
+   "deeper": [
+    {
+     "title": "Why an agent needs its own identity",
+     "body": "Without one, an agent usually works through a service account with broad rights, or borrows a person's login. In the first case the log shows that the system did something, not which agent or on whose behalf. In the second the log blames the person. Neither survives an audit of who approved what. A distinct identity fixes the record: this agent, acting for this employee, did this. Capping the agent at the employee's rights fixes the reach: an agent serving a junior analyst cannot approve what the analyst cannot. For a platform with maker-checker controls, that second point is the one to test. If the same person's agent can both prepare and release an item, the two-person control has quietly become one."
+    },
+    {
+     "title": "The numbers are the supplier's own",
+     "body": "Salesforce cites an internal benchmark showing 32% higher task success and 22% more cost savings, without saying what the comparison was or how many tasks were tested. It says more than 100 customers took part early and names one, The Warehouse Group. Inside Salesforce, an assistant called Agentforce Coworker has handled about 80,000 conversations across 36,000 monthly users since September. None of this has outside confirmation, and CIO.com's report on the launch quotes no independent analyst."
+    }
+   ],
+   "counter": "No critic of this launch was found. A related warning was made on 8 October about Amazon's agent tools: Nik Kale of the Coalition for Secure AI and the analyst Frank Dickson told CSO Online that poisoned agent memory is the worse risk, because a stolen credential expires and a planted false memory persists. A shared memory raises the same question here.",
+   "watch": [
+    "8 December: Agent Identity and Scoped Access become generally available for agents acting for an individual employee.",
+    "Early 2027: the version for agents acting on behalf of the organisation, where the permission question is harder."
+   ],
+   "ask": [
+    "In our systems, does an agent act under its own identity, a shared account or a person's login?",
+    "Who can write to an agent's memory, and how would we find and remove a false entry?"
+   ],
+   "soWhat": "Use the idea, whatever you think of the product. Require that every agent has its own identity, that it never holds more rights than the person it acts for, and that preparing and approving stay with different identities. Then ask how shared memory is protected from false entries.",
+   "sources": [
+    {
+     "title": "Agent Identity and business context",
+     "publisher": "Salesforce",
+     "url": "https://www.salesforce.com/news/stories/agent-identity-business-context/"
+    },
+    {
+     "title": "Salesforce releases new AI agent infrastructure capabilities",
+     "publisher": "CIO.com",
+     "url": "https://www.cio.com/article/4256107/salesforce-releases-new-ai-agent-infrastructure-capabilities.html"
+    },
+    {
+     "title": "AWS's repeated problems with AI agent controls illustrates the autonomous agent dilemma",
+     "publisher": "CSO Online",
+     "url": "https://www.csoonline.com/article/4232054/awss-repeated-problems-with-ai-agent-controls-illustrates-the-autonomous-agent-dilemma.html"
+    }
+   ],
+   "background": [
+    {
+     "name": "Salesforce",
+     "about": "A US software company, listed in New York, whose customer-records system is widely used by sales and service teams, including at banks and lenders. Its choices on agent identity will reach many firms by default. Its revenue was not looked up for this piece."
+    },
+    {
+     "name": "Agent identity",
+     "about": "A separate, named account for each AI agent, so that systems can decide what it may do and logs can show what it did. It is the basis for applying existing controls such as least privilege and separation of duties to software that acts."
+    },
+    {
+     "name": "Agentforce and Data 360",
+     "about": "Agentforce is Salesforce's product for building and running AI agents. Data 360 is its platform for pulling a customer's data into one place. Agent Memory is built on the second and serves the first, as well as agents from other makers."
+    },
+    {
+     "name": "Coalition for Secure AI",
+     "about": "An industry group that publishes security guidance for AI systems. Its member Nik Kale's warning about poisoned memory was made about a different supplier's product in October, and is quoted here as a general caution. Its size was not found."
+    }
+   ]
+  },
+  {
+   "id": "timeout-cascades",
+   "time": "06:59",
+   "kind": "story",
+   "section": "techniques",
+   "headline": "Timeout cascades",
+   "dek": "Send every task to a small model first, accept its answer only if a test passes, and pass the rest to a large model: a preprint measures a 16.4% saving.",
+   "keyPoints": [
+    "A timeout cascade gives each task to a small model under a time limit and hands it to a large model only if a check fails.",
+    "A preprint from AMD and Nanyang Technological University measured 16.4% less computing time across 466 software tasks, and 33.5% less on the easy ones.",
+    "A router with perfect knowledge of task difficulty saved 17.9%, only about 1.5 points more than the simple cascade.",
+    "The price is time: average runtime per task rose from 41.6 minutes to as much as 84.5 minutes."
+   ],
+   "body": [
+    "A timeout cascade is a simple rule for choosing a model. Every task goes first to a small, cheap model with a time limit. Its answer is accepted only if it passes a check. If the model runs out of time, returns nothing usable or fails the check, the task goes to a large model, which starts again from the beginning.",
+    "Four researchers, three at the chip designer AMD in Singapore and one at Nanyang Technological University, tested the idea in a preprint that a third-party index dates to 18 November 2026. We could not confirm the date on arXiv, the site where researchers post papers before review. They ran 36 open-weight models on the 500 tasks of SWE-bench Verified, a standard test in which an agent must fix real software bugs, on AMD's own accelerators.",
+    "The cascade paired GLM-4.7-Flash, a 30-billion-parameter model, with GLM-4.7, at 355 billion. On the 466 tasks where both had complete records, running only the large model took 2,585 GPU-hours. The cascade took 2,160, a cut of 16.4%. On the 190 easy tasks the saving was 33.5%.",
+    "The more interesting comparison is with routing, where software guesses in advance which model a task needs. A router that knew each task's difficulty perfectly would have used 2,122 GPU-hours, a 17.9% saving. A router that always guessed wrong would have used 2,623, more than using the large model alone. So trying the small model and checking is nearly as good as a perfect guess, and cannot backfire in the same way."
+   ],
+   "deeper": [
+    {
+     "title": "It works only with a cheap, honest check",
+     "body": "The whole method rests on being able to tell cheaply whether the small model's answer is good. In the paper that check is the software's own tests: a fix either passes them or it does not. Most finance work has no such built-in test, so you would have to build one. Some tasks have a natural candidate. A cash reconciliation either balances or does not. An extracted loan tape either matches its control totals or does not. A drafted investor commentary has no such check, and a cascade there would accept weak work. The gap between the two models is also wide: the small one solved 62% of easy tasks against 77%, 36% of medium against 68%, and 2% of hard against 36%. Without the check, those are the error rates you would be buying."
+    },
+    {
+     "title": "What the saving costs, and its limits",
+     "body": "The cascade is slower. Average runtime per task was 41.6 minutes with the large model alone, 65.5 minutes with a 30-minute limit on the small model and 84.5 minutes with a 120-minute limit, which gave the best saving. The authors say plainly that it does not suit interactive use. They also list the limits of the evidence: one run per task, one pair of models, one test, a simulated router, and a restart that throws away the small model's work. AMD sells the hardware used, which is an interest worth noting. Cloud suppliers are selling the routing alternative: Amazon this week previewed automatic routing within a model family and reported 40% to 50% lower cost, on its own figures."
+    }
+   ],
+   "counter": "Corey Noles of eWeek makes the general objection to all such schemes: a cheaper call does not guarantee a lower bill, because spend depends on how many calls an agent makes before it finishes. The paper's own slower runtimes support the point for anything a person is waiting on.",
+   "watch": [
+    "Whether the result holds with hosted models priced per token, other model pairs and tasks outside software.",
+    "The general release date and pricing of Amazon's automatic routing, now in gated preview."
+   ],
+   "soWhat": "Before asking for a cheaper model, ask whether the task has a pass-or-fail check. Where it does, such as reconciliations and control totals, a small-model-first rule is safe and worth specifying for overnight work. Where it does not, keep the stronger model and save money elsewhere.",
+   "sources": [
+    {
+     "title": "Reducing Inference Cost of Coding Agents with Timeout Cascades",
+     "publisher": "arXiv",
+     "url": "https://arxiv.org/abs/2611.24324"
+    },
+    {
+     "title": "Amazon Bedrock Gateway and smart routing reduce AI costs",
+     "publisher": "About Amazon",
+     "url": "https://www.aboutamazon.com/md/news/aws/amazon-bedrock-gateway-smart-routing-reduced-ai-costs"
+    },
+    {
+     "title": "AWS re:Invent 2026 keynote",
+     "publisher": "eWeek",
+     "url": "https://www.eweek.com/news/aws-reinvent-2026-keynote-ai/"
+    }
+   ],
+   "background": [
+    {
+     "name": "AMD",
+     "about": "Advanced Micro Devices, a US designer of computer chips and a competitor to Nvidia in AI accelerators. Three of the four authors work at its Singapore office and the tests ran on its MI300X chips, so the company has an interest in results about computing cost. Its size was not checked."
+    },
+    {
+     "name": "Nanyang Technological University",
+     "about": "A public research university in Singapore, known as NTU. One author, Dmitrii Ustiugov, is based there. The paper is a preprint and names no conference or journal, so it has not been peer reviewed."
+    },
+    {
+     "name": "SWE-bench Verified",
+     "about": "A set of 500 real software bugs, each checked by people, that an AI agent must fix so the project's tests pass. It is the most widely quoted test of coding agents, which is why its pass-or-fail check suits this experiment.",
+     "source": {
+      "publisher": "SWE-bench",
+      "url": "https://swebench.com/verified"
+     }
+    },
+    {
+     "name": "GPU-hours",
+     "about": "One graphics processor running for one hour, the unit of computing time for AI models run on your own hardware. The paper measures cost this way and not in money, so its savings do not translate directly to a supplier's price list."
+    }
+   ]
+  },
+  {
+   "id": "cache-friendly-context-trimming",
+   "time": "06:59",
+   "kind": "story",
+   "section": "techniques",
+   "headline": "Cache-friendly context trimming",
+   "dek": "Let an agent's working notes grow untouched, then cut them once by fixed rules: a preprint halves cost per task with no loss of accuracy at the right setting.",
+   "keyPoints": [
+    "The method leaves an agent's context alone until it reaches a size limit, then trims it in one step using fixed rules and no model call.",
+    "In a Carnegie Mellon and Bosch preprint, one model's cost per task fell from $0.40 to $0.19 while the share solved rose from 59.16% to 61.42%.",
+    "Rereading stored context was 78% of the untrimmed bill in one breakdown. Trimming cut that part by 80%.",
+    "Trimming too hard backfires: at the tightest setting the share of tasks solved fell to 50.00%."
+   ],
+   "body": [
+    "An agent on a long job rereads its whole working context at every step. Suppliers discount that rereading heavily when the start of the context has not changed, which is called a cache hit. Most methods for shrinking the context rewrite it often, and each rewrite throws the discount away. A preprint called CliffCompaction proposes the opposite: do nothing for as long as possible, then cut once.",
+    "The authors are three researchers at Carnegie Mellon University in the US and one at the Bosch Center for AI, the research arm of the German industrial group. A paper index dates the work to 22 September 2026. It has not been peer reviewed.",
+    "The context is left to grow until it passes a set number of tokens. Then fixed rules trim it. Tool results longer than 500 characters are dropped. The agent's earlier reasoning is cut to 300 characters and its tool calls to short signatures. The instructions, the task and the most recent turns are kept whole. No model is asked to summarise anything, so the trim itself costs nothing. If the agent needs something that was dropped, it runs the tool again.",
+    "On Terminal-Bench 2.0, a test of 89 command-line tasks, the model Kimi K2.6 solved 59.16% with its full context at $0.40 a task. With trimming at 16,000 tokens it solved 61.42% at $0.19. The test harness's own summarising method scored 55.45% at $0.26. With a second model, GLM 5.1, cost fell from $0.54 to $0.27. Bills as metered by the suppliers fell 53% and 55%."
+   ],
+   "deeper": [
+    {
+     "title": "Where the money was going",
+     "body": "The paper's cost breakdown for GLM 5.1 is the useful part. Of $0.548 per task without trimming, $0.427 was the charge for rereading cached context, 78% of the bill. Each reread is cheap, but an agent that takes dozens of steps rereads a growing pile dozens of times. Trimming at 16,000 tokens cut that line by 80%, to $0.087, and the total by 51%, to $0.268. Speed improved too: on one agent harness, time per task fell by 23% to 34%. The lesson reaches beyond this method. For a long-running agent, the cost that matters most is often neither the question nor the answer, but the notes it carries from step to step."
+    },
+    {
+     "title": "Limits, and one audit point",
+     "body": "The setting matters. At 8,000 tokens the share of tasks solved fell to 50.00%, and on a second test the tight setting cost 1% more than no trimming. Savings on SWE-bench Verified, the bug-fixing test, were smaller, at about 21% to 23%. Every task tested is a coding task, mostly on open-weight models from Chinese labs, and the main cost tables assume caching works perfectly. Nothing is known about document-heavy or financial work. One point for a regulated setting: what is dropped from the context must still be kept in the trace. The agent forgets a tool result; the record must not."
+    }
+   ],
+   "watch": [
+    "Tests on closed models from the large suppliers and on document-heavy work, which the paper does not cover.",
+    "Whether agent products adopt rule-based trimming in place of model-written summaries."
+   ],
+   "soWhat": "When a supplier describes how its agent manages long jobs, ask two things: how often the context is rewritten, and what share of the bill is rereading. Then require that anything trimmed from the agent's context is still stored in the trace for audit.",
+   "sources": [
+    {
+     "title": "CliffCompaction: Cost-Efficient Compaction for Long-Horizon Coding Agents",
+     "publisher": "arXiv",
+     "url": "https://arxiv.org/abs/2609.26779"
+    },
+    {
+     "title": "Terminal-Bench",
+     "publisher": "arXiv",
+     "url": "https://arxiv.org/html/2601.11868v1"
+    }
+   ],
+   "background": [
+    {
+     "name": "CliffCompaction",
+     "about": "The name of the method and the preprint, after the sharp drop in context size when the trim happens. It comes from four researchers at Carnegie Mellon University and Bosch, with code published. It is recent and has no stated conference or journal.",
+     "source": {
+      "publisher": "arXiv",
+      "url": "https://arxiv.org/abs/2609.26779"
+     }
+    },
+    {
+     "name": "Carnegie Mellon University",
+     "about": "A private US university in Pittsburgh with one of the world's leading computer science schools. Three of the four authors are there. That makes the paper worth reading; it does not replace peer review."
+    },
+    {
+     "name": "Bosch Center for AI",
+     "about": "The AI research unit of Bosch, the German engineering and consumer-goods group. One author, Bingqing Chen, works there. Its involvement suggests industrial interest in the cost of long-running agents. Its size was not found."
+    },
+    {
+     "name": "Terminal-Bench",
+     "about": "A test in which an AI agent must complete tasks at a computer's command line, published in January 2026 by researchers at Stanford University, the Laude Institute and others. The count of 89 tasks comes from the CliffCompaction paper.",
+     "source": {
+      "publisher": "arXiv",
+      "url": "https://arxiv.org/html/2601.11868v1"
+     }
+    },
+    {
+     "name": "Cache hit",
+     "about": "When a supplier recognises that the start of a prompt is identical to one it processed recently and charges a fraction of the normal price to read it again. Any change early in the prompt loses the discount for everything after it."
+    }
+   ]
+  },
+  {
+   "id": "budget-aware-early-stopping",
+   "time": "06:59",
+   "kind": "story",
+   "section": "techniques",
+   "headline": "Budget-aware early stopping",
+   "dek": "Ask an agent mid-task whether it can still finish within budget and stop it when it says no: a study finds models poor at forecasting, yet the stop rule still saves.",
+   "keyPoints": [
+    "A study asked five AI models, partway through tasks, how much more budget they needed and whether the task could still be finished.",
+    "Every model underestimated what it still needed more often than it overestimated. Task skill and forecasting skill were only weakly linked.",
+    "On runs that ended in failure, models still said the task was feasible more than 70% of the time after 60% of the budget was spent.",
+    "Stopping at the first prediction of failure saved 7.0% to 50.7% of the tokens spent on failed software tasks, with no successful run stopped by mistake."
+   ],
+   "body": [
+    "An agent that is going to fail usually spends its whole budget finding out. Budget-aware early stopping asks it along the way whether it can still finish, and ends the run when it says it cannot. A study called BAGEN measured how well models can make that call.",
+    "The paper was first posted on 29 May 2026 by twelve researchers from Northwestern University, the University of Michigan, Cornell, Stanford, the University of Texas at Austin and All Hands AI, among others. It has been shown as a poster at two workshops of ICML, a leading machine-learning conference, which is a lighter form of review than a full conference paper.",
+    "The team recorded agents working without limits, then replayed each run and stopped at every step to ask the same model two things: how many more tokens it would need, and whether the task was still achievable. They tested five models, including GPT-5.2 Instant, Claude Opus 4.7 and Gemini 3.1 Pro, on a puzzle game, a search task, software fixes and a simulated warehouse.",
+    "Models were poor forecasters. Being good at a task did not make a model good at predicting its own spending; the correlation was about 0.35. All of them guessed too low more often than too high. On runs that went on to fail, they still called the task feasible more than 70% of the time after 60% of the budget had gone.",
+    "Even so, the stop rule paid. Ending a run the first time the model predicted failure saved between 7.0% and 50.7% of the tokens spent on failed software tasks, and stopped no run that would have succeeded. On the warehouse task it saved 41.9% to 90.9%, but wrongly stopped 3.9% to 14.8% of runs. On short search tasks it saved at most 19.4%."
+   ],
+   "deeper": [
+    {
+     "title": "Reading the savings correctly",
+     "body": "The percentages are shares of the tokens spent on failed runs, not of the whole bill. If one run in five fails and early stopping saves a third of its tokens, the total saving is a few per cent. The value is larger where failures are long and expensive, which is why the warehouse simulation shows the biggest numbers and short searches the smallest. The estimates were also made on replayed logs and not during live runs, with 64 to 128 runs per model, so the figures are indicative. A model's optimism is the main obstacle: it tends to believe it can still finish. That argues for a hard cap set by the harness, the software around the model, with the model's own forecast used only as an early exit."
+    }
+   ],
+   "counter": "The authors' own caveats are the main objection: estimates come from replays, samples are small and the method is untested in live use. Their attempt to train a small model to forecast better worked on one game, lifting accuracy from 25.5% to about 90%, but kept only 17% to 36% of the benefit on other tasks.",
+   "watch": [
+    "A full peer-reviewed version, and tests of early stopping during live runs.",
+    "Spending limits in agent platforms: Amazon this week previewed dollar caps per user, group or role that stop requests before they reach a model."
+   ],
+   "soWhat": "Write two limits into any agent requirement: a hard cap on steps and spend enforced outside the model, and a periodic check where the agent states whether it can still finish. Do not rely on the second alone. Models are optimists about their own progress.",
+   "sources": [
+    {
+     "title": "BAGEN: Are LLM Agents Budget-Aware?",
+     "publisher": "arXiv",
+     "url": "https://arxiv.org/abs/2606.00198"
+    },
+    {
+     "title": "Towards Budget-Aware Agents (workshop poster)",
+     "publisher": "ICML 2026",
+     "url": "https://icml.cc/virtual/2026/78139"
+    },
+    {
+     "title": "Amazon Bedrock Gateway and smart routing reduce AI costs",
+     "publisher": "About Amazon",
+     "url": "https://www.aboutamazon.com/md/news/aws/amazon-bedrock-gateway-smart-routing-reduced-ai-costs"
+    }
+   ],
+   "background": [
+    {
+     "name": "BAGEN",
+     "about": "The name of the study and its test of whether AI agents can tell how much more budget a task will need. It covers five models and four kinds of task. It matters because cost controls that rely on an agent's own judgement assume this ability.",
+     "source": {
+      "publisher": "arXiv",
+      "url": "https://arxiv.org/abs/2606.00198"
+     }
+    },
+    {
+     "name": "ICML workshops",
+     "about": "ICML, the International Conference on Machine Learning, is one of the field's top yearly meetings. Its workshops accept shorter or earlier work with lighter review than the main conference. A workshop poster signals interest from peers, not a fully vetted result.",
+     "source": {
+      "publisher": "ICML",
+      "url": "https://icml.cc/virtual/2026/78139"
+     }
+    },
+    {
+     "name": "All Hands AI",
+     "about": "A company that maintains OpenHands, an open-source coding agent used as a test harness in agent research. One of the authors works there. We did not verify its size or funding at source."
+    },
+    {
+     "name": "Harness",
+     "about": "The ordinary software around an AI model that runs the agent's loop, calls its tools, counts its spending and enforces limits. A cap in the harness holds whatever the model believes about its own progress."
+    }
+   ]
+  },
+  {
+   "id": "india-rbi-model-risk-rules-name-agentic-ai",
+   "time": "06:59",
+   "kind": "story",
+   "section": "field",
+   "headline": "India: RBI model risk rules name agentic AI",
+   "dek": "India's central bank has finalised guidance that puts generative and agentic AI inside model risk management, with limits on what agents may do and a human off switch.",
+   "keyPoints": [
+    "On 3 December the Reserve Bank of India issued final guidance on model risk management that covers banks, non-bank lenders and credit bureaus.",
+    "Firms must say which kinds of AI they use, including generative and agentic AI, and match controls to each kind.",
+    "Agentic AI needs limits on the actions it can take and minimal access rights. People must be able to override, suspend or switch off any model.",
+    "Lenders stay accountable for models bought from suppliers. Customer-facing AI must be disclosed and the customer can ask for a person.",
+    "We could not open the central bank's own release. The details here come from press reports, and no effective date was found."
+   ],
+   "body": [
+    "India's central bank has written AI agents into its rules for managing the risk of models. The Reserve Bank of India, known as the RBI, issued the final version of its guidance on regulatory principles for model risk management on Thursday 3 December. A draft had been open for comment from 24 June to 24 July.",
+    "A caution first. The RBI's release would not open for us, nor would the Reuters and Economic Times reports on it. What follows comes from Business Upturn, an Indian business news site, GRC Report, a compliance news site, and The Outpost, which summarises the Reuters and Economic Times coverage.",
+    "The guidance applies widely, Business Upturn reports: to commercial banks including foreign banks in India, small finance banks, payments banks, rural and cooperative banks, non-bank finance companies, asset reconstruction companies and credit information companies. Each must have a framework approved by its board, an inventory of its models, independent validation that extends to models bought from suppliers, and continuous monitoring, with models ranked by complexity and impact.",
+    "The AI provisions are specific. A firm must define which categories of AI it uses, from traditional machine learning to generative AI and agentic AI, and fit its controls to each. Where a system cannot be fully explained, its use must be limited, its outputs checked and a person kept in charge. Generative AI needs safeguards against invented output. Agentic AI needs limits on the actions it can take and the least access it requires. People must be able to override, suspend or deactivate a model. Senior management signs off generative AI and high-risk models.",
+    "Customers get two rights: to be told when they are dealing with AI, and to ask for a human. The lender remains accountable for a supplier's model.",
+    "The final text is softer than the draft in three places, as The Outpost relays Reuters. Foreign banks may rely on their group's global policies if these are at least as strict as the RBI's. Simple fixed-rule tools, such as a basic loan eligibility checker, no longer count as models. And a model may go live before validation only in exceptional cases with special approval."
+   ],
+   "deeper": [
+    {
+     "title": "How this differs from the US approach",
+     "body": "Regulators are splitting on one question: is an AI agent a model? The US has said no for now. Guidance from the Federal Reserve dated 17 April 2026 and a matching bulletin from the Office of the Comptroller of the Currency, which supervises national banks, leave generative and agentic AI outside model risk guidance, according to ComplexDiscovery and FTI, two advisory publishers our researcher read. India has said yes: the same inventory, ranking, validation and monitoring that apply to a credit score apply to an agent, plus limits on what it can do. Hong Kong's banking regulator is consulting until 1 February 2027 on a third route, a separate governance regime for agents with named owners, a stated purpose for each agent and an off switch that revokes its credentials. A lender working across Asia will face all three."
+    },
+    {
+     "title": "What it means for loan pools",
+     "body": "Indian originators and servicers that sell loan pools use exactly the models now in scope: underwriting scores, collection prioritisation and chatbots, many supplied by vendors. The credit bureaus whose data feeds them are covered too. The cost falls on non-bank lenders and fintech firms, which must validate, list and monitor these systems and keep a human route open for customers. For an investor in such pools, the guidance creates things to ask for: the model inventory, the validation reports and evidence that a human can stop a model. What we could not establish matters as much. No report we read gives an effective date or transition period, the final number of principles, or how the RBI will enforce the text. The title calls it guidance; one report calls it binding."
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2024",
+     "event": "The RBI publishes a draft on model risk that covers credit models only."
+    },
+    {
+     "date": "24 Jun 2026",
+     "event": "A broader draft is issued, with six chapters and 64 numbered principles, according to Legal Wires, an Indian legal publisher."
+    },
+    {
+     "date": "24 Jul 2026",
+     "event": "The comment period closes."
+    },
+    {
+     "date": "3 Dec 2026",
+     "event": "The RBI issues the final guidance, with AI categories named and three concessions against the draft."
+    }
+   ],
+   "counter": "We found no named critic of the final text. On the draft, Rotavision, a Bengaluru supplier of AI governance tools with a product interest, told the RBI on 18 July that it set no effective date. It proposed about six months for the framework and inventory and twelve for engineering-heavy items, and wanted tamper-evident logs and off switches that are tested in drills. Whether the final text answers this is unconfirmed.",
+   "watch": [
+    "The RBI's effective date, transition period and any published questions and answers on the guidance.",
+    "1 February 2027: comments close on the Hong Kong Monetary Authority's discussion paper on governing agentic AI in banks.",
+    "Whether Indian lenders begin publishing or sharing model inventories with funders and rating agencies."
+   ],
+   "ask": [
+    "Do we have a single list of every model and agent in use, with an owner and a risk rank for each?",
+    "For each agent, what are the actions it is allowed to take, and who can switch it off today?",
+    "Which supplier models do we rely on that have never been independently validated?"
+   ],
+   "soWhat": "This is the clearest regulatory template yet for agents in lending, from a market in your region. Lift its four agent controls into your own requirements now: a defined category, limits on actions, least access, and a human override that is proven to work. Then check the RBI's text itself when it opens.",
+   "sources": [
+    {
+     "title": "RBI allows foreign banks to use global risk models, introduces stricter AI safeguards",
+     "publisher": "Business Upturn",
+     "url": "https://businessupturn.com/nation/rbi-allows-foreign-banks-to-use-global-risk-models-introduces-stricter-ai-safeguards/"
+    },
+    {
+     "title": "India finalises AI rules for banks, easing the load on foreign lenders",
+     "publisher": "The Outpost",
+     "url": "https://theoutpost.ai/news-story/india-finalises-ai-rules-for-banks-easing-the-load-on-foreign-lenders-34557/"
+    },
+    {
+     "title": "Reserve Bank of India finalizes model risk management guidance covering AI, third-party models",
+     "publisher": "GRC Report",
+     "url": "https://www.grcreport.com/post/reserve-bank-of-india-finalizes-model-risk-management-guidance-covering-ai-third-party-models"
+    },
+    {
+     "title": "RBI draft model risk management guidance 2026",
+     "publisher": "Legal Wires",
+     "url": "https://legal-wires.com/columns/rbi-draft-model-risk-management-guidance-2026/"
+    },
+    {
+     "title": "What we told RBI about governing AI agents",
+     "publisher": "Rotavision",
+     "url": "https://www.rotavision.com/blog/what-we-told-rbi-about-governing-ai-agents/"
+    },
+    {
+     "title": "RBI press release, 3 December 2026 (not opened)",
+     "publisher": "Reserve Bank of India",
+     "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64113"
+    },
+    {
+     "title": "HKMA agentic AI discussion paper (secondary summary)",
+     "publisher": "Banking News AI",
+     "url": "https://www.bankingnewsai.com/ai-regulation/documents/hkma-agentic-ai-discussion-paper-2026"
+    }
+   ],
+   "background": [
+    {
+     "name": "Reserve Bank of India (RBI)",
+     "about": "India's central bank, which also licenses and supervises banks and non-bank finance companies. Its rules decide how Indian lenders may use models in lending and collection, and so shape any loan pool sold from India. We did not find a reliable figure for the size of the sector it supervises."
+    },
+    {
+     "name": "Model risk management",
+     "about": "The discipline of controlling the harm a wrong or misused model can do: list every model, rank it by importance, have someone independent test it, and watch it in use. It began with credit and pricing models and is now being stretched to cover AI."
+    },
+    {
+     "name": "Agentic AI",
+     "about": "AI systems that take actions, such as calling tools, changing records or sending messages, and do not only produce text for a person to read. Regulators treat them separately because a wrong action has consequences a wrong sentence does not."
+    },
+    {
+     "name": "Non-bank finance company (NBFC)",
+     "about": "An Indian lender that is not a bank and cannot take ordinary deposits in the same way. NBFCs make much of India's consumer, gold and small-business lending and are frequent sellers of securitised loan pools, which is why their model controls matter to investors."
+    },
+    {
+     "name": "Rotavision",
+     "about": "A Bengaluru company that sells tools for governing AI systems. Its comments on the draft are quoted because they are public and specific, but it would benefit commercially from stricter logging and monitoring rules. Its size was not found."
+    },
+    {
+     "name": "The reports we relied on",
+     "about": "Business Upturn is an Indian business news site, GRC Report covers compliance news, and The Outpost summarises other outlets' reporting. None is the original. Treat every detail here as provisional until read against the RBI's own document."
+    }
+   ]
+  },
+  {
+   "id": "data-centre-bonds-sit-outside-us-abs-rules",
+   "time": "06:59",
+   "kind": "story",
+   "section": "field",
+   "headline": "Data-centre bonds sit outside US ABS rules",
+   "dek": "A commentary in Fortune draws attention to a July decision by US securities staff that frees most data-centre securitisations from the investor protections written after 2008.",
+   "keyPoints": [
+    "On 29 July 2026, US Securities and Exchange Commission staff agreed that data-centre securitisations are not asset-backed securities under one key legal definition.",
+    "That removes the requirement to retain 5% of the credit risk, a conflict-of-interest ban and two disclosure rules. Antifraud law still applies.",
+    "Fortune, citing bank research, puts the market at about $61 billion so far in 2026, against $4 billion in 2020.",
+    "Latham & Watkins, the law firm that asked for the ruling, says sponsors typically keep 30% or more of the risk anyway."
+   ],
+   "body": [
+    "Bonds backed by data centres, the buildings that house the computers behind AI, are being sold in the US without the investor protections that have applied to securitisations since the 2008 crisis. A commentary published by Fortune, the US business magazine, on 3 December argues that this deserves more attention than it has had.",
+    "The underlying event is four months old. On 29 July, staff of the Securities and Exchange Commission, the US markets regulator known as the SEC, answered a letter from the law firm Latham & Watkins dated 23 July. They agreed that these deals are not asset-backed securities as one section of US securities law defines them. The reasoning is that a data centre is not a self-liquidating financial asset, a test the SEC has applied since 1992. A pool of loans pays itself down; a building does not.",
+    "Four rules fall away as a result, by Latham's own account. The first is the requirement that a sponsor keep at least 5% of the credit risk. The second is Rule 192, which bars conflicts of interest between those who build a deal and those who buy it. The other two require disclosure of repurchase demands and of outside due-diligence reports before a sale. Laws against fraud still apply.",
+    "The authors of the commentary are Kevin Koharki, an associate professor at Purdue University, and Kimberly Valentine-Poska, a board director and former Deloitte partner. Citing research from Barclays and Morgan Stanley, which we did not read, they put issuance at about $61 billion so far in 2026 against $4 billion in 2020, with about $130 billion more expected by 2028. About $45 billion, roughly three-quarters, is covered by the staff letter."
+   ],
+   "deeper": [
+    {
+     "title": "How a data-centre deal differs",
+     "body": "In a consumer-loan securitisation the bonds are repaid from loans that amortise: each month borrowers pay interest and principal, and the pool shrinks. In a data-centre deal a special-purpose company owns the buildings and their leases, and the bonds are repaid from tenants' rent. The typical deal described by Fortune borrows up to 70% of value with about 30% of sponsor equity, expects repayment in around five years and has a legal final maturity of 25 to 30 years. Spreads were about 1.5 percentage points over five-year US Treasuries in early September. The investor's risks are therefore different in kind: whether tenants renew, what power costs, and how fast the chips inside become obsolete. None of those is a credit-loss curve of the sort a loan investor knows how to read."
+    },
+    {
+     "title": "Why a loan securitiser should care",
+     "body": "This is not AI applied to finance; it is finance being reshaped by AI spending. It matters for two reasons. The same investors buy both kinds of paper, and a large new supply with lighter rules competes for their attention and can colour their view of the whole label if it goes wrong. And it is a reminder that the protections investors assume come from a legal definition, not from the word securitisation. Moody's, a credit rating agency, said on 30 November that six technology firms plan about $800 billion of capital spending in 2026 and more than $1 trillion in 2027, with more of the risk moving to lenders and structured vehicles. That reaches us through a secondary report of Bloomberg's coverage."
+    }
+   ],
+   "counter": "Latham & Watkins argues the letter simply gives clarity, and that sponsors typically keep 30% or more of a deal, far above the 5% the rule would require. The Fortune authors themselves concede that the legal reasoning is sound. Their objection is to the outcome: disclosure that was mandatory is now a matter of choice.",
+   "watch": [
+    "Whether the SEC turns the staff letter, which is tied to the facts presented, into a formal rule or revisits it.",
+    "Issuance volumes for 2027, and whether investors begin demanding the dropped disclosures by contract."
+   ],
+   "soWhat": "If an investor raises AI data-centre bonds in a conversation about your asset class, have the distinction ready: your pools are self-liquidating loans under the full rule set; those are rent-backed property deals outside it. It is a useful point of difference to be able to state in one sentence.",
+   "sources": [
+    {
+     "title": "AI data-center bonds: the SEC made guardrails optional",
+     "publisher": "Fortune",
+     "url": "https://fortune.com/2026/12/03/ai-data-center-401k-sec-guardrails-optional/"
+    },
+    {
+     "title": "Latham letter delivers regulatory clarity for data center securitizations",
+     "publisher": "Latham & Watkins",
+     "url": "https://www.lw.com/en/insights/latham-letter-delivers-regulatory-clarity-for-data-center-securitizations"
+    },
+    {
+     "title": "Moody's sees the $1 trillion AI buildout pushing more risk onto lenders",
+     "publisher": "Startup Fortune",
+     "url": "https://startupfortune.com/moodys-sees-the-1-trillion-ai-buildout-pushing-more-risk-onto-lenders"
+    }
+   ],
+   "background": [
+    {
+     "name": "Securities and Exchange Commission",
+     "about": "The US federal regulator of securities markets. Its staff can issue letters saying how they read the law on a given set of facts. Such a letter guides the market but is not a rule and binds only on the facts presented."
+    },
+    {
+     "name": "Risk retention",
+     "about": "A rule introduced after the 2008 crisis that makes the sponsor of a securitisation keep at least 5% of its credit risk, so that it shares in any losses. It is one of the main protections investors in asset-backed securities rely on."
+    },
+    {
+     "name": "Latham & Watkins",
+     "about": "An international law firm that advises on structured finance. It requested the SEC staff letter on behalf of the data-centre financing market and published its own note on the result, which is our source for what falls away."
+    },
+    {
+     "name": "Data-centre securitisation",
+     "about": "A bond issue repaid from the rent that tenants pay for space and power in data centres. Fortune dates the first deal to 2018 and puts 2026 issuance at about $61 billion so far, citing bank research we did not read.",
+     "source": {
+      "publisher": "Fortune",
+      "url": "https://fortune.com/2026/12/03/ai-data-center-401k-sec-guardrails-optional/"
+     }
+    },
+    {
+     "name": "The authors",
+     "about": "Kevin Koharki is an associate professor at Purdue University, a US public university, and founder of a consulting firm. Kimberly Valentine-Poska is a company director and former partner at the accounting firm Deloitte. Their piece is opinion, published by Fortune as commentary."
+    }
+   ]
+  },
+  {
+   "id": "singapore-one-score-for-credit-and-fraud",
+   "time": "06:59",
+   "kind": "story",
+   "section": "field",
+   "headline": "Singapore: one score for credit and fraud",
+   "dek": "An Indian credit-technology firm won a Singapore central bank contest for a single decision that covers both whether a borrower will repay and whether the application is genuine.",
+   "keyPoints": [
+    "On 19 November Singapore's central bank and fintech association named FinBox, an Indian firm, a winner of their Global FinTech Hackcelerator.",
+    "FinBox answered a problem set by GXS Bank, a Singapore digital bank: how to combine credit and fraud risk modelling.",
+    "Its system joins device and behaviour signals to credit bureau data and returns one decision with the reasons behind it.",
+    "This is a contest win. Whether GXS will use the system is not disclosed, and no accuracy or loss results have been published."
+   ],
+   "body": [
+    "Lenders usually score an application twice: once for fraud and once for credit. A Singapore contest has rewarded a system that does both at once. The item is two weeks old, but it is the most relevant applied example from the region in recent days.",
+    "On 19 November the Monetary Authority of Singapore, the central bank and financial regulator known as MAS, and the Singapore FinTech Association announced three winners of the Global FinTech Hackcelerator, a yearly contest in which financial firms set problems for technology companies. There were 195 applications from 52 jurisdictions and 16 finalists. Each winner receives S$80,000.",
+    "FinBox, a credit-technology company from India, won the problem set by GXS Bank, a Singapore digital bank: integrating credit and fraud risk modelling in digital banking. The other winners were LinqAlpha of Singapore and PROSPERO of Indonesia, whose entry assessed the risk of small businesses for the insurer Zurich.",
+    "FinBox described its approach in a press release on 25 November. With the applicant's consent, a component collects signals from the device and how it is used and joins them to credit bureau data. A second component returns a single credit-and-fraud decision, with the rules and signals that produced it. After a loan is paid out, the system learns from repayments and proposes changes to lending policy. Each proposal is tested against past applications, and the lender's risk team decides what goes live.",
+    "The company also launched seven AI agents for risk work, covering tasks such as drafting strategy, investigating fraud and sorting early warnings. People keep the approve and reject decisions. FinBox says it supports 50 million credit decisions a month. That figure is its own and unverified."
+   ],
+   "deeper": [
+    {
+     "title": "Why join the two scores",
+     "body": "Fraud and credit teams often work from different data and different systems, and each can miss what the other sees. A borrower who looks creditworthy on bureau data may be using a device linked to many other applications. A borrower flagged as odd by a fraud rule may simply be new to credit. Scoring them together lets one signal qualify another. It also has a practical appeal for a digital lender: one decision, one explanation and one place to change policy. The design choice worth noting is the last step. The system proposes policy changes and back-tests them, but people decide. That is the pattern regulators in the region are asking for, and it is the difference between a tool that advises a risk team and one that replaces it."
+    },
+    {
+     "title": "What is not known",
+     "body": "A contest win shows that judges liked a demonstration. It does not show that the system lends better. FinBox has published no figures for accuracy, approval rates or losses, and GXS has not said it will deploy the system. Using device and behaviour data in credit decisions also raises questions the announcement does not answer: what exactly is collected, how consent is obtained, and whether the signals disadvantage people with older phones or shared devices. A lender or investor would want all three answered before relying on such a score in a loan pool."
+    }
+   ],
+   "watch": [
+    "Any announcement that GXS Bank or another lender has put the combined score into production, with results.",
+    "How MAS's AI risk guidelines, which apply from 7 October 2027 according to The Asian Banker, treat device and behaviour data in credit scoring."
+   ],
+   "ask": [
+    "Do our originators score fraud and credit separately, and what does each miss that the other holds?",
+    "Which device or behaviour signals feed our originators' decisions, and how is consent recorded?"
+   ],
+   "soWhat": "Take the pattern, not the product: one decision with its reasons attached, policy changes proposed by the system, back-tested, and approved by people. When an originator says it uses device data, ask what is collected and how fairness is checked before accepting the loans.",
+   "sources": [
+    {
+     "title": "MAS and SFA announce FinTech Award winners at Singapore FinTech Festival 2026",
+     "publisher": "Monetary Authority of Singapore",
+     "url": "https://www.mas.gov.sg/news/media-releases/2026/mas-and-sfa-announce-fintech-award-winners-at-singapore-fintech-festival-2026"
+    },
+    {
+     "title": "FinBox wins GXS Bank challenge at Singapore's Global FinTech Hackcelerator 2026",
+     "publisher": "FinBox press release via Macau Business",
+     "url": "https://macaubusiness.com/finbox-wins-gxs-bank-challenge-at-singapores-global-fintech-hackcelerator-2026-for-unifying-credit-and-fraud-risk-in-a-single-platform/"
+    },
+    {
+     "title": "Singapore sets AI risk deadlines as banks expand autonomous systems",
+     "publisher": "The Asian Banker",
+     "url": "https://www.theasianbanker.com/updates-and-articles/singapore-sets-ai-risk-deadlines-as-banks-expand-autonomous-systems"
+    }
+   ],
+   "background": [
+    {
+     "name": "Monetary Authority of Singapore",
+     "about": "Singapore's central bank and single financial regulator, known as MAS. It runs the yearly Singapore FinTech Festival and its contests, and its guidance on AI is closely watched by lenders across South-East Asia."
+    },
+    {
+     "name": "Global FinTech Hackcelerator",
+     "about": "A yearly contest run by MAS and the Singapore FinTech Association in which financial firms set real problems and technology companies compete to solve them. The 2026 round drew 195 applications from 52 jurisdictions, with three winners each receiving S$80,000.",
+     "source": {
+      "publisher": "Monetary Authority of Singapore",
+      "url": "https://www.mas.gov.sg/news/media-releases/2026/mas-and-sfa-announce-fintech-award-winners-at-singapore-fintech-festival-2026"
+     }
+    },
+    {
+     "name": "FinBox",
+     "about": "A credit-technology company based in Bengaluru, India, that sells underwriting and risk software to lenders. Its backers include WestBridge Capital, A91 Partners and Aditya Birla Ventures. Its claim of 50 million credit decisions a month is its own; total funding was not found."
+    },
+    {
+     "name": "GXS Bank",
+     "about": "A digital bank in Singapore, operating without branches, that set the problem FinBox won. Digital banks lend mostly to consumers and small firms with thin credit histories, where fraud and credit risk are hardest to separate. Its size was not found."
+    }
+   ]
+  },
+  {
+   "id": "indonesia-rupiah-second-record-close-18433",
+   "time": "06:59",
+   "kind": "story",
+   "section": "market",
+   "headline": "Indonesia: rupiah's second record close, 18,433",
+   "dek": "The rupiah closed at 18,433 per dollar on Thursday, its second record low close in two days, as markets priced in a US interest rate rise next week.",
+   "keyPoints": [
+    "The rupiah closed at Rp18,433 per US dollar on Thursday 3 December, 8 points weaker than Wednesday's record close of Rp18,425.",
+    "It touched Rp18,437 during the day. It has fallen 9.6% against the dollar this year, the worst performance in Asia.",
+    "Analysts point to a stronger dollar and higher US bond yields, with markets now expecting the US central bank to raise rates on 9 December.",
+    "Foreign investors sold a net Rp98.35 trillion of Indonesian shares in the first 11 months of 2026, the most since at least 2011, Reuters reports."
+   ],
+   "body": [
+    "The rupiah set a second record low close in two days. It ended Thursday 3 December at Rp18,433 per US dollar, according to Bloomberg data carried by IDN Times and CNN Indonesia, two Indonesian news sites. That was 8 points, or 0.04%, weaker than Wednesday's close of Rp18,425, which was itself the weakest on record.",
+    "The move on the day was small. The currency opened slightly firmer at Rp18,423 and slipped. It touched Rp18,437 during trading, the lowest level ever reached, according to wire copy carried by The Star, a Malaysian newspaper. For the year the rupiah is down 9.6%, the worst result among Asian currencies; the Philippine peso is second worst.",
+    "What changed is the explanation. Lukman Leong, an analyst at Doo Financial Futures, a Jakarta brokerage, said the dollar and US government bond yields rose after strong US economic data, and that markets are now pricing in an interest rate rise by the Federal Reserve, the US central bank, next week. Higher oil prices and weak sentiment at home added to the pressure, he told IDN Times.",
+    "Reuters, in a report carried by Business Recorder on 2 December, listed the slower-moving causes: foreign investors sold a net Rp98.35 trillion of Indonesian shares in the first 11 months of the year, about $5.38 billion and the most since at least 2011; worries about the government's finances; doubts about the central bank's independence; and a warning from the index compiler MSCI that it may downgrade Indonesia's market status.",
+    "Other Asian currencies were mixed on Thursday. The South Korean won gained 0.29%. The peso lost 0.35% and the Malaysian ringgit 0.26%."
+   ],
+   "deeper": [
+    {
+     "title": "What 9.6% means for a funder",
+     "body": "Consumer loans in Indonesia are made and repaid in rupiah. An investor who funds them from dollars or euros without protection has lost 9.6% this year to the exchange rate alone, which is most of a year's interest on such paper. Investors who hedge are protected from the fall but pay for it, and the price of a hedge rises with Indonesian interest rates. Bank Indonesia, the central bank, raised its policy rate to 6% on 18 November, the latest step in 1.25 percentage points of increases since May. The central bank has also been making hedges cheaper for incoming investors: its governor, Destry Damayanti, said on 1 December that incentives on swaps and forward contracts had drawn about $14.1 billion between June and November, CNBC Indonesia reports."
+    },
+    {
+     "title": "What is not yet known",
+     "body": "Three numbers are missing. The size of Bank Indonesia's intervention in the currency market is not disclosed. Foreign-exchange reserves for the end of November have not been published; they stood at $146.8 billion at the end of October, enough for 5.3 months of imports, down from $154.58 billion in January, according to Kontan, an Indonesian business daily. And we did not find the central bank's official reference rate for 3 December. Forecasts are for more weakness. Lukman said on 2 December that a move past Rp18,500 was possible, and Ibrahim Assuaibi of Traze Andalan Futures gave a range of Rp18,250 to Rp18,550, Investor.id reports."
+    }
+   ],
+   "timeline": [
+    {
+     "date": "May 2026",
+     "event": "Bank Indonesia begins raising interest rates."
+    },
+    {
+     "date": "18 Nov 2026",
+     "event": "The policy rate rises by a quarter point to 6%."
+    },
+    {
+     "date": "1 Dec 2026",
+     "event": "The rupiah touches Rp18,397 and closes at Rp18,370, Reuters reports."
+    },
+    {
+     "date": "2 Dec 2026",
+     "event": "A record low close of Rp18,425."
+    },
+    {
+     "date": "3 Dec 2026",
+     "event": "A second record close at Rp18,433, after touching Rp18,437."
+    }
+   ],
+   "counter": "Bank Indonesia's governor, Destry Damayanti, attributes the weakness mainly to forces outside Indonesia, namely the strong dollar and oil above $96 a barrel, and says targeted intervention continues, according to CNBC Indonesia on 1 December. On that reading the rupiah recovers when the dollar turns. We found no statement from the central bank dated 3 December.",
+   "watch": [
+    "Friday 4 December: US jobs figures for November, the last major data before the Federal Reserve meets.",
+    "8 to 9 December: the Federal Reserve's meeting. A rate rise is what markets expect.",
+    "About 7 December: Indonesia's foreign-exchange reserves for November, which will show how much was spent defending the rupiah.",
+    "15 to 16 December: Bank Indonesia's monthly board meeting, by its published schedule."
+   ],
+   "soWhat": "Have the two figures ready: 18,433, and 9.6% for the year. Any conversation with a dollar or euro investor about Indonesian loans will start there. Check what share of each exposure is hedged and when those hedges roll, since the cost of renewing them has risen since May.",
+   "sources": [
+    {
+     "title": "Rupiah Berbalik Arah, Ditutup Melemah ke Rp18.433 per Dolar AS",
+     "publisher": "IDN Times",
+     "url": "https://www.idntimes.com/business/economy/rupiah-berbalik-arah-ditutup-melemah-ke-rp18-433-per-dolar-as-00-gshdq-jwdy0b"
+    },
+    {
+     "title": "Rupiah Ditutup Lunglai ke Rp18.433 per Dolar AS Sore Ini",
+     "publisher": "CNN Indonesia",
+     "url": "https://www.cnnindonesia.com/ekonomi/20261203161005-92-1434662/rupiah-ditutup-lunglai-ke-rp18433-per-dolar-as-sore-ini"
+    },
+    {
+     "title": "South Korean won at multi-year high, rupiah plunges to record low",
+     "publisher": "The Star",
+     "url": "https://www.thestar.com.my/business/business-news/2026/12/03/south-korean-won-at-multi-year-high-rupiah-plunges-to-record-low"
+    },
+    {
+     "title": "Rupiah hits record low on fiscal woes",
+     "publisher": "Reuters via Business Recorder",
+     "url": "https://www.brecorder.com/news/40451632/rupiah-hits-record-low-on-fiscal-woes"
+    },
+    {
+     "title": "Rupiah Cetak Rekor Terlemah, Kini Berpeluang Tembus Rp 18.500 per Dolar AS",
+     "publisher": "Investor.id",
+     "url": "https://investor.id/market/464234/rupiah-cetak-rekor-terlemah-kini-berpeluang-tembus-rp-18500-per-dolar-as"
+    },
+    {
+     "title": "Dolar Dekati Rp18.400, Bos BI Ungkap Jurus Stabilkan Rupiah",
+     "publisher": "CNBC Indonesia",
+     "url": "https://www.cnbcindonesia.com/news/20261201121645-4-790063/dolar-dekati-rp18400-bos-bi-ungkap-jurus-stabilkan-rupiah"
+    },
+    {
+     "title": "BI Catat Cadangan Devisa RI US$ 146,8 Miliar",
+     "publisher": "Kontan",
+     "url": "https://nasional.kontan.co.id/news/bi-catat-cadangan-devisa-ri-us-1468-miliar-susut-hampir-us-8-miliar-sejak-januari"
+    },
+    {
+     "title": "Bank Indonesia Tetapkan Jadwal Rapat Dewan Gubernur Bulanan Tahun 2026",
+     "publisher": "Bank Indonesia",
+     "url": "https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2730825.aspx"
+    },
+    {
+     "title": "Rangkuman Keputusan BI November 2026, BI Rate Naik Jadi 6%",
+     "publisher": "Bloomberg Technoz",
+     "url": "https://www.bloombergtechnoz.com/detail-news/128231/rangkuman-keputusan-bi-november-2026-bi-rate-naik-jadi-6"
+    },
+    {
+     "title": "Rupiah Notches Fresh Low Amid Strong Dollar and Capital Outflows",
+     "publisher": "Trading Economics (aggregator)",
+     "url": "https://tradingeconomics.com/indonesia/currency/news/606576"
+    }
+   ],
+   "background": [
+    {
+     "name": "Bank Indonesia",
+     "about": "Indonesia's central bank. It sets the policy interest rate, 6% since 18 November 2026, and buys and sells currency to steady the rupiah. Its rate drives the cost of hedging rupiah exposure, which is a direct cost to any foreign funder of Indonesian loans.",
+     "source": {
+      "publisher": "CNBC Indonesia",
+      "url": "https://www.cnbcindonesia.com/news/20261201121645-4-790063/dolar-dekati-rp18400-bos-bi-ungkap-jurus-stabilkan-rupiah"
+     }
+    },
+    {
+     "name": "Destry Damayanti",
+     "about": "The governor of Bank Indonesia, as Indonesian reports describe her. Her statements on intervention and on incentives for foreign investors are the best public guide to how hard the central bank will defend the currency."
+    },
+    {
+     "name": "Federal Reserve",
+     "about": "The central bank of the United States. When it raises interest rates, dollar assets pay more and money tends to leave emerging markets such as Indonesia, weakening their currencies. Its next meeting ends on 9 December."
+    },
+    {
+     "name": "Foreign-exchange reserves",
+     "about": "The foreign currency a central bank holds to pay for imports and defend its own currency. Indonesia's were $146.8 billion at the end of October 2026, or 5.3 months of imports, down from $154.58 billion in January.",
+     "source": {
+      "publisher": "Kontan",
+      "url": "https://nasional.kontan.co.id/news/bi-catat-cadangan-devisa-ri-us-1468-miliar-susut-hampir-us-8-miliar-sejak-januari"
+     }
+    },
+    {
+     "name": "MSCI",
+     "about": "A US company whose share indexes guide how large investment funds divide their money between countries. A downgrade of Indonesia's status in those indexes would oblige some funds to sell Indonesian shares, which is why its warning weighs on the rupiah."
+    },
+    {
+     "name": "The analysts quoted",
+     "about": "Lukman Leong works at Doo Financial Futures and Ibrahim Assuaibi at Traze Andalan Futures, both Jakarta futures brokerages whose analysts are quoted daily in Indonesian currency reports. We found no figures for the size of either firm."
+    }
+   ]
+  },
+  {
+   "id": "indonesia-pindar-costs-eat-90-of-income",
+   "time": "06:59",
+   "kind": "story",
+   "section": "market",
+   "headline": "Indonesia: pindar costs eat 90% of income",
+   "dek": "Indonesia's online lenders spent 90.05% of operating income on costs in September, up from 84.49% a year earlier, as a minister steps up his attack on the industry.",
+   "keyPoints": [
+    "Indonesia's licensed online lenders had a cost-to-income ratio of 90.05% in September 2026, against 84.49% in September 2025, Kontan reports from regulator data.",
+    "Industry profit for the first nine months was Rp1.65 trillion, down 14.14% from a year earlier.",
+    "Loans more than 90 days late were 5.36% of the total in September, above the regulator's 5% watch level and up from 4.32% in July.",
+    "Banks supplied 67.22% of the industry's funding, Rp71.58 trillion, at the end of the third quarter, up from 63.90% at the end of 2025.",
+    "On 2 December a senior minister said the president had told him the online lending problem must be dealt with quickly."
+   ],
+   "body": [
+    "Indonesia's licensed online lenders are keeping less of what they earn. Their cost-to-income ratio, known in Indonesia as BOPO, was 90.05% in September 2026, up from 84.49% a year earlier, the business daily Kontan reported on 3 December from figures of the regulator, Otoritas Jasa Keuangan or OJK. Out of every Rp100 of operating income, about Rp90 went on costs.",
+    "Profit shows the same squeeze. The industry, officially called pindar, earned Rp1.65 trillion in the nine months to September, 14.14% less than a year before. The trend turned fast: profit to July was still 18.20% higher than a year earlier, and by August it was 2.99% lower.",
+    "Lending is still growing, at a slowing pace. Outstanding loans were Rp106.48 trillion in September, up 17.02% on the year, against growth of 22.07% in August. The share more than 90 days late, a measure called TWP90, was 5.36%, up from 4.73% in August and 4.32% in July, and above the 5% level OJK watches.",
+    "Explanations differ in emphasis. Kuseryansyah, chairman of the lenders' association AFPI, pointed to the cost of funds, thinner margins and the economy. Agusman, the OJK executive who supervises the sector, said the ratio rises when costs go up, income falls, or both. Nailul Huda of CELIOS, a Jakarta research institute, named labour, marketing and credit losses, and said lenders should put loan quality ahead of volume.",
+    "Political pressure is rising at the same time. On 2 December Muhaimin Iskandar, the coordinating minister for community empowerment, said President Prabowo Subianto had told him the problem of online loans must be handled quickly, and that he had written to other ministers, Kumparan reported. He did not distinguish licensed lenders from illegal ones. Kuseryansyah replied the next day that the criticism fits illegal lenders and not the licensed industry, according to Katadata."
+   ],
+   "deeper": [
+    {
+     "title": "Why thin margins matter to a funder",
+     "body": "A lender's margin is the first cushion under its loans. When a platform keeps Rp10 of every Rp100 it earns instead of Rp15, it has less to absorb a rise in bad loans, less to spend on collection and less reason to hold lending standards when volume slows. For an investor in a pool of such loans, the equivalent is excess spread: the gap between what borrowers pay and what the deal costs, which takes the first losses. Late loans above 5% and falling profit, together, say that gap is narrowing across the industry. The figures are industry totals. OJK does not publish how many platforms are loss-making or which ones exceed the 5% line, and that per-platform detail is what an investor would need."
+    },
+    {
+     "title": "Banks now supply two-thirds",
+     "body": "The funding mix is shifting towards domestic banks. Kontan's subscriber service reported on 3 December that banks supplied 67.22% of the industry's funding, Rp71.58 trillion, at the end of the third quarter, up from 63.90% at the end of 2025. OJK first gave the 67.22% figure on 16 November. Agusman has said the money arrives through joint-lending arrangements, that OJK monitors banks' exposure and runs stress tests, and that the level of the central bank's interest rate could raise banks' funding costs and so affect what they lend to platforms. Foreign lenders supplied 14.36% in September, as we reported yesterday; we could not confirm that the two shares use the same base. A small example of the bank channel came on 3 December, when Akulaku Finance Indonesia, a consumer finance company, obtained a Rp200 billion working-capital line from PaninBank."
+    }
+   ],
+   "counter": "The industry rejects the minister's framing. Kuseryansyah of AFPI cites research by Katadata Insight Center, on 309 small firms surveyed in March 2026, finding that each rupiah of productive online lending adds six to the economy. Who commissioned that research was not confirmed. Nailul Huda of CELIOS argues the answer to illegal lending is prosecution and cutting off its advertising, alongside wider access to legal credit.",
+   "watch": [
+    "OJK's next monthly board press conference, which should bring October figures for outstanding loans, late loans and profit. The date was not found.",
+    "Any reply from OJK or the finance ministry to the minister's letters, and any concrete measure such as a rate cap.",
+    "Draft changes to the main online lending regulation, reported earlier this week."
+   ],
+   "ask": [
+    "What is the cost-to-income ratio of each platform we fund, and how has it moved since March?",
+    "At the current level of late loans, how many months of excess spread does each pool have left?"
+   ],
+   "soWhat": "Industry averages have crossed two lines at once: late loans above 5% and costs at 90% of income. Ask each platform for its own figures, and look hardest at any that is growing fast while its margin shrinks. Keep an eye on the politics; a blunt measure would hit licensed lenders first.",
+   "number": {
+    "value": "90.05%",
+    "caption": "Operating costs as a share of operating income at Indonesia's licensed online lenders in September 2026, according to regulator data reported by Kontan. A year earlier it was 84.49%.",
+    "source": {
+     "title": "BOPO Fintech Lending di Level 90,05%, AFPI Beberkan Faktor yang Pengaruhi Pergerakan",
+     "publisher": "Kontan",
+     "url": "https://keuangan.kontan.co.id/news/bopo-fintech-lending-di-level-9005-afpi-beberkan-faktor-yang-pengaruhi-pergerakan"
+    }
+   },
+   "sources": [
+    {
+     "title": "BOPO Fintech Lending di Level 90,05%, AFPI Beberkan Faktor yang Pengaruhi Pergerakan",
+     "publisher": "Kontan",
+     "url": "https://keuangan.kontan.co.id/news/bopo-fintech-lending-di-level-9005-afpi-beberkan-faktor-yang-pengaruhi-pergerakan"
+    },
+    {
+     "title": "Siaran Pers RDKB Oktober 2026",
+     "publisher": "Otoritas Jasa Keuangan",
+     "url": "https://ojk.go.id/id/berita-dan-kegiatan/siaran-pers/Pages/RDKB-Oktober-2026.aspx"
+    },
+    {
+     "title": "Laba Industri Pinjol Turun 14% Jadi Rp 1,65 Triliun, Ini Penyebabnya",
+     "publisher": "Katadata",
+     "url": "https://katadata.co.id/amp/digital/fintech/6afab1d830699/laba-industri-pinjol-turun-14-jadi-rp-1-65-triliun-ini-penyebabnya"
+    },
+    {
+     "title": "Pendanaan Fintech dari Perbankan Semakin Bongsor",
+     "publisher": "Kontan Insight",
+     "url": "https://insight.kontan.co.id/news/pendanaan-fintech-dari-perbankan-semakin-bongsor"
+    },
+    {
+     "title": "Kontribusi Pendanaan Bank ke Pindar Tembus Rp71,58 Triliun",
+     "publisher": "Infobank",
+     "url": "https://infobanknews.com/kontribusi-pendanaan-bank-ke-pindar-tembus-rp7158-triliun"
+    },
+    {
+     "title": "Prabowo Minta Pinjol Diatasi, Cak Imin Surati Para Menteri",
+     "publisher": "Kumparan",
+     "url": "https://kumparan.com/kumparannews/prabowo-minta-pinjol-diatasi-cak-imin-surati-para-menteri-lintah-darat-saja-berat-apa-lagi-udara-28gbE69stdV"
+    },
+    {
+     "title": "AFPI Buka Suara soal Cak Imin Sebut Pinjol Lintah Udara",
+     "publisher": "Katadata",
+     "url": "https://katadata.co.id/digital/fintech/6b115726cad14/afpi-buka-suara-soal-cak-imin-sebut-pinjol-lintah-udara"
+    },
+    {
+     "title": "Pemberantasan Pinjol Ilegal Perlu Diikuti Perluasan Akses Kredit",
+     "publisher": "Kontan",
+     "url": "https://keuangan.kontan.co.id/news/pemberantasan-pinjol-ilegal-perlu-diikuti-perluasan-akses-kredit"
+    },
+    {
+     "title": "Akulaku Finance Kantongi Fasilitas Kredit Rp200 Miliar dari PaninBank",
+     "publisher": "Infobank",
+     "url": "https://infobanknews.com/akulaku-finance-kantongi-fasilitas-kredit-rp200-miliar-dari-paninbank"
+    }
+   ],
+   "background": [
+    {
+     "name": "Pindar",
+     "about": "Short for pinjaman daring, the official name for Indonesia's licensed online lending platforms. OJK's 5 November release shows 94 of them, with Rp106.48 trillion of loans outstanding in September 2026. Pinjol is the everyday word, often used for illegal lenders too.",
+     "source": {
+      "publisher": "Otoritas Jasa Keuangan",
+      "url": "https://ojk.go.id/id/berita-dan-kegiatan/siaran-pers/Pages/RDKB-Oktober-2026.aspx"
+     }
+    },
+    {
+     "name": "OJK and Agusman",
+     "about": "Otoritas Jasa Keuangan is Indonesia's financial regulator, which licenses and supervises online lenders. Agusman is its chief executive for finance companies, venture capital, microfinance and other lenders, and the official whose statements set expectations for the sector."
+    },
+    {
+     "name": "BOPO",
+     "about": "Biaya operasional terhadap pendapatan operasional: operating costs divided by operating income. It is the standard Indonesian measure of efficiency for banks and lenders. The higher it is, the less is left as profit and as a cushion against bad loans."
+    },
+    {
+     "name": "TWP90",
+     "about": "The share of outstanding online loans that are more than 90 days late, OJK's main measure of bad debt in the sector. OJK treats 5% as a watch level. It was 5.36% in September 2026.",
+     "source": {
+      "publisher": "Otoritas Jasa Keuangan",
+      "url": "https://ojk.go.id/id/berita-dan-kegiatan/siaran-pers/Pages/RDKB-Oktober-2026.aspx"
+     }
+    },
+    {
+     "name": "AFPI and Kuseryansyah",
+     "about": "Asosiasi Fintech Pendanaan Bersama Indonesia is the association of licensed online lenders, and Kuseryansyah is its chairman. It speaks for the industry, so its account of costs and of the sector's benefits is that of an interested party."
+    },
+    {
+     "name": "Muhaimin Iskandar",
+     "about": "Indonesia's coordinating minister for community empowerment and chairman of the PKB political party, widely known as Cak Imin. He declared a pinjol emergency on 1 December. His portfolio does not regulate lenders, but his words signal the political mood."
+    }
+   ]
+  },
+  {
+   "id": "india-gold-lenders-seek-six-month-grace",
+   "time": "06:59",
+   "kind": "story",
+   "section": "market",
+   "headline": "India: gold lenders seek six-month grace",
+   "dek": "With gold down nearly 18% since September, Indian lenders are asking the central bank for six months before they must auction pledged jewellery, Reuters reports.",
+   "keyPoints": [
+    "Indian lenders are asking the central bank for six months' grace before breaches of loan-to-value limits force auctions of pledged gold, Reuters reported on 3 December.",
+    "Gold has fallen nearly 18% in dollar terms since September. India's gold loan market is Rs 23.3 trillion, about $251 billion, and doubled in two years.",
+    "Since 1 April 2026 the loan-to-value cap must hold for the whole life of a loan, so a price fall now triggers a demand for repayment.",
+    "India Ratings says moderate price falls are unlikely to hurt established lenders much. The risk sits with those that lent aggressively at high loan-to-value ratios."
+   ],
+   "body": [
+    "A fall in the gold price is testing India's largest form of secured household borrowing. Banks and non-bank lenders are asking the Reserve Bank of India, the central bank known as the RBI, for six months' grace before they must auction gold pledged against loans, Reuters reported from Mumbai on 3 December, in a story carried by Business Standard. Its sources were two unnamed industry executives. The RBI did not comment.",
+    "The request has been made in one-to-one meetings, and industry associations are preparing a formal version. Lenders want borrowers to be allowed to keep paying monthly interest and part of the principal instead of facing an auction. Two other executives told Reuters that the RBI has asked lenders to watch their gold portfolios closely and is stepping up its scrutiny of collateral.",
+    "The trigger is a rule change. Loans against gold are capped at a share of the gold's value: 85% for loans up to Rs 2.5 lakh, 80% up to Rs 5 lakh and 75% above that. Since 1 April 2026 the cap has to hold through the life of the loan, not only on the day it is made. Gold has fallen nearly 18% in dollar terms since September. When the collateral falls, the ratio rises past the cap, and the borrower must add gold or repay.",
+    "The market is large. Reuters puts gold loans at Rs 23.3 trillion, about $251 billion, double the level of two years ago. Signs of strain are modest so far. CRIF, a credit bureau, found that loans 31 to 90 days overdue were 1.3% of the total in the September quarter, up 0.4 points on the previous quarter, according to Gujarat Samachar, a regional newspaper. Bajaj Finance and Fedbank Financial Services, two non-bank lenders, published auction notices on 1 December, the same paper reports."
+   ],
+   "deeper": [
+    {
+     "title": "How a price fall becomes a margin call",
+     "body": "Take a borrower who pledged jewellery worth Rs 100,000 and borrowed Rs 75,000, a ratio of 75%. If gold falls 18%, the jewellery is worth Rs 82,000 and the ratio is about 91%, above every cap. Under the old reading the loan was compliant because it was within the cap when made. Under the rule in force since April the lender must bring it back into line. The borrower can pledge more gold, repay part of the loan, or lose the jewellery at auction. The figures here are our illustration, not a lender's. Lenders are already protecting themselves on new loans: one Reuters source said advances have been cut from about Rs 11,000 per gram to between Rs 8,500 and Rs 10,000, depending on the term."
+    },
+    {
+     "title": "Why it matters beyond gold",
+     "body": "Gold loans go largely to rural and lower-income households, the same borrowers found in microfinance and unsecured loan pools. A household that must find cash to save its jewellery has less for its other instalments, so stress here can show up in other pools first. The two possible outcomes carry different risks for an investor. Forbearance keeps borrowers current but delays the recognition of weak loans. Auctions crystallise the loss and, if many happen together, could press on prices further. Not disclosed: which lenders asked for relief, what share of loans are now over the cap, and how the RBI will answer. The central bank announces its interest rate decision today, 4 December, and such statements sometimes carry regulatory measures."
+    }
+   ],
+   "counter": "Karan Gupta, head of financial institutions at India Ratings, a credit rating agency in the Fitch group, told Business Standard that moderate price corrections are unlikely to hurt established lenders materially or trigger rating changes this financial year, and that more auctions do not mean equal losses if collateral is sold promptly. He sees the risk in non-bank lenders that lent aggressively at high ratios. An unnamed executive told Reuters about 95% of customers are unlikely to face auction.",
+   "watch": [
+    "4 December: the RBI's policy statement, due at 10:00 India time. Polls relayed by Indian brokers expect a quarter-point rate rise to 5.75%; we saw them second-hand.",
+    "The industry associations' formal request for relief, and the RBI's reply. Neither has a date.",
+    "24 December: the reported date of Fedbank Financial Services' gold auction.",
+    "Late January 2027: lenders' results for the October to December quarter."
+   ],
+   "soWhat": "If you look at Indian consumer pools, ask originators how many of their borrowers also hold gold loans, and watch early arrears in microfinance and unsecured loans over the next two months. Note the mechanism too: a rule that tests collateral value every day turns a price move into a cash call.",
+   "sources": [
+    {
+     "title": "Gold price slump prompts Indian lenders to seek six-month relief from RBI",
+     "publisher": "Reuters via Business Standard",
+     "url": "https://www.business-standard.com/amp/finance/news/gold-price-slump-prompts-indian-lenders-to-seek-six-month-relief-from-rbi-126120300435_1.html"
+    },
+    {
+     "title": "High-LTV gold loans, rising ticket sizes raise risks for lenders: Ind-Ra",
+     "publisher": "Business Standard",
+     "url": "https://www.business-standard.com/finance/news/high-ltv-gold-loans-rising-ticket-sizes-raise-risks-for-lenders-ind-ra-126120301089_1.html"
+    },
+    {
+     "title": "Gold loan lenders seek six-month RBI relief as falling prices trigger margin calls, auction risks",
+     "publisher": "Business Today",
+     "url": "https://www.businesstoday.in/latest/corporate/story/gold-loan-lenders-seek-six-month-rbi-relief-as-falling-prices-trigger-margin-calls-auction-risks-570977-2026-12-03"
+    },
+    {
+     "title": "Gold crash puts pledged jewellery under the hammer",
+     "publisher": "Gujarat Samachar",
+     "url": "https://english.gujaratsamachar.com/news/business/gold-crash-puts-pledged-jewellery-under-the-hammer-bajaj-finance-fedfina-advertise-auctions-as-rbi-steps-up-scrutiny-50301142032"
+    },
+    {
+     "title": "RBI monetary policy date and time",
+     "publisher": "Kotak Neo",
+     "url": "https://www.kotakneo.com/news/regulations/rbi-monetary-policy-meeting-december-2-4-2026-repo-rate-decision-date-time-and-hike-expectations/"
+    }
+   ],
+   "background": [
+    {
+     "name": "Gold loan",
+     "about": "A loan secured on gold jewellery or coins that the lender holds until repayment. Households use it for quick credit without a credit history. The market was Rs 23.3 trillion, about $251 billion, by Reuters' December 2026 figure, double its size two years earlier.",
+     "source": {
+      "publisher": "Reuters via Business Standard",
+      "url": "https://www.business-standard.com/amp/finance/news/gold-price-slump-prompts-indian-lenders-to-seek-six-month-relief-from-rbi-126120300435_1.html"
+     }
+    },
+    {
+     "name": "Loan-to-value ratio (LTV)",
+     "about": "The loan divided by the value of what secures it. A cap on it leaves a margin so that the lender can recover its money if the collateral must be sold. India's caps on gold loans run from 75% to 85% depending on the size of the loan."
+    },
+    {
+     "name": "Reserve Bank of India (RBI)",
+     "about": "India's central bank and the regulator of banks and non-bank lenders. It set the gold loan rules that took effect on 1 April 2026 and would have to grant any reprieve. Its policy interest rate stands at 5.50% before today's decision."
+    },
+    {
+     "name": "India Ratings",
+     "about": "India Ratings and Research is a credit rating agency in the Fitch group that rates Indian lenders and their securitisations. Its view carries weight with investors. Reuters says it warned on 1 December of rising bad loans and lower profitability for gold lenders this quarter."
+    },
+    {
+     "name": "CRIF",
+     "about": "A credit bureau operating in India that collects repayment records from lenders. Its figures on overdue gold loans reach us through Gujarat Samachar, a regional newspaper, and not from CRIF's own report, so treat them as indicative."
+    },
+    {
+     "name": "Bajaj Finance and Fedfina",
+     "about": "Bajaj Finance is one of India's largest non-bank lenders, with a gold loan book of nearly Rs 24,000 crore according to Gujarat Samachar. Fedbank Financial Services, or Fedfina, is the non-bank arm of Federal Bank. Both advertised gold auctions on 1 December.",
+     "source": {
+      "publisher": "Gujarat Samachar",
+      "url": "https://english.gujaratsamachar.com/news/business/gold-crash-puts-pledged-jewellery-under-the-hammer-bajaj-finance-fedfina-advertise-auctions-as-rbi-steps-up-scrutiny-50301142032"
+     }
+    }
+   ]
+  },
+  {
+   "id": "philippines-governor-flags-december-rate-rise",
+   "time": "06:59",
+   "kind": "story",
+   "section": "market",
+   "headline": "Philippines: governor flags December rate rise",
+   "dek": "The Philippine central bank governor says another interest rate rise is more likely this month, with inflation near 8% and the peso about 8% weaker this year.",
+   "keyPoints": [
+    "The Philippine central bank governor, Eli Remolona, said on 2 December that a rate rise this month is more likely, the state news agency reports.",
+    "He said November inflation is tracking near the top of the bank's 7.2% to 8.2% forecast range. The figure is due today, 4 December.",
+    "Inflation was 7.8% in October, against a target of 2% to 4%. The policy rate is 5.50% after rises totalling 1.25 points in 2026.",
+    "The peso traded at 64.07 per dollar on 3 December, 8.23% weaker than at the end of 2025, according to a Reuters table."
+   ],
+   "body": [
+    "Borrowing costs in the Philippines look set to rise again. Eli Remolona, governor of the Bangko Sentral ng Pilipinas, the central bank known as the BSP, told reporters on Wednesday 2 December that an interest rate rise this month had become more likely, the Philippine News Agency, the state news service, reported. The bank's Monetary Board holds its last meeting of the year on 17 December.",
+    "His reason is inflation. He said the figure for November is tracking near the top of the BSP's forecast range of 7.2% to 8.2%. The statistics authority publishes it today, 4 December. Inflation was 7.8% in October and 7.2% in September, against 1.7% in both months of 2025 and a target of 2% to 4%.",
+    "The policy rate stands at 5.50%. It was raised by half a point on 22 October, the fourth rise in a row since April, for a total of 1.25 percentage points this year, according to the state agency and a Philippine news site citing BusinessWorld. We could not open the BSP's own statements.",
+    "The currency is the other pressure. The peso was at 64.07 per dollar early on 3 December, down 0.30% on the day and 8.23% weaker than at the end of 2025, a Reuters table carried by Interaksyon shows. That makes it Asia's second-worst performer this year after the rupiah. Among forecasters, Michael Ricafort, chief economist at the lender RCBC, expects November inflation of 8.1% and another rise in December."
+   ],
+   "deeper": [
+    {
+     "title": "Three squeezes on a consumer pool",
+     "body": "For someone funding Philippine consumer loans from dollars or euros, the three numbers act together. A peso that has lost about 8% in a year cuts the value of unhedged returns by that much, or raises the cost of the hedge. Higher policy rates raise what lenders pay for their own peso funding, which narrows the margin on loans already made at fixed rates. And inflation near 8% takes spending power from borrowers whose wages have not kept up, which is where missed instalments start. This is the backdrop to the figures we reported earlier in the week: bad loans of 11.9% at digital lenders, and regulators turning their attention to non-bank lenders. The consumer-credit data lag the economy by months, so the effect of the autumn's inflation is not yet in them."
+    }
+   ],
+   "counter": "The governor himself supplies the caveat: the decision weighs growth as well as inflation, and the economy grew 2.3% in the April to June quarter, its slowest since the pandemic by one Philippine report. The BSP's own note of 28 November, reported by GMA News, cites lower fuel prices and better food supply as offsets. We found no named economist arguing against a rise.",
+   "watch": [
+    "4 December: November inflation from the Philippine Statistics Authority. A reading above 8% would strengthen the case for a larger rise.",
+    "17 December: the Monetary Board's final meeting of 2026.",
+    "9 December: the US Federal Reserve's decision, which will move the peso either way."
+   ],
+   "soWhat": "If the Philippines is on your list of next markets, price it with all three moving against the borrower at once. Ask any originator how much of its funding is at floating rates and how its newest loans, made since inflation passed 7%, are performing against those made a year ago.",
+   "sources": [
+    {
+     "title": "BSP chief cites possibility of fresh rate hike this month",
+     "publisher": "Philippine News Agency",
+     "url": "https://www.pna.gov.ph/article/bsp-chief-cites-possibility-of-fresh-rate-hike-this-month"
+    },
+    {
+     "title": "BSP sees November inflation at 7.2%-8.2%",
+     "publisher": "GMA News",
+     "url": "https://www.gmanetwork.com/news/money/economy/1011018/bsp-sees-november-inflation-at-7-2-8-2/story/"
+    },
+    {
+     "title": "South Korean won up, Philippine peso down among Asian currencies",
+     "publisher": "Reuters via Interaksyon",
+     "url": "https://interaksyon.philstar.com/politics-issues/2026/12/03/322935/south-korean-won-up-philippine-peso-down-among-asian-currencies/"
+    },
+    {
+     "title": "BSP raises its key rate to 5.50 percent",
+     "publisher": "astig.ph",
+     "url": "https://astig.ph/bsp-key-rate-5-50-percent-50-basis-point-hike-october-2026/"
+    }
+   ],
+   "background": [
+    {
+     "name": "Bangko Sentral ng Pilipinas (BSP)",
+     "about": "The central bank of the Philippines, which sets interest rates through its Monetary Board and supervises banks and many lenders. Its policy rate, 5.50% since 22 October 2026, drives lenders' peso funding costs. Its inflation target is 2% to 4%.",
+     "source": {
+      "publisher": "Philippine News Agency",
+      "url": "https://www.pna.gov.ph/article/bsp-chief-cites-possibility-of-fresh-rate-hike-this-month"
+     }
+    },
+    {
+     "name": "Eli Remolona",
+     "about": "Governor of the BSP and chairman of its Monetary Board. His remarks to reporters ahead of a meeting are read as signals of the decision, so they move the peso and local interest rates. We did not look up his earlier career for this piece."
+    },
+    {
+     "name": "Policy rate",
+     "about": "The interest rate a central bank sets for its dealings with banks, which steers every other rate in the economy. When it rises, lenders pay more for funds and usually charge more for new loans, while existing fixed-rate loans earn the same."
+    },
+    {
+     "name": "RCBC and Michael Ricafort",
+     "about": "Rizal Commercial Banking Corporation is a large Philippine commercial bank, and Michael Ricafort is its chief economist, one of the most frequently quoted forecasters in the Philippine press. We did not look up the bank's size for this piece."
+    }
+   ]
+  },
+  {
+   "id": "cost-and-latency",
+   "time": "06:59",
+   "kind": "deepdive",
+   "headline": "Cost and latency",
+   "dek": "So far: the loop, tools, context, memory, retrieval, planning, evaluation, guardrails, human approval and tracing. Today is the bill and the wait. An agent's cost and speed are not set by the model's price list. They are set by how many times it goes round its loop and how much it carries each time. Both can be designed, and both belong in requirements.",
+   "steps": [
+    {
+     "title": "What you are charged for",
+     "body": "Models are priced per token, a token being roughly a word-piece. Text sent to the model is input; text it writes is output. Output costs more: on Anthropic's published list, five times the input price on every model, for example $2 against $10 per million tokens for Sonnet 5.5. So two things drive a single call's cost: how much you send and how much it writes back. Take a servicing agent asked to explain one borrower's arrears. Sending the whole payment history is cheap per token but large. Asking for a three-page narrative is small in count but dear per token. Without this split, teams compare models on one headline price and miss that a talkative model on a cheap rate can cost more than a terse one on a dear rate."
+    },
+    {
+     "title": "The loop multiplies the bill",
+     "body": "An agent does not make one call. It goes round its loop: ask the model, call a tool, read the result, ask again. Each time, the model is sent everything so far, so the context grows and is paid for again at every step. A job of thirty steps does not cost thirty times a single question; it costs more, because the later steps carry the earlier ones. A September 2026 study of coding agents found that rereading stored context was 78% of the bill for an untrimmed run. An agent reconciling a month of collections against bank statements might call a tool for each account. If every result stays in its context, the last call carries all the others. Ignore this and cost estimates based on one sample question will be wrong by a wide margin."
+    },
+    {
+     "title": "Cache the part that never changes",
+     "body": "Suppliers charge far less to reread text they have just processed, if it is identical from the first character. This is prompt caching. On Anthropic's list a cached read costs a tenth of the normal input price or less, and writing to the cache costs 1.25 times normal for a five-minute lifetime or twice normal for an hour. OpenAI and Google publish similar discounts. The catch is the word identical. The fixed material, such as instructions, tool definitions and the pool's reference data, must come first and must not change. Anthropic's own cost guide found that putting a timestamp at the top of the prompt made a run cost 44% more than keeping the start byte-for-byte stable. Without a rule on prompt order, a well-meant change such as adding today's date silently removes the discount."
+    },
+    {
+     "title": "Use the smallest model that passes",
+     "body": "Larger models cost more and answer more slowly. Many steps do not need them. The discipline is to fix a quality bar with a test set first, then find the cheapest configuration that still clears it. In Anthropic's worked example on insurance claims, the top model cost about $0.29 a task and got 10 of 10 right; a mid-sized model at medium effort cost $0.050 and also got 10 of 10; the smallest cost about $0.02 and got only 4 to 7 right. The sample is tiny, as its authors say, but the method is the point. For a loan-tape extraction, a small model may read standard fields perfectly and fail on handwritten amendments. Without a test set you cannot know, and you either overpay everywhere or save money by quietly lowering accuracy."
+    },
+    {
+     "title": "Batch whatever can wait",
+     "body": "Work that nobody is waiting for can be sent as a batch: a file of requests the supplier processes when it has spare capacity. Anthropic, OpenAI and Google all price batches at half the normal rate. The trade is time. Anthropic says most batches finish in under an hour, with a limit of 24 hours; OpenAI offers a 24-hour window. Overnight jobs fit well: classifying the day's borrower messages, checking every loan in a pool against eligibility criteria, drafting the first pass of monthly investor commentary. A person asking a question on screen does not fit. If requirements do not separate work that must answer in seconds from work that may answer by morning, everything is bought at the interactive price."
+    },
+    {
+     "title": "Latency is a sum of waits",
+     "body": "Response time has parts. Anthropic's latency guide writes it as: the number of calls times the wait for each to start, plus the output length divided by writing speed, plus everything else such as tool calls. Each part has its own lever. Fewer calls: fetch what is always needed before the model asks. Shorter output: in the guide's test, asking for a two-line answer took 4.9 seconds against 46.4. Parallel work: three small sub-agents at once cut 9.5 seconds to 5.7. Streaming does not shorten the job but shows the first words sooner. Measure with percentiles, not averages: the median, called p50, and a slow-case figure such as p90 or p95. An average hides the one request in ten that takes a minute, and that is the one the user remembers."
+    },
+    {
+     "title": "Count cost per finished task",
+     "body": "The number to manage is cost per completed task at the required accuracy, with retries and failures included. A cheap model that needs three attempts, or an agent that spends its whole budget before failing, looks good per token and bad per result. Two controls follow. First, hard limits enforced by the harness, the software around the model: a ceiling on steps, tokens and money per run, and per user or team. Second, a record in every trace of what the run cost, so that cost per task can be reported like any other operating figure. A study this year found models are poor judges of their own remaining budget and tend to believe they can still finish. So the cap must sit outside the model."
+    }
+   ],
+   "pitfalls": [
+    {
+     "title": "Comparing price per token",
+     "body": "A supplier is chosen on the lowest rate per million tokens. Its model writes longer answers and needs more attempts, and the monthly bill is higher than the dearer option would have been."
+    },
+    {
+     "title": "A changing line at the top",
+     "body": "Someone adds the date, a user name or a request number to the start of the prompt. Every call now looks new to the cache, the discount disappears, and nobody notices because the output is unchanged."
+    },
+    {
+     "title": "Optimising before measuring",
+     "body": "The team switches to a smaller model to save money without a test set. Accuracy falls on the awkward cases, such as amended contracts, and the saving is spent many times over on manual correction."
+    },
+    {
+     "title": "No ceiling on a run",
+     "body": "An agent meets a problem it cannot solve and keeps trying. With no limit on steps or spend, one stuck run over a weekend costs more than a month of normal use."
+    },
+    {
+     "title": "Reporting the average wait",
+     "body": "The dashboard shows a comfortable average response time. One request in ten takes a minute, users stop trusting the tool, and the figure that would have shown it, the slow-case percentile, was never collected."
+    }
+   ],
+   "example": {
+    "title": "A monthly pool check, costed",
+    "rows": [
+     {
+      "actor": "Person",
+      "text": "An analyst asks for eligibility checks on all 40,000 loans in a pool before month-end."
+     },
+     {
+      "actor": "Harness",
+      "text": "Nobody is waiting on screen, so it sends the work as an overnight batch at half price."
+     },
+     {
+      "actor": "Harness",
+      "text": "Puts the fixed criteria first in every request so they are read from cache, not paid for anew."
+     },
+     {
+      "actor": "Model",
+      "text": "A small model checks each loan. A rule check confirms its answer matches the loan's data fields."
+     },
+     {
+      "actor": "Harness",
+      "text": "600 loans fail the rule check and go to a larger model. The small model's answers are not used."
+     },
+     {
+      "actor": "Harness",
+      "text": "One run loops on a corrupt record and hits its step ceiling. It is stopped and flagged.",
+      "state": "held"
+     },
+     {
+      "actor": "Person",
+      "text": "The analyst fixes the corrupt record by hand in the morning and re-runs that one loan."
+     },
+     {
+      "actor": "Harness",
+      "text": "Reports 40,000 checked, cost per loan and the 600 escalations. The trace shows each step's cost.",
+      "state": "done"
+     }
+    ]
+   },
+   "forRequirements": [
+    "Each agent use case states a required accuracy on an agreed test set, a maximum response time at the median and at the 95th percentile, and a target cost per completed task. Cost is reported per completed task, including retries and failed runs.",
+    "Prompts are ordered with unchanging content first (instructions, tool definitions, reference data) and variable content last. No timestamp, user name or request identifier appears in the cached portion. The share of input tokens read from cache is reported monthly.",
+    "Every run has a ceiling on steps, tokens and spend that is enforced by the harness and cannot be altered by the agent. A run that reaches its ceiling stops, is flagged for review and is recorded as a failure.",
+    "Work is classified as interactive or deferred. Deferred work, where a result within 24 hours is acceptable, is processed in batches. The classification of each use case is recorded and reviewed yearly.",
+    "A change of model, reasoning setting or context-trimming rule is made only after the agreed test set shows accuracy is still at or above the required level. The test results are kept with the change record.",
+    "Content removed from an agent's working context to save cost remains stored in the run's trace and is available for audit for the full retention period."
+   ],
+   "quiz": {
+    "question": "An agent that prepares investor report drafts suddenly costs 40% more per run. The model, the task and the output have not changed. What should you check first?",
+    "options": [
+     "Whether the supplier has raised its price per token",
+     "Whether something that changes on every call, such as a date, was added near the start of the prompt",
+     "Whether the reports have become longer",
+     "Whether more analysts are using the agent"
+    ],
+    "answer": 1,
+    "explanation": "The cached discount applies only while the start of the prompt is identical from one call to the next. A date or identifier added near the top makes every call look new, so the whole context is charged at the full rate. Anthropic's cost guide measured a 44% increase from exactly this. Longer reports or more users would change the output or the number of runs, which the question rules out."
+   },
+   "further": [
+    {
+     "title": "Latency Optimization on the Claude API",
+     "publisher": "Anthropic (Claude Cookbook)",
+     "url": "https://platform.claude.com/cookbook/latency-optimization-latency-optimization",
+     "why": "Tests each speed lever on a 154-task insurance-claims agent against an accuracy bar, using median and slow-case times. Supplier material, on a synthetic workload."
+    },
+    {
+     "title": "Cost Optimization on the Claude API",
+     "publisher": "Anthropic (Claude Cookbook)",
+     "url": "https://platform.claude.com/cookbook/cost-optimization-cost-optimization",
+     "why": "Shows the method of fixing accuracy first and then cutting cost per task. Supplier material; only 10 test cases, which its authors say is not robust."
+    },
+    {
+     "title": "Latency optimization",
+     "publisher": "OpenAI",
+     "url": "https://developers.openai.com/api/docs/guides/latency-optimization",
+     "why": "Seven plain principles for a faster system, ending with the reminder not to use a language model where ordinary software will do."
+    },
+    {
+     "title": "CliffCompaction: Cost-Efficient Compaction for Long-Horizon Coding Agents",
+     "publisher": "arXiv",
+     "url": "https://arxiv.org/abs/2609.26779",
+     "why": "The clearest published breakdown of where a long-running agent's money goes. A preprint on coding tasks."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Pricing",
+     "publisher": "Anthropic",
+     "url": "https://platform.claude.com/docs/en/about-claude/pricing.md"
+    },
+    {
+     "title": "Prompt caching",
+     "publisher": "Anthropic",
+     "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-caching"
+    },
+    {
+     "title": "Batch processing",
+     "publisher": "Anthropic",
+     "url": "https://platform.claude.com/docs/en/build-with-claude/batch-processing"
+    },
+    {
+     "title": "Prompt caching",
+     "publisher": "OpenAI",
+     "url": "https://developers.openai.com/api/docs/guides/prompt-caching.md"
+    },
+    {
+     "title": "Batch API",
+     "publisher": "OpenAI",
+     "url": "https://developers.openai.com/api/docs/guides/batch"
+    },
+    {
+     "title": "Batch API",
+     "publisher": "Google",
+     "url": "https://ai.google.dev/gemini-api/docs/batch-api"
+    },
+    {
+     "title": "Latency Optimization on the Claude API",
+     "publisher": "Anthropic (Claude Cookbook)",
+     "url": "https://platform.claude.com/cookbook/latency-optimization-latency-optimization"
+    },
+    {
+     "title": "Cost Optimization on the Claude API",
+     "publisher": "Anthropic (Claude Cookbook)",
+     "url": "https://platform.claude.com/cookbook/cost-optimization-cost-optimization"
+    },
+    {
+     "title": "CliffCompaction: Cost-Efficient Compaction for Long-Horizon Coding Agents",
+     "publisher": "arXiv",
+     "url": "https://arxiv.org/abs/2609.26779"
+    },
+    {
+     "title": "BAGEN: Are LLM Agents Budget-Aware?",
+     "publisher": "arXiv",
+     "url": "https://arxiv.org/abs/2606.00198"
+    }
+   ]
+  },
+  {
+   "id": "prompt-caching",
+   "time": "06:59",
+   "kind": "plain",
+   "headline": "Prompt caching",
+   "jargon": "Reuse of precomputed prefix state for byte-identical prompt prefixes within a time-to-live window, billed at a reduced cache-read rate.",
+   "stair": "Prompt caching is a discount for sending the model the same opening text again.",
+   "simple": "An agent sends its instructions and reference material with every call. If that opening part is identical to what the supplier processed a few minutes ago, the supplier reuses its earlier work and charges a fraction of the normal price, a tenth or less on current price lists. Change one character near the start and the discount is lost for everything after it.",
+   "analogy": "A law firm's standard terms. The first time, a lawyer reads all forty pages and bills for it. For the next deal on the same terms, they read only the schedule that changed and bill a fraction. But if someone edits clause 2, the lawyer must read everything from clause 2 onward again, at the full rate."
+  }
+ ]
+}
