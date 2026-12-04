@@ -1,6 +1,29 @@
 {
   "days": [
     {
+      "date": "2026-12-05",
+      "poster": [
+        "NY probes",
+        "bank agents"
+      ],
+      "headline": "New York asks who an AI agent works for",
+      "ids": [
+        "new-york-asks-who-an-ai-agent-works-for",
+        "law-firm-put-model-changes-in-the-contract",
+        "fake-mcp-servers-run-before-any-approval",
+        "perplexity-details-a-two-week-agent-attack",
+        "alibaba-qwen4-open-model-cheap-and-slow",
+        "a-coin-flip-baseline-for-routers",
+        "remove-blocked-tools-and-say-so",
+        "indonesia-rupiah-ends-week-at-18420",
+        "indonesia-koinworks-bank-funding-trial-opens",
+        "malaysia-first-bnpl-licence-goes-to-spaylater",
+        "philippines-inflation-eases-to-7-4-percent",
+        "model-selection",
+        "version-pinning"
+      ]
+    },
+    {
       "date": "2026-12-04",
       "poster": [
         "Agents now",

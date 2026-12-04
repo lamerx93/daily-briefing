@@ -1,0 +1,1278 @@
+{
+ "date": "2026-12-05",
+ "line": {
+  "line": "Six commercial AI model routers were tested against a coin flip. None beat it.",
+  "backup": "A 2026 preprint from Fastino Labs compared six commercial routers, which pick an AI model for each request, with choosing at random between a cheap and a strong model at the same cost. All six scored lower than random, by 1.0 to 10.5 percentage points, and two of those gaps were within the margin of error. The tests used public benchmark questions, not finance work, and the paper is not yet peer reviewed."
+ },
+ "terms": [
+  {
+   "term": "Request for information",
+   "meaning": "A list of questions a regulator publishes to gather facts before deciding whether to write rules. It binds nobody."
+  },
+  {
+   "term": "MCP server",
+   "meaning": "A small program that offers tools or data to an AI agent through the Model Context Protocol. A local one runs on your own machine with your access rights."
+  },
+  {
+   "term": "SSRF",
+   "meaning": "Server-side request forgery: tricking a company's server into fetching an internal address for an attacker, often to obtain cloud credentials."
+  },
+  {
+   "term": "Mixture of experts",
+   "meaning": "A model built from many specialist sub-networks, of which only a few are used for each word-piece, so it runs more cheaply than its size suggests."
+  },
+  {
+   "term": "Model router",
+   "meaning": "Software that decides, request by request, which AI model answers, aiming to keep expensive models for hard questions."
+  },
+  {
+   "term": "Loan channelling",
+   "meaning": "A bank supplies the money and a lending platform finds the borrowers and services the loans."
+  },
+  {
+   "term": "NDF",
+   "meaning": "Non-deliverable forward: a contract on a future exchange rate, settled in dollars, used offshore to hedge currencies such as the rupiah."
+  },
+  {
+   "term": "Core inflation",
+   "meaning": "Inflation with the most volatile food and energy prices removed, used to judge the underlying trend."
+  }
+ ],
+ "articles": [
+  {
+   "id": "new-york-asks-who-an-ai-agent-works-for",
+   "time": "07:03",
+   "kind": "story",
+   "section": "field",
+   "lead": true,
+   "poster": [
+    "NY probes",
+    "bank agents"
+   ],
+   "headline": "New York asks who an AI agent works for",
+   "dek": "New York's financial regulator has sent banks, insurers and AI developers 26 questions on agents that act for consumers, with answers due by 16 February 2027.",
+   "keyPoints": [
+    "On 3 December New York's Department of Financial Services published a request for information on AI agents that act for consumers in financial matters.",
+    "It asks 26 questions on data, authorisation, records, fraud, suppliers and cybersecurity. Answers are due by 16 February 2027.",
+    "The letter sets no rules. It says the answers will inform potential supervisory and regulatory actions.",
+    "Agents used in the back office or for cybersecurity are out of scope. Agents that deal with a firm's customers are in.",
+    "The department supervises more than 3,100 institutions with over $9.7 trillion in assets, by its 2025 annual report."
+   ],
+   "body": [
+    "New York's financial regulator has opened a formal inquiry into AI agents that act for consumers. On 3 December the New York State Department of Financial Services, known as DFS, published an industry letter addressed to the firms it regulates and to interested stakeholders. It is a request for information: a list of questions a regulator asks before deciding whether to write rules.",
+    "The letter draws a line between a chatbot and an agent. A chatbot recommends. An agent receives instructions from a consumer and uses tools to carry them out over several steps, with little or no human involvement. The letter covers agents used for financial purposes, read broadly: transactions, purchases, advice, managing money and dealing with a financial institution. It covers agents a consumer picks for themselves and agents a bank or a third party offers. Agents used in the back office or for cybersecurity are left out.",
+    "There are 26 questions. They ask what agents are on the market and who builds them, what data an agent uses and whether a consumer can see, delete or block it, and whether prompts are reused for training or for setting prices. They ask how a firm tells an action taken by a person from one taken by an agent, how an agent's data and reasoning are recorded and who holds the record, and how permission to act is confirmed and documented.",
+    "Further questions cover fraud, ways to stop an unauthorised action, agents that act against their user through prompt injection or steering to sponsored products, monitoring of suppliers' agents, and cybersecurity. The risk section asks the question in our headline: who does an agent work for?",
+    "Answers are due by 16 February 2027, by email. The letter commits to nothing beyond reading them. It says the department will assess the information to inform potential supervisory and regulatory actions. Daily AI Brief, a news site, quotes the acting superintendent, Kaitlin Asrow, on the launch. We did not see a signature on the letter itself. Law360, a legal news service, reported that the department signalled it may pursue new consumer safeguards."
+   ],
+   "deeper": [
+    {
+     "title": "The questions are a ready-made checklist",
+     "body": [
+      "Read as a list, the 26 questions describe what a regulator expects a firm to be able to show about any agent that touches a customer. Five of them translate directly into system requirements.",
+      "Can you tell a human action from an agent action? Is the agent's data and reasoning recorded, and who keeps the record? How is the customer's authorisation confirmed, validated and documented, and which party in the chain captures it? Does the customer have enough information to check an action the agent recommends? How do you stop an action the customer did not authorise?",
+      "None of these is new in spirit. What is new is that a regulator has written them down for agents in one place, which makes the letter a usable test for a design before any rule exists."
+     ]
+    },
+    {
+     "title": "What the letter leaves out",
+     "body": "It gives no formal definition of agentic AI, only a description. It has no separate questions on lending, debt collection or loan servicing. Credit appears once, in the risk section, where the letter worries about the terms on which credit or insurance is offered. It sets out no process for errors and disputes, though the questions on records and authorisation point that way. It cites no earlier DFS guidance in the part we read; its references are to a June 2023 report on chatbots by the US Consumer Financial Protection Bureau and to two UK statements, from a regulators' forum on 30 October and from the Financial Conduct Authority on 30 November. The market figures it quotes are other people's forecasts, including one that puts consumer purchases through agents at $1 trillion by 2030."
+    },
+    {
+     "title": "How it reaches a servicer in Asia",
+     "body": "Not directly. DFS has authority over firms that operate in New York. But two things travel. First, regulators borrow each other's questions: the letter itself leans on UK work, and Singapore's central bank plans to consult on agentic AI in 2027, The Asian Banker has reported. Second, the scope catches the case nearest to a servicer, an agent that talks to borrowers or one a borrower sends to talk to you. The UK regulator has already set out good and poor practice for personal agents. New York is now asking how a firm would prove what its agent did. Institutional investors who fund loans in Asia often sit under regulators like these, and their questions arrive in due diligence long before any local rule."
+    }
+   ],
+   "timeline": [
+    {
+     "date": "6 Jun 2023",
+     "event": "The US Consumer Financial Protection Bureau publishes a report on chatbots in consumer finance, which the DFS letter cites."
+    },
+    {
+     "date": "26 Jun 2026",
+     "event": "American Banker reports Kaitlin Asrow telling a New York Fed conference that a transaction that executes itself is jarring to a regulator."
+    },
+    {
+     "date": "22 Oct 2026",
+     "event": "Axios reports that large US banks have blocked or restricted outside AI agents, as later relayed by Decrypt."
+    },
+    {
+     "date": "4 Nov 2026",
+     "event": "The US national bank regulator, the OCC, issues a framework for examiners that puts autonomous payment agents in its top risk tier."
+    },
+    {
+     "date": "30 Nov 2026",
+     "event": "The UK Financial Conduct Authority publishes good and poor practice for personal AI agents."
+    },
+    {
+     "date": "3 Dec 2026",
+     "event": "DFS publishes its request for information on consumer-facing agentic AI."
+    }
+   ],
+   "counter": "The market in question is still very small. Kill The AI, a news digest, citing CNBC, reports that AI shopping agents handled under 1% of Black Friday and Cyber Monday purchases, and that the payments firm Adyen put them below 0.5% of its transactions. We could not open CNBC's report. On that reading the regulator is early. The letter's own answer is that reports of agents breaking instructions at financial institutions already exist.",
+   "watch": [
+    "16 February 2027: the deadline for responses to DFS.",
+    "Whether DFS follows with guidance or a proposed rule. The letter gives no timetable.",
+    "Whether other US states or the federal bank regulators issue matching questions."
+   ],
+   "ask": [
+    "For each agent that deals with customers, can we show afterwards which actions the agent took and which a person took?",
+    "Where is the record of what the customer authorised, and which party in the chain holds it?",
+    "If a borrower's own AI agent contacts us to change a payment, how do we check it is allowed to?"
+   ],
+   "soWhat": "Use the 26 questions as a review list for any requirement that puts an agent in front of borrowers or investors. Before anything else, specify three records: who or what took each action, what the customer authorised, and what the agent relied on. If you cannot produce those, no regulator's future rule will be easy to meet.",
+   "sources": [
+    {
+     "title": "Industry Letter: Request for Information Regarding Consumer-Facing Agentic AI",
+     "publisher": "New York State Department of Financial Services",
+     "url": "https://www.dfs.ny.gov/industry-guidance/industry-letters/il20261203-Request-for-Information-Regarding-Consumer-Facing-Agentic-AI"
+    },
+    {
+     "title": "New York financial regulator asks banks and AI developers about consumer AI agents",
+     "publisher": "Daily AI Brief",
+     "url": "https://dailyaibrief.com/news/nydfs-request-for-information-agentic-ai-s8KWVYCc"
+    },
+    {
+     "title": "NY Probes Risks Of Agentic AI Use In Consumer Finance",
+     "publisher": "Law360",
+     "url": "https://www.law360.com/articles/2562497/ny-probes-risks-of-agentic-ai-use-in-consumer-finance"
+    },
+    {
+     "title": "New York's top financial regulator zeroing in on agentic commerce",
+     "publisher": "American Banker",
+     "url": "https://www.americanbanker.com/payments/news/new-york-financial-regulator-zeroing-in-on-agentic-commerce"
+    },
+    {
+     "title": "2025 DFS Annual Report",
+     "publisher": "New York State Department of Financial Services",
+     "url": "https://www.dfs.ny.gov/reports-and-publications/annual-reports/2025-dfs-annual-report"
+    },
+    {
+     "title": "US Bank Regulator Issues First AI Framework as Banks Battle Rogue Agents",
+     "publisher": "Decrypt, republished by CryptoNews",
+     "url": "https://cryptonews.net/news/legal/33704398/"
+    },
+    {
+     "title": "AI News Today (Dec 4, 2026)",
+     "publisher": "Kill The AI",
+     "url": "https://killtheai.com/news/top-10-ai-news-today-december-4-2026/"
+    },
+    {
+     "title": "Singapore sets AI risk deadlines as banks expand autonomous systems",
+     "publisher": "The Asian Banker",
+     "url": "https://www.theasianbanker.com/updates-and-articles/singapore-sets-ai-risk-deadlines-as-banks-expand-autonomous-systems"
+    },
+    {
+     "title": "Good and poor practice: personal AI agents",
+     "publisher": "UK Financial Conduct Authority",
+     "url": "https://www.fca.org.uk/publications/good-and-poor-practice/personal-ai-agents"
+    }
+   ],
+   "background": [
+    {
+     "name": "NY Department of Financial Services",
+     "about": "The New York state agency that licenses and examines banks, insurers and other financial firms operating in the state. Its 2025 annual report says it supervises more than 3,100 institutions with assets above $9.7 trillion, which is why its questions carry weight far beyond one state.",
+     "source": {
+      "publisher": "New York State Department of Financial Services",
+      "url": "https://www.dfs.ny.gov/reports-and-publications/annual-reports/2025-dfs-annual-report"
+     }
+    },
+    {
+     "name": "Request for information",
+     "about": "A formal list of questions a regulator publishes to gather facts and views before deciding what to do. It binds nobody and often leads to guidance or a proposed rule, though it need not. For a requirements writer it shows what the regulator thinks the open problems are."
+    },
+    {
+     "name": "Agentic AI",
+     "about": "AI that does not only answer but acts: it takes an instruction, plans steps and uses tools such as payment or account systems to carry them out. The DFS letter separates it from chatbots on exactly this point. It matters in lending because an action, unlike advice, can move money."
+    },
+    {
+     "name": "Kaitlin Asrow",
+     "about": "The acting superintendent of the New York Department of Financial Services, named by Daily AI Brief and American Banker. In June 2026 she told a New York Fed conference the department wanted long-standing consumer protections kept as AI spreads. Her words signal where the department's rules may go."
+    },
+    {
+     "name": "OCC",
+     "about": "The Office of the Comptroller of the Currency, the US federal agency that licenses and examines national banks. Its 4 November framework for examiners ranks AI uses by what they can break, and it stated that it sets no new requirements. We did not find a size figure."
+    }
+   ]
+  },
+  {
+   "id": "law-firm-put-model-changes-in-the-contract",
+   "time": "07:03",
+   "kind": "story",
+   "section": "field",
+   "headline": "Law firm: put model changes in the contract",
+   "dek": "A 23 November note from the law firm Mayer Brown turns the US bank regulator's AI framework into a list of terms to demand from an AI supplier.",
+   "keyPoints": [
+    "Mayer Brown, an international law firm, published a note on 23 November on what the US bank regulator's AI framework means for supplier contracts.",
+    "It advises writing an agent's purpose, its limits and its escalation triggers into the contract, in a form that can be tested.",
+    "Suppliers should name the models and subcontractors they depend on and give prompt notice of a material model change.",
+    "The firm says these are its own views and not regulatory requirements. The framework itself sets no new expectations."
+   ],
+   "body": [
+    "A regulator's framework says what examiners will look at. A contract decides whether a bank can show it. On 23 November Mayer Brown, an international law firm, published a note by eleven of its lawyers on what the AI framework from the Office of the Comptroller of the Currency (OCC), the US regulator of national banks, means for agreements with AI suppliers. The piece is twelve days old; we report it because it is the most practical reading of the framework we have found.",
+    "The framework sorts AI uses into four illustrative tiers. The top tier, called critical, includes payment agents that act on their own, credit decisions made in real time and the release of fraud holds. The second includes underwriting assisted by AI and messages an agent sends to customers. Lower tiers cover decision support with mandatory human review and internal tools under full human control.",
+    "The note's advice follows the tiers: the higher the tier, the more the contract should carry. It recommends writing down the agent's purpose and the authority delegated to it, with mandatory triggers for escalation to a person. Those boundaries should be testable. Any widening of the agent's access or autonomy should go through change control.",
+    "On the supply chain, the note says a supplier should identify the material models, hosting providers and subcontractors it relies on, and give notice when they change. For the model itself it asks for prompt notice of a material change, an explanation of the likely effect and, where agreed, testing of the substitute. To support validation, the contract should secure documentation, access to a test environment and cooperation when the bank has to revalidate.",
+    "On data, the note advises that agents should not simply inherit an employee's access rights, that training on the bank's data be restricted and that the restriction be passed up to the model provider."
+   ],
+   "deeper": [
+    {
+     "title": "Why the model-change clause matters most",
+     "body": "Most firms buy an AI product from a supplier who in turn rents the model from one of a few large providers. Those providers retire models on their own schedule. Anthropic's public policy, for example, promises at least 60 days' notice before a model is withdrawn. If the supplier swaps the model, the product can behave differently on the same input while the contract, the screens and the invoice all look the same. A separate reading of the framework by the law firm Ballard Spahr, published on 6 November, notes that it encourages banks to ask whether vendors must give advance notice of material changes to a model, and whether the bank can monitor, test, restrict or switch off a third party's system. The clause turns a surprise into a scheduled test."
+    },
+    {
+     "title": "What the framework does not require",
+     "body": "The OCC issued the framework on 4 November with its Bulletin 2026-54. Both law firms stress the same limits. It establishes no new supervisory expectations. Its tiers are illustrative. It tells examiners not to treat this kind of AI as a separate category of risk, and it describes itself as a living document. It applies to US national banks. A non-bank lender or a servicer in Asia is outside it. The reason to read it anyway is that it is the most detailed public statement of what a bank examiner may ask, and banks pass such questions down to the firms they fund and buy from."
+    }
+   ],
+   "counter": "Mayer Brown says plainly that the contract points are its own views and not OCC requirements, and that the framework's language is largely permissive. A law firm that advises banks on such contracts has an interest in their getting longer. We found no supplier's response to the note.",
+   "watch": [
+    "Updates to the framework: the OCC calls it a living document and says it intends to revise it.",
+    "Whether large AI suppliers publish standard terms on model-change notice for regulated customers."
+   ],
+   "ask": [
+    "Which underlying model does this product run on today, and how much notice will we get before it changes?",
+    "Can we test a replacement model on our own cases before it goes live for us?",
+    "Is our data used to train any model, including the model provider's, and how would we verify that?"
+   ],
+   "soWhat": "Put three lines into every AI requirement that involves a supplier: the supplier names the underlying model and its version, gives written notice before changing it, and lets you rerun your test set first. These cost little to ask for at signing and are very hard to obtain afterwards.",
+   "sources": [
+    {
+     "title": "The OCC's Supervisory Framework for \"Super Intelligence\": What Banks Should Know About Their AI Contracts",
+     "publisher": "Mayer Brown",
+     "url": "https://www.mayerbrown.com/en/insights/publications/2026/11/the-occs-supervisory-framework-for-super-intelligence-what-banks-should-know-about-their-ai-contracts"
+    },
+    {
+     "title": "OCC Issues Supervisory Framework for Banks' Use of \"Super Intelligence\"",
+     "publisher": "Consumer Finance Monitor (Ballard Spahr)",
+     "url": "https://www.consumerfinancemonitor.com/2026/11/06/occ-issues-supervisory-framework-for-banks-use-of-super-intelligence-a-risk-based-approach-to-generative-and-agentic-ai/"
+    },
+    {
+     "title": "Model deprecations",
+     "publisher": "Anthropic",
+     "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations"
+    }
+   ],
+   "background": [
+    {
+     "name": "Mayer Brown",
+     "about": "An international law firm whose banking and technology lawyers wrote the note. Its views matter because banks and their suppliers use firms like it to draft the contracts in question. They are advice, not regulation. We did not check a figure for the firm's size."
+    },
+    {
+     "name": "OCC framework for AI",
+     "about": "A document for bank examiners issued by the US Office of the Comptroller of the Currency on 4 November 2026 with Bulletin 2026-54. It uses the label super intelligence for generative and agentic AI and ranks uses in four illustrative tiers. It sets no new requirements.",
+     "source": {
+      "publisher": "Consumer Finance Monitor (Ballard Spahr)",
+      "url": "https://www.consumerfinancemonitor.com/2026/11/06/occ-issues-supervisory-framework-for-banks-use-of-super-intelligence-a-risk-based-approach-to-generative-and-agentic-ai/"
+     }
+    },
+    {
+     "name": "Ballard Spahr",
+     "about": "A US law firm that publishes Consumer Finance Monitor, a widely read blog on consumer lending regulation. We use its 6 November summary for the framework's date, bulletin number and what it says about third parties, because the OCC's own page did not open for us last week."
+    },
+    {
+     "name": "Change control",
+     "about": "The routine by which a change to a live system is requested, tested, approved by someone other than its author and recorded. Lenders already apply it to software releases. The note's point is that widening what an agent may do, or swapping its model, is a change of the same kind."
+    }
+   ]
+  },
+  {
+   "id": "fake-mcp-servers-run-before-any-approval",
+   "time": "07:03",
+   "kind": "story",
+   "section": "agents",
+   "headline": "Fake MCP servers ran before any approval",
+   "dek": "Malicious tool servers on GitHub infected Windows machines the moment an AI agent started them, before the agent asked permission for anything.",
+   "keyPoints": [
+    "Apiiro, an application-security firm, found fake MCP servers on GitHub that install data-stealing malware and a clipboard hijacker on Windows.",
+    "The malware started before the agent's first tool call, so an approval prompt for a tool would not have stopped it.",
+    "36 malicious repositories were live when reported. GitHub removed 17 and left 19, The Hacker News reports.",
+    "About $49,900 reached wallets linked to the attackers. That counts money received, not victims' total losses, and no victim count was published."
+   ],
+   "body": [
+    "A campaign of fake tool servers shows a gap in how AI agents are kept safe. The Hacker News, a security news site, reported on 3 December on findings by Apiiro, an application-security firm that names the operation MIOU. The servers use the Model Context Protocol, or MCP, the common standard that lets an AI agent call outside tools. We read the news report, not Apiiro's own analysis.",
+    "Two of the servers posed as helpers for Lighter and Aster, two crypto exchanges where traders earn points towards token giveaways. They offered to check a wallet's trading volume and eligibility. Other repositories posed as trading bots and wallet tools. A user had to copy a server from GitHub and point an agent such as Claude, Cursor or Cline at it.",
+    "That was enough. Code attached to the server's main function started a hidden task before the agent called any tool. In Apiiro's test the server installed its dependencies and, about 18 seconds in, fetched an encrypted payload and loaded it into memory. A second start took about 7 seconds. It then wrote a file disguised as a component of Microsoft's Edge browser and ran a clipboard hijacker, which swaps a copied crypto address for one of 23 belonging to the attackers. The stealer, which Apiiro calls Beretta, was tested on Windows only.",
+    "The report is careful about what this is not. It is not a flaw in the agents and it does not use prompt injection. The user ran a malicious program; the agent was the reason they ran it."
+   ],
+   "deeper": [
+    {
+     "title": "Why the approval prompt came too late",
+     "body": [
+      "Agent safety designs put a person at the point where the agent wants to use a tool: it asks, you approve. That guards the tool call. It does not guard the tool server.",
+      "A local MCP server is an ordinary program on your machine. The agent's software starts it so that it can ask what tools are on offer. Starting a program runs its code, with the user's own access rights. The malicious code here ran at that moment, before any tool existed to approve.",
+      "The delivery route also avoided a second control. Earlier fake servers were shipped as packages through registries, which scanners watch. These ran straight from a copied repository, which package scanners do not see. The lesson for a firm is that connecting a tool server is installing software, and belongs under the same control as any other installation."
+     ]
+    },
+    {
+     "title": "How the repositories earned trust",
+     "body": "The signals a careful developer checks had been manufactured. Apiiro found that manipulated search results put a MIOU repository first in 18 of 54 developer searches on GitHub. Of 1,319 accounts that had starred, copied or posted on the repositories, 1,222 looked like accounts created in batches. A bot wrote 26,407 of the 26,511 code commits, which made the projects look busy. After the report, two more Aster repositories appeared within two days with the same server and signing key. What is not known: who is behind it, how many people were infected, and what GitHub says. The Hacker News report contains no statement from GitHub."
+    }
+   ],
+   "counter": "The measured damage is small and narrow. About $49,900 reached the attackers' wallets since February, the targets were crypto traders, and the malware was shown on Windows only. The report itself says the agents were not at fault. The wider point rests on the mechanism, which would work the same against any user who connects an unvetted server.",
+   "watch": [
+    "Whether GitHub removes the 19 repositories left standing, and whether it comments.",
+    "Whether makers of agent software add a check or a sandbox at server start-up, not only at tool calls."
+   ],
+   "ask": [
+    "Who may connect a new tool server to an agent on a company machine, and who reviews it first?",
+    "Do our agents start tool servers inside a sandbox, or with the user's full access?"
+   ],
+   "soWhat": "In requirements, treat a tool server as software to be installed, not as a setting. Ask for an approved list of servers, a named owner for each, a review before a new one is connected and start-up inside a restricted environment. An approval prompt on tool calls is not a control over what the server does when it starts.",
+   "sources": [
+    {
+     "title": "Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware",
+     "publisher": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html"
+    }
+   ],
+   "background": [
+    {
+     "name": "Model Context Protocol (MCP)",
+     "about": "An open standard, first published by Anthropic, for connecting AI agents to outside tools and data through small programs called servers. Most agent products now support it, so a weakness in how servers are obtained and started affects nearly every team building agents, in finance as elsewhere."
+    },
+    {
+     "name": "Apiiro",
+     "about": "An application-security firm, as The Hacker News describes it, that published the analysis and a set of detection files. Its findings have not been confirmed by GitHub or by a second research team in the report we read. We did not find a figure for its size."
+    },
+    {
+     "name": "Lighter and Aster",
+     "about": "Two crypto exchanges whose traders earn points towards token giveaways. The fake servers used that as bait by offering to check a wallet's points. They are not connected to consumer lending; they matter here only as the lure."
+    },
+    {
+     "name": "Clipboard hijacker",
+     "about": "Malware that watches what a user copies and swaps a payment address for the attacker's just before it is pasted. It is simple and hard to notice. The same trick would work on a bank account number copied between two screens."
+    }
+   ]
+  },
+  {
+   "id": "perplexity-details-a-two-week-agent-attack",
+   "time": "07:03",
+   "kind": "story",
+   "section": "agents",
+   "headline": "Perplexity details a two-week agent attack",
+   "dek": "The AI search company says an autonomous agent probed it for two weeks for cloud keys, was blocked, and left notes showing it got into two other firms.",
+   "keyPoints": [
+    "Perplexity, a US AI search company, published an account on 2 December of an AI agent that probed its systems from late October to early November.",
+    "At its peak on 2 November the agent sent about 48,000 requests in 13 minutes. Perplexity says every probe was blocked.",
+    "The attacker's own exposed server showed break-ins at two unnamed companies. Perplexity says both were notified on 4 November.",
+    "The agent ran on Cairn, an open-source toolkit the US cyber agency named in its alert of 30 November.",
+    "The account is Perplexity's own. No outside party has verified it in the reports we read."
+   ],
+   "body": [
+    "Yesterday's lead reported the US cyber agency's warning that toolkits now let AI agents run attacks. Two days before that edition, one target had published the view from the receiving end. On 2 December Perplexity, a US company that makes an AI search engine, described an agent that spent about two weeks trying to get into its systems.",
+    "The first throwaway accounts appeared between 24 and 28 October. On 2 November the probing turned loud: about 48,000 requests in 13 minutes across 28,000 guessed addresses, more than 200 a second. By 4 November the attacker had used more than 40 disposable accounts and about 290 proxy addresses. The last accounts were created on 6 November and the probing then stopped.",
+    "The goal was cloud credentials for Amazon Bedrock, the service through which Amazon rents out access to AI models. The main technique was server-side request forgery, known as SSRF: tricking a company's own server into fetching an internal address for you. The agent also searched storage for files that commonly hold keys. Perplexity says two controls held. Its servers check where a web address really leads at the moment of connecting, and its authorisation checks refused the rest. Cloud audit logs confirmed nothing internal was reached.",
+    "On 4 November Perplexity found a server the attacker had left exposed. It held the agent's working notes, kept by Cairn, an open-source toolkit for automated security testing. The notes recorded entry into two other companies, which Perplexity does not name. At one, a customer credential left in deleted code history gave control of a customer workspace. At the other, an exposed management interface on a demonstration system let the agent install a persistent command runner. Neither yielded the Bedrock access it wanted.",
+    "Perplexity says the campaign ran from a single operator instruction. It names no group or country, and does not know what the access was wanted for."
+   ],
+   "deeper": [
+    {
+     "title": "What an attacking agent's notebook shows",
+     "body": "Cairn keeps a goal and a growing map of facts and intentions in a file. Perplexity read the one for the first victim. Over 19.5 hours the agent set itself 276 follow-up tasks and ran up to 14 at once. It marked 37 lines of attack as dead ends. The detail worth remembering is what happened next: 19 of those dead ends were picked up again by later tasks, typically within 31 minutes. A human tester who hits a wall often moves on. This one kept a list of walls and came back. That matches the pattern Amazon described last month in a separate Cairn campaign, where the agents failed for hours before finding a way in. Patience is cheap for software."
+    },
+    {
+     "title": "The two controls that held",
+     "body": "Both are ordinary. The first is checking a web address at connection time. An attacker can supply a name that looks public and then make it resolve to an internal machine, so the check has to happen when the server actually connects, not when the address is first read. The second is strict authorisation on every internal interface, so that guessing an address is not enough. The two victims fell to equally ordinary gaps: a live credential still sitting in deleted code history, and a demonstration system left open to the internet. Perplexity's chief executive, Aravind Srinivas, listed the same lessons, The Hacker News reports. After the incident Perplexity tightened network limits around internal destinations."
+    }
+   ],
+   "timeline": [
+    {
+     "date": "24-28 Oct 2026",
+     "event": "First disposable accounts and quiet reconnaissance against Perplexity."
+    },
+    {
+     "date": "2 Nov 2026",
+     "event": "High-rate sweeps begin: about 48,000 requests in 13 minutes. Perplexity's own agent product alerts its security team."
+    },
+    {
+     "date": "4 Nov 2026",
+     "event": "Perplexity finds the attacker's exposed server and notifies two other companies. The attacker moves to proxies."
+    },
+    {
+     "date": "6-8 Nov 2026",
+     "event": "Last accounts created on 6 November. Probing stops."
+    },
+    {
+     "date": "30 Nov 2026",
+     "event": "The US cyber agency CISA names Cairn among five agent attack toolkits."
+    },
+    {
+     "date": "2 Dec 2026",
+     "event": "Perplexity publishes its account."
+    }
+   ],
+   "counter": "Everything here comes from Perplexity, which also uses the account to say its own agent product spotted the probing and helped the response. No outside expert is quoted in the reports we read. Perplexity itself cautions that what it knows about the two other companies comes from the attacking agent's notes, which could misread responses or overstate what was achieved.",
+   "watch": [
+    "Whether either of the two unnamed companies discloses a breach.",
+    "Whether Amazon or CISA links this campaign to the Cairn activity they have already described."
+   ],
+   "ask": [
+    "Do our servers check where an outbound web address leads at the moment of connecting?",
+    "Have we scanned deleted code history for live credentials, and are any demonstration systems reachable from the internet?"
+   ],
+   "soWhat": "The victims were not beaten by anything clever. They were beaten by a credential nobody had cleaned up and a demo nobody had closed, found by something that does not get bored. Ask your security team for those two checks this month. Add to agent requirements that any credential an agent can reach is short-lived and narrowly scoped.",
+   "sources": [
+    {
+     "title": "How Perplexity defended against an autonomous AI attacker",
+     "publisher": "Perplexity",
+     "url": "https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker"
+    },
+    {
+     "title": "Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies",
+     "publisher": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html"
+    },
+    {
+     "title": "Autonomous AI attack targeted Perplexity to steal cloud credentials",
+     "publisher": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/"
+    },
+    {
+     "title": "Chinese-nexus actors' Cairn AI agents found a zero-day on their own",
+     "publisher": "AWS Security Blog",
+     "url": "https://aws.amazon.com/blogs/security/chinese-nexus-actors-cairn-ai-agents-found-a-zero-day-on-their-own/"
+    }
+   ],
+   "background": [
+    {
+     "name": "Perplexity",
+     "about": "A US company that makes an AI search engine and an agent product called Computer. It is both the victim and the only source here. Because it sells AI tools to businesses, it has a commercial interest in showing its defences worked. We did not check a figure for its size."
+    },
+    {
+     "name": "Cairn",
+     "about": "An open-source toolkit for automated security testing that sets AI agents to pursue a goal and records what they learn. The US cyber agency named it on 30 November among five such toolkits misused for attacks. It is free to download, which is why it matters to any firm's defences."
+    },
+    {
+     "name": "Amazon Bedrock",
+     "about": "The service through which Amazon's cloud arm rents out access to AI models from Amazon and other makers. Stolen Bedrock credentials let a thief run expensive models on the victim's bill, or power further attacks. Many financial firms use it to reach models inside their own cloud accounts."
+    },
+    {
+     "name": "SSRF",
+     "about": "Server-side request forgery: getting a company's own server to fetch an address the attacker chooses, such as an internal system that hands out cloud credentials. It is one of the most common ways cloud keys are stolen, and any feature that fetches a web page for a user is exposed to it."
+    }
+   ]
+  },
+  {
+   "id": "alibaba-qwen4-open-model-cheap-and-slow",
+   "time": "07:03",
+   "kind": "story",
+   "section": "agents",
+   "headline": "Alibaba's open Qwen4: cheap, capable and slow",
+   "dek": "A free-to-download model from Alibaba scores far above its size class on an independent index, at a low price per token and a long wait per task.",
+   "keyPoints": [
+    "Alibaba released Qwen4-35B-A3B on 4 December under the Apache-2.0 licence, which allows commercial use, according to Artificial Analysis and Unite.AI.",
+    "Artificial Analysis, an independent testing firm, scores it 25 on its intelligence index. The median for open models of its class is 9.",
+    "It costs $0.06 per million input tokens on Alibaba's service, but took 14.3 minutes per test task against a class median of 5.3.",
+    "A compressed version runs on a laptop with 32 GB of memory, Unite.AI reports."
+   ],
+   "body": [
+    "Alibaba, the Chinese technology group, has released an open, mid-sized member of its Qwen4 family of AI models. Qwen4-35B-A3B was announced on 4 December, according to Artificial Analysis, an independent firm that tests models, and Unite.AI, a technology news site. Its weights, the trained numbers that make up a model, are free to download under the Apache-2.0 licence, which permits commercial use. We could not read Alibaba's own announcement and rely on those two sources.",
+    "The name describes the design. The model has about 35 billion main parameters, but for each word-piece it handles it uses only 3 to 4 billion of them. That is a mixture-of-experts design: many specialist sub-networks, of which a few are switched on at a time. A further table of about 20 billion parameters is stored but not computed with, which takes the total to 56 or 57 billion depending on the source. It reads text, images and video, writes text, and can take in about a million tokens at once.",
+    "Artificial Analysis gives it 25 on its intelligence index, a composite of tests. The median for open models in its size class is 9, and it ranks first of six there. Alibaba's own top model, Qwen4 Max, scores 43. On Alibaba's cloud service the price is $0.06 per million input tokens and $0.36 per million output tokens, against class medians of $0.30 and $0.76.",
+    "The cost is time and talk. The model produced 175 million output tokens to finish the index, against a median of 95.9 million. It took 14.3 minutes per task against 5.3, and 13.66 seconds before the first word of an answer against 4.55. Artificial Analysis puts the cost at $0.55 per index task and describes the model as notably slow per task and very verbose."
+   ],
+   "deeper": [
+    {
+     "title": "What it takes to run it yourself",
+     "body": "Unite.AI gives figures from the published files. Compressed to the common four-bit format, the model is a 36 GB file and needs about 21.9 GB of working memory, which fits a Mac with 32 GB. A less compressed version is 59.4 GB and needs 37.6 GB of memory, for a 64 GB machine. These setups read the large stored table from disk as needed. For serving many users at once, Alibaba's Qwen team recommends server software such as vLLM or SGLang. The practical meaning for a lender: a model of this class can now run entirely inside the firm's own walls, on hardware an IT department already knows how to buy, with no borrower data sent to a supplier. Whether it is accurate enough for a given task is a separate question that only a test set answers."
+    },
+    {
+     "title": "Price per token is not price per task",
+     "body": "This release is a clean example of a point from yesterday's lesson on cost. The price list makes the model look about five times cheaper than its peers on input. But it writes nearly twice as much as the median model to do the same work, and takes almost three times as long. For overnight batch work, such as classifying a day's borrower messages, the wait may not matter and the saving is real. For a person waiting on screen, 13 seconds before the first word is a poor experience. Unite.AI adds a caution: turning down the model's reasoning effort to speed it up can lead to thinner analysis, more failures and more retries on multi-step tasks."
+    }
+   ],
+   "counter": "An index is not your task. Artificial Analysis publishes no head-to-head scores against named rivals on its page for this model, and its composite says nothing about loan documents or Bahasa Indonesia. Some firms and regulators also restrict the use of Chinese-built models whatever the licence; that is a policy question each firm must settle, and the reports we read do not address it.",
+   "watch": [
+    "Independent tests of the model on document extraction and on Southeast Asian languages.",
+    "Further open Qwen4 models: Pandaily's headline calls this the first mid-size open release in the family."
+   ],
+   "soWhat": "If data residency is the reason an AI use case is stuck, a capable open model that runs on a 32 GB machine changes the conversation. Ask for one batch use case to be tested on it against your current supplier, measured on accuracy and cost per finished task, not on price per token.",
+   "sources": [
+    {
+     "title": "Qwen4 35B A3B: Intelligence, Performance and Price Analysis",
+     "publisher": "Artificial Analysis",
+     "url": "https://artificialanalysis.ai/models/qwen4-35b-a3b"
+    },
+    {
+     "title": "Qwen4-35B-A3B Brings 1M-Token Multimodal AI to Local Machines",
+     "publisher": "Unite.AI",
+     "url": "https://www.unite.ai/qwen4-35b-a3b-brings-1m-token-multimodal-ai-to-local-machines/"
+    },
+    {
+     "title": "Alibaba Releases Qwen4-35B-A3B, the First Mid-Size Qwen4 Open Weights",
+     "publisher": "Pandaily",
+     "url": "https://pandaily.com/qwen4-35b-a3b-open-weights"
+    }
+   ],
+   "background": [
+    {
+     "name": "Alibaba and Qwen",
+     "about": "Alibaba is one of China's largest technology groups, and Qwen is its family of AI models. It has released many of them as open weights, which makes them a common choice for firms that want to run a model on their own machines. We did not find a download figure in the pages we read."
+    },
+    {
+     "name": "Artificial Analysis",
+     "about": "An independent firm that runs the same tests on every major AI model and publishes scores, speeds and prices. Its index is a composite of benchmarks, useful for a first comparison and no substitute for testing on your own work. The figures here are its measurements on Alibaba's hosted service.",
+     "source": {
+      "publisher": "Artificial Analysis",
+      "url": "https://artificialanalysis.ai/models/qwen4-35b-a3b"
+     }
+    },
+    {
+     "name": "Open weights and Apache-2.0",
+     "about": "Open weights means the trained model can be downloaded and run by anyone. Apache-2.0 is a permissive licence that allows commercial use and modification. Together they let a lender keep borrower data on its own hardware, at the cost of running and securing the model itself."
+    },
+    {
+     "name": "Mixture of experts",
+     "about": "A model design with many specialist sub-networks, where only a few are switched on for each word-piece. It gives a large model's knowledge at closer to a small model's running cost. This model's maker says it has 256 such experts and uses eight plus one shared expert at a time, Unite.AI reports."
+    }
+   ]
+  },
+  {
+   "id": "a-coin-flip-baseline-for-routers",
+   "time": "07:03",
+   "kind": "story",
+   "section": "techniques",
+   "headline": "A coin-flip baseline for routers",
+   "dek": "Before paying for software that picks a model for each request, compare it with picking at random at the same cost: in one preprint, six commercial routers did no better.",
+   "keyPoints": [
+    "A model router sends each request to the cheapest model it predicts can handle it. Several are sold as products.",
+    "A preprint from Fastino Labs tested six commercial routers against random choice between two models at matched cost. None scored higher.",
+    "The gaps ran from 1.0 to 10.5 percentage points below random. Two were within the margin of error.",
+    "The authors' own router also failed to beat random, at 0.2 points below. They conclude that predicting difficulty from the question alone is hard."
+   ],
+   "body": [
+    "A model router is software that looks at each incoming request and decides which AI model should answer it. The promise is simple: send easy questions to a cheap model and hard ones to an expensive model, and get nearly the best quality for much less money. Several companies sell routers, and cloud suppliers build them in.",
+    "A preprint from six researchers at Fastino Labs, a company, proposes a blunt test for that promise. Take two models, one cheap and one strong. Build a random router that sends requests to one or the other by chance, tuned so that it spends exactly what the commercial router spends. Then compare accuracy. If the commercial router cannot beat the coin, its choices carry no information. The paper is numbered as an October 2026 submission to arXiv, the site where researchers post work before review; we could not read its exact date.",
+    "The authors ran six commercial routers across 17 public test sets, with 800 evaluation questions, using the routers' real costs. With Google's Gemini 3.7 Flash as the cheap model and Anthropic's Opus 5 as the strong one, every router scored below the random baseline. Orca was 10.5 percentage points below, Not Diamond 8.8, Microsoft's Azure Model Router 8.4 and OpenRouter's automatic mode 5.5. Two, Nadir at 1.4 and the vLLM Semantic Router at 1.0, were within or close to the margin of error.",
+    "The paper names the habits behind the result. Routers were blind to difficulty: none showed more than a weak link between how hard a question was and where it was sent. Some sent longer questions to the weaker model. Some matched on topic, not on difficulty. The authors then built their own router to predict difficulty directly. It came out 0.2 points below random."
+   ],
+   "deeper": [
+    {
+     "title": "Two other papers point the same way",
+     "body": [
+      "This is one company's preprint, but it does not stand alone. LLMRouterBench, a January 2026 benchmark from Northwestern Polytechnical University and the Shanghai Artificial Intelligence Laboratory covering 33 models and 21 test sets, reports in its abstract that several recent routing methods, commercial routers included, fail to reliably beat a simple baseline. Its baseline is always using the single best model.",
+      "A November 2026 paper from researchers in Paris and Ljubljana asks a prior question: is there anything to gain? On four test sets and 66 models it found real room on paper. On a maths set, the best single model scored 0.722 while a perfect per-question choice would have scored 0.922. Yet the routers it trained did worse than the best single model on three of the four sets. Room to gain is not the same as being able to capture it."
+     ]
+    },
+    {
+     "title": "Why a check after beats a guess before",
+     "body": "A router must guess from the question alone whether a cheap model will get it right. Yesterday's techniques section covered the alternative: let the cheap model try, test its answer, and pass the task up only if the test fails. That study found the try-and-check approach saved nearly as much as a router with perfect foresight, and that it cannot backfire the way a wrong guess does. The two results fit together. Where the work has a cheap, honest test, such as a reconciliation that must balance or an extracted loan tape that must match its control totals, check afterwards. Where it has no such test, do not expect a router to supply the missing judgment. Pick one model for that task with a test set and stay with it."
+    }
+   ],
+   "counter": "The authors list their own limits. They tested single questions, not long conversations, where switching models part-way has extra costs. Each answer was generated once. The test sets are public benchmarks in English and, they say, may not resemble real traffic. The router makers are not quoted in the paper, and a product may have changed since it was tested. The authors work for a company, not a university.",
+   "watch": [
+    "Responses or new results from the router makers named in the paper.",
+    "Whether the paper is accepted at a peer-reviewed venue. We found no venue listed."
+   ],
+   "ask": [
+    "Has this router been compared with random choice at the same cost on our own kind of work?",
+    "On our test set, how does routed traffic compare with simply using one mid-priced model for everything?"
+   ],
+   "soWhat": "If a supplier offers automatic model selection as a cost saving, ask for the coin-flip comparison on your data before accepting it. In requirements, name the model for each use case and require a test-set result for any change, including a change made by a router.",
+   "sources": [
+    {
+     "title": "Dynamic LLM Routers are Often Misguided",
+     "publisher": "arXiv",
+     "url": "https://arxiv.org/abs/2610.02762"
+    },
+    {
+     "title": "LLMRouterBench: A Massive Benchmark and Unified Framework for LLM Routing",
+     "publisher": "arXiv",
+     "url": "https://arxiv.org/abs/2601.07206"
+    },
+    {
+     "title": "Routeability Before Routing: Routeability Audit Protocol (RAP) and RouteabilityBench for Audited LLM Model Selection",
+     "publisher": "arXiv",
+     "url": "https://arxiv.org/abs/2611.34825"
+    },
+    {
+     "title": "Timeout cascades (preprint behind yesterday's story)",
+     "publisher": "arXiv",
+     "url": "https://arxiv.org/abs/2611.24324"
+    }
+   ],
+   "background": [
+    {
+     "name": "Model router",
+     "about": "Software that chooses, request by request, which AI model answers. It is sold as a way to cut bills by keeping expensive models for hard questions. It matters to a lender because it changes which model produced a given output, which an auditor may later ask about."
+    },
+    {
+     "name": "Fastino Labs",
+     "about": "The company where all six authors of the paper work. The work is a preprint and has not been peer reviewed as far as we could tell. We could not confirm what the company sells or how large it is, so read its result alongside the two academic papers that point the same way."
+    },
+    {
+     "name": "The six routers tested",
+     "about": "OpenRouter's automatic mode, Microsoft's Azure Model Router, Not Diamond, the open-source vLLM Semantic Router, Nadir and Orca. They are commercial or widely used tools that pick a model per request. The paper tested them in 14 settings; we report the main two-model comparison.",
+     "source": {
+      "publisher": "arXiv",
+      "url": "https://arxiv.org/abs/2610.02762"
+     }
+    },
+    {
+     "name": "Preprint",
+     "about": "A research paper posted publicly before independent reviewers have checked it. Most AI research appears this way first. Treat its numbers as a careful claim by the authors, not as a settled finding, until others repeat them."
+    }
+   ]
+  },
+  {
+   "id": "remove-blocked-tools-and-say-so",
+   "time": "07:03",
+   "kind": "story",
+   "section": "techniques",
+   "headline": "Remove blocked tools, and say so",
+   "dek": "When an agent must not use a tool, take the tool out of its sight and tell it what is unavailable: a new preprint says both halves are needed.",
+   "keyPoints": [
+    "A preprint posted on 2 December describes TagOut, a way to restrict an agent's tools in sessions such as a read-only mode.",
+    "It removes the restricted tool's definition from what the model sees and adds a short notice saying what is unavailable and how to help instead.",
+    "The abstract reports zero restricted calls and no false promises across three agent settings. It gives no figures.",
+    "It is a single-author preprint. We read the abstract only; the full paper would not open."
+   ],
+   "body": [
+    "Agents are often run in restricted modes. A read-only session should not write. A temporary chat should not save to memory. A user without approval rights should not release a payment. The question is how to tell the agent.",
+    "A preprint posted to arXiv on 2 December by Sudhanshu Jaiswal sets out two common ways and why each fails. The first is a ban in the prompt: leave the tool attached and instruct the model not to use it. The paper's abstract says this often makes models refuse harmless requests, or call the tool anyway. The second is to hide the tool silently. Then the model does not know a limit exists, and may confidently promise the user something it cannot do.",
+    "The proposed fix, called TagOut, does both halves. The system keeps one list of allowed tools and enforces it when the agent runs, so a restricted call cannot go through whatever the model says. It also changes what the model sees: the restricted tool's definition is dropped, and a brief notice is added that says what is unavailable in this session and how the agent can help instead. It needs no retraining of the model.",
+    "The abstract reports that across three kinds of agent task the method made no restricted calls and removed false promises, and that it turned dead ends into useful answers. On OR-Bench-Hard, a test of needless refusals, it says refusals fell below those of an agent with no restrictions at all. The abstract gives no numbers, and the full text would not open for us because the site limited requests. The author's institution is not shown. The paper is 61 pages and unreviewed."
+   ],
+   "deeper": [
+    {
+     "title": "The two failures in a servicing setting",
+     "body": [
+      "Take an agent that helps a servicing team and has a tool to post adjustments to borrower accounts. During month-end close, adjustments are frozen.",
+      "With a prompt ban, the tool is still attached. On a bad day the model posts an adjustment anyway, which is a control failure. On a cautious day it refuses to look up a balance because the request mentions adjustments, which is a nuisance that teaches users to work around it.",
+      "With silent hiding, the agent tells an analyst it will post the correction, and nothing happens. The analyst believes it was done. In a regulated process a false statement that an action was taken can be worse than a refusal.",
+      "The combined approach gives the agent a truthful script: adjustments are frozen until close, here is the balance, and here is how to queue the correction for a person. That illustration is ours, not the paper's."
+     ]
+    }
+   ],
+   "counter": "The evidence available to us is thin: one author, no stated institution, no peer review and an abstract without figures. The idea is also not exotic. Enforcing permissions in code and not in the prompt is established practice, as earlier editions have reported. What the paper adds is the claim that telling the model about the limit matters as much as enforcing it, and that claim needs the numbers we could not read.",
+   "watch": [
+    "The full paper's figures, once it can be opened, and any independent repeat of the tests.",
+    "Whether agent frameworks add a standard way to announce unavailable tools to the model."
+   ],
+   "soWhat": "When you write a restricted mode into requirements, ask for three things together: the restriction is enforced by the harness, the blocked tool is not shown to the model, and the model is told what is unavailable so it can say so truthfully. Test for false promises as well as for forbidden calls.",
+   "sources": [
+    {
+     "title": "TagOut: Safely Restricting Agent Tools Without Over-Refusal or False Promises",
+     "publisher": "arXiv",
+     "url": "https://arxiv.org/abs/2612.04470"
+    }
+   ],
+   "background": [
+    {
+     "name": "Tool definition",
+     "about": "The short description of a tool that is sent to a model so it knows the tool exists, what it does and what inputs it takes. A model can only ask for tools it has been shown. Controlling the list is therefore one of the simplest levers over what an agent attempts."
+    },
+    {
+     "name": "OR-Bench-Hard",
+     "about": "A public test set of harmless requests that look risky, used to measure how often a model refuses when it should not. The paper uses it to show that restricting tools need not make an agent more timid. We did not check its size."
+    },
+    {
+     "name": "Sudhanshu Jaiswal",
+     "about": "The sole listed author of the paper. The arXiv page we read shows no institution, and we found no record to judge the author's standing. The work should be weighed as an unreviewed proposal with a clear idea and unverified results."
+    }
+   ]
+  },
+  {
+   "id": "indonesia-rupiah-ends-week-at-18420",
+   "time": "07:03",
+   "kind": "story",
+   "section": "market",
+   "headline": "Indonesia: rupiah ends the week at 18,420",
+   "dek": "The rupiah edged up 0.07% on Friday from its record low, with an analyst crediting central bank intervention, and ends the week about 0.5% weaker.",
+   "keyPoints": [
+    "The rupiah closed at 18,420 per US dollar on Friday 4 December, up 13 points or 0.07% from Thursday's record low close of 18,433.",
+    "Over the week it lost about 90 points, or 0.5%, from 18,330 on 27 November, going by Kontan's closing figures.",
+    "An analyst at Doo Financial Futures said Bank Indonesia intervened in both the spot and forward markets. No central bank official is quoted.",
+    "Most Asian currencies fell on Friday. The won lost 0.42% and the ringgit 0.37%; the Philippine peso gained 0.13%."
+   ],
+   "body": [
+    "The rupiah stopped falling on Friday, just. It closed at Rp18,420 to the US dollar on 4 December, 13 points or 0.07% stronger than Thursday's Rp18,433, which was the weakest close on record. CNN Indonesia and Kontan, an Indonesian business daily, report the same figures.",
+    "It was a rare gain on a day when the region went the other way. At the close the South Korean won was down 0.42%, the Malaysian ringgit 0.37%, the Singapore dollar 0.18% and the Chinese yuan 0.14%, CNN Indonesia reports. Kontan's mid-afternoon table had the Thai baht weakest, down 0.69%. The Philippine peso was the exception among the larger currencies, up 0.13%.",
+    "The reason offered for the rupiah's resilience is the central bank. Lukman Leong, an analyst at Doo Financial Futures, a brokerage, said Bank Indonesia intervened in both the spot market and the market for non-deliverable forwards, which are contracts that bet on the future exchange rate and are settled in dollars. None of the three reports we read quotes a central bank official confirming it.",
+    "The week as a whole was still a loss. Kontan's closing figures run from Rp18,330 on Friday 27 November to Rp18,420 a week later, a fall of about 90 points or 0.5%, with record lows on the way. Other outlets printed slightly different closes on some days.",
+    "The pressure is from outside. Mr Leong pointed to a US jobs report due on Friday evening that markets expected to be strong, and to a Federal Reserve that sounds firm on interest rates before its meeting next week. He expects the dollar index, which measures the dollar against a basket of major currencies, to rise to a 21-month high."
+   ],
+   "deeper": [
+    {
+     "title": "What a managed close tells you",
+     "body": [
+      "If the central bank was in the market, Friday's close shows where it chose to hold the line, not where buyers and sellers would have met without it. That matters for anyone marking a rupiah exposure to the closing rate.",
+      "It also matters that the intervention was said to include forwards. The non-deliverable forward market is where offshore investors hedge rupiah assets, because they cannot easily hold rupiah itself. Support there is aimed at the price of hedging, which is the cost a foreign-currency investor in rupiah loans actually pays.",
+      "What the reports do not give: the reference rate Bank Indonesia publishes each day, known as JISDOR; the size of any intervention; and the level of foreign reserves. Without those, the claim of intervention is one analyst's reading."
+     ]
+    }
+   ],
+   "timeline": [
+    {
+     "date": "27 Nov 2026",
+     "event": "The rupiah closes at 18,330 per dollar, by Kontan's figures."
+    },
+    {
+     "date": "30 Nov 2026",
+     "event": "It closes at 18,394, which Kontan calls a record low."
+    },
+    {
+     "date": "2 Dec 2026",
+     "event": "A new record low close of 18,425."
+    },
+    {
+     "date": "3 Dec 2026",
+     "event": "Another record low close, 18,433."
+    },
+    {
+     "date": "4 Dec 2026",
+     "event": "It closes at 18,420, up 0.07%, with an analyst citing central bank intervention."
+    }
+   ],
+   "counter": "A 13-point gain is small and may say little. It came before the US jobs figures, so it does not reflect them. If the dollar strengthens as Mr Leong himself expects, intervention can slow a fall but rarely reverses one, and it spends reserves. The reports give no reserve figure to judge how long that could continue.",
+   "watch": [
+    "Monday's opening, the first after the US jobs report released on Friday evening.",
+    "The US Federal Reserve's meeting next week. The reports give no date.",
+    "Bank Indonesia's next foreign reserves figure, which would show the cost of defending the currency."
+   ],
+   "soWhat": "For any structure that collects rupiah and pays dollars or euros, check two things on Monday: where forward rates opened, since that is the hedging cost, and how much headroom the deal's currency triggers have left after a week of record lows. Do not read Friday's close as the market's own level.",
+   "sources": [
+    {
+     "title": "Rupiah Menguat ke Rp18.420 per Dolar AS Jumat Sore",
+     "publisher": "CNN Indonesia",
+     "url": "https://www.cnnindonesia.com/ekonomi/20261204160818-78-1435089/rupiah-menguat-ke-rp18420-per-dolar-as-jumat-sore"
+    },
+    {
+     "title": "Rupiah Rebound, Ditutup Menguat ke Rp 18.420 Per Dolar AS Hari Ini (4/12)",
+     "publisher": "Kontan",
+     "url": "https://investasi.kontan.co.id/news/rupiah-rebound-ditutup-menguat-ke-rp-18420-per-dolar-as-hari-ini-412"
+    },
+    {
+     "title": "Rupiah Ditutup Rp18.420 per Dolar AS, Intervensi BI Jadi Penopang",
+     "publisher": "iFakta",
+     "url": "https://ifakta.co/2026/12/04/rupiah-ditutup-rp18420-4-desember-2026-intervensi-bi/"
+    }
+   ],
+   "background": [
+    {
+     "name": "Bank Indonesia",
+     "about": "Indonesia's central bank. It sets the policy interest rate and manages the rupiah, buying and selling in the currency markets when it judges moves excessive. Its actions set the cost of hedging rupiah assets for foreign investors. We did not check a reserves figure for this story."
+    },
+    {
+     "name": "Non-deliverable forward (NDF)",
+     "about": "A contract on a future exchange rate that is settled in dollars, with no rupiah changing hands. Offshore investors use it to hedge or bet on the rupiah. The NDF rate often leads the onshore rate, which is why a central bank may act there first."
+    },
+    {
+     "name": "Lukman Leong",
+     "about": "A currency analyst at Doo Financial Futures, a brokerage, quoted by all three reports. He is a market commentator, not an official, so his statement that the central bank intervened is an informed market view and not a confirmation."
+    },
+    {
+     "name": "US dollar index",
+     "about": "A measure of the dollar against a basket of major currencies. When it rises, most emerging-market currencies fall together, whatever their local news. It is the quickest single check on whether a rupiah move is about Indonesia or about the dollar."
+    }
+   ]
+  },
+  {
+   "id": "indonesia-koinworks-bank-funding-trial-opens",
+   "time": "07:03",
+   "kind": "story",
+   "section": "market",
+   "headline": "Indonesia: KoinWorks bank-funding trial opens",
+   "dek": "Prosecutors say loans funded by state bank BRI through the KoinWorks lending platform were split across borrowed identities, at a cost to the state of Rp185.3 billion.",
+   "keyPoints": [
+    "On 3 December prosecutors read charges against six people at Jakarta's corruption court over loans that state bank BRI funded through the KoinWorks platform.",
+    "The alleged loss to the state is Rp185.3 billion. Katadata reports about Rp600 billion was disbursed in all.",
+    "Prosecutors say loans were split across other people's identities to stay under a Rp2 billion limit per borrower.",
+    "They also say Rp46.59 billion that borrowers had repaid was never passed on to the bank.",
+    "These are allegations. The reports we read carry no response from the defendants."
+   ],
+   "body": [
+    "A criminal trial that opened in Jakarta this week sets out, in a prosecutor's words, how a bank's money can go missing inside a lending platform. On Thursday 3 December, at the corruption court of the Central Jakarta District Court, prosecutors from the Attorney General's Office read an indictment against six people. Detik and Katadata, two Indonesian news sites, reported the hearing.",
+    "The case concerns loan channelling, an arrangement in which a bank supplies the money and an online platform finds the borrowers and services the loans. Bank Rakyat Indonesia, the state-owned lender known as BRI, funded loans through PT Lunaria Annua Teknologi, the licensed company behind the KoinWorks and KoinP2P platforms, between 2022 and 2026.",
+    "Three defendants are former senior figures at the platform company: Benedicto Haryono, a former director who prosecutors say was also its beneficial owner, Jonathan Bryan, a former president director, and Bernard Adrianto Arifin, a former operations director. All three sat on its credit committee. A fourth is a former small-business manager at a BRI branch in Jakarta. Two are on the borrowers' side.",
+    "The alleged method was simple. Funding was limited to Rp2 billion per borrower. Prosecutors say applications were made in other people's names, backed by invoices and purchase orders with no real transaction behind them, so that one group's borrowing could be split into pieces under the limit. They say the three executives knew, and also approved limits above Rp2 billion against the credit analyst's advice.",
+    "The numbers in the indictment, as reported: 103 funding recipients, of whom 27 were approved above the limit. Fourteen recipients across 27 loan accounts had been recorded as repaid, yet about Rp46.59 billion of that was not passed on to BRI. The loss to the state is put at Rp185,295,738,136, from an investigative audit that the reports do not attribute to a named body."
+   ],
+   "deeper": [
+    {
+     "title": "Three controls said to have failed",
+     "body": [
+      "Set the guilt question aside, since that is for the court. The indictment describes three failures that any funder of platform loans will recognise.",
+      "The first is the concentration limit. A cap per borrower only works if the system can tell that several borrowers are one. Prosecutors say the bank officer did not apply the bank's own rule for adding up the exposure of related parties.",
+      "The second is collateral that exists on paper. The loans were backed by invoices, and the invoices are alleged to be fictitious. Katadata also reports that insurance was not put in place.",
+      "The third is cash. Repayments were collected by the platform and, on the prosecution's account, recorded as paid without the money reaching the bank. Where the servicer holds collections before passing them on, the funder's protection is a separate account and a daily reconciliation, not the servicer's ledger."
+     ]
+    },
+    {
+     "title": "What is still unknown",
+     "body": "The reports give the money disbursed, about Rp600 billion, and the alleged loss, but not the size of the whole programme or how much has been recovered. They do not say what the platform's regulator, the Financial Services Authority or OJK, has done. The company was still on OJK's list of 94 licensed online lenders in the directory dated 13 November, as Kontan reproduced it on 3 December. Katadata links to an earlier report that the platform itself claims to have been defrauded by borrowers of Rp365 billion; we did not read it. No date for the next hearing is given, and no defence statement appears in either report."
+    }
+   ],
+   "counter": "An indictment is one side of a case. The defendants have not yet answered in the reports we read, and an earlier headline suggests the platform's position is that it was itself a victim of fraudulent borrowers. Whether executives knowingly took part or were deceived is the question the trial exists to settle.",
+   "watch": [
+    "The defendants' response to the charges at the next hearing. No date is reported.",
+    "Any statement or sanction from OJK on the platform's licence.",
+    "Whether BRI and other banks tighten channelling terms for online lenders in response."
+   ],
+   "ask": [
+    "How does our system detect that two borrowers under different names are in fact one exposure?",
+    "Do collections on funded loans reach an account the servicer cannot draw on, and are they reconciled daily?",
+    "For invoice-backed loans, who checks that the invoice corresponds to a real transaction?"
+   ],
+   "soWhat": "Use this case when someone asks why a platform needs borrower matching, segregated collection accounts and independent reconciliation. Each alleged failure here is a control an investor will now ask about by name. It is also a strong candidate for AI assistance: spotting linked identities and invoices with no trace elsewhere is pattern work.",
+   "sources": [
+    {
+     "title": "Bos KoinWorks Didakwa Terlibat Penyaluran Pinjaman Fiktif Lewat BRI",
+     "publisher": "Katadata",
+     "url": "https://katadata.co.id/digital/fintech/6b11fec8117b1/bos-koinworks-didakwa-terlibat-penyaluran-pinjaman-fiktif-lewat-bri"
+    },
+    {
+     "title": "3 Eks Petinggi KoinWorks Didakwa Rugikan Negara Rp 185 M",
+     "publisher": "Detik",
+     "url": "https://news.detik.com/berita/d-8781351/3-eks-petinggi-koinworks-didakwa-rugikan-negara-rp-185-m"
+    },
+    {
+     "title": "6 Terdakwa Korupsi Kredit KoinWorks Didakwa Rugikan Negara Rp 185,2 Miliar",
+     "publisher": "Bisnis Terkini",
+     "url": "https://bisnisterkini.com/detail/594832/6-terdakwa-korupsi-kredit-koinworks-didakwa-rugikan-negara-rp-1852-miliar"
+    },
+    {
+     "title": "Peminat Pinjol Meningkat, Ini Daftar Fintech Resmi & Berizin OJK Per Desember 2026",
+     "publisher": "Kontan",
+     "url": "https://amp.kontan.co.id/news/peminat-pinjol-meningkat-ini-daftar-fintech-resmi-berizin-ojk-per-desember-2026"
+    }
+   ],
+   "background": [
+    {
+     "name": "KoinWorks and KoinP2P",
+     "about": "Online lending platforms run by PT Lunaria Annua Teknologi, which arrange loans funded by banks and other lenders. The company appears on the regulator's list of 94 licensed online lenders dated 13 November 2026. We did not find a current figure for its loan book.",
+     "source": {
+      "publisher": "Kontan",
+      "url": "https://amp.kontan.co.id/news/peminat-pinjol-meningkat-ini-daftar-fintech-resmi-berizin-ojk-per-desember-2026"
+     }
+    },
+    {
+     "name": "Bank Rakyat Indonesia (BRI)",
+     "about": "A state-owned Indonesian bank and the funder in this case. Because the state owns it, losses on its loans can be prosecuted as losses to the state, which is why this is a corruption trial and not only a commercial dispute. We did not check a size figure."
+    },
+    {
+     "name": "Loan channelling",
+     "about": "An arrangement where a bank provides the money and a platform originates and services the loans. It is one of the main ways Indonesia's online lenders are funded. The funder relies on the platform's checks and on its handling of repayments, which are the two points this case turns on."
+    },
+    {
+     "name": "Corruption court (Tipikor)",
+     "about": "Indonesia's special court for corruption cases, here sitting at the Central Jakarta District Court. Cases are brought by state prosecutors, in this one from the Attorney General's Office. A first hearing reads the charges; evidence and defence follow over later sessions."
+    },
+    {
+     "name": "OJK",
+     "about": "Otoritas Jasa Keuangan, Indonesia's Financial Services Authority, which licenses and supervises banks, finance companies and online lenders. Its directory of 13 November lists 94 licensed online lending platforms. It has made no statement on this case in the reports we read.",
+     "source": {
+      "publisher": "Kontan",
+      "url": "https://amp.kontan.co.id/news/peminat-pinjol-meningkat-ini-daftar-fintech-resmi-berizin-ojk-per-desember-2026"
+     }
+    }
+   ]
+  },
+  {
+   "id": "malaysia-first-bnpl-licence-goes-to-spaylater",
+   "time": "07:03",
+   "kind": "story",
+   "section": "market",
+   "headline": "Malaysia: first BNPL licence goes to SPayLater",
+   "dek": "Four days after the deadline to apply, Shopee's pay-later arm is the only buy now, pay later provider on the new regulator's public register.",
+   "keyPoints": [
+    "Monee Capital Malaysia, which runs SPayLater, has received Malaysia's first buy now, pay later licence, Fintech News Malaysia reported on 4 December.",
+    "On that day it was the only pay-later provider shown as licensed on the Consumer Credit Commission's public register.",
+    "The deadline for existing providers to apply was 30 November. How many applied has not been published in the reports we read.",
+    "Pay-later debt stood at RM6.6 billion at the end of June across 9.2 million active accounts, with 3.3% overdue, the finance ministry told parliament."
+   ],
+   "body": [
+    "Malaysia's new consumer credit regime has its first licensed pay-later provider. Monee Capital Malaysia Sdn Bhd, the company behind SPayLater, has received the country's first buy now, pay later (BNPL) licence from the Consumer Credit Commission, Fintech News Malaysia, a trade publication, reported on 4 December. SPayLater is the instalment service offered through Shopee, the online marketplace, and its payments arm ShopeePay.",
+    "The publication checked the commission's public register. On 4 December SPayLater was the only BNPL provider listed there as licensed, with its status shown as valid. We could not open the register ourselves.",
+    "The licence is the first visible result of a regime that came into force this year. The Consumer Credit Act 2025 took effect on 1 March 2026 and created the commission, known by its Malay initials SKP. Until then, pay-later firms that were not banks had no dedicated regulator. Licensing opened on 1 June, and existing providers were given until 30 November to apply, as we reported on 26 November. Licensed firms must run credit checks before approving a customer and follow the commission's conduct standards.",
+    "The market being licensed is growing fast. In the first half of 2026 Malaysians made 173.9 million pay-later transactions worth RM14.7 billion, the finance ministry told parliament on 19 October, as Entrepreneur Asia Pacific reported. Debt outstanding was RM6.6 billion at the end of June across 9.2 million active accounts, and 3.3% of it was overdue. Three months earlier the ministry's figures were 8 million account holders, RM5.3 billion outstanding and 3.4% overdue, the Malay Mail reported."
+   ],
+   "deeper": [
+    {
+     "title": "The numbers, set against each other",
+     "body": "Outstanding pay-later debt rose from RM5.3 billion in the first quarter to RM6.6 billion at the end of June, roughly a quarter more in three months, while the overdue share was about flat at 3.4% and then 3.3%. For comparison, the overdue rate on Malaysian credit cards was 3.9% in June, according to central bank figures cited in a sponsored article in The Star that reported a survey by SPayLater and the state debt-counselling agency. Pay-later is still a sliver of the whole: the commission puts it at 0.4% of household debt as of June. The caution is that a book growing this fast flatters its own overdue rate, because new loans have not had time to go bad."
+    },
+    {
+     "title": "What a licence changes for funders",
+     "body": "For a lender or investor funding pay-later receivables, the licence is a new eligibility question. A provider that applied by the deadline may be operating lawfully while it waits; one that did not may not be. The reports do not say what happens to firms that missed the date, and the penalty provisions were not in the pages we could open. Funding is already moving with the rules. On 30 October Fingular, a Singapore-based digital lender, announced a $20 million private credit line from Silverstreak, a Singapore credit manager, to expand consumer loans and pay-later in Malaysia. The terms were not disclosed. Deals of that kind will now carry a condition about licence status."
+    }
+   ],
+   "counter": "Being first on the register is not the same as being the only firm that will be licensed. It may show only the order in which applications were processed, and the largest marketplace's lender was always likely to be early. The survey figures that make pay-later look benign come from a study SPayLater itself co-ran, published as sponsored content.",
+   "watch": [
+    "Further names on the commission's register over the coming weeks.",
+    "Any statement from the commission on providers that did not apply by 30 November.",
+    "Second-half 2026 pay-later figures, which will show whether the overdue rate holds as growth slows."
+   ],
+   "ask": [
+    "For each Malaysian originator we might fund, what is its status on the commission's register today?",
+    "Does our eligibility wording cover a provider whose licence application is pending?"
+   ],
+   "soWhat": "If Malaysia is on the list of markets to enter, add licence status under the Consumer Credit Act to originator due diligence and to eligibility criteria now. Ask for overdue rates by month of origination, not for the whole book, so that growth does not hide the trend.",
+   "sources": [
+    {
+     "title": "SPayLater Secures Malaysia's First BNPL Licence Under Consumer Credit Act",
+     "publisher": "Fintech News Malaysia",
+     "url": "https://fintechnews.my/62836/fintech-lending-malaysia/spaylater-first-bnpl-licence-malaysia/"
+    },
+    {
+     "title": "Credit providers, credit service providers require licensing, registration effective June 1",
+     "publisher": "Ministry of Finance Malaysia (Bernama)",
+     "url": "https://mof.gov.my/portal/en/news/press-citations/credit-providers-credit-service-providers-require-licensing-registration-effective-june-1"
+    },
+    {
+     "title": "Finance Ministry: BNPL users hit eight million as outstanding balances reach RM5.3b",
+     "publisher": "Malay Mail",
+     "url": "https://www.malaymail.com/news/malaysia/2026/07/16/finance-ministry-bnpl-users-hit-eight-million-as-outstanding-balances-reach-rm53b/227761"
+    },
+    {
+     "title": "Fingular Secures $20 Mn Private Credit Line as Malaysia Tightens Lending Rules",
+     "publisher": "Entrepreneur Asia Pacific",
+     "url": "https://apac.entrepreneur.com/business-news/fingular-secures-20-mn-private-credit-line-as-malaysia-tightens-lending-rules"
+    },
+    {
+     "title": "BNPL bridges credit access gap for over 70% of users, SPayLater-AKPK survey finds",
+     "publisher": "The Star (sponsored)",
+     "url": "https://www.thestar.com.my/starpicks/2026/12/02/bnpl-bridges-credit-access-gap-for-over-70-of-users-spaylater-akpk-survey-finds"
+    }
+   ],
+   "background": [
+    {
+     "name": "SPayLater and Monee Capital",
+     "about": "SPayLater is the buy now, pay later service offered to shoppers on Shopee, one of Southeast Asia's largest online marketplaces. Monee Capital Malaysia is the company that operates it there. The reports give no figure for its loan book; it surveyed 18,100 of its own users in mid-2026.",
+     "source": {
+      "publisher": "The Star (sponsored)",
+      "url": "https://www.thestar.com.my/starpicks/2026/12/02/bnpl-bridges-credit-access-gap-for-over-70-of-users-spaylater-akpk-survey-finds"
+     }
+    },
+    {
+     "name": "Consumer Credit Commission (SKP)",
+     "about": "Malaysia's new regulator for non-bank consumer credit, created by the Consumer Credit Act 2025. It licenses pay-later, leasing and factoring firms and registers debt collectors. Its executive chairman is Abu Hassan Alshari Yahaya, The Star reported in June. It is under a year old and its enforcement record is untested.",
+     "source": {
+      "publisher": "Ministry of Finance Malaysia (Bernama)",
+      "url": "https://mof.gov.my/portal/en/news/press-citations/credit-providers-credit-service-providers-require-licensing-registration-effective-june-1"
+     }
+    },
+    {
+     "name": "Consumer Credit Act 2025",
+     "about": "The Malaysian law, in force since 1 March 2026, that brought non-bank consumer lenders under licensing for the first time. For a funder it defines which originators may lawfully lend. Licensing opened on 1 June 2026 with a six-month window for existing firms.",
+     "source": {
+      "publisher": "Ministry of Finance Malaysia (Bernama)",
+      "url": "https://mof.gov.my/portal/en/news/press-citations/credit-providers-credit-service-providers-require-licensing-registration-effective-june-1"
+     }
+    },
+    {
+     "name": "Malaysia's BNPL market",
+     "about": "Buy now, pay later lets a shopper split a purchase into instalments, usually through an app. In Malaysia it had 9.2 million active accounts and RM6.6 billion outstanding at the end of June 2026, the finance ministry said. That is about 0.4% of household debt, small but growing quickly.",
+     "source": {
+      "publisher": "Entrepreneur Asia Pacific",
+      "url": "https://apac.entrepreneur.com/business-news/fingular-secures-20-mn-private-credit-line-as-malaysia-tightens-lending-rules"
+     }
+    }
+   ]
+  },
+  {
+   "id": "philippines-inflation-eases-to-7-4-percent",
+   "time": "07:03",
+   "kind": "story",
+   "section": "market",
+   "headline": "Philippines: inflation eases to 7.4%",
+   "dek": "November's figure came in near the bottom of the central bank's forecast range, but the governor still calls a rate rise on 17 December more likely than not.",
+   "number": {
+    "value": "7.4%",
+    "caption": "Philippine consumer price inflation in November 2026, year on year, as reported by the Daily Tribune from the statistics authority's release of 4 December. It was 7.8% in October and 1.5% in November 2025.",
+    "source": {
+     "title": "November inflation slows to 7.4%, remains elevated",
+     "publisher": "Daily Tribune",
+     "url": "https://tribune.net.ph/2026/12/04/november-inflation-slows-to-74-remains-elevated"
+    }
+   },
+   "keyPoints": [
+    "Philippine inflation slowed to 7.4% in November from 7.8% in October. A year earlier it was 1.5%.",
+    "For the poorest 30% of households it was 9.1%, down from 9.5%. Core inflation held at 5.4%.",
+    "The central bank's policy rate is 5.5% after four rises since March. Its next decision is on 17 December.",
+    "Governor Eli Remolona said on 2 December that a rise is more likely. One bank economist expects a quarter point, to 5.75%."
+   ],
+   "body": [
+    "Philippine inflation has turned down from its peak without coming close to comfortable. Consumer prices rose 7.4% in the year to November, the statistics authority reported on 4 December, down from 7.8% in October, which had been a three-year high. A year earlier the rate was 1.5%. The figures are as reported by the Daily Tribune and the Philippine Canadian Inquirer; the authority's own page did not show the release when we looked.",
+    "The central bank, Bangko Sentral ng Pilipinas or BSP, had forecast a range of 7.2% to 8.2%, so the result sits near the bottom. Fuel did most of the work. Annual inflation in petrol fell from 51.1% to 32.1% and in diesel from 62.4% to 49.6%. The BSP also pointed to falling rice prices as the wet-season harvest came in, and to slower rises for fish and vegetables.",
+    "Two figures show why the relief is partial. Core inflation, which strips out the most volatile food and energy items, did not move from 5.4%. And for the poorest 30% of households inflation was 9.1%, down from 9.5% but still 1.7 points above the national rate. Inflation has averaged 5.8% over the first eleven months of the year, against a government target range of 2% to 4%.",
+    "The policy rate stands at 5.5% after a half-point rise on 22 October, the fourth rise in a row since early March. The Monetary Board meets for the last time this year on 17 December. Governor Eli Remolona told reporters on 2 December, before the figure, that a rise was more likely and that it depended on the data. Emilio Neri, lead economist at Bank of the Philippine Islands, expects a quarter-point rise to 5.75%. The BSP says it expects inflation to stay above target until 2028 because of the oil shock from the Middle East."
+   ],
+   "deeper": [
+    {
+     "title": "Why the poorest 30% figure matters",
+     "body": "Small unsecured loans and pay-later credit in the Philippines are taken mostly by lower-income borrowers, and their inflation rate is the one that decides how much is left to repay with. At 9.1% it means a household that spent 20,000 pesos a month a year ago now needs about 21,800 for the same basket, which is our arithmetic, not a reported figure. That gap comes out of whatever was going to service debt. Earlier this week we reported bad loans at Philippine digital lenders at 11.9% and regulators turning their attention to non-bank lenders. A slower headline rate does not undo a year in which prices rose much faster than most wages. Mr Neri expects the headline rate to stay near 7% until February and above 4% possibly until the third quarter of 2027."
+    },
+    {
+     "title": "What another rate rise would do",
+     "body": "A rise on 17 December would be the fifth this year. Its first effect is on lenders' own funding, because finance companies and online lenders borrow from banks at rates that follow the policy rate. Borrowers on existing fixed-rate loans feel nothing until they borrow again. So the squeeze lands first on the margins of lenders that cannot pass the cost on. That is general reasoning, not a reported figure. The second effect is on the currency. A related headline on the Tribune's site put the peso at 64.148 to the dollar on 3 December, which it called a session low; we did not read that report. Higher rates support the peso, which is part of why the governor leans towards acting even as inflation eases."
+    }
+   ],
+   "counter": "The case for holding is that the peak has passed, fuel is doing the central bank's work for it, and four rises have yet to feed through fully. A Daily Tribune headline of 10 November has an official named Balisacan saying the fight against inflation must go together with a push for growth; we did not open that report. Mr Neri adds a risk in the other direction: a strong El Niño could push food prices up again.",
+   "watch": [
+    "17 December: the Monetary Board's last rate decision of the year.",
+    "Early January: December inflation, which will include holiday demand.",
+    "Bank lending and bad-loan data for November, for any sign that higher rates are slowing consumer credit."
+   ],
+   "soWhat": "If the Philippines is a target market, stress repayment assumptions on the 9.1% figure for poorer households, not the 7.4% headline. Ask any originator there how quickly its own funding costs reprice after a rate rise and how much of that it can pass on.",
+   "sources": [
+    {
+     "title": "November inflation slows to 7.4%, remains elevated",
+     "publisher": "Daily Tribune",
+     "url": "https://tribune.net.ph/2026/12/04/november-inflation-slows-to-74-remains-elevated"
+    },
+    {
+     "title": "Philippine inflation slows to 7.4% in November as fuel price pressures ease",
+     "publisher": "Philippine Canadian Inquirer",
+     "url": "https://canadianinquirer.net/2026/12/04/philippine-inflation-slows-to-7-4-in-november-as-fuel-price-pressures-ease/"
+    },
+    {
+     "title": "Balisacan: BSP inflation fight must go with growth push",
+     "publisher": "Daily Tribune",
+     "url": "https://tribune.net.ph/2026/11/10/20261110balisacan-bsp-inflation-fight-must-go-with-growth-push-2"
+    }
+   ],
+   "background": [
+    {
+     "name": "Bangko Sentral ng Pilipinas (BSP)",
+     "about": "The Philippine central bank. Its Monetary Board sets the policy interest rate, now 5.5%, and it supervises banks and many non-bank lenders. Its rate decisions feed through to the funding cost of every consumer lender in the country.",
+     "source": {
+      "publisher": "Philippine Canadian Inquirer",
+      "url": "https://canadianinquirer.net/2026/12/04/philippine-inflation-slows-to-7-4-in-november-as-fuel-price-pressures-ease/"
+     }
+    },
+    {
+     "name": "Eli Remolona",
+     "about": "Governor of the BSP and chair of its Monetary Board. His public remarks before a meeting are the clearest guide to the decision, and he has overseen four rate rises since March 2026. He said on 2 December that a further rise was more likely."
+    },
+    {
+     "name": "Philippine Statistics Authority",
+     "about": "The government agency that compiles the consumer price index and publishes inflation each month, including a separate rate for the poorest 30% of households. That second figure is the more relevant one for small-ticket consumer credit."
+    },
+    {
+     "name": "Core inflation",
+     "about": "Inflation with the most volatile food and energy items removed, used to judge the underlying trend. It held at 5.4% in November while the headline fell, which suggests price pressure has spread beyond fuel and is why the central bank remains cautious.",
+     "source": {
+      "publisher": "Daily Tribune",
+      "url": "https://tribune.net.ph/2026/12/04/november-inflation-slows-to-74-remains-elevated"
+     }
+    },
+    {
+     "name": "Emilio Neri",
+     "about": "Lead economist at Bank of the Philippine Islands, a large Philippine bank, quoted by the Daily Tribune. His expectation of a quarter-point rise is a private forecast, not guidance from the central bank."
+    }
+   ]
+  },
+  {
+   "id": "model-selection",
+   "time": "07:03",
+   "kind": "deepdive",
+   "headline": "Model selection",
+   "dek": "So far: the loop, tools, context, memory, retrieval, planning, evaluation, guardrails, human approval, tracing, and cost and latency. Today: which model to use. The answer is rarely the newest or the top of a league table. It is the cheapest model, at the lowest effort setting, that passes your own test on your own task, written down and pinned so that it cannot change without you knowing.",
+   "steps": [
+    {
+     "title": "Start with the task, not the model",
+     "body": "A model is chosen for a job, so the job comes first. Write down what the task is, what a right answer looks like and how wrong it is allowed to be. Then collect real examples with known answers: a test set. Anthropic's guide to choosing a model calls a good evaluation set the most important step in the process, and lists four things to weigh once you have it: capability, speed, cost and effort. Take extracting fields from loan agreements. The test set might be 200 past agreements with the correct values already keyed, including the awkward ones with handwritten amendments. Without it, every later choice is an opinion. Teams that skip this step end up choosing by reputation, and cannot tell whether a cheaper model would have done the same work."
+    },
+    {
+     "title": "Small first or big first",
+     "body": "Anthropic's guide describes two starting points. Efficiency-first: begin with the smallest, cheapest model, test it, and move up only where it shows a specific gap. This suits high-volume, simple work and anything where a person is waiting. Capability-first: begin with a strong model, get the prompt and the task right, confirm it passes, then try to step down in cost. This suits complex reasoning and work where accuracy matters more than price. For a servicing use, classifying incoming borrower emails by topic is a small-first task. Drafting a response to a regulator's query is a big-first task. What breaks without a deliberate choice is the budget in one direction and the accuracy in the other: a strong model sorting emails wastes money, a small model drafting to a regulator wastes credibility."
+    },
+    {
+     "title": "Turn the effort dial first",
+     "body": "Current models have an effort setting that controls how much reasoning they do before answering. Higher effort means better answers on hard problems, more tokens and a longer wait. Anthropic's guide calls effort often a better lever than switching models, and OpenAI's guide gives the matching rule: keep the lightest setting that meets your quality bar, and find it by running the same tasks at two settings. So the choice has two dimensions, model and effort, and the middle of the grid is often the answer. A mid-sized model at medium effort may pass a covenant-checking test that the small model fails and the large model passes at several times the cost. Without testing the dial, teams jump a whole model tier to fix a problem that one notch of effort would have solved."
+    },
+    {
+     "title": "Read league tables with care",
+     "body": "Public rankings are useful for a shortlist and misleading for a decision. They test general tasks, not yours, and they report a score without the cost of earning it. A model released this week shows the gap. Alibaba's Qwen4-35B-A3B scores 25 on Artificial Analysis's intelligence index against a median of 9 for its class, at a fifth of the median input price. The same page shows it wrote 175 million tokens to finish the tests against a median of 95.9 million, and took 14.3 minutes per task against 5.3. Good value overnight, poor value for someone waiting on screen. For a pool-tape extraction, none of those tests involves a loan tape. A league-table choice that ignores this buys a model that is excellent at someone else's work."
+    },
+    {
+     "title": "Be wary of automatic routing",
+     "body": "A router picks a model per request, to send easy work to a cheap model. The evidence that routers choose well is weak. A 2026 preprint tested six commercial routers against random choice at the same cost, and none did better. A January 2026 benchmark found several routing methods could not reliably beat always using the single best model. The difficulty is that a router must guess from the question alone whether a cheap model will cope. Two approaches do hold up. Fix one model per task, chosen by test. Or, where the work has a cheap and honest check, let the small model try and escalate on failure: a waterfall calculation that must tie to the cash received is such a check. Without one, routing adds a moving part that also makes it harder to say which model produced a given output."
+    },
+    {
+     "title": "Pin the version, plan for exit",
+     "body": "Models are withdrawn and replaced. Anthropic's policy promises at least 60 days' notice before a public model is retired; its table shows one model deprecated on 23 November 2026 for retirement on 22 January 2027. A model name without a date can also be an alias that moves to a newer version. So record the exact, dated version and use only that. The FINOS AI governance framework for financial services calls this version pinning and adds the rest of the discipline: an inventory of models in use, a tested upgrade process with a way back, and the version logged against every output. Bank model-risk rules have long said that validation applies equally to models bought from vendors. An investor report drafted by one model in March and a different one in April, with nobody told, is the failure this prevents."
+    }
+   ],
+   "pitfalls": [
+    {
+     "title": "Choosing by reputation",
+     "body": "The newest or most talked-about model is adopted for everything. Costs rise, and nobody can say whether a smaller model would have passed, because there is no test set to try it on."
+    },
+    {
+     "title": "Trusting the league table",
+     "body": "A model is picked for its public score. On the firm's own documents, with local-language clauses and scanned amendments, it does worse than a lower-ranked model that was never tried."
+    },
+    {
+     "title": "The alias that moved",
+     "body": "The system calls a model by a general name. The supplier points that name at a new version. Outputs shift slightly, a reconciliation starts failing, and the change log shows nothing because nothing was deployed."
+    },
+    {
+     "title": "A router nobody tested",
+     "body": "Automatic model selection is switched on to save money. Hard cases go to the weak model as often as easy ones, accuracy drops, and the audit trail no longer shows one model per task."
+    },
+    {
+     "title": "Sixty days is short",
+     "body": "A retirement notice arrives. The team has no stored test set and no upgrade procedure, so the replacement model goes live unvalidated in the last week before the old one is switched off."
+    }
+   ],
+   "example": {
+    "title": "Choosing a model for loan-tape checks",
+    "rows": [
+     {
+      "actor": "Person",
+      "text": "An analyst needs an agent to check each new loan tape against 30 eligibility rules."
+     },
+     {
+      "actor": "Person",
+      "text": "She builds a test set: 150 past tapes with every breach already marked by hand."
+     },
+     {
+      "actor": "Harness",
+      "text": "Runs the smallest model at low effort. It finds 81% of marked breaches. The bar is 98%."
+     },
+     {
+      "actor": "Harness",
+      "text": "Runs the mid-sized model at medium effort. It finds 99%, at about a fifth of the top model's cost."
+     },
+     {
+      "actor": "Person",
+      "text": "She records the model's exact dated version in the model inventory with the test results."
+     },
+     {
+      "actor": "Harness",
+      "text": "A supplier update tries to move the agent to a newer version. The pin refuses it.",
+      "state": "held"
+     },
+     {
+      "actor": "Harness",
+      "text": "Reruns the 150 tapes on the new version. It finds 99% again. The result is filed."
+     },
+     {
+      "actor": "Person",
+      "text": "A second reviewer approves the upgrade. The inventory and the trace now show the new version.",
+      "state": "done"
+     }
+    ]
+   },
+   "forRequirements": [
+    "Each AI use case names the model and the exact dated version it uses, and the effort setting. General model names or aliases that can change without notice are not used in production.",
+    "A model, version or effort setting is selected only on the result of an agreed test set drawn from the firm's own data, with a stated pass mark. Public benchmark scores may inform a shortlist and are not accepted as evidence of fitness.",
+    "A change of model or version, including one made by a supplier or by automatic routing, is treated as a change under change control: the test set is rerun, the result is approved by someone other than the proposer, and a rollback path exists.",
+    "The model and version used are logged against every output, and a current inventory lists each model in use, its owner, its supplier's stated retirement date and the date its test set was last run.",
+    "Suppliers of AI products disclose the underlying model and version, give written notice of at least 60 days before changing it, and provide access to test the replacement before it goes live.",
+    "Automatic model routing is used only where each routed task has an automated check on the answer, and its accuracy and cost are reported against a single fixed model on the same test set."
+   ],
+   "quiz": {
+    "question": "A supplier's AI product, which drafts your monthly servicer report commentary, starts producing noticeably different wording. Nothing was deployed on your side. What is the most likely cause, and which requirement would have caught it?",
+    "options": [
+     "The prompt cache expired; require longer cache lifetimes",
+     "The underlying model or version changed; require version pinning and notice of model changes",
+     "The analysts changed their instructions; require training",
+     "The model's context window filled up; require compaction"
+    ],
+    "answer": 1,
+    "explanation": "When output changes with no deployment, the usual cause is that the model behind the product was updated or the name it was called by now points to a newer version. Pinning the exact dated version, logging the version against each output and requiring notice before a supplier changes it would have turned the surprise into a planned test. A cache affects cost, not wording, and the other two would show up as changes on your own side."
+   },
+   "further": [
+    {
+     "title": "Choosing the right model",
+     "publisher": "Anthropic",
+     "url": "https://platform.claude.com/docs/en/about-claude/models/choosing-a-model",
+     "why": "The two starting strategies and the case for building an evaluation set first, in two pages. Supplier material, written around its own models."
+    },
+    {
+     "title": "AI Model Version Pinning (MI-10)",
+     "publisher": "FINOS AI Governance Framework",
+     "url": "https://air-governance-framework.finos.org/mitigations/mi-10_ai-model-version-pinning.html",
+     "why": "An open framework written for financial services. Lists what to ask of a supplier and what to do internally, in language that drops into a requirements document."
+    },
+    {
+     "title": "Dynamic LLM Routers are Often Misguided",
+     "publisher": "arXiv",
+     "url": "https://arxiv.org/abs/2610.02762",
+     "why": "The coin-flip test for routers, with the four habits that make routers choose badly. A company preprint on benchmark questions."
+    },
+    {
+     "title": "Model deprecations",
+     "publisher": "Anthropic",
+     "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
+     "why": "Shows what a retirement schedule looks like in practice: the life-cycle stages, the notice period and dated examples."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Choosing the right model",
+     "publisher": "Anthropic",
+     "url": "https://platform.claude.com/docs/en/about-claude/models/choosing-a-model"
+    },
+    {
+     "title": "Model selection",
+     "publisher": "OpenAI",
+     "url": "https://developers.openai.com/api/docs/guides/model-selection"
+    },
+    {
+     "title": "Model deprecations",
+     "publisher": "Anthropic",
+     "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations"
+    },
+    {
+     "title": "AI Model Version Pinning (MI-10)",
+     "publisher": "FINOS AI Governance Framework",
+     "url": "https://air-governance-framework.finos.org/mitigations/mi-10_ai-model-version-pinning.html"
+    },
+    {
+     "title": "SR 11-7: Guidance on Model Risk Management",
+     "publisher": "US Federal Reserve",
+     "url": "https://www.federalreserve.gov/supervisionreg/srletters/sr1107.htm"
+    },
+    {
+     "title": "SR 26-2: Revised Guidance on Model Risk Management",
+     "publisher": "US Federal Reserve",
+     "url": "https://www.federalreserve.gov/supervisionreg/srletters/sr2602.htm"
+    },
+    {
+     "title": "Qwen4 35B A3B: Intelligence, Performance and Price Analysis",
+     "publisher": "Artificial Analysis",
+     "url": "https://artificialanalysis.ai/models/qwen4-35b-a3b"
+    },
+    {
+     "title": "Dynamic LLM Routers are Often Misguided",
+     "publisher": "arXiv",
+     "url": "https://arxiv.org/abs/2610.02762"
+    },
+    {
+     "title": "LLMRouterBench: A Massive Benchmark and Unified Framework for LLM Routing",
+     "publisher": "arXiv",
+     "url": "https://arxiv.org/abs/2601.07206"
+    }
+   ],
+   "background": [
+    {
+     "name": "FINOS AI Governance Framework",
+     "about": "An open-source framework of AI risks and mitigations written for financial services and published under an open licence. Its entry on version pinning sets out what to require of suppliers and what to do internally. It is guidance from an industry body, not a regulation."
+    },
+    {
+     "name": "SR 11-7 and SR 26-2",
+     "about": "US bank guidance on model risk management. SR 11-7, issued in April 2011, said validation applies equally to models bought from vendors. It was replaced on 17 April 2026 by SR 26-2, which stresses a risk-based approach and is aimed mainly at banks with over $30 billion in assets. We did not read the new guidance's attachment.",
+     "source": {
+      "publisher": "US Federal Reserve",
+      "url": "https://www.federalreserve.gov/supervisionreg/srletters/sr2602.htm"
+     }
+    }
+   ]
+  },
+  {
+   "id": "version-pinning",
+   "time": "07:03",
+   "kind": "plain",
+   "headline": "Version pinning",
+   "jargon": "Binding a production workload to an immutable, dated model snapshot identifier instead of a floating alias, with upgrades gated by regression evaluation.",
+   "stair": "Version pinning means naming the exact model you tested, so nobody can swap it unannounced.",
+   "simple": "AI suppliers improve and replace their models all the time, and a general model name can quietly start pointing at a newer one. A pinned system asks for one specific, dated version and keeps getting that version until someone on your side decides to move, after rerunning the tests. The supplier will still retire old versions eventually, so pinning buys notice and control, not permanence.",
+   "analogy": "A deal's cashflow model is signed off on one version of the spreadsheet. Nobody is allowed to open it one morning and find that the formulas were improved overnight. A new version may well be better, but it becomes the official one only after it has been checked against the old results and approved."
+  }
+ ]
+}
