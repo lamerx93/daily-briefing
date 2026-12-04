@@ -1539,6 +1539,136 @@
    "stair": "Prompt caching is a discount for sending the model the same opening text again.",
    "simple": "An agent sends its instructions and reference material with every call. If that opening part is identical to what the supplier processed a few minutes ago, the supplier reuses its earlier work and charges a fraction of the normal price, a tenth or less on current price lists. Change one character near the start and the discount is lost for everything after it.",
    "analogy": "A law firm's standard terms. The first time, a lawyer reads all forty pages and bills for it. For the next deal on the same terms, they read only the schedule that changed and bill a fraction. But if someone edits clause 2, the lawyer must read everything from clause 2 onward again, at the full rate."
+  },
+  {
+   "id": "india-rbi-raises-rate-half-point-to-6",
+   "time": "13:41",
+   "kind": "story",
+   "section": "market",
+   "headline": "India: RBI raises rate half a point to 6%",
+   "dek": "India's central bank doubled the rise markets expected, lifting its policy rate to 6% as inflation broke its 6% ceiling, and said nothing on relief for gold lenders.",
+   "keyPoints": [
+    "The Reserve Bank of India raised its repo rate by 50 basis points to 6% on 4 December, after a quarter-point rise in October.",
+    "Polls relayed before the meeting expected a quarter-point rise to 5.75%. Five of six committee members voted for the larger move, one for 25 points.",
+    "Headline inflation is above the 6% upper limit of the RBI's target band. The governor expects it to stay above or near 6% for three quarters.",
+    "Reports of the statement show no measure on gold loans, non-bank lenders or unsecured credit, so lenders' request for six months' grace is still unanswered."
+   ],
+   "body": [
+    "The Reserve Bank of India, the country's central bank known as the RBI, raised its main policy rate, the repo rate, by 50 basis points to 6% on Friday 4 December. A basis point is a hundredth of a percentage point. Governor Sanjay Malhotra announced the decision at 10:00 India time. The stance stays \"calibrated tightening\", which signals that further rises depend on the data.",
+    "The move was twice what was expected. Polls relayed by Indian brokers before the meeting pointed to a quarter-point rise to 5.75%. Upstox, an Indian broker whose live blog covered the statement, reports a vote of five to one, with one member, Nagesh Kumar, preferring 25 points. Gulf News puts the deposit floor, the standing deposit facility, at 5.75%, and the ceiling, the marginal standing facility, at 6.25%.",
+    "The reason is inflation. Headline consumer prices are rising faster than the 6% upper limit of the RBI's 2% to 6% target band. Core inflation, which strips out food and fuel, rose from 3.7% at the start of the year to 4.5% in October, the governor said. He expects inflation to stay above or close to 6% for the next three quarters. Upstox gives a projected path of 6.3% for October to December and 6.1% for January to March. In October the RBI had forecast 6% and 5.7% for the same quarters, according to Gulf News.",
+    "Growth is not the worry. The RBI lifted its growth forecast for the year to March 2027 to 7.5%, reports relayed from the Times of India say. Oil and gold prices have eased since October, the RBI noted, while the dollar has strengthened. Gulf News says the governor promised to curb excessive swings in the rupee while letting it adjust to fundamentals.",
+    "Coverage of the statement shows no measure for gold loans, non-bank lenders, microfinance or unsecured credit. The only new rule reported lets non-resident Indians invest in all corporate debt open to foreign portfolio investors, with no limit. We read news reports of the decision, not the RBI's own statement, which we could not reach in this run."
+   ],
+   "deeper": [
+    {
+     "title": "What a 6% repo does to lenders",
+     "body": [
+      "The repo rate is what banks pay to borrow overnight from the RBI, and it sets the floor for what they charge each other and lend at. Two rises since October total 75 basis points, from 5.25% to 6%.",
+      "Non-bank lenders feel this twice. They borrow from banks and in the bond market, so their funding cost rises within weeks, while many of their loans carry fixed rates. The gap between what they earn and what they pay narrows until older loans run off. Upstox headlines report government bond yields rising to 7.33% after the decision; we did not read that report in full. A Times of India estimate shows the household side: on a 15-year home loan, a half-point rise adds 11 to 13 months if the monthly payment is unchanged."
+     ]
+    },
+    {
+     "title": "Why the gold loan question matters",
+     "body": "On 3 December Reuters reported that banks and non-bank lenders had asked the RBI for six months' grace before gold falls force them to auction pledged jewellery. Policy statements sometimes carry such measures, and this one did not, by every report we read. That leaves lenders with two pressures at once: costlier funding from the rate rise, and collateral worth less than when loans were made, since the loan-to-value cap now has to hold for the life of a loan. The RBI has not said it will reply, or when. A separate circular could still come."
+    }
+   ],
+   "timeline": [
+    {
+     "date": "Feb 2026",
+     "event": "The RBI holds the repo rate at 5.25%."
+    },
+    {
+     "date": "1 Apr 2026",
+     "event": "Gold loan loan-to-value caps must now hold for the whole life of each loan."
+    },
+    {
+     "date": "Oct 2026",
+     "event": "The RBI raises the repo rate 25 points to 5.50%, its first rise since February 2023, and turns to calibrated tightening."
+    },
+    {
+     "date": "3 Dec 2026",
+     "event": "Reuters reports lenders asking for six months' grace on gold loan auctions."
+    },
+    {
+     "date": "4 Dec 2026",
+     "event": "The RBI raises the repo rate 50 points to 6%, its first half-point rise since September 2022."
+    }
+   ],
+   "counter": "One of the six committee members, Nagesh Kumar, voted for a quarter point instead, Upstox reports; his reasons will appear in the minutes. The governor himself raised growth forecasts and noted that oil and gold prices had eased, which some will read as a case for waiting before moving this hard.",
+   "watch": [
+    "The minutes of this meeting, which the RBI publishes about two weeks after each decision and which will give each member's reasoning.",
+    "Any RBI circular answering lenders' request for six months' grace on gold loan auctions.",
+    "India's November consumer price figures, due in mid-December.",
+    "24 December: the reported date of Fedbank Financial Services' gold auction."
+   ],
+   "ask": [
+    "How much of your Indian funding reprices within three months of a policy rate change?",
+    "What share of your gold loan book is now above the loan-to-value cap?",
+    "How would a further 50 basis points change the excess spread in your Indian pools?"
+   ],
+   "soWhat": "If you look at Indian consumer pools, rerun funding cost and excess spread at a 6% repo with room for more. Check how fast originators' bank lines reprice. The silence on gold loan relief keeps auction risk alive, so watch early arrears in rural and microfinance pools.",
+   "sources": [
+    {
+     "title": "RBI MPC December meeting 2026 live updates",
+     "publisher": "Upstox",
+     "url": "https://upstox.com/news/market-news/economy/rbi-mpc-meeting-live-updates-governor-sanjay-malhotra-speech-address-highlights-repo-rate-december-4-2026/liveblog-204453/"
+    },
+    {
+     "title": "RBI hikes repo rate 50 bps to 6% as inflation busts cap",
+     "publisher": "Gulf News",
+     "url": "https://gulfnews.com/business/rbi-hikes-repo-rate-50-bps-to-6-as-inflation-busts-cap-1.500770926"
+    },
+    {
+     "title": "RBI hikes repo rate by 50 basis points to 6%",
+     "publisher": "India.com",
+     "url": "https://www.india.com/business/rbi-hikes-repo-rate-by-50-basis-points-to-6-8550280/"
+    },
+    {
+     "title": "RBI bites the bullet; raises repo rate by 50 bps; hikes growth, inflation forecasts",
+     "publisher": "Times of India via KhanList",
+     "url": "https://khanlist.com/story/rbi-bites-the-bullet-raises-repo-rate-by-50-bps-hikes-d46e0ca5"
+    },
+    {
+     "title": "Gold price slump prompts Indian lenders to seek six-month relief from RBI",
+     "publisher": "Reuters via Business Standard",
+     "url": "https://www.business-standard.com/amp/finance/news/gold-price-slump-prompts-indian-lenders-to-seek-six-month-relief-from-rbi-126120300435_1.html"
+    }
+   ],
+   "background": [
+    {
+     "name": "Reserve Bank of India (RBI)",
+     "about": "India's central bank and the regulator of banks and non-bank lenders, including the gold lenders and originators behind Indian securitisations. Its rate decisions set funding costs for the whole Indian credit market. Its policy rate is now 6%.",
+     "source": {
+      "publisher": "Gulf News",
+      "url": "https://gulfnews.com/business/rbi-hikes-repo-rate-50-bps-to-6-as-inflation-busts-cap-1.500770926"
+     }
+    },
+    {
+     "name": "Monetary Policy Committee (MPC)",
+     "about": "The six-member panel that sets India's policy rate. Its tolerance band for consumer inflation runs from 2% to 6%, and inflation is now above the top. Its votes are published, so a split shows how divided it is.",
+     "source": {
+      "publisher": "Gulf News",
+      "url": "https://gulfnews.com/business/rbi-hikes-repo-rate-50-bps-to-6-as-inflation-busts-cap-1.500770926"
+     }
+    },
+    {
+     "name": "Sanjay Malhotra",
+     "about": "Governor of the RBI and chair of its rate-setting committee, who announced the decision. The governor's statement sets the tone for India's credit markets, and his warning that inflation will stay near 6% for three quarters points to tight money into 2027.",
+     "source": {
+      "publisher": "Upstox",
+      "url": "https://upstox.com/news/market-news/economy/rbi-mpc-meeting-live-updates-governor-sanjay-malhotra-speech-address-highlights-repo-rate-december-4-2026/liveblog-204453/"
+     }
+    },
+    {
+     "name": "Repo rate",
+     "about": "The rate at which the RBI lends overnight to banks against government bonds. It anchors short-term rates across India, so a change reaches bank lines to non-bank lenders and the coupons on new securitisations within weeks."
+    },
+    {
+     "name": "Upstox",
+     "about": "An Indian online stockbroker that runs a news site. Its live blog of the decision is our source for the vote split and the inflation path. It is a secondary source and contained at least one figure that conflicts with other reports, so treat its details with care."
+    }
+   ]
   }
  ]
 }
