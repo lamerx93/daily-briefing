@@ -1273,6 +1273,127 @@
    "stair": "Version pinning means naming the exact model you tested, so nobody can swap it unannounced.",
    "simple": "AI suppliers improve and replace their models all the time, and a general model name can quietly start pointing at a newer one. A pinned system asks for one specific, dated version and keeps getting that version until someone on your side decides to move, after rerunning the tests. The supplier will still retire old versions eventually, so pinning buys notice and control, not permanence.",
    "analogy": "A deal's cashflow model is signed off on one version of the spreadsheet. Nobody is allowed to open it one morning and find that the formulas were improved overnight. A new version may well be better, but it becomes the official one only after it has been checked against the old results and approved."
+  },
+  {
+   "id": "indonesia-mp-calls-to-halt-all-online-lending",
+   "time": "13:41",
+   "kind": "story",
+   "section": "market",
+   "headline": "Indonesia: MP calls to halt all online lending",
+   "dek": "A deputy speaker of Indonesia's parliament has proposed stopping every online lender, licensed or not, as pressure on the Rp106 trillion industry moves from ministers to lawmakers.",
+   "keyPoints": [
+    "Cucun Ahmad Syamsurijal, a deputy speaker of Indonesia's parliament, proposed on 3 December that all online lending be stopped, legal and illegal alike.",
+    "He asked the government to prepare a policy to halt the industry, rejecting a crackdown on illegal lenders alone or phased limits, Liputan6 reported.",
+    "On 5 December a deputy chair of parliament's finance commission backed the president's call to end predatory lending but warned against removal without alternatives.",
+    "OJK, the financial regulator, said it would study parliament's input. Licensed online loans stood at Rp106.48 trillion in September, with 5.36% more than 90 days late."
+   ],
+   "body": [
+    "Pressure on Indonesia's online lenders has reached parliament. On Thursday 3 December, Cucun Ahmad Syamsurijal, one of the deputy speakers of the House of Representatives (DPR) and a deputy chairman of the PKB party, told a public discussion in Jakarta that he proposed stopping the whole online lending industry, illegal and licensed. Licensed lenders should not be assumed safe, he said, according to Liputan6, a national news site.",
+    "Liputan6 reported that he wants more than policing illegal lenders or limiting the licensed ones step by step. He asked the government to draw up a policy to end all operations. Other PKB lawmakers at the event were less absolute. One said online loans should be replaced by cheap bank and digital credit; another wanted tougher action on illegal lenders and regulation of the licensed ones. The party faction said it was open to reviewing the 2023 financial sector law, known as P2SK.",
+    "An opinion column in Republika on 5 December says the DPR's own press release was softer than the headlines: it acknowledged the benefits of online loans and, for licensed lenders, asked for a phased roadmap with consumer protection and existing loans run off. We could not open the DPR's page to confirm this.",
+    "On Saturday 5 December, M. Hanif Dhakiri, a deputy chair of Commission XI, the DPR committee that oversees finance and OJK, backed what he called President Prabowo Subianto's directive that lending which traps people must end, the news site Aktual reported. He did not call for a shutdown. He asked for checks on high interest and fees, action against unlawful debt collection and affordable credit for farmers, small firms and low-income workers, warning that removing online loans without alternatives would push borrowers back to loan sharks.",
+    "The regulator was noncommittal. Agusman, the OJK commissioner who supervises the sector, said input from parliament and academics would be studied, Liputan6 reported. Separately, on 4 December, coordinating economics minister Airlangga Hartarto told shoppers not to pay with online loans during Harbolnas, the national online shopping days on 10 to 16 December."
+   ],
+   "deeper": [
+    {
+     "title": "How this escalates the week",
+     "body": "The story has moved in three steps in four days. On 2 December a coordinating minister, Muhaimin Iskandar, said the president had told him to deal with online loans quickly, without separating licensed from illegal lenders. On 3 December a deputy speaker from the same party, PKB, proposed ending the whole industry. On 5 December a finance-commission deputy chair from that party endorsed the president's aim but argued for regulation over removal. None of this is law or regulation. A shutdown of licensed lenders would need government or OJK action, and the regulator has so far only said it will study the input."
+    },
+    {
+     "title": "Why a funder should care",
+     "body": [
+      "The size at stake is large. Outstanding licensed online loans were Rp106.48 trillion in September 2026, up 17.02% on the year, with 5.36% more than 90 days late, above OJK's 5% watch level, Aktual reported from OJK data. Banks supply about two-thirds of the industry's funding.",
+      "For anyone holding pools of such loans, the risk is less a sudden ban than what political pressure brings first: rate or fee caps that cut excess spread, curbs on collection that slow recoveries, and borrowers who stop paying if they expect lenders to be shut. An economist at the event, Wijayanto Samirin of Paramadina University in Jakarta, suggested a three-to-five-year roadmap focused on lower rates, which points to caps rather than closure."
+     ]
+    }
+   ],
+   "timeline": [
+    {
+     "date": "Sep 2026",
+     "event": "Licensed online loans reach Rp106.48 trillion, with 5.36% more than 90 days late, above OJK's 5% watch level."
+    },
+    {
+     "date": "2 Dec 2026",
+     "event": "Coordinating minister Muhaimin Iskandar says the president wants online lending dealt with quickly and writes to other ministers."
+    },
+    {
+     "date": "3 Dec 2026",
+     "event": "Deputy speaker Cucun Ahmad Syamsurijal proposes halting all online lending, legal and illegal."
+    },
+    {
+     "date": "4 Dec 2026",
+     "event": "Economics minister Airlangga Hartarto warns shoppers against paying with online loans during Harbolnas."
+    },
+    {
+     "date": "5 Dec 2026",
+     "event": "Commission XI deputy chair Hanif Dhakiri backs ending predatory lending but argues for regulation and cheaper alternatives."
+    }
+   ],
+   "counter": "Hanif Dhakiri, from the same party, warns that removing online loans without alternatives would drive borrowers to loan sharks. The lenders' association AFPI said earlier this week that the criticism fits illegal lenders, not licensed ones. A Republika column argues the deputy speaker's actual proposal, a phased roadmap for licensed lenders, is milder than reported.",
+   "watch": [
+    "Any formal response from OJK or the finance ministry, and whether it separates licensed from illegal lenders.",
+    "Whether parliament moves to review the 2023 financial sector law (P2SK), as the PKB faction suggested.",
+    "OJK's next monthly board press conference, with October figures for online loans and late payments."
+   ],
+   "ask": [
+    "If OJK capped online loan rates or fees, how much excess spread would each pool we fund lose?",
+    "What do our transaction documents allow if a platform's licence is suspended or its operations halted by regulation?"
+   ],
+   "soWhat": "This is a proposal, not policy, but it comes from the top of parliament days after a presidential push. The likelier outcome is caps on rates and fees or tighter collection rules. Check how pools and platform contracts would cope with each, and how servicing would continue if a platform were forced to stop lending.",
+   "sources": [
+    {
+     "title": "Cucun Syamsurijal Minta Seluruh Industri Pinjol Disetop",
+     "publisher": "Liputan6",
+     "url": "https://berita.liputan6.com/peristiwa/read/8348099/cucun-syamsurijal-minta-seluruh-industri-pinjol-disetop"
+    },
+    {
+     "title": "DPR Dukung Arahan Prabowo Hapus Praktik Pinjol yang Menjerat Masyarakat",
+     "publisher": "Aktual",
+     "url": "https://aktual.com/dpr-dukung-arahan-prabowo-hapus-praktik-pinjol-yang-menjerat-masyarakat/"
+    },
+    {
+     "title": "Pinjol Ditutup, Pintu Daruratnya di Mana? (opinion)",
+     "publisher": "Republika",
+     "url": "https://opini.republika.co.id/berita/tpjr5h451/pinjol-ditutup-pintu-daruratnya-di-mana"
+    },
+    {
+     "title": "Harbolnas 2026, Airlangga Ingatkan Hindari Pinjol",
+     "publisher": "Liputan6",
+     "url": "https://www.liputan6.com/bisnis/read/8348547/harbolnas-2026-airlangga-ingatkan-hindari-pinjol"
+    },
+    {
+     "title": "Prabowo minta pinjol diatasi, Cak Imin surati para menteri",
+     "publisher": "Kumparan",
+     "url": "https://kumparan.com/kumparannews/prabowo-minta-pinjol-diatasi-cak-imin-surati-para-menteri-lintah-darat-saja-berat-apa-lagi-udara-28gbE69stdV"
+    },
+    {
+     "title": "Pendanaan fintech dari perbankan semakin bongsor",
+     "publisher": "Kontan",
+     "url": "https://insight.kontan.co.id/news/pendanaan-fintech-dari-perbankan-semakin-bongsor"
+    }
+   ],
+   "background": [
+    {
+     "name": "Cucun Ahmad Syamsurijal",
+     "about": "One of the deputy speakers of Indonesia's House of Representatives, coordinating welfare matters, and a deputy chairman of the PKB party. His proposal carries political weight because of his rank, but he does not set financial regulation; that needs the government or OJK."
+    },
+    {
+     "name": "DPR Commission XI",
+     "about": "The committee of Indonesia's House of Representatives that oversees finance, the central bank and the financial regulator OJK. Its members shape financial law and question OJK, so its stance matters more for online lending rules than individual speeches."
+    },
+    {
+     "name": "Pindar (licensed online lenders)",
+     "about": "Indonesia's licensed peer-to-peer lending industry, supervised by OJK, which makes small consumer and business loans through apps. Outstanding loans were Rp106.48 trillion in September 2026, with 5.36% more than 90 days late. It is a key source of consumer credit pools.",
+     "source": {
+      "publisher": "Aktual, citing OJK",
+      "url": "https://aktual.com/dpr-dukung-arahan-prabowo-hapus-praktik-pinjol-yang-menjerat-masyarakat/"
+     }
+    },
+    {
+     "name": "OJK",
+     "about": "Otoritas Jasa Keuangan, Indonesia's financial services regulator, which licenses and supervises banks, insurers, finance companies and online lenders. Any halt or cap on licensed online lending would most likely come through its rules."
+    }
+   ]
   }
  ]
 }
