@@ -1,6 +1,31 @@
 {
   "days": [
     {
+      "date": "2026-12-06",
+      "poster": [
+        "AI dents",
+        "encryption"
+      ],
+      "headline": "US: AI found flaws in cryptography in use",
+      "ids": [
+        "us-ai-found-flaws-in-cryptography-in-use",
+        "anthropic-decoy-data-stops-93-of-escapes",
+        "aws-to-run-claude-in-customer-data-centres",
+        "the-50-label-crossover-test",
+        "score-validity-and-truth-apart",
+        "perfect-document-rate",
+        "chip-curbs-stall-asia-data-centre-loans",
+        "uk-panel-govern-ai-as-a-whole-system",
+        "abn-amro-tests-credit-rules-in-a-day",
+        "indonesia-lenders-answer-the-shutdown-call",
+        "indonesia-rupiah-faces-a-fed-rise-on-9-dec",
+        "malaysia-a-third-of-young-cardholders-revolve",
+        "thailand-200000-small-debts-offered-at-half",
+        "fine-tuning-versus-prompting",
+        "fine-tuning"
+      ]
+    },
+    {
       "date": "2026-12-05",
       "poster": [
         "NY probes",
