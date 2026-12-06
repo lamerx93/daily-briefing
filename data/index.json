@@ -1,6 +1,31 @@
 {
   "days": [
     {
+      "date": "2026-12-07",
+      "poster": [
+        "Agent keys",
+        "hub breached"
+      ],
+      "headline": "Pipedream breach exposes agents' stored keys",
+      "ids": [
+        "pipedream-breach-exposes-agents-stored-keys",
+        "ocbc-blocks-outside-ai-agents-from-accounts",
+        "deepseek-may-keep-strongest-models-closed",
+        "reasoning-before-the-answer-field",
+        "strip-fences-then-revalidate",
+        "parse-once-run-what-was-checked",
+        "south-korea-agents-move-money-from-january",
+        "south-africa-ai-credit-decision-records",
+        "eu-survey-72-share-one-ai-model-developer",
+        "indonesia-ojk-overseers-ask-full-review",
+        "indonesia-bi-denies-18800-reserves-due",
+        "philippines-bad-loan-ratio-10-month-low",
+        "thailand-bnpl-rulebook-user-pushback",
+        "structured-outputs",
+        "constrained-decoding"
+      ]
+    },
+    {
       "date": "2026-12-06",
       "poster": [
         "AI dents",

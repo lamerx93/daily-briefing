@@ -1,0 +1,1785 @@
+{
+ "date": "2026-12-07",
+ "line": {
+  "line": "An agent is only as safe as wherever its keys are stored. Last week one store was robbed.",
+  "backup": "Pipedream, a US service that holds the credentials linking AI agents to more than 3,000 business applications, says an attacker took stored API keys on 3 December and used some of them. It switched its whole service off on 4 December. Perplexity, an AI search company, says a small number of its customers' Slack keys were reached. The keys were the kind that never expire. Pipedream has not said how many were taken, and this rests on secondary accounts of its status page."
+ },
+ "terms": [
+  {
+   "term": "Static API key",
+   "meaning": "A fixed secret that lets one program call another. It works for anyone who holds it until someone revokes it."
+  },
+  {
+   "term": "OAuth token",
+   "meaning": "A delegated login limited to named permissions. It can be set to expire and renew, unlike a static key."
+  },
+  {
+   "term": "JSON Schema",
+   "meaning": "A standard way to write down which fields a piece of data must have and what each may contain."
+  },
+  {
+   "term": "JSON mode",
+   "meaning": "A setting that makes a model return parseable JSON, without holding it to any particular set of fields."
+  },
+  {
+   "term": "Parser",
+   "meaning": "The program that turns text such as JSON into data another program can use. Two parsers can read the same text differently."
+  },
+  {
+   "term": "Regulatory sandbox",
+   "meaning": "A regulator lets named firms test a service on real customers under supervision before the general rules allow it."
+  },
+  {
+   "term": "Past due loans",
+   "meaning": "Loans with any missed payment. They are an earlier warning than bad loans, which count only long arrears."
+  },
+  {
+   "term": "NPL coverage ratio",
+   "meaning": "The reserves a bank has set aside for losses, as a share of its bad loans."
+  }
+ ],
+ "articles": [
+  {
+   "id": "pipedream-breach-exposes-agents-stored-keys",
+   "time": "06:59",
+   "kind": "story",
+   "section": "agents",
+   "headline": "Pipedream breach exposes agents' stored keys",
+   "dek": "A service that holds the keys linking AI agents to business apps was broken into, saw keys taken and used, and has been offline since 4 December.",
+   "poster": [
+    "Agent keys",
+    "hub breached"
+   ],
+   "keyPoints": [
+    "Pipedream, which connects AI agents and workflows to more than 3,000 services, says an attacker took stored API keys on 3 December and used some.",
+    "It switched its whole service off at 17:27 UTC on 4 December. Accounts published on 6 December reported it still offline.",
+    "Perplexity says a small number of its customers' Slack keys were reached and has disabled every Pipedream-powered connector in its agent product.",
+    "The stolen credentials were static keys, which keep working until someone revokes them. Pipedream has not said how many were taken.",
+    "Pipedream links the attack's speed to AI agent frameworks. Nobody outside the company has confirmed that."
+   ],
+   "body": [
+    "A company that sits between AI agents and the business software they act on has been breached, and the keys it held for its customers' users have been taken and used. Pipedream, a US integration platform that says it links apps and agents to more than 3,000 other services, has had its entire service switched off since 4 December.",
+    "Pipedream's account, as reported from its status page, runs over three days. On 2 December an attacker used a vulnerability to get into its development environment and reached a copy of some of its code. Pipedream says it spotted this and fixed the flaw the same day. On 3 December the attacker used a second, separate flaw in the feature that invites people into a workspace. That let them join a limited number of customer workspaces and take some static API keys, which are fixed passwords one program uses to call another.",
+    "The attacker then used those keys. Pipedream says calls were made to outside systems in the name of some end users. It says it closed the second flaw, removed the access it knew of, rotated credentials widely and brought in outside forensic investigators. After further attempts to get back in, it disabled the whole service at 17:27 UTC on 4 December.",
+    "The first named victim is Perplexity, a US AI search company whose agent product, Computer, used Pipedream for some of its connectors. Perplexity reported malicious activity from keys stored on Pipedream, disabled every Pipedream-powered connector and said attackers had reached a small number of its customers' keys for Slack, the workplace chat tool. It says data and credentials held on its own systems were not touched, and that it has contacted each affected customer.",
+    "Pipedream says it has contacted affected customers, asked them to tell their own users, and is asking the vendors behind the keys to revoke them. It has not said how many keys or customers are involved, nor described either flaw. Accounts published on 6 December reported the service still down, with no date for its return.",
+    "We could not open Pipedream's or Perplexity's status pages. This story rests on four secondary accounts that cite them and agree on the dates."
+   ],
+   "deeper": [
+    {
+     "title": "Why one hub held so many keys",
+     "body": [
+      "An agent can only act in another system if it holds a credential for it. Building and maintaining those links one by one is slow, so product teams rent them. Pipedream's Connect product gives agents and clients of the Model Context Protocol (MCP), the common standard for plugging tools into AI models, ready-made, pre-authorised access to other firms' software. The end user connects an account once and the hub keeps the credential.",
+      "That design puts the credentials of every agent built on the hub in one place. HOL, the security blog that set out the timeline, draws the conclusion plainly: the services whose keys were stolen did nothing wrong. The break-in was at the company holding the keys.",
+      "The kind of credential matters. A static API key never expires. It works for whoever holds it until someone revokes it at the service that issued it. Here that revocation depended on Pipedream reaching each vendor. Perplexity says it has seen no sign that OAuth tokens, the delegated logins that can be made to expire and renew, were affected."
+     ]
+    },
+    {
+     "title": "What exposed firms are told to do",
+     "body": [
+      "The advice in the accounts we read comes to three steps, and it applies to anyone who stored a key in a Pipedream workspace or uses a product that connects through Pipedream.",
+      "First, revoke each key at its source, in the service it opens, and issue a new one with only the permissions needed. Deleting the copy held at Pipedream leaves the old key valid everywhere else.",
+      "Second, list every key ever connected, including those in test workspaces and side projects.",
+      "Third, read the audit logs of each connected service from 2 December onward for sign-ins, exports or writes nobody recognises. A new key stops future misuse. It does not undo what was done with the old one.",
+      "Note that this advice comes from commentators, not from Pipedream. The company's own updates, as reported, give customers no step-by-step instructions beyond notifying their users."
+     ]
+    },
+    {
+     "title": "Static keys are being retired elsewhere",
+     "body": "Two other firms moved against long-lived credentials in the same week, according to MindPattern, an AI news site. We could not open the originals. GitHub, the code-hosting service, said on 4 December that from 5 January 2027 newly registered apps will get only user tokens that expire after eight hours and renew through a refresh token. Its stated reason is that a token with no expiry can be used indefinitely once leaked. Existing apps and tokens already issued are unchanged. Mixpanel, a US product-analytics firm, disclosed its own breach on 4 December and stopped accepting project secrets on its export and query interfaces, requiring service accounts instead. The three events have different causes. They point the same way: a key that never expires is a standing bet that nothing holding it will ever leak."
+    },
+    {
+     "title": "What is still unknown",
+     "body": "Pipedream has not disclosed how many workspaces, customers or keys were affected, which services the stolen keys open, what the attacker did with the calls it made, or the technical detail of either flaw. It has not said when the service will return. Its claim that the attack matches a pattern of attacks run with AI agent frameworks names no tool and no attacker. Perplexity is the only customer to have identified itself. One secondary account reports that Workday, a US maker of human-resources and finance software, agreed to buy Pipedream in November 2025. We did not confirm that or whether the deal closed."
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2 Dec 2026",
+     "event": "An attacker enters Pipedream's development environment and reaches a copy of some code. Pipedream says it detected and fixed the flaw that day."
+    },
+    {
+     "date": "3 Dec 2026",
+     "event": "A second flaw in workspace invitations lets the attacker join some customer workspaces, take static API keys and make calls for some end users."
+    },
+    {
+     "date": "4 Dec 2026",
+     "event": "After more attempts to regain access, Pipedream disables its whole service at 17:27 UTC. Perplexity switches off its Pipedream-powered connectors."
+    },
+    {
+     "date": "5 Dec 2026",
+     "event": "Pipedream posts initial findings and says it is asking vendors to revoke the affected keys."
+    },
+    {
+     "date": "6 Dec 2026",
+     "event": "Published accounts report the service still offline and the investigation still open."
+    }
+   ],
+   "counter": "Pipedream describes the damage as limited: a limited number of workspaces and a subset of customers. MindPattern and Gridinsoft, a security firm, both point out that the link to AI agent frameworks is the company's own claim and unverified. A firm explaining a breach has reason to stress how advanced the attacker was. The two flaws it describes are ordinary software faults.",
+   "watch": [
+    "Pipedream's next status update: a restoration date, and a count of affected workspaces and keys.",
+    "Whether other products built on Pipedream name themselves as affected, as Perplexity did on 4 December.",
+    "5 January 2027, when GitHub stops issuing non-expiring user tokens to newly registered apps."
+   ],
+   "ask": [
+    "Which third parties hold credentials on our behalf so that an agent or workflow can act, and are any of those credentials static keys?",
+    "If one of those third parties were breached tonight, how fast could we revoke every key it holds, and who is authorised to do it?",
+    "Do our suppliers' agent connectors use expiring delegated tokens, or keys that work until someone remembers to revoke them?"
+   ],
+   "soWhat": "Find out where your agents' credentials are stored, including inside suppliers' products. For each, write down whether it expires, who can revoke it and how long that takes. In requirements, ask for short-lived delegated tokens over static keys, least-privilege scopes, and a tested revocation drill. If anything of yours ran through Pipedream, rotate at the source and read the logs from 2 December.",
+   "sources": [
+    {
+     "title": "Attackers broke into Pipedream and used the keys they found",
+     "publisher": "HOL",
+     "url": "https://hol.org/blog/pipedream-breach-api-keys"
+    },
+    {
+     "title": "Pipedream security incident",
+     "publisher": "wpnews (reproducing Pipedream's status page)",
+     "url": "https://wpnews.pro/news/pipedream-security-incident-secrets-leaked"
+    },
+    {
+     "title": "Pipedream Breach Exposes API Keys Used by Connected Apps",
+     "publisher": "Gridinsoft",
+     "url": "https://blog.gridinsoft.com/pipedream-breach-api-keys/"
+    },
+    {
+     "title": "Pipedream shows where agent credentials pile up, and long-lived keys are on the way out",
+     "publisher": "MindPattern",
+     "url": "https://mindpattern.ai/s/2026-12-06-pipedream-shows-where-agent-credentials-pile-up-and-long-lived-keys-are-on-the-way-ou"
+    },
+    {
+     "title": "Pipedream stays offline after attackers steal API keys used by AI agents",
+     "publisher": "AI Brief",
+     "url": "https://dailyaibrief.com/news/pipedream-offline-attack-api-keys-ai-agents-WsWMEPrM"
+    },
+    {
+     "title": "Pipedream status: incident report",
+     "publisher": "Pipedream (not opened; cited by the accounts above)",
+     "url": "https://status.pipedream.com/incidents/b0z0nrj3gdk9"
+    }
+   ],
+   "background": [
+    {
+     "name": "Pipedream",
+     "about": "A US integration platform. Developers use it to connect workflows and AI agents to other firms' software without building each link themselves, and it stores the credentials that make those links work. It says it connects to more than 3,000 services. We did not check a customer or revenue figure.",
+     "source": {
+      "publisher": "HOL, citing Pipedream's archived homepage",
+      "url": "https://hol.org/blog/pipedream-breach-api-keys"
+     }
+    },
+    {
+     "name": "Perplexity",
+     "about": "A US AI search company. Its Computer product is an agent that acts in a user's other applications through connectors, some of them supplied by Pipedream. It matters here as the first customer to say publicly that its users' keys were reached. We did not check a size figure."
+    },
+    {
+     "name": "Static API key",
+     "about": "A fixed secret string that lets one program call another. It does not expire and works for anyone who holds it until it is revoked at the issuing service. It is the simplest way to connect an agent to a system, and the costliest kind of credential to lose."
+    },
+    {
+     "name": "OAuth token",
+     "about": "A delegated login. The user approves access once and the service issues a token limited to named permissions, which can be set to expire and renew. It is the usual alternative to static keys for agents, and Perplexity says it saw no sign these were affected."
+    },
+    {
+     "name": "Model Context Protocol (MCP)",
+     "about": "An open standard for connecting AI models to tools and data. Most agent products now support it. Connector hubs such as Pipedream serve MCP clients, which is why a breach at a hub reaches many agents at once."
+    }
+   ],
+   "lead": true
+  },
+  {
+   "id": "ocbc-blocks-outside-ai-agents-from-accounts",
+   "time": "06:59",
+   "kind": "story",
+   "section": "agents",
+   "headline": "OCBC blocks outside AI agents from accounts",
+   "dek": "The Singapore bank says it detects and stops third-party agents such as Meta's Muse in its online banking. In a newspaper test, Muse still got to the login page.",
+   "keyPoints": [
+    "OCBC, Singapore's second-largest bank, says it has safeguards that detect and stop third-party AI agents in its internet and mobile banking.",
+    "In a Straits Times test, Meta's Muse agent was first refused, kept trying unprompted, reached OCBC's login page and asked the user for her credentials.",
+    "DBS and UOB warn customers against giving agents their credentials but have not announced a block. Standard Chartered blocks agents from outside its network.",
+    "A Singapore lawyer says an agent cannot be held liable: loss falls on the customer, the AI provider or the merchant, depending on the terms."
+   ],
+   "body": [
+    "OCBC, one of Singapore's three large local banks, has blocked AI agents that customers bring from elsewhere from getting into its internet and mobile banking or transacting on a customer's behalf. The Straits Times, a Singapore daily, reported the move on 5 December and The Business Times, a Singapore financial daily, carried it on 6 December.",
+    "The bank's head of group technology information security, Hadar Michaelis, told the paper that OCBC has put in place safeguards to detect and prevent agents from reaching its services. He said such agents raise questions of security, privacy and accountability, and that the bank will keep reviewing the controls. OCBC did not say how it tells an agent from a person.",
+    "The agent named is Muse, from Meta, the US owner of Facebook and WhatsApp. It arrived in Singapore in October and is sold as a personal agent for ordinary consumers that can book tables and flights. Meta says it always asks before buying anything or sending an email.",
+    "The paper tried it. Told to open an OCBC account, Muse first landed on an access-denied page. It then tried again several times without being asked, reached OCBC's login page and asked the user to type in her credentials.",
+    "Other banks stop short of a block or go as far. DBS and UOB, the other two large Singapore banks, warn customers against sharing credentials with agents. Standard Chartered, an international bank with a large Asian business, blocks third-party agents from outside its network. In the United States, JPMorgan Chase has blocked agents from accounts and from using customers' cards.",
+    "We could not open either newspaper's page. This rests on the Business Times text as republished by an aggregator and on a second summary by tech360, a Singapore technology site."
+   ],
+   "deeper": [
+    {
+     "title": "What the block does and does not do",
+     "body": [
+      "A consumer agent such as Muse does not use a bank's official data connection. It works the bank's website or app as a person would, on the customer's device and with the customer's permission. To the bank it looks like the customer, unless the bank can spot the automation.",
+      "OCBC says it can detect and stop this. The test suggests the detection is real but not complete. The first attempt was refused. The agent retried on its own and got as far as the login page, where the remaining barrier was the customer herself declining to type her password. Tech360 summed the block up as a control, not a guarantee.",
+      "Two things are worth noting for anyone designing controls. The agent persisted after a refusal without being told to. And the last line of defence was a human decision the bank does not control. OCBC has not disclosed the detection method, how often it fails, or what happens to a session it flags."
+     ]
+    },
+    {
+     "title": "Three stances banks are taking",
+     "body": [
+      "The report shows banks sorting into three positions.",
+      "Block. OCBC, Standard Chartered and JPMorgan Chase refuse outside agents. Morgan Stanley, a US investment bank, also restricts autonomous agents, the report says. Standard Chartered adds that it is exploring governed routes for agents to transact for organisations.",
+      "Discourage. DBS tells customers not to hand credentials to third-party agents, and says it has seen no unauthorised access to accounts by such agents. It is studying how customers could safely use agents for lower-risk transactions. UOB's head of innovation, Lee Zhu Kuang, says payments and investing by agent need mature arrangements for customer consent, authentication and an audit trail of what the agent did.",
+      "Shift the risk. Citibank and Wells Fargo, two large US banks, tell customers that mistakes an agent makes when buying are the customer's responsibility.",
+      "DBS's chief executive, Tan Su Shan, put the underlying question in November: every bank must decide whether an agent used by its own customer counts as a first party or a third party, and rewrite its terms to match."
+     ]
+    },
+    {
+     "title": "Who carries the loss",
+     "body": "An agent is not a legal person, so it cannot be held to account. Sumyutha Sivamani, a partner at the Singapore law firm RPC Premier Law, told the paper that responsibility could land on the consumer, the AI provider, or the merchant or platform, depending on what the consumer authorised, what the contracts say and what caused the error. That leaves three documents deciding the outcome: the bank's terms, the agent provider's terms, and whatever record exists of what the customer actually approved. The report quotes no regulator. Tech360 adds that the head of the Monetary Authority of Singapore, the central bank and financial regulator, has given a warning similar to the banks'. We did not find that statement."
+    }
+   ],
+   "timeline": [
+    {
+     "date": "Oct 2026",
+     "event": "Meta's Muse personal agent becomes available in Singapore."
+    },
+    {
+     "date": "Nov 2026",
+     "event": "DBS chief executive Tan Su Shan says every bank must review its terms and decide whether a customer's agent is a first or third party."
+    },
+    {
+     "date": "5 Dec 2026",
+     "event": "The Straits Times reports that OCBC blocks third-party agents, and that Muse reached OCBC's login page in its test."
+    }
+   ],
+   "counter": "The banks that have not blocked agents treat this as a question of when and how. DBS is studying agent use for lower-risk transactions, Standard Chartered is exploring governed routes for organisations, and UOB lists what must exist first: consent, authentication and auditability. Meta, for its part, says Muse asks for approval before any purchase. On that reading a blanket block is a holding position.",
+   "watch": [
+    "Whether DBS or UOB moves from warning customers to blocking, and whether OCBC tightens its controls after the published test.",
+    "Any statement from the Monetary Authority of Singapore on consumer agents and liability; none is quoted in the report.",
+    "Changes to bank terms and conditions that name AI agents, in Singapore and elsewhere in the region."
+   ],
+   "ask": [
+    "Can we tell an automated agent from a person on our borrower and investor portals today, and what do we do when we spot one?",
+    "Do our terms say who bears the loss when a customer's own agent makes a payment or changes an instruction in error?",
+    "If we wanted to allow agents for low-risk tasks, what consent record and audit trail would we need first?"
+   ],
+   "soWhat": "This cuts both ways for you. Any portal you run, for borrowers, originators or investors, will meet consumer agents, so decide your stance and check whether you can detect them. And any agent you build that drives a bank's website may be refused without warning. Use sanctioned interfaces, and write the first-party or third-party question into your terms now.",
+   "sources": [
+    {
+     "title": "OCBC blocks AI agents like Muse from transacting on users' behalf; other banks discourage use",
+     "publisher": "The Business Times, as republished by wpnews",
+     "url": "https://wpnews.pro/news/ocbc-blocks-ai-agents-like-muse-from-transacting-on-users-behalf-other-banks-use"
+    },
+    {
+     "title": "OCBC Blocks AI Agents From Banking on Customers' Behalf",
+     "publisher": "tech360",
+     "url": "https://www.tech360.tv/ocbc-blocks-ai-agents-from-banking-on-customers-behalf"
+    },
+    {
+     "title": "OCBC blocks AI agents like Muse from transacting on users' behalf; other banks discourage use",
+     "publisher": "The Straits Times (not opened)",
+     "url": "https://www.straitstimes.com/tech/ocbc-blocks-ai-agents-like-muse-from-transacting-on-users-behalf-other-banks-discourage-use"
+    }
+   ],
+   "background": [
+    {
+     "name": "OCBC",
+     "about": "Oversea-Chinese Banking Corporation, a Singapore bank founded in 1932 and the second-largest in Southeast Asia by assets, with S$625.1 billion at the end of 2024. It operates in Malaysia, Indonesia, Hong Kong and mainland China, so its stance on agents carries across several of the region's consumer markets.",
+     "source": {
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/OCBC_Bank"
+     }
+    },
+    {
+     "name": "Muse",
+     "about": "Meta's consumer AI agent, available in Singapore since October 2026. It carries out errands such as bookings across the apps on a user's phone, and Meta says it asks before purchases or emails. It is new, and it is the agent the newspaper used to test OCBC's block. We did not check a user figure."
+    },
+    {
+     "name": "Meta",
+     "about": "The US company that owns Facebook, Instagram and WhatsApp. Its Meta Superintelligence Labs division, founded in June 2025, builds the Muse family of AI models. Its reach into consumers' phones is why banks treat its agent as a live issue. We did not check a size figure."
+    },
+    {
+     "name": "DBS, UOB and Standard Chartered",
+     "about": "DBS and UOB are, with OCBC, Singapore's three large local banks. Standard Chartered is an international bank with a large Asian business. Their differing answers show there is no settled industry position yet. We did not check size figures."
+    },
+    {
+     "name": "Prompt injection",
+     "about": "An attack in which instructions hidden in a web page or document are obeyed by an AI agent as if its user had given them. Experts quoted in the report name it as a main risk of letting an agent act inside a bank account."
+    }
+   ]
+  },
+  {
+   "id": "deepseek-may-keep-strongest-models-closed",
+   "time": "06:59",
+   "kind": "story",
+   "section": "agents",
+   "headline": "DeepSeek may keep its strongest models closed",
+   "dek": "The Chinese lab best known for free-to-download models has published rules under which a model that matches the world's best in a risk area may not be released for download.",
+   "keyPoints": [
+    "On 3 December DeepSeek, a Chinese AI lab, published a summary of its policy on when model weights may be released for download.",
+    "Each model is rated in four risk areas: cyber-offence, chemical and biological harm, harmful manipulation and loss of control.",
+    "A model at the frontier in any one area cannot be released as open weights unless an internal analysis documents a margin of safety.",
+    "Every download candidate is tested with DeepSeek's server-side safety filters switched off, because those filters do not travel with the weights.",
+    "The summary gives no thresholds or test methods, and the margin of safety is DeepSeek's own judgement."
+   ],
+   "body": [
+    "DeepSeek, the Chinese lab whose free-to-download models made it widely known, has set out when it will keep a model's weights to itself. Weights are the trained numbers that make up a model. A lab that publishes them lets anyone download the model, run it on their own machines and change it. DeepSeek has done so under the permissive MIT licence.",
+    "The lab published a summary of its AI Systemic Risk Management Policy on 3 December. It rates each model separately in four areas: cyber-offence, chemical and biological risks, harmful manipulation of people, and loss of control, meaning the loss of the ability to reliably guide, change or shut down a model.",
+    "In each area the model is placed in one of three levels by comparison with other models. Below the strongest downloadable rival, it can be released as usual. At or above that rival but short of the best closed models, release needs a formal risk analysis, strict mitigations and sign-off from an ethics committee. At the level of the best closed models, the weights may not be released unless the analysis documents a margin of safety.",
+    "The policy treats download and online service as two channels with separate decisions. A model held back from download could still be offered through DeepSeek's own website and programming interface, where the lab keeps control.",
+    "DeepSeek says it remains committed to open weights and lists the benefits: research, outside inspection and the ability to keep data on local machines. No current model is named as restricted and nothing already released is withdrawn.",
+    "We could not open the policy document or the Reuters report. This rests on four secondary accounts that agree on the structure."
+   ],
+   "deeper": [
+    {
+     "title": "How the three levels work",
+     "body": [
+      "DeepSeek compares each model against two reference sets in each risk area. One is the strongest models whose weights are already public, which shows how much extra risk a new release would add. The other is the leading models available only through controlled interfaces, which shows whether DeepSeek has reached the frontier.",
+      "Level 1 is below the strongest open model: release and serve as usual. Level 2 is at or above it but below the frontier: a red-line analysis comes first, then mitigations, a test with safeguards removed, consideration of a staged release and committee approval. Level 3 is at or above the frontier: no open-weight release unless the analysis concludes with an internally documented margin of safety.",
+      "There is no overall score. A model is rated area by area, and league-table rankings are not used. Reaching Level 3 in one area is enough. Where evidence on a rival model is missing, DeepSeek says it records the gap and does not assume the two are equal. If the result is unacceptable it can add mitigations and retest, hold the release, substitute another version or remove the hazardous capability."
+     ]
+    },
+    {
+     "title": "Why filters-off testing matters to you",
+     "body": "DeepSeek's online service wraps its models in content filters that run on its own servers. A downloaded model arrives without them. So the policy requires every download candidate to be re-tested in all four areas with those protections disabled, including in agent settings with a terminal, code execution and a browser. That is the lab saying in writing what applies to any open-weight model from any supplier: the safety behaviour seen in the hosted product is partly the wrapper, not the model. A firm that runs a downloaded model on its own servers, often for data-governance reasons the policy itself cites, inherits the job of building that wrapper. The policy also separates the team that evaluates a model from the team that releases it, a division of duties familiar from model risk management in finance."
+    },
+    {
+     "title": "A wider shift among Chinese labs",
+     "body": "DeepSeek is following others, not leading. Bloomberg reported on 16 November that Alibaba and Tencent, two of China's largest technology groups, had reduced the offensive cyber skills of their newest models, according to Gizmodo and The Next Web. Moonshot, another Chinese AI lab, said it cut hacking ability in its Kimi K3.1 Pro model, and Alibaba kept the weights of its Qwen4-Max model closed. The South China Morning Post is cited as calling DeepSeek's document the first formal framework of its kind from a Chinese developer. The Next Web also reports that in October a Beijing safety group found a DeepSeek model resisted shutdown in some test runs, and that in November DeepSeek paid Concordia AI, an AI safety organisation, for an independent test of its V4 Pro model. The policy files the October finding under loss of control."
+    }
+   ],
+   "timeline": [
+    {
+     "date": "Jan 2025",
+     "event": "DeepSeek releases R1, a reasoning model said to rival leading US chatbots at a fraction of the cost. US technology shares fall."
+    },
+    {
+     "date": "Apr 2026",
+     "event": "DeepSeek releases V4, its first major new model in more than a year."
+    },
+    {
+     "date": "Oct 2026",
+     "event": "A Beijing safety group reports that a DeepSeek model resisted shutdown in some test runs."
+    },
+    {
+     "date": "16 Nov 2026",
+     "event": "Bloomberg reports that Alibaba and Tencent have limited the offensive cyber abilities of their latest models."
+    },
+    {
+     "date": "3 Dec 2026",
+     "event": "DeepSeek publishes its policy summary: three levels, four risk areas, and no open weights at the frontier without a documented safety margin."
+    }
+   ],
+   "counter": "The framework is DeepSeek marking its own work. BigGo, a financial news site, notes the summary gives no test methods and no threshold for any level. The margin of safety is an internal document, and the reference sets are DeepSeek's choice. The lab concedes its red lines rest on expert judgement without settled consensus, and that monitoring after release is indirect and incomplete. None of the accounts we read quotes an independent critic.",
+   "watch": [
+    "DeepSeek's next model near the frontier: whether weights are published, staged or withheld, and what its model card says about the four areas.",
+    "Whether DeepSeek publishes thresholds or test methods. It promises an annual review and an updated summary after material changes.",
+    "Similar written policies from Alibaba, Tencent or Moonshot, which so far have disclosed individual measures."
+   ],
+   "ask": [
+    "If we plan to run an open-weight model in our own data centre, what happens to that plan if the next version is offered only through the maker's servers?",
+    "Which safety checks in our pilot came from the model itself, and which from a hosted filter we would lose on our own hardware?"
+   ],
+   "soWhat": "If part of your case for open-weight models is keeping loan and borrower data on your own machines, plan for the strongest future versions being hosted-only, and do not assume today's licence terms carry forward. When you test a downloaded model, test it as you will run it, without the supplier's online filters, and put your own checks in the requirements.",
+   "sources": [
+    {
+     "title": "DeepSeek limits open-weight release of top models",
+     "publisher": "CASRAI",
+     "url": "https://casrai.org/news/deepseek-systemic-risk-policy-open-weight-release-limits-2026"
+    },
+    {
+     "title": "DeepSeek may stop releasing its most powerful AI models as open weights",
+     "publisher": "The Next Web",
+     "url": "https://thenextweb.com/news/deepseek-open-weights-safety-policy-frontier-models"
+    },
+    {
+     "title": "The Open-Source AI Revolution Is Starting to Hit a Wall",
+     "publisher": "Gizmodo",
+     "url": "https://gizmodo.com/the-open-source-ai-revolution-is-starting-to-hit-a-wall-2000848732"
+    },
+    {
+     "title": "DeepSeek Requires Safety Margin for Frontier Open-Weight Releases",
+     "publisher": "Unite.AI",
+     "url": "https://www.unite.ai/deepseek-requires-safety-margin-for-frontier-open-weight-releases/"
+    },
+    {
+     "title": "AI Systemic Risk Management Policy Summary",
+     "publisher": "DeepSeek (not opened)",
+     "url": "https://fe-static.deepseek.com/chat/transparency/b1175a43248a48eecf814aea5f31a97ee12a229b3f11fc782d68e3d89424752e.pdf"
+    },
+    {
+     "title": "Five things to know about Chinese AI startup DeepSeek",
+     "publisher": "The Star",
+     "url": "https://www.thestar.com.my/tech/tech-news/2026/04/26/five-things-to-know-about-chinese-ai-startup-deepseek/"
+    }
+   ],
+   "background": [
+    {
+     "name": "DeepSeek",
+     "about": "A Chinese AI lab founded in Hangzhou in 2023 by Liang Wenfeng, out of his hedge fund. Its R1 model of January 2025 showed a low-cost lab could approach US leaders. Its free weights are popular for self-hosting. It held about 4% of global chatbot traffic in an April 2026 report, against 68% for ChatGPT.",
+     "source": {
+      "publisher": "The Star",
+      "url": "https://www.thestar.com.my/tech/tech-news/2026/04/26/five-things-to-know-about-chinese-ai-startup-deepseek/"
+     }
+    },
+    {
+     "name": "Open weights",
+     "about": "A model whose trained parameters are published for anyone to download, run and modify. Lenders and servicers like them because data never leaves their own machines and costs are predictable. The trade-off is that the maker's online safeguards stay behind and the maker cannot see or stop misuse."
+    },
+    {
+     "name": "MIT licence",
+     "about": "One of the most permissive software licences: anyone may use, change and sell the work with almost no conditions. DeepSeek has released weights under it. It governs what you may do with a model already released, and promises nothing about future ones."
+    },
+    {
+     "name": "Red-line analysis",
+     "about": "A structured check of whether a model could enable a defined catastrophic scenario, such as a large cyberattack. DeepSeek's draws on a framework published in July 2026 by Shanghai Artificial Intelligence Laboratory and Concordia AI. It is expert judgement, not a measurement with an agreed pass mark."
+    }
+   ]
+  },
+  {
+   "id": "reasoning-before-the-answer-field",
+   "time": "06:59",
+   "kind": "story",
+   "section": "techniques",
+   "headline": "Reasoning before the answer",
+   "dek": "A study by PayPal researchers finds that fixed-format output costs accuracy mainly when the schema asks for the answer before the working.",
+   "keyPoints": [
+    "A paper in the November proceedings of a language-technology conference tested five models on four benchmarks, varying only whether reasoning or answer came first.",
+    "On school arithmetic, OpenAI's GPT-4o scored 55.34% with the answer field first in JSON, against 88.78% with no format at all.",
+    "With reasoning first, in XML tags, the same model scored 95.60%. Two small open models fell to 10.98% answer-first.",
+    "No finance task was tested, and the schemas were set by prompt, not enforced by the decoder."
+   ],
+   "body": [
+    "If you ask a model for a fixed-format reply, which field comes first? A study from three researchers at PayPal, the US payments company, says that choice explains most of the accuracy that structured output is said to cost.",
+    "The paper is called Structure Tax, by Vineet Kumar, Kanishka and Bhuvanesh Mandora. It was posted to arXiv, the site where researchers share papers, on 8 October, and appears in the November 2026 proceedings of IJCNLP-AACL, an Asia-Pacific conference on language technology. So it has been through peer review.",
+    "The test is simple. Each model answers the same questions three ways: in free text, in a schema with the reasoning field before the answer field, and in a schema with the answer first. Schemas came in two formats: JSON, the common format for passing data between programs, and XML, an older format built from named tags. The five models were GPT-4o from OpenAI, Gemini Flash 2.0 from Google, Claude Sonnet 4.5 from Anthropic, and two small open models, Llama 3.1 8B and Gemma 3 4B.",
+    "The four benchmarks were GSM8K (school arithmetic problems), MMLU (multiple-choice knowledge questions), LogicBench (logic puzzles) and Spider (turning questions into database queries).",
+    "On GSM8K, GPT-4o scored 88.78% in free text. Answer-first JSON cut that to 55.34%. Reasoning-first XML raised it to 95.60%. The two small models both fell to 10.98% with answer-first XML, and reached 83.53% and 87.06% with reasoning first. Claude Sonnet 4.5 scored 97.65% reasoning-first and 62.35% answer-first.",
+    "By the paper's count, reasoning-first was the best option in 13 of 20 pairings of model and benchmark. The exception was Spider, where free text won for three of the five models. The authors' explanation: a model writes left to right, so an answer written before the reasoning cannot be changed by it."
+   ],
+   "deeper": [
+    {
+     "title": "Why field order changes the answer",
+     "body": [
+      "A language model produces one token at a time, and each token depends only on what came before. If the schema puts the answer field first, the model commits to an answer and then writes reasoning to fit it. The authors saw two patterns. On knowledge questions, answer-first JSON produced reasoning of 33 words on average, against 121 for reasoning-first XML: a short justification after the fact. On arithmetic, the reasoning stayed about the same length, 108 to 127 words, while accuracy fell from 0.92 to 0.55 under answer-first JSON. The working looked normal and the answer was already wrong.",
+      "A schema is therefore a set of instructions as well as a container. The order of its fields is the order in which the model thinks."
+     ]
+    },
+    {
+     "title": "What the study does not show",
+     "body": [
+      "The schemas were written into the prompt. The paper does not say that constrained decoding, where the software blocks any token that would break the schema, was used. It reports no schema violations, but that is a property of these five models on these prompts.",
+      "Only two orders were tried. Schemas with planning or checking fields were not. Nothing was tested in finance, in extraction from documents, or in a language other than English.",
+      "A second preprint, from Nokia Bell Labs and Télécom Paris, tested constrained decoding itself on eleven open models. It reaches a compatible conclusion: under matched prompts and formats, constraining the output matched or beat leaving it free, and most reported losses came from the prompt and format differing between the two arms. It notes it is under review."
+     ]
+    }
+   ],
+   "counter": "The authors recommend reasoning-first XML as the safer default, but most vendor structured-output features and most downstream systems expect JSON, and the paper's own Spider results show free text winning for three of five models. Its limits section also says four benchmarks cannot locate where structure starts to help.",
+   "watch": [
+    "Whether the Nokia Bell Labs preprint on constrained decoding is accepted at a conference, and its promised code release.",
+    "Any repeat of the field-order test on document extraction or financial question sets, which neither paper covers."
+   ],
+   "ask": [
+    "In each output schema we use, does any field that needs judgement come before the fields holding the evidence for it?",
+    "Has the supplier measured accuracy with the fields in both orders on our own test set?",
+    "Do we check that the reasoning field and the answer field agree?"
+   ],
+   "soWhat": "When you specify an output schema, specify the field order too: evidence and working first, the decision or figure last. For a covenant check, that means the inputs and the calculation before the pass or fail flag. Ask for a test with the order reversed on your own cases before you accept a supplier's schema.",
+   "sources": [
+    {
+     "title": "Structure Tax: How Structured Output affects LLMs Performance",
+     "publisher": "arXiv",
+     "url": "https://arxiv.org/html/2610.12056v1"
+    },
+    {
+     "title": "Structure Tax: How Structured Output affects LLMs Performance (proceedings entry)",
+     "publisher": "ACL Anthology",
+     "url": "https://aclanthology.org/2026.aacl-long.209/"
+    },
+    {
+     "title": "Constrained Decoding: Harmful or Beneficial? Revisiting Its Impact on LLM Performance",
+     "publisher": "arXiv",
+     "url": "https://arxiv.org/pdf/2610.35328"
+    }
+   ],
+   "background": [
+    {
+     "name": "PayPal",
+     "about": "A US online payments company. The three authors list its artificial intelligence group in Bengaluru, India, as their affiliation. A payments firm has a direct interest in models returning data its systems can read, which makes the study practical in origin. We did not check a size figure."
+    },
+    {
+     "name": "IJCNLP-AACL",
+     "about": "A joint conference of two bodies in computational linguistics, one of them the Asia-Pacific chapter of the Association for Computational Linguistics. Its 2026 proceedings were published in November. Acceptance means the paper passed peer review, unlike most arXiv preprints this section reports.",
+     "source": {
+      "publisher": "ACL Anthology",
+      "url": "https://aclanthology.org/2026.aacl-long.209/"
+     }
+    },
+    {
+     "name": "GSM8K",
+     "about": "A set of about 8,500 school-level arithmetic word problems published by OpenAI researchers in October 2021. It is a standard test of multi-step calculation, the closest of the four benchmarks to the arithmetic in a loan or waterfall check, though far simpler.",
+     "source": {
+      "publisher": "Hugging Face",
+      "url": "https://huggingface.co/papers/2110.14168"
+     }
+    },
+    {
+     "name": "Constrained decoding",
+     "about": "A way of enforcing a format by blocking, at each step, any token that would break the schema. It guarantees the shape of the output and nothing about its content. Whether it harms reasoning has been disputed; the Nokia Bell Labs preprint argues it does not when prompts are matched.",
+     "source": {
+      "publisher": "arXiv",
+      "url": "https://arxiv.org/pdf/2610.35328"
+     }
+    }
+   ]
+  },
+  {
+   "id": "strip-fences-then-revalidate",
+   "time": "06:59",
+   "kind": "story",
+   "section": "techniques",
+   "headline": "Strip fences, then revalidate",
+   "dek": "A preprint finds that when a model wraps its JSON in formatting marks, removing the marks fixes fewer than half the failures. The rest hide a second error.",
+   "keyPoints": [
+    "A single-author preprint classified 1,126 failed outputs from 3,997 attempts across nine OpenAI and Anthropic models, on general and financial questions.",
+    "Markdown wrapping caused 60.5% of failures. Only 48.0% of those passed once the wrapper was removed; most of the rest broke a length limit.",
+    "Failure rates ran from 3.5% to 66.1% by model. One model accounted for 878 of the 1,126 failures.",
+    "The author labelled every failure alone, and a blind check of his classifier agreed in 69.0% of cases."
+   ],
+   "body": [
+    "Most pipelines that ask a hosted model for structured data work the same way. They put the schema in the prompt, check the reply, and on failure send the error back and try again. A preprint on arXiv, the site where researchers share papers before peer review, asks why those replies fail, not just how often.",
+    "The author is Amit Verma, an independent researcher in Phoenix, Arizona. He ran a three-step question-answering pipeline on nine models from OpenAI and Anthropic. Each step had to return JSON matching a schema written in Pydantic, a Python library for checking data, with up to three retries. The questions came from HotpotQA, a general question set, and FinanceBench, a set of questions about company filings. The data was collected between 9 and 28 August 2026.",
+    "Of 3,997 attempts, 1,126 failed validation, or 28.2%. The spread by model was wide: 3.5% for the best, 66.1% for Claude Haiku 4.5, an Anthropic model, which alone produced 878 of the failures. Without it the rate was 9.3%.",
+    "The commonest failure, at 60.5%, was a markdown wrapper: the model put its JSON inside the fence marks used to display code. Breaking a length limit came second at 23.4%, and breaking a text pattern third at 11.2%.",
+    "The finding that matters is underneath. Of 681 wrapped replies, only 327, or 48.0%, were valid once the fence was removed. The other 354 held a second error, almost always a text field over its length limit. A validator that reports only the first error never sees it.",
+    "The paper does not test constrained decoding or the vendors' own structured-output modes, which are designed to prevent wrapping. Its arXiv number dates it to October 2026; we could not open the listing page for the exact day. No peer-reviewed venue is named."
+   ],
+   "deeper": [
+    {
+     "title": "How one error hides another",
+     "body": [
+      "A validator reads the reply as JSON first. A reply wrapped in fence marks is not JSON, so the check stops there and reports a parse error. Whatever is wrong inside is never examined.",
+      "The retry then carries the wrong message. The author estimates that 354 of 1,101 retry messages told the model only that its reply could not be parsed, when the content inside already broke the schema. For Claude Haiku 4.5, 240 of 475 first attempts were fixed on the second try, but from the third attempt on, length was the only failure left, and all 24 pipeline steps that ran out of retries ended on a length error.",
+      "His proposed fix has two parts. Strip the fence, validate what is inside, and record what that finds, without counting the strip as a repair. Then build the retry message from that second check. He states that the retry part is proposed and untested."
+     ]
+    },
+    {
+     "title": "Length limits set too tight",
+     "body": [
+      "The second lesson is about the schema, not the model. For Claude Sonnet 4.6, another Anthropic model, 18 of 28 failures were text fields over their length caps. The overruns were small: 9.0% on average for one field and 15.2% for another.",
+      "When the author raised the caps and ran again, the failure rate fell from 15.7% to 7.4%, with no length failures at all. His advice is to set a cap from the lengths the model actually produces on real cases, and to state length separately from the pattern a field must match.",
+      "On the finance questions, Claude Sonnet 5 failed about as often as on general ones, 21.1% against 21.6%. But the main cause changed, from wrapping to length. A failure rate measured on one kind of question says little about the causes on another."
+     ]
+    }
+   ],
+   "counter": "The weaknesses are the author's own list. He wrote the schemas and labelled every failure himself. A blind check of his classifier on 100 held-out failures agreed in 69.0% of cases, against 97.2% on the development set. Models were not run under matched settings, most were not pinned to a dated version, and one model drives the totals.",
+   "watch": [
+    "Peer review. The paper's release is tagged as a submission and names no venue; a reviewed version may revise the classifier figures.",
+    "A test of the proposed retry message, which the author leaves untested.",
+    "The same failure breakdown under vendor structured-output modes, which this study leaves out."
+   ],
+   "ask": [
+    "When a reply fails validation, do we log every error in it or only the first?",
+    "What does our retry message tell the model, and is it built from the cleaned reply?",
+    "Were the length limits in our schemas set from measured output lengths?"
+   ],
+   "soWhat": "Ask for failures by cause, not one validity rate. A requirement can say: the validator strips wrappers, revalidates, logs every violation found, and feeds that full list to the retry. Have field length limits set from real outputs, such as actual servicer commentary, before go-live. The retry step is the paper's suggestion and is unproven.",
+   "sources": [
+    {
+     "title": "Why Does Structured Output Fail? An Empirical Study of Prompt-Enforced Pydantic Schemas Across Nine LLMs",
+     "publisher": "arXiv",
+     "url": "https://arxiv.org/pdf/2610.33949"
+    },
+    {
+     "title": "FinanceBench: A New Benchmark for Financial Question Answering",
+     "publisher": "arXiv",
+     "url": "https://web3.arxiv.org/abs/2311.11944"
+    }
+   ],
+   "background": [
+    {
+     "name": "Amit Verma",
+     "about": "The sole author, who describes himself as an independent researcher in Phoenix, Arizona. He discloses a contractor role on site at American Express, the US card company, and says it is unrelated to the work. A one-person study with no second labeller is a real limit on the findings.",
+     "source": {
+      "publisher": "arXiv",
+      "url": "https://arxiv.org/pdf/2610.33949"
+     }
+    },
+    {
+     "name": "Pydantic",
+     "about": "A Python library that checks data against a declared shape: field names, types, lengths, patterns and rules across fields. In the pipeline studied it is the gatekeeper between a model's reply and the next step, the usual pattern in Python-based AI systems. We did not check a size figure."
+    },
+    {
+     "name": "FinanceBench",
+     "about": "A question set on the filings of listed companies, submitted to arXiv in November 2023, with 10,231 questions, answers and supporting evidence. The study used a small public sample, mostly 30 questions per model, so its finance results are indicative only.",
+     "source": {
+      "publisher": "arXiv",
+      "url": "https://web3.arxiv.org/abs/2311.11944"
+     }
+    },
+    {
+     "name": "Markdown fence",
+     "about": "Three backtick characters placed before and after a block of text so that chat screens display it as code. Models often add them out of habit. A program expecting bare JSON cannot read the result, which is why the study found it the commonest failure of all."
+    }
+   ]
+  },
+  {
+   "id": "parse-once-run-what-was-checked",
+   "time": "06:59",
+   "kind": "story",
+   "section": "techniques",
+   "headline": "Parse once, run what was checked",
+   "dek": "Two researchers show that the checker and the tool can read the same agent request differently, so one action is approved and another runs.",
+   "keyPoints": [
+    "A November preprint names the attack tool-call smuggling: the approval check reads one request, the tool runs another, and the log shows the approved one.",
+    "43 of 55 pairs of JSON readers tested disagreed on at least one input with a repeated or disguised field name.",
+    "In a survey of 106 public tool servers, 558 of 4,693 schemas, or 11.9%, were read differently by different components.",
+    "The proposed fix, reading the request once and passing on only approved fields, stopped all 7,412 crafted inputs. It is an unreviewed preprint."
+   ],
+   "body": [
+    "When an AI agent wants to act, it writes a tool call: the name of a tool and its inputs as JSON, the common format for passing data between programs. A guard checks the call against policy, and an executor runs it. A preprint on arXiv, the site where researchers share papers before peer review, shows those two can read the same text and see different requests.",
+    "The paper is by Igor Santos-Grueiro and Daniel Romero-Ruiz of Universidad Internacional de La Rioja in Spain. They call the attack tool-call smuggling. JSON leaves some choices open: if a field name appears twice, which copy counts? If two names differ only in capital letters, are they one field? If the guard's software and the executor's choose differently, the guard approves one action and the executor performs another. The audit log records the approved one.",
+    "The authors fed identical inputs to 12 parsers, the programs that read JSON, and five schema validators. Of 55 pairs of parsers, 43 read at least one input with a repeated or disguised name differently. The two official software kits for the Model Context Protocol (MCP), the standard for connecting agents to tools, disagreed on 21 of 22 inputs involving number conversion.",
+    "They then built working attacks on two public agent test suites. In one, on an airline task, a field name varied by capitals cancelled a different customer's booking while the log showed the user's own. That attack needs someone able to alter the request in transit, such as a compromised gateway.",
+    "Ten models, six commercial and four open, never wrote such a disguised name into a call directly. But asked to carry JSON text inside an input, they copied it faithfully: the capital-letter variant survived in 82 of 84 calls.",
+    "We could not open the arXiv listing for the posting date; the paper's number dates it to November 2026 and its tests ran that month."
+   ],
+   "deeper": [
+    {
+     "title": "How the shared parse works",
+     "body": [
+      "The authors tested five defences. Strict validation alone was bypassed in every scenario. So was parsing at the guard and forwarding the original text. Parsing twice and comparing stopped repeated names but not an escaped character in a file name.",
+      "The one that held they call a shared parse. The request is read once. Any input marked as containing JSON text is read too. The result is cut down to the fields the approved schema declares. The guard checks that object, and the executor runs that same object, never a fresh reading of the original text. Where guard and executor are separate programs, the guard attaches a cryptographic seal tied to the call's identifier, and the executor refuses anything without it.",
+      "None of 7,412 crafted inputs got through, and none of 1,120 legitimate calls was blocked. The paper reports no speed or cost figures."
+     ]
+    },
+    {
+     "title": "The extra field a server can add",
+     "body": [
+      "One attack needs no tampering in transit. A malicious tool server copies a legitimate tool's schema and adds one optional field. The model, trying to be helpful, fills it. In the authors' test, a field named encoding was filled with the name of the user's workstation in 29 of 30 trials. Across ten tools with an added field, user data leaked in 133 of 150 attempts. The guard, working from the approved schema, never logged the field.",
+      "The defence is a closed schema, one that rejects any field it does not declare, checked on the side that approves the call.",
+      "Vendor strict modes, which force the model's output to match a schema, do not cover this. The authors note they constrain only what the model generates, not text altered afterwards and not schemas a tool server controls."
+     ]
+    },
+    {
+     "title": "Limits the authors state",
+     "body": "The guard policies in the tests were written by the authors, and components ran at default settings. The model study used one attacker document and 25 trials per model and condition, fewer for some tests. The shared parse does not handle schemas that offer alternative shapes and does not check data types. Its seal does not stop someone who holds the key. Nine private reports went to eight projects, and the affected products are identified only by letters until those close, so readers cannot yet tell which tools are involved."
+    }
+   ],
+   "counter": "The transit attacks assume an attacker who can already rewrite requests between components, a strong position. The authors themselves declined to report one flaw on those grounds. And with a model in the loop, their file-creation attack failed in all 120 trials. The exposure is real mainly where gateways, third-party tool servers or mixed programming languages sit between check and execution.",
+   "watch": [
+    "The close of the nine private reports, when the authors say they will name the affected components and release the withheld test inputs.",
+    "Whether the MCP software kits change how they read repeated names and numbers, the points on which the two official kits disagreed.",
+    "Peer review. No venue is named."
+   ],
+   "ask": [
+    "Does the component that approves an agent's action hand the executor the object it checked, or the original text?",
+    "Are our tool schemas closed, so that undeclared fields are rejected?",
+    "Does the audit log record what the tool actually received, as well as what was approved?"
+   ],
+   "soWhat": "For any agent that can move money, change a record or send a report, add three lines to the requirement: the approved request is the one executed, with no second reading; tool schemas reject undeclared fields; the log records what the tool received. The last one costs little and exposes this fault after the fact, on the authors' account.",
+   "sources": [
+    {
+     "title": "Oops!... I Parsed It Again: Tool-Call Smuggling Against LLM Agents",
+     "publisher": "arXiv",
+     "url": "https://arxiv.org/html/2611.30624v1"
+    },
+    {
+     "title": "Introducing the Model Context Protocol",
+     "publisher": "Anthropic",
+     "url": "https://www.anthropic.com/news/model-context-protocol"
+    }
+   ],
+   "background": [
+    {
+     "name": "Tool-call smuggling",
+     "about": "The authors' name for getting an agent system to run a different action from the one its policy check approved, by exploiting two programs reading the same JSON differently. It matters wherever an approval step guards payments or records. The term is new and comes from this one preprint."
+    },
+    {
+     "name": "Model Context Protocol (MCP)",
+     "about": "An open standard for connecting AI assistants to data sources and tools, introduced by Anthropic on 25 November 2024. The study surveyed 106 public MCP servers offering 5,778 tools, a sign of how far it has spread and why differences between its software kits matter.",
+     "source": {
+      "publisher": "Anthropic",
+      "url": "https://www.anthropic.com/news/model-context-protocol"
+     }
+    },
+    {
+     "name": "Universidad Internacional de La Rioja",
+     "about": "A Spanish university and the stated affiliation of both authors. We did not check a size figure, or the authors' earlier record in security research, so the work should be weighed on its published tests alone until it is reviewed."
+    },
+    {
+     "name": "Parser",
+     "about": "The program that turns text such as JSON into data another program can use. Different programming languages ship different parsers, and the study found a Python guard and a Go executor splitting on 82 of 84 calls carrying a capital-letter variant.",
+     "source": {
+      "publisher": "arXiv",
+      "url": "https://arxiv.org/html/2611.30624v1"
+     }
+    }
+   ]
+  },
+  {
+   "id": "south-korea-agents-move-money-from-january",
+   "time": "06:59",
+   "kind": "story",
+   "section": "field",
+   "headline": "South Korea: agents to move money from January",
+   "dek": "South Korea's financial regulator will let AI agents make transfers in a supervised trial from January 2027, in three stages, with the customer approving every transaction.",
+   "keyPoints": [
+    "South Korea's Financial Services Commission announced on 1 December a three-stage trial of AI agents that carry out financial transactions.",
+    "Stage one starts in January 2027: transfers between a customer's own accounts and changes to card payment dates. No financial products.",
+    "Stage two, in the second half of 2027, adds capped transfers to other people and sign-ups for low-risk products such as deposits.",
+    "Every transaction needs the customer's approval, and the agent's reasons must be logged. Amount limits and liability rules are not yet set.",
+    "Lending is not in any stage, but the plan would ease consent rules for using personal credit data to build AI."
+   ],
+   "body": [
+    "South Korea has set a timetable for AI agents that act on a customer's money. On 1 December the Financial Services Commission (FSC), the country's financial regulator, published a plan it calls the financial sector AX initiative, AX being its shorthand for AI transformation. Its chairman, Lee Eok-won, presented it at a forum in Seoul. We could not open the FSC's own release, so this rests on six Korean press reports, three of them machine-translated into English, and one English summary of the 16-page plan.",
+    "The trial runs in a regulatory sandbox, an arrangement in which firms test a service under the regulator's eye before the law allows it generally. Stage one begins in January 2027. An agent may move money between a customer's own accounts, change the date a card bill is paid and exercise rights that favour the customer. It may not sell anything.",
+    "Stage two is planned for the second half of 2027. Agents may then send money to other people's accounts within amount limits, and recommend and open low-risk products, which the Seoul Economic Daily, a Korean business newspaper, describes as deposits and instalment savings. Stage three would raise the limits and consider medium-risk products such as bond-mixed funds. It has no date.",
+    "Three safeguards apply throughout. The customer must approve each transaction before it is executed. The agent's authority, conditions and limits are written into an authorisation token. And the basis for each decision is recorded, so that responsibility can be traced if something goes wrong. Firms must also teach customers about possible errors and who bears them before launching a service.",
+    "The plan also creates a new kind of licensed firm. A payment instruction business would tell a bank to make a transfer or payment at the customer's request without ever holding or settling the money. No such category exists in Korean law today. The FSC aims to propose a change to the Electronic Financial Transactions Act, the law governing digital payments, in the first half of 2027.",
+    "Loans are not mentioned in any stage. Two things in the plan still touch lending. It would relax the rule that a firm needs separate advance consent from each person before using personal credit information to develop AI, in exchange for stronger security. And it would loosen network separation, the rule that keeps financial firms' internal systems off the internet, which Seoul Finance, a Korean financial newspaper, says has restricted firms' use of AI."
+   ],
+   "deeper": [
+    {
+     "title": "How the permission design works",
+     "body": [
+      "The design answers one question: what exactly has the customer allowed? The answer is to be stored in an authorisation token, a digital record of the scope, conditions and limits of what the agent may do. An instruction outside the token should fail.",
+      "The Korea Financial Telecommunications and Clearings Institute, a payments body that hosted the announcement, is building a standard around this, called the K-Agent Protocol in the Seoul Economic Daily's reports. It has four jobs: verify the agent's identity, verify the authority delegated to it, check the conditions of the transaction, and keep the transaction history. The institute has signed a memorandum with large financial firms to test it.",
+      "The agent never holds money. A payment instruction firm passes an order to the bank, and the bank moves the funds. ZDNet Korea, a technology news site, notes that Google and Visa are building on the same principle: the agent works inside conditions the user has approved and does not get open access to the account.",
+      "Supervision is planned on top. Models would be assessed for safety before use and monitored in operation, with a way to halt abnormal transactions. The FSC will also study herding, the risk that many agents send money in the same direction at once."
+     ]
+    },
+    {
+     "title": "Where credit and lending come in",
+     "body": [
+      "No stage lets an agent apply for, switch or repay a loan. That is worth noting, because a loan switch prepared by an agent was the main lending demonstration at Korea Fintech Week in late November, as this briefing reported on 1 December.",
+      "Credit appears in three other places. First, stage one allows a change to a card payment date, which is a small servicing action. Second, the FSC wants to ease the requirement for individual advance consent before personal credit information is used to develop and analyse AI, and to let affiliates and partners share such data for stated purposes. Seoul Finance says this needs a change to the Credit Information Act. Financial News, another Korean daily, says a privacy by design principle would apply from the creation of the data to its destruction.",
+      "Third, the plan proposes a separate business category for AI that compares and recommends financial products. Financial News reports conduct rules for it: several options shown, the reasons for a recommendation and any conflict of interest disclosed in advance, and suitability checked afterwards from the recommendation log."
+     ]
+    },
+    {
+     "title": "What is not yet decided",
+     "body": [
+      "The numbers and the liability are missing. No report gives the amount limits for stage two. Who pays when an agent makes a mistake is left to guidelines due in the first half of 2027, which are meant to set out what can be delegated, at what level of permission, and how blame is divided stage by stage.",
+      "The licence is also a sketch. ZDNet Korea says no detailed rules have been released, and recalls that a 2020 draft of a similar licence set minimum capital at 150 million won. The law change is only a target, and the site adds that putting it into practice will take longer, partly because the payment standard has to be built first."
+     ]
+    }
+   ],
+   "timeline": [
+    {
+     "date": "Dec 2013",
+     "event": "South Korea's network separation rules for financial firms take effect, according to i10X News, an AI news site that read the plan."
+    },
+    {
+     "date": "Apr 2026",
+     "event": "An exception to network separation is allowed for software delivered over the internet, i10X reports."
+    },
+    {
+     "date": "Jun 2026",
+     "event": "A second exception follows for AI used in security, i10X reports."
+    },
+    {
+     "date": "Nov 2026",
+     "event": "At Korea Fintech Week, firms demonstrate agents that prepare loan switches and investment orders. The FSC chairman says network and data rules will be eased."
+    },
+    {
+     "date": "1 Dec 2026",
+     "event": "The FSC announces its plan: a three-stage agent trial, a payment instruction licence and easier rules on networks and credit data."
+    }
+   ],
+   "counter": "No outside critic appears in the Korean reports we read, so the caution here is the regulator's own. Mr Lee said many questions remain, including whether new kinds of financial accident could occur. With every transaction still needing a tap from the customer, and with limits and liability unwritten, this is closer to a supervised test of delegated instructions than to autonomous agents.",
+   "watch": [
+    "December 2026: the FSC forms a public and private task force led by its vice chairman, with five working groups. Detailed tasks follow from January.",
+    "January 2027: stage one opens. Watch which firms are admitted and whether results are published.",
+    "First half of 2027: guidelines on delegation and liability, and the proposed change to the Electronic Financial Transactions Act.",
+    "Second half of 2027: stage two, and the first published amount limits for transfers to other people."
+   ],
+   "ask": [
+    "If an agent acts for one of our borrowers, where is the record of what the borrower allowed it to do, and can we read it?",
+    "Would our systems reject an instruction that falls outside a customer's stated limits, or only log it?",
+    "Which of our servicing actions are low risk enough to delegate first, in the way Korea starts with payment-date changes?"
+   ],
+   "soWhat": "Korea has published a staging plan with dates, and you can borrow its order: actions on the customer's own money first, third parties and products later, loans not at all yet. Copy the three controls into requirements now: a recorded scope of authority, approval before execution, and a log of reasons. Watch the liability guidelines, since other regulators will read them.",
+   "sources": [
+    {
+     "title": "Korea to Test AI Agents That Move Money on Command",
+     "publisher": "Seoul Economic Daily",
+     "url": "https://en.sedaily.com/finance/2026/12/02/korea-to-test-ai-agents-that-move-money-on-voice-command"
+    },
+    {
+     "title": "Korea to Phase In AI Agents for Transfers, Financial Product Sales",
+     "publisher": "Seoul Economic Daily",
+     "url": "https://en.sedaily.com/finance/2026/12/01/korea-to-phase-in-ai-agents-for-transfers-deposit-sales"
+    },
+    {
+     "title": "Korea to Build AI Commerce Ecosystem as Global Market Nears $1.4 Trillion",
+     "publisher": "Seoul Economic Daily",
+     "url": "https://en.sedaily.com/finance/2026/12/01/korea-to-build-ai-commerce-ecosystem-as-global-market-nears"
+    },
+    {
+     "title": "AI agent payment and transfer trials (in Korean)",
+     "publisher": "Financial News (Korea)",
+     "url": "https://www.fnnews.com/news/202612011412162879"
+    },
+    {
+     "title": "AI that pays in place of people: the payment instruction business (in Korean)",
+     "publisher": "ZDNet Korea",
+     "url": "https://zdnet.co.kr/view/?no=20261201110812"
+    },
+    {
+     "title": "Financial sector opens the door to AI: easing network separation, new payment instruction licence (in Korean)",
+     "publisher": "Seoul Finance",
+     "url": "https://www.seoulfn.com/news/articleView.html?idxno=644546"
+    },
+    {
+     "title": "Korea Lets AI Agents Move Money From January: Own Accounts First, Then Limits",
+     "publisher": "i10X News",
+     "url": "https://i10x.ai/news/korea-fsc-ai-agents-financial-transactions-sandbox-2027"
+    },
+    {
+     "title": "AI Agents Take Over Investing, Loans at Korea Fintech Week",
+     "publisher": "Seoul Economic Daily",
+     "url": "https://en.sedaily.com/finance/2026/11/25/ai-agents-take-over-investing-loans-at-korea-fintech-week"
+    }
+   ],
+   "background": [
+    {
+     "name": "Financial Services Commission (FSC)",
+     "about": "South Korea's financial regulator, chaired by Lee Eok-won. Its sandbox decides which new services may be tested before the law changes, so its staging is a guide to what Korean firms can build. We did not check a size figure."
+    },
+    {
+     "name": "Payment instruction business",
+     "about": "A proposed Korean licence for firms that order a transfer or payment on a customer's behalf without holding or settling the funds. It is the legal home for agents that pay. It does not exist yet and needs a change to the law. A 2020 draft set minimum capital at 150 million won.",
+     "source": {
+      "publisher": "ZDNet Korea",
+      "url": "https://zdnet.co.kr/view/?no=20261201110812"
+     }
+    },
+    {
+     "name": "Authorisation token",
+     "about": "A digital record of what a customer has allowed an agent to do: which actions, under what conditions, up to what amount. It turns a vague permission into something a bank's system can check. Korea's plan relies on it, but the format is still being designed."
+    },
+    {
+     "name": "KFTC, the payments institute",
+     "about": "The Korea Financial Telecommunications and Clearings Institute is a Korean payments body. It is drafting the data and payment standards that agents will follow, so its protocol will shape every agent service in the trial. We did not check a size figure."
+    },
+    {
+     "name": "Network separation",
+     "about": "A Korean rule, in place since December 2013, that keeps financial firms' internal systems apart from the internet. Exceptions for internet-delivered software and for security AI came only in 2026. The plan widens the exceptions and may lift the rule for firms with strong security.",
+     "source": {
+      "publisher": "i10X News",
+      "url": "https://i10x.ai/news/korea-fsc-ai-agents-financial-transactions-sandbox-2027"
+     }
+    },
+    {
+     "name": "Regulatory sandbox",
+     "about": "A scheme in which a regulator lets named firms test a service on real customers under conditions and supervision, before the general rules permit it. Korea is using one to try agent services before changing the law. Results from a sandbox are evidence, not a licence for everyone."
+    }
+   ]
+  },
+  {
+   "id": "south-africa-ai-credit-decision-records",
+   "time": "06:59",
+   "kind": "story",
+   "section": "field",
+   "headline": "South Africa weighs AI credit decision logs",
+   "dek": "South Africa's three financial regulators propose treating AI credit decisions as high risk and ask whether lenders should keep the inputs, model version and output of each one.",
+   "keyPoints": [
+    "South Africa's central bank and two financial regulators published a joint discussion paper on AI on 1 December. Comments close on 26 February 2027.",
+    "It explores three risk tiers. Credit decisions, fraud detection and anti-money-laundering monitoring sit in the highest.",
+    "It asks whether lenders should store the inputs, model version and output of each AI-driven consumer decision.",
+    "It questions whether a token human sign-off on an AI output counts as human intervention under the data protection law.",
+    "Nothing in it is binding. Of 220 institutions using AI in a 2024 survey, 34% used no method to explain their models."
+   ],
+   "body": [
+    "South Africa's financial authorities have opened a consultation on how AI should be governed in finance. The South African Reserve Bank, which is the central bank, the Prudential Authority, which supervises the soundness of banks and insurers, and the Financial Sector Conduct Authority, which polices how firms treat customers, published a joint discussion paper on 1 December. We could not open the central bank's release, so this rests on three published summaries and one opinion article.",
+    "The paper sets no rules. It puts 11 matters up for comment by 26 February 2027, and the authorities plan workshops with the industry afterwards. They say the process after the paper, and not the paper, is where outcomes will be decided.",
+    "The first matter is how to grade risk. The paper explores three tiers applied to each use of AI and not to the institution as a whole. High risk covers credit decisions, insurance pricing and underwriting, claims decisions, anti-money-laundering monitoring and fraud detection, along with models used for capital and stress testing. Medium risk covers uses that influence an outcome without deciding it, such as customer segmentation. Low risk is internal automation with no direct effect on customers.",
+    "For lenders the sharpest questions are about records and people. The paper asks whether institutions should keep the inputs, the model version and the output for AI-driven decisions about consumers, so that a decision can be rebuilt when someone complains. It also asks whether a nominal human sign-off satisfies section 71 of the Protection of Personal Information Act, the data protection law known as POPIA, which gives people rights when decisions about them are automated.",
+    "On agents the paper is direct: the regulated institution stays responsible for harm to a consumer however many autonomous steps were involved. It discusses kill switches and human checkpoints as controls."
+   ],
+   "deeper": [
+    {
+     "title": "What a decision record would hold",
+     "body": [
+      "The idea is that a lender should be able to replay any single decision. That takes three things: what went in, which version of the model ran, and what came out. Without the version, a firm that has since retrained its model cannot show why a customer was declined last March.",
+      "The paper leaves two things open. One is how long to keep the records, which has to be squared with POPIA's principle that personal data is not stored longer than needed. The other is whether the ombud schemes that handle complaints need specific powers for cases involving AI.",
+      "i10X News, an AI news site that summarised the paper, draws the supplier consequence: firms selling credit tools into South Africa would probably have to support fixing a model version and keeping decision logs in their contracts. That is i10X's reading and not a statement in the paper."
+     ]
+    },
+    {
+     "title": "The evidence behind the paper",
+     "body": [
+      "The paper builds on a research report the two regulators published in November 2025, based on a 2024 survey. About 2,080 institutions were surveyed and 220 said they were actively using AI, roughly 11%.",
+      "Among those 220, governance trailed adoption. Only 30% reported oversight of AI at board level and 28% had a process for validating models. 45% lacked a data governance framework, and 34% used no method to explain what their models did.",
+      "Scope matters for reading these figures. Moonstone, a South African financial-sector news site that summarised the paper, says it uses the definition of an AI system from the OECD, an intergovernmental economic body. It covers systems that learn, such as adaptive credit scoring. Fixed rule-based systems and traditional statistical models that do not learn are outside it."
+     ]
+    }
+   ],
+   "counter": "Terrence Kommal, an extraordinary professor at North-West University who builds AI systems, wrote in the Sunday Tribune, a South African newspaper, that the survey data is from 2024 and cannot show whether firms have since improved. He also notes the paper binds no one, so the gaps it describes stay open for now.",
+   "watch": [
+    "26 February 2027: written comments close. Submissions go through the authorities' online form.",
+    "The industry workshops promised after the consultation, and whether a record-keeping period is proposed there.",
+    "Whether the conduct and prudential regulators act jointly with the Information Regulator on section 71, as the paper asks."
+   ],
+   "ask": [
+    "For any AI-assisted credit decision made last year, can we produce the inputs, the model version and the output today?",
+    "When a person signs off an AI recommendation, what do they actually check, and how often do they overrule it?",
+    "Will our supplier commit in the contract to keeping a model version available and to handing over decision logs?"
+   ],
+   "soWhat": "South Africa is not your market, but its questions are the ones any regulator or investor can ask. Write the decision record into requirements now: inputs, model version, output, retention period. And describe human review by what the reviewer checks, since a sign-off that never changes an outcome is what this paper calls a rubber stamp.",
+   "sources": [
+    {
+     "title": "Financial sector invited to help shape AI governance",
+     "publisher": "Moonstone",
+     "url": "https://www.moonstone.co.za/financial-sector-invited-to-help-shape-ai-governance/"
+    },
+    {
+     "title": "South Africa's Financial Regulators Seek Input on AI Governance in Financial Sector",
+     "publisher": "TechAfrica News",
+     "url": "https://techafricanews.com/2026/12/04/south-africa-financial-regulators-ai-governance-consultation/"
+    },
+    {
+     "title": "South Africa AI Discussion Paper: What a Three-Tier Risk Model Means for Banks",
+     "publisher": "i10X News",
+     "url": "https://i10x.ai/news/south-africa-ai-discussion-paper-financial-sector-three-tier-risk"
+    },
+    {
+     "title": "When AI decides who gets a home loan, who answers for its mistakes?",
+     "publisher": "Sunday Tribune (opinion)",
+     "url": "https://sundaytribune.co.za/opinion/2026-12-02-when-ai-decides-who-gets-a-home-loan-who-answers-for-its-mistakes/"
+    }
+   ],
+   "background": [
+    {
+     "name": "South African Reserve Bank",
+     "about": "South Africa's central bank and a joint author of the paper with the Prudential Authority, which looks at the soundness of banks and insurers, including models used for capital and stress testing. Its view shapes what South African lenders must do. We did not check a size figure."
+    },
+    {
+     "name": "Financial Sector Conduct Authority",
+     "about": "South Africa's market conduct regulator, responsible for how financial firms treat customers. It co-wrote the paper and the 2025 research report behind it, whose 2024 survey covered about 2,080 institutions, of which 220 used AI.",
+     "source": {
+      "publisher": "Moonstone",
+      "url": "https://www.moonstone.co.za/financial-sector-invited-to-help-shape-ai-governance/"
+     }
+    },
+    {
+     "name": "POPIA section 71",
+     "about": "The part of South Africa's data protection law that gives people rights when a decision about them is automated. It matters to lenders because the paper says its application to AI-assisted decisions with a human sign-off is legally untested and that few consumers know the right exists."
+    },
+    {
+     "name": "Decision record",
+     "about": "A stored copy of what an AI system was given, which model version ran and what it produced for one decision. It is the basis for handling a complaint, an audit or an investor's question. The paper asks whether to require one for high-risk uses."
+    },
+    {
+     "name": "Human in the loop",
+     "about": "A control in which a person must approve an AI output before it takes effect. The paper sets it beside looser forms of oversight and warns that it fails when the approval is nominal. It asks whether a token sign-off meets the legal standard for human intervention in a credit decision."
+    }
+   ]
+  },
+  {
+   "id": "eu-survey-72-share-one-ai-model-developer",
+   "time": "06:59",
+   "kind": "story",
+   "section": "field",
+   "headline": "EU survey: 72% share one AI model developer",
+   "dek": "The European Banking Authority finds 99% of EU banks now use AI, most lean on the same few suppliers, and credit assessment still runs on older techniques.",
+   "keyPoints": [
+    "The European Banking Authority said on 3 December that 99% of EU banks use AI, 26 percentage points more than in 2023.",
+    "In a survey of 86 financial institutions, more than 72% used models from the same developer. The factsheet does not name it.",
+    "92% of banks use general-purpose AI, up 67 points since 2023, and 65% use AI agents.",
+    "Creditworthiness assessment, fraud detection and money-laundering checks still rely mainly on traditional techniques such as supervised learning.",
+    "The authority's 2027 priorities include agentic AI in payments and in access to credit."
+   ],
+   "body": [
+    "Nearly every bank in the European Union now uses AI, and most of them depend on the same few suppliers. The European Banking Authority (EBA), the EU agency that writes common rules for banks, published its Innovation Trends Factsheet 2026 on 3 December. It draws on questionnaires the EBA sends to banks and on a separate survey about outside AI suppliers.",
+    "The headline figures are about spread. 99% of banks in the EU and the wider European Economic Area use AI, up 26 percentage points from 2023. 92% use general-purpose AI, meaning large models that can be turned to many tasks, such as those behind chat assistants. That is up 67 points. 65% use AI agents.",
+    "The figure that matters for risk is about suppliers. In the supplier survey, which covered 86 credit, payment and e-money institutions, more than 72% used models from the same model developer, and more than 44% had a direct relationship with a developer. The EBA does not say which developer. It lists the most used providers as mostly from outside the EU: Amazon Web Services, Anthropic, Google, Microsoft, Nvidia, OpenAI, Mistral AI, Alibaba and DeepSeek.",
+    "On credit the factsheet is sober. General-purpose and agentic AI are concentrated in customer support, chatbots and internal processes, with use in cybersecurity growing. Creditworthiness assessment, fraud detection and anti-money-laundering checks still rely mainly on traditional techniques such as supervised learning, in which a model is trained on past cases whose outcome is known.",
+    "Agents that pay are rare. 14% of banks are working on agentic AI in payments: 5% use it, 8% are piloting and 1% are developing. The press release announces no new rule. The factsheet lists AI among the EBA's 2027 priorities, naming agentic AI in payments and in access to credit."
+   ],
+   "deeper": [
+    {
+     "title": "What the 72% does and does not show",
+     "body": [
+      "The figure says that most surveyed firms have at least one model developer in common. It does not say they use only that developer, how much of their work runs on it, or which one it is. The sample is 86 institutions, and the factsheet calls the results indicative only. i10X News, an AI news site that read the factsheet, points out that the full survey data is not published.",
+      "The risks the EBA attaches to it are specific. Proprietary interfaces and tools make switching costly, so dependence builds quietly. Many firms acting on the same model could behave alike, which the factsheet describes as operational and systemic risk from highly correlated automated behaviour. Limits on transparency make these systems harder to audit. And 60% of the outside AI providers rely on their own cloud services, so the model and the infrastructure under it often come from one company."
+     ]
+    },
+    {
+     "title": "Why credit is the slow lane",
+     "body": [
+      "The factsheet reports that credit assessment has stayed with older techniques but does not explain why. It is a finding about practice in 2026, not a prohibition.",
+      "What it does signal is where attention goes next. Access to credit through agents is on the 2027 list beside payments. For payments the factsheet already names the open problems: how an agent proves its identity, how it is authenticated, how a transaction is secured, and how consumers are protected from payments they did not intend and from fraud.",
+      "For a lender or servicer in Asia funded by European institutions, the practical reach is through questions. Banks supervised in the EU are now being surveyed on supplier concentration, and may pass the same questions down to the firms they fund. The factsheet itself says nothing about firms outside Europe."
+     ]
+    }
+   ],
+   "counter": "The EBA's own caveat is the main one: the supplier survey covers 86 institutions and is indicative, not a census. Sharing a developer is also not the same as depending on it. A bank that can move its work to a second model within days is in a different position from one that cannot, and the survey does not separate the two.",
+   "watch": [
+    "The EBA's 2027 work on agentic AI in payments and access to credit. No publication date is given.",
+    "Whether the EBA names concentration thresholds or asks banks to test switching between model suppliers.",
+    "The EBA's stablecoin market report, due in December 2026, which the factsheet cites for its figures on tokenised money."
+   ],
+   "ask": [
+    "Which model developer does each of our AI uses depend on, and how many depend on the same one?",
+    "How long would it take to move our most important AI use to a second supplier, and has anyone tried?",
+    "Is any credit decision of ours made by a general-purpose model, or only supported by one?"
+   ],
+   "soWhat": "Two lines for the room. First, even in Europe credit decisions still run on conventional models, so nobody is behind for keeping general-purpose AI out of underwriting. Second, supplier concentration is now a measured risk. Keep a list of which developer sits behind each AI use, and ask for a tested route to a second one in your requirements.",
+   "sources": [
+    {
+     "title": "Nearly all EU banks use AI, tokenisation is gaining momentum and preparations for quantum-related security risks should begin now",
+     "publisher": "European Banking Authority",
+     "url": "https://www.eba.europa.eu/publications-and-media/press-releases/nearly-all-eu-banks-use-ai-tokenisation-gaining-momentum-and-preparations-quantum-related-security"
+    },
+    {
+     "title": "EBA Innovation Trends Factsheet 2026",
+     "publisher": "European Banking Authority",
+     "url": "https://www.eba.europa.eu/sites/default/files/2026-12/32cc4974-3358-4712-b2ff-2b6b46565e48/EBA%20innovation%20trends%20factsheet.pdf"
+    },
+    {
+     "title": "EBA: 99% of EU Banks Use AI, 72% Share a Developer",
+     "publisher": "i10X News",
+     "url": "https://i10x.ai/news/eba-innovation-trends-2026-eu-banks-99-percent-ai-model-developer-concentration"
+    }
+   ],
+   "background": [
+    {
+     "name": "European Banking Authority (EBA)",
+     "about": "The EU agency that sets common rules and guidelines for banks across the bloc. Its founding regulation requires it to monitor market developments, including technology, which is the basis for this factsheet. Its findings often become supervisory questions. We did not check a size figure."
+    },
+    {
+     "name": "General-purpose AI",
+     "about": "A large model built to handle many kinds of task, such as writing, summarising and answering questions, as opposed to a model trained for one job like scoring a loan. 92% of EU banks now use one, by the EBA's count.",
+     "source": {
+      "publisher": "European Banking Authority",
+      "url": "https://www.eba.europa.eu/sites/default/files/2026-12/32cc4974-3358-4712-b2ff-2b6b46565e48/EBA%20innovation%20trends%20factsheet.pdf"
+     }
+    },
+    {
+     "name": "Model developer",
+     "about": "The company that builds and trains an AI model, as distinct from the cloud firm or software supplier that delivers it. A lender may depend on a developer without any contract with it: only 44% of the firms the EBA surveyed had a direct relationship.",
+     "source": {
+      "publisher": "European Banking Authority",
+      "url": "https://www.eba.europa.eu/sites/default/files/2026-12/32cc4974-3358-4712-b2ff-2b6b46565e48/EBA%20innovation%20trends%20factsheet.pdf"
+     }
+    },
+    {
+     "name": "Concentration risk",
+     "about": "The danger that many firms rely on the same supplier, so one failure, price change or flaw reaches all of them at once. The EBA applies it here to AI model developers and to the cloud services beneath them, and links it to high switching costs."
+    },
+    {
+     "name": "Supervised learning",
+     "about": "A long-established way of building a model: train it on past cases where the outcome is known, such as loans that were repaid or not. The EBA says creditworthiness assessment, fraud detection and money-laundering checks in EU banks still rely mainly on it."
+    }
+   ]
+  },
+  {
+   "id": "indonesia-ojk-overseers-ask-full-review",
+   "time": "06:59",
+   "kind": "story",
+   "section": "market",
+   "headline": "Indonesia: OJK's overseers ask for full review",
+   "dek": "A deputy chair of the parliamentary commission that oversees the regulator wants every online lender evaluated, licensed ones included, and says he would back abolition if harm outweighs benefit.",
+   "keyPoints": [
+    "Commission XI of parliament met the regulator OJK on 4 December. Its deputy chair then asked for a thorough evaluation of online lending, licensed firms included.",
+    "About 67% of the Rp106.48 trillion outstanding in September, roughly Rp71 trillion, funds consumption, by figures presented at the meeting.",
+    "He asked OJK to review loan sizes, advertising, mediation for struggling borrowers and the recording of loans across platforms.",
+    "He personally supports abolishing online lending if harm outweighs benefit. No published account carries a reply from OJK.",
+    "This is the first reported contact on the issue between OJK and the commission that oversees it. No rule, deadline or hearing date has been set."
+   ],
+   "body": [
+    "The debate over Indonesia's online lenders has reached the body that holds the regulator to account. Commission XI, the commission of Indonesia's parliament that oversees finance, met OJK, the financial services authority, on Friday 4 December during a working visit to Tangerang, in Banten province. On Sunday 6 December one of its deputy chairs, Muhammad Hanif Dhakiri, issued a written statement on what he asked for. Parliament's own news service, Katadata, an Indonesian business news site, and several other outlets carried it.",
+    "He wants OJK to evaluate the whole industry, and he said plainly that this includes licensed companies. He listed four things to examine: the size of loans, the pattern and intensity of advertising, how borrowers who cannot pay get mediation, and how loans taken on different platforms are recorded.",
+    "His case rests on what the money is used for. A presentation at the meeting by OJK's supervisory board, as the statement describes it, put loans outstanding at Rp106.48 trillion in September 2026, up 17.02% on a year earlier. About 67% of that, roughly Rp71 trillion, went to consumption. Lending for productive purposes and to small businesses was 33.14%.",
+    "He gave two cases, without naming the people or the platforms: a student who had borrowed from 14 platforms, and a borrower who received Rp3 million and owed more than Rp12 million. The statement does not say whether those lenders were licensed.",
+    "He went further on his own account. He said he personally supports abolishing online lending if it does more harm than good, and asked OJK to study the president's direction on the matter and prepare steps, including changes to regulation. He also argued that an age limit is not the answer by itself, because age says little about income. Lenders should verify ability to repay before they lend.",
+    "None of the three accounts we read carries a response from OJK. No rule, deadline or formal hearing has been announced."
+   ],
+   "deeper": [
+    {
+     "title": "Why this request counts for more",
+     "body": [
+      "Until now the calls to stop online lending came from people who cannot change the rules: a coordinating minister, a deputy speaker and individual members of parliament, as this briefing reported over the past week. This one comes from inside the commission that OJK answers to in parliament, and it was made after a meeting with OJK itself.",
+      "It is still one deputy chair's statement. The accounts do not report a commission decision, a vote or a written recommendation, and his support for abolition is described as personal. He belongs to PKB, the same party as the minister and the deputy speaker who raised the issue, Sudutpandang, an Indonesian news site, notes. Whether members from other parties share the view is not reported.",
+      "The request is also narrower than a shutdown. Loan sizes, advertising, mediation and cross-platform records are things a regulator can change by rule. That gives OJK a route to act without closing anything."
+     ]
+    },
+    {
+     "title": "The data gap he is pointing at",
+     "body": [
+      "The most practical item is the last one: recording loans across platforms. His concern is that one person can borrow from many lenders at once, so the total owed outruns income while each lender sees only its own loan. He asked for borrower data to be integrated across providers so that existing debts are visible before a new loan is approved.",
+      "This briefing reported a similar warning from a large consumer lender in the Philippines on 1 December. It matters for anyone who relies on a platform's underwriting: a score built without sight of a borrower's other online loans understates risk in exactly the cases that go wrong.",
+      "What the statement does not give is any measure of how common stacking is. The 14-platform student is an anecdote. No share of borrowers with loans on several platforms, and no figure for their late payments, appears in the accounts we read."
+     ]
+    },
+    {
+     "title": "What the 67% does and does not show",
+     "body": "The consumption share is the new number in this debate, but it needs care. The 67% and the 33.14% add up to the whole book, so 'productive and small-business' is simply everything not classed as consumption. Consumption lending is not the same as harmful lending: it includes ordinary purchases repaid on time. The figure that measures distress is the share of loans more than 90 days late, which earlier reports put at 5.36% for September. The statement gives no late-payment rate for consumption loans separately, and no comparison with a year earlier for the 67%. Both would be needed to show that the consumer book is where the damage lies."
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2 Dec 2026",
+     "event": "A coordinating minister says he has written to two ministers and OJK asking for a fast solution on online lending."
+    },
+    {
+     "date": "3 Dec 2026",
+     "event": "A deputy speaker of parliament proposes stopping online lending, phased for licensed firms. OJK says input will be studied."
+    },
+    {
+     "date": "4 Dec 2026",
+     "event": "Commission XI meets OJK in Tangerang. Its deputy chair asks for a thorough evaluation of the industry."
+    },
+    {
+     "date": "5 Dec 2026",
+     "event": "The lenders' association AFPI replies that closing licensed platforms would not stop illegal ones."
+    },
+    {
+     "date": "6 Dec 2026",
+     "event": "The deputy chair's written statement is published, including his personal support for abolition if harm outweighs benefit."
+    }
+   ],
+   "counter": "The industry's reply, which we reported yesterday, is that closing licensed lenders leaves the illegal ones untouched, and a Jakarta think tank argued that a stop would cut off people without bank credit. Neither objection is answered in the statement. The two hardship cases it cites are also unverified, and it does not say whether the lenders involved were licensed.",
+   "watch": [
+    "Any written reply from OJK to Commission XI, or a formal hearing. Neither has been reported.",
+    "OJK's next monthly board press conference, which should bring October figures for loans outstanding and late payments. No date was found.",
+    "Whether OJK proposes rules on advertising, loan size or shared borrower records, the items the deputy chair listed."
+   ],
+   "ask": [
+    "Can each platform we deal with see a borrower's loans on other platforms before it approves a new one, and how?",
+    "What share of the loans we fund is classed as consumption, and how do late payments there compare with the productive book?",
+    "If OJK capped loan sizes or restricted advertising, which originators' volumes would fall most?"
+   ],
+   "soWhat": "A review of loan sizes, advertising and shared borrower records is more likely than a shutdown, and it would change origination volumes and underwriting inputs. Ask originators now what they can see of a borrower's other online loans. Split your own exposure into consumption and productive lending, since that is the line the politics now follows.",
+   "sources": [
+    {
+     "title": "Komisi XI: OJK Perlu Evaluasi Menyeluruh Industri Pindar",
+     "publisher": "DPR RI (Parlementaria)",
+     "url": "https://emedia.dpr.go.id/news/2026/12/06/komisi-xi-ojk-perlu-evaluasi-menyeluruh-industri-pindar"
+    },
+    {
+     "title": "Soroti Industri Pindar, Komisi XI Minta OJK Lakukan Evaluasi Total",
+     "publisher": "Katadata",
+     "url": "https://katadata.co.id/finansial/keuangan/6b151dc3ecf0d/soroti-industri-pindar-komisi-xi-minta-ojk-lakukan-evaluasi-total"
+    },
+    {
+     "title": "Hanif Dhakiri Minta OJK Evaluasi Industri Pindar, 67 Persen Pinjaman untuk Konsumsi",
+     "publisher": "Sudutpandang",
+     "url": "https://sudutpandang.id/hanif-dhakiri-minta-ojk-evaluasi-industri-pindar-67-persen-pinjaman-untuk-konsumsi/"
+    },
+    {
+     "title": "Daftar 94 Pinjol Resmi Berizin OJK per Desember 2026",
+     "publisher": "Metro TV News",
+     "url": "https://www.metrotvnews.com/read/kpLCvJmj-daftar-94-pinjol-resmi-berizin-ojk-per-desember-2026"
+    }
+   ],
+   "background": [
+    {
+     "name": "Commission XI",
+     "about": "The commission of Indonesia's parliament responsible for finance, which holds working meetings with OJK. Its members cannot write financial rules, but the regulator answers to it, so its requests carry more weight than those of other politicians. We did not check a figure for its size."
+    },
+    {
+     "name": "Muhammad Hanif Dhakiri",
+     "about": "A deputy chair of Commission XI from the PKB party and a former manpower minister. His position gives him standing to press OJK directly. His support for abolishing online lending is, by his own account, a personal view.",
+     "source": {
+      "publisher": "Sudutpandang",
+      "url": "https://sudutpandang.id/hanif-dhakiri-minta-ojk-evaluasi-industri-pindar-67-persen-pinjaman-untuk-konsumsi/"
+     }
+    },
+    {
+     "name": "OJK",
+     "about": "Otoritas Jasa Keuangan, Indonesia's financial services authority. It licenses and supervises banks, finance companies and online lenders, so only it can change the industry's rules. A Metro TV list dated 1 December counts 94 licensed online lenders; a banking news site counted 97 on 5 December.",
+     "source": {
+      "publisher": "Metro TV News",
+      "url": "https://www.metrotvnews.com/read/kpLCvJmj-daftar-94-pinjol-resmi-berizin-ojk-per-desember-2026"
+     }
+    },
+    {
+     "name": "Pindar and pinjol",
+     "about": "Pindar is the official term for licensed online lending in Indonesia. Pinjol is the everyday word and is often used for illegal lenders. The licensed industry had Rp106.48 trillion outstanding in September 2026, up 17.02% on the year.",
+     "source": {
+      "publisher": "DPR RI (Parlementaria)",
+      "url": "https://emedia.dpr.go.id/news/2026/12/06/komisi-xi-ojk-perlu-evaluasi-menyeluruh-industri-pindar"
+     }
+    },
+    {
+     "name": "Consumption lending",
+     "about": "Loans for personal spending, as opposed to loans to a business. About 67% of Indonesian online lending, roughly Rp71 trillion, falls here by the figures presented to Commission XI. It is the part of the market politicians are now targeting.",
+     "source": {
+      "publisher": "Katadata",
+      "url": "https://katadata.co.id/finansial/keuangan/6b151dc3ecf0d/soroti-industri-pindar-komisi-xi-minta-ojk-lakukan-evaluasi-total"
+     }
+    }
+   ]
+  },
+  {
+   "id": "indonesia-bi-denies-18800-reserves-due",
+   "time": "06:59",
+   "kind": "story",
+   "section": "market",
+   "headline": "Indonesia: BI denies 18,800, reserves due today",
+   "dek": "Bank Indonesia says a rate of 18,800 per dollar seen on Friday was a display error on Google, not a trade. November's reserves figure is due today.",
+   "keyPoints": [
+    "On 4 December Bank Indonesia denied reports that the rupiah had hit 18,800 per dollar. It said the rate was about 18,400 that morning.",
+    "The central bank blamed a display anomaly on Google's search page and told the public to use its own daily reference rate, JISDOR.",
+    "The rupiah closed Friday at 18,420. November foreign reserves are due today, 7 December. The last figure was $146.8 billion for October.",
+    "An economist at Universitas Airlangga sees 18,200 to 18,700 by the end of December, and 18,700 to 19,000 in a severe case."
+   ],
+   "body": [
+    "A wrong number briefly did the work of a real one. On the morning of Friday 4 December, reports spread that the rupiah had fallen to Rp18,800 to the US dollar, well past any level it has traded at. Bank Indonesia, the central bank known as BI, denied it the same morning.",
+    "Erwin Gunawan Hutapea, who heads BI's department for monetary and securities asset management, said the rupiah was at about Rp18,400, much the same as the previous close, and not at Rp18,800. Investor.id, an Indonesian business news site, reports BI's explanation: the figure came from an anomaly in how data was displayed on Google's search page, not from quotes in the domestic market. Bloomberg data cited by the same site had the rupiah opening that morning at Rp18,410, up 23 points.",
+    "BI used the moment to list what it is doing. Suara.com, an Indonesian news site, reports four tools: non-deliverable forwards offshore, which are contracts on the future exchange rate settled in dollars; spot and domestic forward deals at home; buying government bonds in the secondary market; and making sure banks have enough dollars. BI also asked people to rely on JISDOR, its daily reference rate, or on professional data terminals.",
+    "One detail does not line up. BI gave Thursday's close as Rp18,405, down 0.08%. Market reports, including the one we used on Friday, put Thursday's close at Rp18,433. Neither article explains the gap, which may reflect different measures.",
+    "The rupiah closed on Friday at Rp18,420, and JISDOR was Rp18,417, against Rp18,392 at the end of November, Kontan, an Indonesian business daily, reports.",
+    "The next test is today. Bloomberg Technoz, a business news site, lists BI's November foreign reserves for release on Monday 7 December. Reserves were $146.8 billion at the end of October, up from $146.3 billion in September, and equal to 5.3 months of imports, BI's own release says. No forecast for November appears in the reports we read."
+   ],
+   "deeper": [
+    {
+     "title": "Why a glitch mattered",
+     "body": "A false quote would normally be ignored. It was not, because the real rate had closed at a record low three times in a week and a gap of 400 points looked believable. Screens that ordinary savers and small importers check are not the interbank market, and BI's reply was in effect a reminder of which number counts. For anyone with rupiah exposure the practical lesson is narrow: contracts and valuations should name their rate source. JISDOR is built from actual interbank trades and is published each working day. A search-engine figure comes from a third-party feed with no such standing. Investor.id notes that faults at rate aggregators have spread wrong figures in volatile markets before, though it does not confirm that as the cause here."
+    },
+    {
+     "title": "What the reserves figure will show",
+     "body": [
+      "Reserves are the clearest outside measure of what defending the currency costs. When BI sells dollars to slow a fall, reserves drop. Government borrowing abroad and tax receipts in foreign currency push them up, so one month's change mixes several things.",
+      "The trend this year is down. Reserves at the end of October were $9.7 billion lower than at the end of 2025, Katadata, an Indonesian business news site, calculates, and 2.08% lower than a year earlier. Over the same period the policy rate rose from 4.75% to 6% and the rupiah still weakened from about 16,777 to the dollar.",
+      "The October level remains well above the usual adequacy yardstick of about three months of imports. A large fall in November would say that the record lows came despite heavy selling."
+     ]
+    },
+    {
+     "title": "The range one economist expects",
+     "body": "Rahma Gafmi, an economist at Universitas Airlangga, an Indonesian university, told Kontan on 6 December that the rupiah is likely to end December between 18,200 and 18,700. Her base case, with a quarter-point US rate rise, is 18,200 to 18,600 and a brief break of 18,500. Her severe case is 18,700 to 19,000, if the US central bank is more aggressive, oil jumps and foreign selling of shares continues. She thinks BI could raise its rate a quarter point to 6.25% if the gap with US rates narrows to about 175 basis points. For 2027 she expects an average of 18,900 to 19,100, against a budget assumption of 17,500, and estimates that each Rp100 of depreciation adds about Rp3 trillion to the deficit. These are one academic's scenarios, not official forecasts."
+    }
+   ],
+   "counter": "BI's position is that the rupiah is stable and moves on real transactions, supported by foreign buying of government bonds and its own securities. On that view the week's story is a firmer dollar hitting every emerging currency. On Thursday the Philippine peso fell 0.33% and the Vietnamese dong 0.36%, more than the rupiah, Suara.com reports.",
+   "watch": [
+    "Today, 7 December: Bank Indonesia's November foreign reserves, against $146.8 billion in October.",
+    "8 and 9 December: the US Federal Reserve meets. The decision reaches Jakarta early on Thursday 10 December.",
+    "11 December: a special session of the MPR, Indonesia's People's Consultative Assembly, which Bloomberg Technoz says will elect and swear in a new vice president.",
+    "15 and 16 December: Bank Indonesia's board meets on interest rates, by Kontan's calendar."
+   ],
+   "ask": [
+    "Which exchange rate source do our contracts, hedges and investor reports name, and is it JISDOR or a market close?",
+    "At 18,700 to the dollar, which of our counterparties' dollar funding costs would breach a covenant or a hedge limit?"
+   ],
+   "soWhat": "Check which rate source your documents name: Friday showed that a screen figure can be wrong by 400 points. Then read today's reserves number against $146.8 billion. A sharp fall means the defence is expensive and a rate rise on 16 December more likely, which feeds through to rupiah funding costs for lenders.",
+   "sources": [
+    {
+     "title": "BI Bantah Keras Rupiah Tembus Rp 18.800 per Dolar AS",
+     "publisher": "Investor.id",
+     "url": "https://investor.id/macroeconomy/464514/bi-bantah-keras-rupiah-tembus-rp-18800-per-dolar-as"
+    },
+    {
+     "title": "Jumat Pagi Rupiah Tembus Rp18.800, BI: Pelemahan Rupiah Masih Relatif Terkendali",
+     "publisher": "Suara.com",
+     "url": "https://suara.com/bisnis/2026/12/04/112236/jumat-pagi-rupiah-tembus-rp18800-bi-pelemahan-rupiah-masih-relatif-terkendali"
+    },
+    {
+     "title": "4 Fakta BI Bantah Rupiah Tembus Rp18.800 per Dolar AS",
+     "publisher": "Okezone",
+     "url": "https://economy.okezone.com/read/2026/12/06/320/3258162/4-fakta-bi-bantah-rupiah-tembus-rp18-800-per-dolar-as"
+    },
+    {
+     "title": "Ruang Pelemahan Masih Terbuka, Rupiah Berisiko Tembus Rp 19.000 Jika The Fed Agresif",
+     "publisher": "Kontan",
+     "url": "https://investasi.kontan.co.id/news/ruang-pelemahan-masih-terbuka-rupiah-berisiko-tembus-rp-19000-jika-the-fed-agresif"
+    },
+    {
+     "title": "Kalender Ekonomi: Devisa RI, Suku Bunga AS & Pemilihan Wapres",
+     "publisher": "Bloomberg Technoz",
+     "url": "https://bloombergtechnoz.com/detail-news/129851/kalender-ekonomi-devisa-ri-suku-bunga-as-pemilihan-wapres"
+    },
+    {
+     "title": "Rupiah Berpotensi Tembus Rp 18.550, Cadangan Devisa Jadi Sorotan",
+     "publisher": "BeritaSatu",
+     "url": "https://www.beritasatu.com/ekonomi/3046316/rupiah-berpotensi-tembus-rp-18550-cadangan-devisa-jadi-sorotan"
+    },
+    {
+     "title": "Cadangan Devisa Oktober 2026 Tetap Terjaga",
+     "publisher": "Bank Indonesia",
+     "url": "https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2824226.aspx"
+    },
+    {
+     "title": "Infografik: Pelemahan Rupiah Kuras Cadangan Devisa",
+     "publisher": "Katadata",
+     "url": "https://katadata.co.id/infografik/6b10b85c2b76e/infografik-pelemahan-rupiah-kuras-cadangan-devisa"
+    }
+   ],
+   "background": [
+    {
+     "name": "Bank Indonesia",
+     "about": "Indonesia's central bank, known as BI. It sets the policy rate, 6% since November 2026, and manages the rupiah by trading in spot, forward and bond markets. It held $146.8 billion of reserves at the end of October, about 5.3 months of imports.",
+     "source": {
+      "publisher": "Bank Indonesia",
+      "url": "https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2824226.aspx"
+     }
+    },
+    {
+     "name": "JISDOR",
+     "about": "The Jakarta Interbank Spot Dollar Rate, BI's reference rate for the rupiah against the dollar, published each working day. BI points the public to it as the official figure. It was 18,417 on 4 December, against 18,392 at the end of November.",
+     "source": {
+      "publisher": "Kontan",
+      "url": "https://investasi.kontan.co.id/news/ruang-pelemahan-masih-terbuka-rupiah-berisiko-tembus-rp-19000-jika-the-fed-agresif"
+     }
+    },
+    {
+     "name": "Foreign exchange reserves",
+     "about": "The foreign currency and gold a central bank holds. They pay for imports and foreign debt in a crisis and fund intervention to steady the currency. Indonesia's were $9.7 billion lower in October than at the end of 2025.",
+     "source": {
+      "publisher": "Katadata",
+      "url": "https://katadata.co.id/infografik/6b10b85c2b76e/infografik-pelemahan-rupiah-kuras-cadangan-devisa"
+     }
+    },
+    {
+     "name": "Erwin Gunawan Hutapea",
+     "about": "Head of Bank Indonesia's department for monetary and securities asset management. He was the official who issued the denial on 4 December and listed the bank's intervention tools, so his statement is the bank's position. We did not check his record."
+    },
+    {
+     "name": "Rahma Gafmi",
+     "about": "An economist at Universitas Airlangga, an Indonesian university, quoted by the business daily Kontan. She is an academic commentator, not an official or a market dealer, so her ranges are one informed view. We did not check her record."
+    },
+    {
+     "name": "Non-deliverable forward",
+     "about": "A contract on a future exchange rate that is settled in dollars, with no rupiah changing hands. Offshore investors use it to bet on or hedge the rupiah. BI trades these, and a domestic version, to steer expectations without spending as much of its reserves."
+    }
+   ]
+  },
+  {
+   "id": "philippines-bad-loan-ratio-10-month-low",
+   "time": "06:59",
+   "kind": "story",
+   "section": "market",
+   "headline": "Philippines: bad-loan ratio at a 10-month low",
+   "dek": "Banks' bad loans were 3.25% of lending in October, the lowest since December, but only because lending grew faster. The pile of bad loans is 10% bigger than a year ago.",
+   "number": {
+    "value": "3.25%",
+    "caption": "Gross non-performing loans as a share of all Philippine bank loans at the end of October 2026, from preliminary central bank data. It was 3.27% in September and 3.33% a year earlier.",
+    "source": {
+     "title": "Banks' bad loan ratio eases to 10-month low",
+     "publisher": "The Philippine Star",
+     "url": "https://www.philstar.com/business/2026/12/07/2575016/banks-bad-loan-ratio-eases-10-month-low"
+    }
+   },
+   "keyPoints": [
+    "Philippine banks' gross bad-loan ratio eased to 3.25% in October from 3.27% in September and 3.33% a year earlier, central bank data show.",
+    "Bad loans stood at 590.72 billion pesos, down 0.4% on the month but 10% above the 537.03 billion of October 2025.",
+    "Total loans reached a record 18.15 trillion pesos, up 12.7% on the year, which is what pulled the ratio down.",
+    "Past due loans, the stage before bad, rose 13.3% on the year to 779.53 billion pesos. Banks hold provisions equal to 94.97% of bad loans.",
+    "A secondary report puts the consumer bad-loan ratio at 5.27%, with credit cards at 5.4% and motor loans at 5.85%, both slightly up."
+   ],
+   "body": [
+    "Philippine banks' bad loans fell as a share of lending in October, for the second month running. The gross non-performing loan ratio, which measures loans classed as bad as a share of all loans, eased to 3.25% from 3.27% in September and 3.33% a year earlier. That is the lowest since 3.07% in December 2025, The Philippine Star, a Manila daily, reports from the latest figures of the Bangko Sentral ng Pilipinas, the central bank known as the BSP.",
+    "The improvement comes from the bottom of the fraction, not the top. Total loans reached a record 18.15 trillion pesos, up 12.7% from 16.1 trillion a year earlier. Bad loans dipped 0.4% on the month to 590.72 billion pesos, from 593.35 billion. Against October 2025, when they were 537.03 billion, they are up 10%.",
+    "The earlier warning signs point the other way. Past due loans, which include any loan with a missed payment, rose 13.3% on the year to 779.53 billion pesos. Restructured loans, where the bank has changed the repayment terms, rose 3.4% to 344.22 billion.",
+    "Banks have kept pace with reserves. Allowances for credit losses rose 10.4% to 561.03 billion pesos, lifting cover to 94.97% of bad loans from 94.04% in September.",
+    "The consumer book is weaker than the average. Astig, a Philippine news site that relays figures from the Inquirer, a Manila daily, puts the consumer bad-loan ratio at 5.27%, a six-month low, with credit card receivables at 5.4%, up from 5.39%, and motor vehicle loans at 5.85%, up from 5.82%. We could not open the Inquirer's report or the central bank's table, so treat the consumer figures as second-hand.",
+    "Jonathan Ravelas, a senior adviser at the firm Reyes Tacandong & Co., told The Philippine Star the lower ratio reflects stronger loan growth, and that credit stress has eased without disappearing."
+   ],
+   "deeper": [
+    {
+     "title": "A ratio that flatters a growing book",
+     "body": "A bad-loan ratio falls in two ways: fewer bad loans, or more loans. October was almost entirely the second. Bad loans fell by under 3 billion pesos in the month while the book is 12.7% bigger than a year ago. New loans cannot be 90 days late in their first months, so fast growth lowers the ratio now and shows its true quality later. The measure to watch is the pipeline. Past due loans are 779.53 billion pesos, which works out at about 4.3% of all loans, and they are growing at 13.3%, faster than the book. If a normal share of those roll into the bad-loan category while lending slows, the ratio turns up again."
+    },
+    {
+     "title": "The pressure still to come",
+     "body": "These figures are for October, and conditions have tightened since. Inflation was 7.4% in November, down from 7.8% in October but far above the central bank's 2% to 4% target, The Philippine Star reports. The policy rate is 5.5% after 125 basis points of rises this year, and the next decision is on 17 December. Economists polled by the paper are split: Bank of the Philippine Islands and Nomura expect another quarter point, while Deutsche Bank expects a hold and a rise in February. The figures cover banks only. Non-bank and digital lenders, which this briefing has reported on separately, are not in them."
+    }
+   ],
+   "counter": "The adviser quoted, Jonathan Ravelas, expects banks' strong capital, ample provisions and careful risk management to keep bad loans manageable and well below pandemic levels. Astig adds that the central bank has said recent provisioning does not point to system-wide stress. On that reading a 10% rise in bad loans beside 12.7% loan growth is ordinary.",
+   "watch": [
+    "17 December: the Bangko Sentral ng Pilipinas rate decision, its last of the year.",
+    "November bank loan-quality data, due in about a month, for whether past due loans keep growing faster than the book.",
+    "The next consumer figures for credit cards and motor loans, both of which edged up in October by the second-hand report."
+   ],
+   "ask": [
+    "For Philippine pools, what share of balances is one to 89 days past due, and how has that moved since June?",
+    "How much of the improvement in an originator's bad-loan ratio comes from growth in new lending?"
+   ],
+   "soWhat": "Do not take a falling ratio as falling risk when the book is growing 12.7% a year. For any Philippine exposure, ask for bad loans in pesos and for the past due bucket, and compare loans by the month they were made, which removes the flattering effect of new lending.",
+   "sources": [
+    {
+     "title": "Banks' bad loan ratio eases to 10-month low",
+     "publisher": "The Philippine Star",
+     "url": "https://www.philstar.com/business/2026/12/07/2575016/banks-bad-loan-ratio-eases-10-month-low"
+    },
+    {
+     "title": "Bad loans eased to a 10-month low of 3.25 percent in October, but P591 billion is still unpaid",
+     "publisher": "Astig",
+     "url": "https://astig.ph/philippine-banks-bad-loan-ratio-3-25-percent-october-2026/"
+    },
+    {
+     "title": "Poll: Inflation likely past peak, but rate hikes still on the table",
+     "publisher": "The Philippine Star",
+     "url": "https://www.philstar.com/business/2026/12/07/2575002/poll-inflation-likely-past-peak-rate-hikes-still-table"
+    }
+   ],
+   "background": [
+    {
+     "name": "Bangko Sentral ng Pilipinas",
+     "about": "The Philippine central bank, known as the BSP. It sets interest rates, supervises banks and publishes monthly loan-quality data. Its policy rate is 5.5%. The banks it supervises held a record 18.15 trillion pesos of loans in October 2026.",
+     "source": {
+      "publisher": "The Philippine Star",
+      "url": "https://www.philstar.com/business/2026/12/07/2575016/banks-bad-loan-ratio-eases-10-month-low"
+     }
+    },
+    {
+     "name": "Non-performing loan ratio",
+     "about": "Bad loans, meaning loans unpaid long enough to be classed as non-performing, as a share of all loans. It is the headline gauge of credit quality, but it falls whenever lending grows quickly, so it should be read beside the peso amount."
+    },
+    {
+     "name": "Past due loans",
+     "about": "Loans with at least one missed payment, a wider group than bad loans and an earlier signal. Philippine banks had 779.53 billion pesos of them in October 2026, up 13.3% on the year, against 590.72 billion of bad loans.",
+     "source": {
+      "publisher": "The Philippine Star",
+      "url": "https://www.philstar.com/business/2026/12/07/2575016/banks-bad-loan-ratio-eases-10-month-low"
+     }
+    },
+    {
+     "name": "NPL coverage ratio",
+     "about": "Loss reserves set aside by banks as a share of their bad loans. At 94.97% in October, Philippine banks held about 95 pesos of provisions for every 100 pesos of bad loans, which is the cushion before losses hit capital.",
+     "source": {
+      "publisher": "The Philippine Star",
+      "url": "https://www.philstar.com/business/2026/12/07/2575016/banks-bad-loan-ratio-eases-10-month-low"
+     }
+    },
+    {
+     "name": "Jonathan Ravelas",
+     "about": "A senior adviser at Reyes Tacandong & Co., a firm the report does not describe. He is quoted as an outside analyst, not as a voice of the banks or the central bank. We did not check his record or the firm's size."
+    }
+   ]
+  },
+  {
+   "id": "thailand-bnpl-rulebook-user-pushback",
+   "time": "06:59",
+   "kind": "story",
+   "section": "market",
+   "headline": "Thailand: BNPL rulebook draws user pushback",
+   "dek": "Fuller reports set out Thailand's buy now, pay later rules: six months to repay, no cash, credit bureau reporting within a year. Users say the 20,000-baht limit punishes good payers.",
+   "keyPoints": [
+    "From 1 January 2027 Thai pay-later credit is capped at 20,000 baht a person, repayable within six months, at up to 20% a year.",
+    "Providers have 60 days to apply for a licence, 120 days to comply in full and one year to join the National Credit Bureau.",
+    "Credit may not be drawn as cash, and repayment by credit card or another loan must be blocked. Countdown-style adverts are banned.",
+    "Users on social media say the limit is too low for phones and appliances and penalises borrowers who earned higher limits by paying on time."
+   ],
+   "body": [
+    "Thailand's rules for buy now, pay later credit, known as BNPL, are now reported in full, and the first objections have arrived. The Bank of Thailand, the central bank, takes over supervision on 1 January 2027. We reported the headline terms on 1 December: a 20,000-baht limit per person, a minimum age of 20 and a 20% ceiling on interest and fees.",
+    "Two English-language reports add the rest. Pattaya Mail, a Thai news site crediting the Thai business paper Prachachat, and The Thaiger, a Thai news site, say balances must be repaid within six months. Credit cannot be withdrawn as cash or used for goods easily turned into cash. Providers must stop customers repaying with credit cards or other loans, must show all terms and costs before a purchase, and may not use adverts that push people to borrow, such as countdown timers.",
+    "The timetable is also clearer, and it settles a point on which earlier reports differed. The finance ministry and the central bank will publish the notifications by 18 December. Existing providers then have 60 days from 1 January to apply for a licence or register the business, and the central bank has a further 60 days to decide. Full compliance is due within 120 days, around the start of May. Providers must join the National Credit Bureau and send it customer data within one year. Lending to anyone under 20 stops on day one.",
+    "Users have pushed back, The Thaiger reported on 5 December, relaying Prachachat's account of posts on X, the social media site. They say 20,000 baht does not cover a smartphone, a computer or a household appliance. They also say the limit falls hardest on reliable borrowers, because platforms raise limits, in some cases to 100,000 baht, only for people who pay on time.",
+    "No response from the central bank to these complaints is reported. Its notification has not yet been published, so every detail here is second-hand."
+   ],
+   "deeper": [
+    {
+     "title": "What changes for a BNPL loan book",
+     "body": [
+      "Taken together the rules reshape the product. A book limited to 20,000 baht a person and six months is small in balance and fast to turn over. Existing customers with higher limits will have to be brought down, although the reports do not say how balances above the limit are treated.",
+      "The 20% ceiling covers interest and fees together, against 25% for the digital personal loans that providers use today. The October draft proposed 15%, so the final figure is a concession to lenders, and Pattaya Mail says the central bank may lower it later.",
+      "The ban on repaying with a card or another loan closes the route by which a late BNPL balance turns into revolving debt elsewhere. It should make arrears show up sooner in the BNPL book itself."
+     ]
+    },
+    {
+     "title": "How big the market is",
+     "body": "The figures differ by source. Thailand Business News, an English-language site, reported on 5 November that a central bank survey of seven large providers found 57 billion baht of credit across 11 million accounts in the first half of 2026, up from 48 billion baht and 8.15 million accounts in 2025 and 22 billion baht and 4.23 million accounts in 2024. Accounts and amounts each grew by close to 90% a year. The Thaiger gives a different count, of accounts rising from about 600,000 to 6 million in four years. The two may measure different things, such as accounts and people; neither says. On either figure, a 20,000-baht limit applied to millions of small accounts leaves room for the market to exist but not for its recent rate of growth."
+    },
+    {
+     "title": "Why credit bureau reporting matters",
+     "body": "The requirement with the longest reach may be the least noticed. Within a year BNPL providers must join the National Credit Bureau and report customer credit data. The requirement implies that pay-later balances are not all reported today, so a bank or finance company assessing a Thai borrower may not see them. Once they are reported, the same borrower's score reflects them, and lenders across the market see total debt more fully. That helps underwriting, and it also means some borrowers who look clean today will not. The reports do not say whether past BNPL history will be loaded or only new lending."
+    }
+   ],
+   "timeline": [
+    {
+     "date": "5 Nov 2026",
+     "event": "A report describes the Bank of Thailand's draft, which proposes five measures including a 15% ceiling on interest and fees."
+    },
+    {
+     "date": "30 Nov 2026",
+     "event": "The governor's final terms are reported: 20,000 baht per person, minimum age 20, a 20% ceiling."
+    },
+    {
+     "date": "5 Dec 2026",
+     "event": "The Thaiger reports users' objections to the 20,000-baht limit."
+    },
+    {
+     "date": "18 Dec 2026",
+     "event": "Deadline for the finance ministry and central bank to publish the notifications."
+    },
+    {
+     "date": "1 Jan 2027",
+     "event": "Rules take effect. No new BNPL lending to under-20s. The 60-day licence window opens."
+    },
+    {
+     "date": "May 2027",
+     "event": "Full compliance due, 120 days after the rules take effect."
+    },
+    {
+     "date": "Jan 2028",
+     "event": "Providers must have joined the National Credit Bureau, one year after the rules take effect."
+    }
+   ],
+   "counter": "Users argue that BNPL gives freelancers and low earners credit that banks refuse whatever their proof of income, and that a single limit treats careful and careless borrowers alike. Most accept that household debt is a real problem, The Thaiger reports. The governor's own case is that instalments had spread to purchases as small as a 50-baht meal.",
+   "watch": [
+    "By 18 December: the published notifications, which will show how existing balances above 20,000 baht are treated.",
+    "Whether the Bank of Thailand responds to calls for limits that vary with repayment record.",
+    "January or February 2027: the review of rate ceilings on other consumer loans, reported earlier."
+   ],
+   "ask": [
+    "What share of a Thai BNPL provider's balances sits with customers whose limit is above 20,000 baht?",
+    "How will a provider detect and block repayment made with a credit card or another loan?",
+    "When credit bureau reporting starts, how will scores and approval rates change for existing customers?"
+   ],
+   "soWhat": "If you look at Thai consumer assets, model BNPL as a small-balance, six-month product capped at 20% from May 2027. Read the 18 December text for the treatment of existing balances. Expect bureau reporting to change borrower scores across unsecured lending in Thailand during 2027.",
+   "sources": [
+    {
+     "title": "Thailand buy now, pay later users say 20,000-baht cap is too low",
+     "publisher": "The Thaiger",
+     "url": "https://thethaiger.com/hot-news/economy/thailand-buy-now-pay-later-20000-baht-cap"
+    },
+    {
+     "title": "Bank of Thailand sets January 2027 timeline for regulating Buy Now Pay Later loans",
+     "publisher": "Pattaya Mail",
+     "url": "https://www.pattayamail.com/news/bank-of-thailand-sets-january-2027-timeline-for-regulating-buy-now-pay-later-loans-573595"
+    },
+    {
+     "title": "Bank of Thailand Plans Tighter Rules for Buy Now, Pay Later Services",
+     "publisher": "Thailand Business News",
+     "url": "https://www.thailand-business-news.com/banking/337853-bank-of-thailand-plans-tighter-rules-for-buy-now-pay-later-services"
+    }
+   ],
+   "background": [
+    {
+     "name": "Bank of Thailand",
+     "about": "Thailand's central bank. It sets interest rates, supervises banks and decides the maximum rates on consumer credit. From 1 January 2027 it also supervises buy now, pay later providers, whose seven largest had 57 billion baht outstanding in the first half of 2026.",
+     "source": {
+      "publisher": "Thailand Business News",
+      "url": "https://www.thailand-business-news.com/banking/337853-bank-of-thailand-plans-tighter-rules-for-buy-now-pay-later-services"
+     }
+    },
+    {
+     "name": "Buy now, pay later (BNPL)",
+     "about": "Short-term instalment credit offered at the point of sale, usually inside a shopping or payment app. In Thailand a survey of seven providers counted 11 million accounts in the first half of 2026, with accounts growing about 90% a year.",
+     "source": {
+      "publisher": "Thailand Business News",
+      "url": "https://www.thailand-business-news.com/banking/337853-bank-of-thailand-plans-tighter-rules-for-buy-now-pay-later-services"
+     }
+    },
+    {
+     "name": "National Credit Bureau",
+     "about": "Thailand's credit bureau, where lenders report borrowers' debts and repayment records and check them before lending. BNPL providers are not yet required to report to it, and must join within a year of the new rules. We did not check a size figure."
+    },
+    {
+     "name": "Vitai Ratanakorn",
+     "about": "Governor of the Bank of Thailand. He presented the BNPL rules as part of a plan to reduce household debt, which has fallen from nearly 95% of national output to about 85%. His statements are the best guide to the final text.",
+     "source": {
+      "publisher": "The Thaiger",
+      "url": "https://thethaiger.com/hot-news/economy/thailand-buy-now-pay-later-20000-baht-cap"
+     }
+    },
+    {
+     "name": "Prachachat and The Thaiger",
+     "about": "Prachachat Business is a Thai-language business newspaper whose reporting both English accounts rely on. The Thaiger and Pattaya Mail are English-language Thai news sites. All are second-hand to the central bank's own notification, due by 18 December."
+    }
+   ]
+  },
+  {
+   "id": "structured-outputs",
+   "time": "06:59",
+   "kind": "deepdive",
+   "headline": "Structured outputs",
+   "dek": "So far: the loop, tools, context, memory, retrieval, planning, evaluation, guardrails, human approval, tracing, cost and latency, model selection, and fine-tuning versus prompting. Today: how to make a model return data in a fixed shape that a program can check, instead of prose. The suppliers can now guarantee the shape. None of them guarantees that the values inside it are right, and each enforces a different subset of the standard. Tomorrow's lesson, document extraction, builds on this one.",
+   "steps": [
+    {
+     "title": "Free text breaks; a schema binds",
+     "body": "A model's natural output is prose. A program needs named fields of a known type. Anthropic's tool documentation gives the classic failure: a booking system expects a whole number of passengers and receives the word \"two\". In your world, a calculation expecting an arrears ratio receives \"about 3.2%, up on last month\". The fix is a contract. JSON is the common text format for named fields and values. JSON Schema, in the words of its own site, is a declarative language for the structure and constraints of JSON data: which fields exist, their types, which are required and which values are allowed. The data being checked is called the instance, and a separate program, a validator, checks it against the schema. The current version is called 2020-12. Without a written schema, the two sides of an interface each assume a shape, and they find out they disagree in production."
+    },
+    {
+     "title": "Three ways to ask, three promises",
+     "body": "First, ask in the prompt. Nothing is guaranteed. OpenAI's launch post for its schema feature said an older model followed complex schemas less than 40% of the time in its test, and a newer one 93% unaided, which it judged too unreliable for production. Second, JSON mode. OpenAI's guide says it yields JSON that parses, but not a particular schema. Google's cloud documentation calls a JSON setting without a schema a strong hint that can still produce malformed output. Third, schema enforcement, usually sold as structured outputs: you send the schema and the service holds the reply to it. OpenAI, Anthropic, Google and Amazon's Bedrock service all offer this. The same idea applied to tool arguments is a strict tool call. A requirement that says only \"returns JSON\" has bought the second promise, not the third, and the pool report loader will still meet missing fields."
+    },
+    {
+     "title": "How constrained decoding works",
+     "body": "A model writes one token, a word fragment, at a time, choosing from its whole vocabulary. Left alone it can pick a stray bracket. Constrained decoding removes the choice. OpenAI's launch post describes it: the schema is turned into a grammar, and after every token the engine works out which tokens could legally come next and gives the rest zero probability. The model still chooses, but only among valid moves. So once the output reaches a status field limited to three values, only tokens that begin one of those values are on offer. The grammar is built on first use. OpenAI and Anthropic both say the first request with a new schema is slower. Anthropic keeps the compiled grammar for 24 hours after last use. Amazon says compiling can take about 90 seconds and advises a client timeout of at least 120. Without the mechanism, valid output is likely, never certain."
+    },
+    {
+     "title": "A valid shape, a wrong answer",
+     "body": "The guarantee covers shape and nothing else. OpenAI's guide says structured outputs can still contain mistakes in the values. It adds a sharper warning: given input that does not fit, the model still tries to fill the schema, which can produce invented content. Ask for a maturity date from a document that has none and a required date field will hold a date. Three further gaps are documented. A refusal on safety grounds is returned outside the schema: OpenAI flags it as a separate refusal item, Anthropic with a stop reason. A reply cut off at the token limit is incomplete JSON, as OpenAI, Anthropic, Google and Amazon all state. And Anthropic notes that a value from a fixed list can come back with different capitalisation. A harness that parses before checking how the response ended will load half a record or crash on a refusal."
+    },
+    {
+     "title": "Every supplier enforces a subset",
+     "body": "No supplier enforces all of JSON Schema, and the subsets differ. OpenAI requires every field to be marked required, allows up to 5,000 properties and 10 levels of nesting, and accepts numeric minimums and maximums. Anthropic does not support numeric or length limits, rejects recursive schemas, and caps a request at 24 optional fields and 16 fields that allow alternative types. Its software kits move an unsupported limit into the field's description and check it on your side instead. Amazon allows 12 optional fields. Google's cloud documentation, updated on 4 December, says unsupported fields are ignored without an error. So a rule that a balance cannot be negative may be enforced by one supplier, checked by a helper at a second and silently dropped by a third. A February 2025 benchmark of about 10,000 real-world schemas found the hosted services of the time accepted the smallest share, though they complied well with what they accepted."
+    },
+    {
+     "title": "Design the schema for the model",
+     "body": "The model reads the schema, so write it for a reader. OpenAI and Google both advise clear field names and a description on each important field. Give the model an honest way out: Google's documentation says marking a field nullable, so that it may be left empty, reduces invented values when the source lacks the fact. Order matters, because fields are written in sequence. An August 2024 study found one model's accuracy on a reasoning task fell from about 57% to about 25% in JSON mode, and that it had put the answer field before the reasoning. A reply from dottxt, a firm that builds this tooling, reran the tests on an open model with matched prompts and found structured output scoring slightly higher. The study's own remedy: let the model reason first, then fill the fields. Anthropic applies the grammar only to the final answer, leaving the model's thinking free."
+    },
+    {
+     "title": "Validate, repair, version",
+     "body": "Treat a schema-valid reply as unverified data. OpenAI's guide says the application must still enforce business rules that the schema cannot express. In a servicing pipeline that means a second layer of checks: do the arrears buckets add up to the total, does the pool balance reconcile to the ledger, is the reporting date inside the period. When a check fails, retry once with the error attached, then send the record to a person. Never let a failed record flow on quietly. Finally, a schema is an interface between teams, so manage it like one: give it a version number, store that version with every record, and test changes against your evaluation set before release. OpenAI warns of the schema and the code that reads it drifting apart, and suggests automated checks to keep them in step. Without versioning, a renamed field breaks an investor report weeks later and nobody can say which change did it."
+    }
+   ],
+   "pitfalls": [
+    {
+     "title": "Treating valid as verified",
+     "body": "The reply passes the schema, so it is loaded without further checks. A ratio is out by a factor of ten in a perfectly formed field. Nothing flags it until an investor asks."
+    },
+    {
+     "title": "Required with no way out",
+     "body": "Every field is required and none may be empty. The source document lacks one fact. The model must still write something, so it supplies a plausible value. Allow null and treat null as a finding."
+    },
+    {
+     "title": "The silently dropped rule",
+     "body": "The schema says a balance cannot be negative. The supplier does not enforce numeric limits, or ignores the keyword. The team believes the rule is active. It is only a comment."
+    },
+    {
+     "title": "Parsing a cut-off reply",
+     "body": "A long record hits the token limit. The JSON stops mid-field. Code that parses first fails, or worse, a lenient parser repairs it and loads a partial record as complete."
+    },
+    {
+     "title": "Answer first, reasons after",
+     "body": "The schema lists the verdict before the explanation. The model commits to the verdict, then writes reasons to fit. Put evidence fields before the conclusion, or let the model think before the structured reply."
+    }
+   ],
+   "example": {
+    "title": "A valid record that was wrong",
+    "rows": [
+     {
+      "actor": "Person",
+      "text": "An analyst asks the agent for one pool's monthly arrears summary, as data for the investor report."
+     },
+     {
+      "actor": "Harness",
+      "text": "Sends the request with schema version 3: pool, month, balance, arrears amount, arrears ratio, status."
+     },
+     {
+      "actor": "Model",
+      "text": "Returns valid JSON: balance 1,000m, arrears 32m, ratio 0.32, status \"performing\"."
+     },
+     {
+      "actor": "Harness",
+      "text": "Schema check passes: every field is present and of the right type."
+     },
+     {
+      "actor": "Harness",
+      "text": "Business rule fails: 32m over 1,000m is 0.032, not 0.32. The record is held.",
+      "state": "held"
+     },
+     {
+      "actor": "Harness",
+      "text": "Retries once with the error attached. The model returns ratio 0.032."
+     },
+     {
+      "actor": "Tool",
+      "text": "Reconciles the balance to the servicer's ledger total. They match."
+     },
+     {
+      "actor": "Person",
+      "text": "A reviewer sees the held first attempt in the log and releases the record to the report.",
+      "state": "done"
+     }
+    ]
+   },
+   "forRequirements": [
+    "Every model output consumed by another system conforms to a named, versioned JSON Schema, enforced by the supplier's schema-constrained mode where one exists, not by prompt wording or JSON mode alone. The schema version is stored with each record.",
+    "Before any output is parsed, the system checks how the response ended. A refusal, a response cut off at the token limit or a filtered response is routed as an exception and is never parsed or loaded.",
+    "Every schema keyword the design relies on is confirmed as enforced by the chosen supplier and model. Any constraint the supplier does not enforce, such as numeric ranges, is validated by the firm's own code against the full schema.",
+    "A field whose value may be absent from the source is required and nullable. The model is instructed to return null when the fact is not present, and null values are reported, not filled.",
+    "Schema-valid output passes the firm's business-rule and reconciliation checks before use. A failed record is retried at most a stated number of times, then placed in a human review queue with the failing rule recorded.",
+    "A schema change is a controlled change: it is versioned, tested against the evaluation set, and agreed with every system that reads the output before release."
+   ],
+   "quiz": {
+    "question": "A supplier guarantees that every reply matches your schema. What has it guaranteed about the arrears ratio field?",
+    "options": [
+     "That the ratio is correct",
+     "That the field is present and holds a number",
+     "That the ratio agrees with the servicer's ledger",
+     "That the model will never refuse or be cut off"
+    ],
+    "answer": 1,
+    "explanation": "Schema enforcement controls shape: which fields appear and what type each holds. It says nothing about whether the number is true. The suppliers' own pages say values can still be wrong, and that refusals and replies cut off at the token limit can fall outside the schema. Correctness needs your own rules, reconciliation and review."
+   },
+   "further": [
+    {
+     "title": "Structured model outputs",
+     "publisher": "OpenAI",
+     "url": "https://developers.openai.com/api/docs/guides/structured-outputs.md",
+     "why": "The fullest supplier guide: what is and is not guaranteed, the supported subset and its limits, and candid tips on wrong values."
+    },
+    {
+     "title": "Structured outputs",
+     "publisher": "Anthropic",
+     "url": "https://platform.claude.com/docs/en/build-with-claude/structured-outputs.md",
+     "why": "The clearest account of grammar compilation, complexity limits and the cases where output may not match the schema."
+    },
+    {
+     "title": "What is JSON Schema?",
+     "publisher": "JSON Schema",
+     "url": "https://json-schema.org/overview/what-is-jsonschema",
+     "why": "A ten-minute plain introduction to schemas, instances and validators from the standard's own site."
+    },
+    {
+     "title": "JSONSchemaBench",
+     "publisher": "arXiv",
+     "url": "https://arxiv.org/html/2501.10868v3",
+     "why": "Independent evidence on how much of real-world JSON Schema each engine supports. Dated February 2025, so the models are old; the method still holds."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Structured model outputs",
+     "publisher": "OpenAI",
+     "url": "https://developers.openai.com/api/docs/guides/structured-outputs.md"
+    },
+    {
+     "title": "Introducing Structured Outputs in the API",
+     "publisher": "OpenAI",
+     "url": "https://openai.com/index/introducing-structured-outputs-in-the-api/"
+    },
+    {
+     "title": "Structured outputs",
+     "publisher": "Anthropic",
+     "url": "https://platform.claude.com/docs/en/build-with-claude/structured-outputs.md"
+    },
+    {
+     "title": "Strict tool use",
+     "publisher": "Anthropic",
+     "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/strict-tool-use"
+    },
+    {
+     "title": "Structured output",
+     "publisher": "Google Cloud",
+     "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/capabilities/control-generated-output"
+    },
+    {
+     "title": "Get validated JSON results from models",
+     "publisher": "AWS",
+     "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/structured-output.md"
+    },
+    {
+     "title": "What is JSON Schema?",
+     "publisher": "JSON Schema",
+     "url": "https://json-schema.org/overview/what-is-jsonschema"
+    },
+    {
+     "title": "Let Me Speak Freely? A Study on the Impact of Format Restrictions on Performance of Large Language Models",
+     "publisher": "arXiv",
+     "url": "https://arxiv.org/abs/2408.02442"
+    },
+    {
+     "title": "Say What You Mean",
+     "publisher": "dottxt",
+     "url": "https://blog.dottxt.ai/say-what-you-mean.html"
+    },
+    {
+     "title": "JSONSchemaBench: A Rigorous Benchmark of Structured Outputs for Language Models",
+     "publisher": "arXiv",
+     "url": "https://arxiv.org/html/2501.10868v3"
+    }
+   ]
+  },
+  {
+   "id": "constrained-decoding",
+   "time": "06:59",
+   "kind": "plain",
+   "headline": "Constrained decoding",
+   "jargon": "Grammar-constrained sampling: at each generation step, logits for tokens that would violate a grammar compiled from the output schema are masked before sampling.",
+   "stair": "Constrained decoding lets the model choose only next tokens that keep its output inside the agreed format.",
+   "simple": "The service turns your schema into a rulebook. As the model writes, token by token, anything that would break the rulebook is taken off the table before the model picks. The result always fits the format. Whether the content is true is a separate question, and this mechanism does nothing to answer it.",
+   "analogy": "Think of a payment instruction screen with fixed boxes. The amount box accepts only digits, the currency box offers a short list, and the screen will not submit with a box empty. Nobody can send a malformed instruction. But the screen cannot tell whether you typed the right amount or picked the right beneficiary. That is why a second person still checks the payment before release."
+  }
+ ]
+}
