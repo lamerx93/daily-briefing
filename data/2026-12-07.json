@@ -1780,6 +1780,94 @@
    "stair": "Constrained decoding lets the model choose only next tokens that keep its output inside the agreed format.",
    "simple": "The service turns your schema into a rulebook. As the model writes, token by token, anything that would break the rulebook is taken off the table before the model picks. The result always fits the format. Whether the content is true is a separate question, and this mechanism does nothing to answer it.",
    "analogy": "Think of a payment instruction screen with fixed boxes. The amount box accepts only digits, the currency box offers a short list, and the screen will not submit with a box empty. Nobody can send a malformed instruction. But the screen cannot tell whether you typed the right amount or picked the right beneficiary. That is why a second person still checks the payment before release."
+  },
+  {
+   "id": "indonesia-reserves-rise-to-147-9bn",
+   "time": "11:40",
+   "kind": "story",
+   "section": "market",
+   "headline": "Indonesia: reserves rise to $147.9bn",
+   "dek": "Bank Indonesia's foreign reserves rose $1.1 billion in November, despite the rupiah's record lows. Government borrowing abroad did most of the lifting.",
+   "keyPoints": [
+    "Indonesia's foreign reserves were $147.9 billion at the end of November, up $1.1 billion from $146.8 billion at the end of October.",
+    "Bank Indonesia credits global sukuk and government bond sales abroad, plus tax and service receipts, offset by foreign debt repayments and rupiah support.",
+    "Reserves cover 5.2 months of imports, down from 5.3 in October, and well above the usual three-month adequacy yardstick."
+   ],
+   "body": [
+    "The number this morning's briefing flagged is out, and it is not the fall some feared. Bank Indonesia, the central bank known as BI, said on Monday 7 December that its foreign reserves stood at $147.9 billion at the end of November. That is $1.1 billion more than the $146.8 billion it held at the end of October.",
+    "BI gave the reasons in its statement, as reported by Antara, Indonesia's state news agency, and CNBC Indonesia, a business news channel. Reserves were lifted by the government's sale of global sukuk, which are Islamic bonds, and other global bonds, and by tax and service receipts in foreign currency. Pulling the other way were repayments of the government's foreign debt and BI's own spending to steady the rupiah while global markets were volatile.",
+    "The reserves now cover 5.2 months of imports, or 5.1 months if the government's foreign debt payments are counted too. In October the figure was 5.3 months. Both are well above the international rule of thumb of about three months.",
+    "Ramdan Denny Prakoso, who heads BI's communications department, said the reserves support Indonesia's external resilience. BI expects foreign money to keep flowing in, citing investor confidence and attractive returns, and said it would keep coordinating with the government.",
+    "BI did not say how much it spent defending the rupiah in November. That figure is not published, so the net cost of the month's record lows stays unknown."
+   ],
+   "deeper": [
+    {
+     "title": "Why a rise can still hide a cost",
+     "body": [
+      "A month's reserves change is a net figure. Money borrowed abroad by the government comes in; money BI sells to support the rupiah goes out. November's rise says the inflows were bigger, not that the support was cheap.",
+      "The biggest named inflow was bond issuance, which is borrowed money that must later be repaid. So the gain is less comfortable than one earned from trade. Import cover slipping from 5.3 to 5.2 months, even as the dollar level rose, points the same way: imports grew faster than the buffer."
+     ]
+    },
+    {
+     "title": "Against the year's trend",
+     "body": "The rise interrupts a downward run. At the end of October reserves were $9.7 billion lower than at the end of 2025, and 2.08% lower than a year earlier, Katadata, an Indonesian business news site, calculated. November's $1.1 billion recovers about a ninth of that. October itself had risen only $0.5 billion from September's $146.3 billion, BI's October release shows. The level is still adequate by the usual measures; the direction over the year has not turned."
+    }
+   ],
+   "counter": "BI reads the figure as proof of resilience and expects foreign inflows to continue. Market watchers who see pressure building would answer that the month's gain came mainly from government borrowing abroad rather than trade, so it buys time without changing the rupiah's direction. Neither side has the intervention figure that would settle it.",
+   "watch": [
+    "8 and 9 December: the US Federal Reserve meets. Its decision reaches Jakarta early on Thursday 10 December.",
+    "15 and 16 December: Bank Indonesia's board meets on interest rates.",
+    "Early January: BI's December reserves figure, which will show whether the November rise held."
+   ],
+   "soWhat": "This morning's test came out mild: no sharp fall, so BI is not visibly running down its buffer. Read it as a pause, not a turn, because bond sales did the work. Keep the 16 December rate meeting in view for rupiah funding costs, and the Fed decision on 10 December for the hedge.",
+   "sources": [
+    {
+     "title": "BI: Cadev akhir November 2026 naik jadi 147,9 miliar dolar AS",
+     "publisher": "Antara",
+     "url": "https://www.antaranews.com/berita/5903175/bi-cadev-akhir-november-2026-naik-jadi-1479-miliar-dolar-as"
+    },
+    {
+     "title": "Breaking! Cadangan Devisa Naik US$1,1 M Jadi US$147,9 M di November",
+     "publisher": "CNBC Indonesia",
+     "url": "https://www.cnbcindonesia.com/news/20261207100044-4-791582/breaking-cadangan-devisa-naik-us-11-m-jadi-us-1479-m-di-november"
+    },
+    {
+     "title": "Cadangan Devisa Oktober 2026 Tetap Terjaga",
+     "publisher": "Bank Indonesia",
+     "url": "https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2824226.aspx"
+    },
+    {
+     "title": "Infografik: Pelemahan Rupiah Kuras Cadangan Devisa",
+     "publisher": "Katadata",
+     "url": "https://katadata.co.id/infografik/6b10b85c2b76e/infografik-pelemahan-rupiah-kuras-cadangan-devisa"
+    }
+   ],
+   "background": [
+    {
+     "name": "Bank Indonesia",
+     "about": "Indonesia's central bank, known as BI. It sets the policy rate and manages the rupiah through spot, forward and bond market trades. Its reserves of $147.9 billion at end-November are the country's main buffer against a currency run and the funding for its intervention.",
+     "source": {
+      "publisher": "Antara",
+      "url": "https://www.antaranews.com/berita/5903175/bi-cadev-akhir-november-2026-naik-jadi-1479-miliar-dolar-as"
+     }
+    },
+    {
+     "name": "Foreign exchange reserves",
+     "about": "The foreign currency and gold a central bank holds, used to pay for imports and foreign debt in a crisis and to steady the currency. For a lender or securitisation with rupiah exposure, they are the clearest outside measure of how long BI can defend the rate.",
+     "source": {
+      "publisher": "Katadata",
+      "url": "https://katadata.co.id/infografik/6b10b85c2b76e/infografik-pelemahan-rupiah-kuras-cadangan-devisa"
+     }
+    },
+    {
+     "name": "Global sukuk",
+     "about": "Islamic bonds sold by Indonesia's government to international investors in dollars, structured to pay returns without interest. Indonesia is one of the largest sovereign sukuk issuers, and BI named these sales as a main reason reserves rose in November."
+    },
+    {
+     "name": "Ramdan Denny Prakoso",
+     "about": "Head of Bank Indonesia's communications department, who issues the bank's monthly reserves statement. His words are the bank's official position rather than a personal view. We did not check his wider record."
+    }
+   ]
   }
  ]
 }
