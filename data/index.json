@@ -1,6 +1,30 @@
 {
   "days": [
     {
+      "date": "2026-12-08",
+      "poster": [
+        "Agent loss",
+        "who pays"
+      ],
+      "headline": "California challenges banks' AI agent terms",
+      "ids": [
+        "california-challenges-banks-ai-agent-terms",
+        "eu-readies-ai-act-probes-of-openai-anthropic",
+        "four-firms-form-agent-data-standards-group",
+        "google-a2ui-1-0-agents-return-screens",
+        "tool-call-checks-for-extraction",
+        "scoring-agents-from-their-traces",
+        "a-second-model-for-field-confidence",
+        "fsb-log-which-agent-took-each-action",
+        "indonesia-rupiah-18398-before-the-fed",
+        "indonesia-minister-weighs-lending-moratorium",
+        "malaysia-302-apply-for-credit-licences",
+        "thailand-central-bank-to-review-loan-rate-caps",
+        "document-extraction",
+        "ocr"
+      ]
+    },
+    {
       "date": "2026-12-07",
       "poster": [
         "Agent keys",
