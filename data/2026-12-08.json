@@ -1334,6 +1334,120 @@
    "stair": "OCR turns a picture of a page into text a computer can search, copy and check.",
    "simple": "A scan or a photo is only a grid of coloured dots. Software finds the shapes that are letters and digits and writes down what they say, often with a note of where each word sat and how sure it was. Everything after that step works from its reading. If it mistakes an 8 for a 3, the systems downstream receive a 3 and have no way to know.",
    "analogy": "Think of a clerk typing up a faxed bank statement into a spreadsheet. A sharp fax gets typed correctly. A smudged one gets the clerk's best guess, and the spreadsheet shows a guess and a certainty in the same neat font. A good clerk pencils a question mark beside the figures they could not read. That question mark is the confidence score, and it is the most useful thing on the page."
+  },
+  {
+   "id": "indonesia-online-loan-defaults-hit-5-93-pct",
+   "time": "17:47",
+   "kind": "story",
+   "section": "market",
+   "headline": "Indonesia: online loan defaults hit 5.93%",
+   "dek": "OJK's October data show the share of licensed online loans more than 90 days late jumped again, to more than double a year earlier, while the balance stopped growing.",
+   "keyPoints": [
+    "Loans more than 90 days late on licensed platforms reached 5.93% of the balance in October, against 5.36% in September and 2.76% a year earlier.",
+    "That is above the 5% level OJK, the regulator, treats as its safe limit, according to Kontan.",
+    "Outstanding lending was Rp106.16 trillion, up 14.25% on the year but slightly down from Rp106.48 trillion in September.",
+    "Eight of the 94 licensed platforms still lack the minimum equity of Rp12.5 billion, OJK said on 8 December."
+   ],
+   "body": [
+    "Credit quality in Indonesia's licensed online lending got worse again in October. OJK, the Financial Services Authority, said on 8 December that 5.93% of outstanding platform loans were more than 90 days late. The measure, called TWP90, was 5.36% in September and 2.76% in October 2025. Kontan, an Indonesian business daily, notes that the figure is above the 5% that OJK treats as the safe limit.",
+    "Agusman, the OJK chief executive who supervises finance companies and online lenders, gave the figures at the regulator's monthly board press conference, held online. Three Indonesian outlets, Kontan, CNN Indonesia and detikFinance, carried the same numbers on Tuesday afternoon. We could not open OJK's own press release, so the figures here rest on those reports.",
+    "The balance stopped growing. Outstanding lending on licensed platforms, known as pindar, was Rp106.16 trillion in October. That is 14.25% more than the Rp92.92 trillion of a year earlier but about Rp0.32 trillion less than September's Rp106.48 trillion. Annual growth has slowed from 17.02% in September.",
+    "Agusman also gave capital figures. 86 of the 94 licensed platforms, or 91.49%, meet the minimum equity of Rp12.5 billion, which leaves eight short. Among finance companies, 137 of 143 meet the Rp100 billion minimum core capital. He said OJK will keep monitoring and push for better governance, risk management and consumer protection. None of the three reports says OJK responded to the minister's talk of a lending freeze or to calls in parliament to close the industry."
+   ],
+   "deeper": [
+    {
+     "title": "What 5.93% means in money",
+     "body": [
+      "TWP90 is the share of the outstanding balance that is more than 90 days overdue. Applied to Rp106.16 trillion, 5.93% is roughly Rp6.3 trillion of loans in serious arrears, on our arithmetic. A year earlier, 2.76% of Rp92.92 trillion was about Rp2.6 trillion. So the late book has more than doubled while the whole book grew by about a seventh.",
+      "Part of the jump in the ratio is the denominator. A book that stops growing makes old bad loans weigh more, because fewer new, still-current loans dilute them. October is the first month in this run where the balance fell, so that effect is now working against the ratio."
+     ]
+    },
+    {
+     "title": "Why this lands in the political fight",
+     "body": "Since 1 December, a coordinating minister has declared an online lending emergency and floated a freeze on licences and disbursements, and a deputy speaker of parliament proposed shutting all online lending. Until now the industry's answer was that the trouble lies with illegal apps. A licensed-sector default rate above OJK's own limit, and rising for a second month, weakens that answer. It gives OJK a reason to act on licensed platforms itself, through tighter rules on who may lend, rather than leave the field to politicians."
+    }
+   ],
+   "timeline": [
+    {
+     "date": "Oct 2025",
+     "event": "Licensed platforms report 2.76% of loans more than 90 days late on a balance of Rp92.92 trillion."
+    },
+    {
+     "date": "Sep 2026",
+     "event": "The late share reaches 5.36%, above OJK's 5% limit, on a balance of Rp106.48 trillion."
+    },
+    {
+     "date": "1 Dec 2026",
+     "event": "A coordinating minister declares an online lending emergency and says the president wants it stopped."
+    },
+    {
+     "date": "7 Dec 2026",
+     "event": "The same minister calls a freeze on licences and disbursements one option."
+    },
+    {
+     "date": "8 Dec 2026",
+     "event": "OJK reports October: 5.93% late, balance down slightly to Rp106.16 trillion."
+    }
+   ],
+   "counter": "An economist at CORE Indonesia, a think tank, argues that closing the industry would hurt small firms and households that rely on it, and that weak platforms should be removed instead. A ratio pushed up partly by slower growth also overstates how fast new loans are going bad. Platform-level figures, which would show whether a few lenders drive the jump, were not given.",
+   "watch": [
+    "OJK's November figures, due at its next monthly board press conference in early January.",
+    "Any OJK move against platforms with high late ratios or missing equity, such as lending limits or licence action.",
+    "Whether the coordinating minister or the president's office turns the freeze idea into a written instruction."
+   ],
+   "ask": [
+    "How does the late share of our Indonesian receivables compare with the industry's 5.93%, and is it moving the same way?",
+    "Which originators we rely on are among the eight platforms short of minimum equity, and how would we know?"
+   ],
+   "soWhat": "This is the figure the freeze debate was missing, and it points the wrong way. For pools of Indonesian online loans, check delinquency triggers against a sector running at 5.93% and still climbing. Ask originators for their own October ratio this week. A shrinking industry balance also means fewer new loans to replenish revolving pools.",
+   "sources": [
+    {
+     "title": "Pembiayaan Fintech Lending Tumbuh 14,25% per Oktober 2026, TWP90 Tembus 5,93%",
+     "publisher": "Kontan",
+     "url": "https://keuangan.kontan.co.id/news/pembiayaan-fintech-lending-tumbuh-1425-per-oktober-2026-twp90-tembus-593"
+    },
+    {
+     "title": "Utang Pinjol Warga RI Tembus Rp106 T, Kredit Macet Naik ke 5,93 Persen",
+     "publisher": "CNN Indonesia",
+     "url": "https://www.cnnindonesia.com/ekonomi/20261208152317-78-1436356/utang-pinjol-warga-ri-tembus-rp106-t-kredit-macet-naik-ke-593-persen"
+    },
+    {
+     "title": "Gagal Bayar Pinjol Melonjak 2 Kali Lipat, Utangnya Tembus Rp 106 T",
+     "publisher": "detikFinance",
+     "url": "https://finance.detik.com/moneter/d-8788805/gagal-bayar-pinjol-melonjak-2-kali-lipat-utangnya-tembus-rp-106-t"
+    },
+    {
+     "title": "DPR Minta Pinjol Ditutup, Ekonom Peringatkan Dampak ke UMKM hingga Rumah Tangga",
+     "publisher": "Katadata",
+     "url": "https://katadata.co.id/digital/fintech/6b1750adc8110/dpr-minta-pinjol-ditutup-ekonom-peringatkan-dampak-ke-umkm-hingga-rumah-tangga"
+    }
+   ],
+   "background": [
+    {
+     "name": "OJK",
+     "about": "Otoritas Jasa Keuangan, Indonesia's Financial Services Authority. It licenses and supervises banks, finance companies and online lenders and sets the 5% late-loan limit for platforms. It is the only body that can restrict licensed lenders, so its data and actions decide what happens to the sector."
+    },
+    {
+     "name": "TWP90",
+     "about": "Tingkat wanprestasi 90 hari, the share of an online lending balance more than 90 days overdue. It is Indonesia's headline credit-quality measure for platforms, comparable to a 90-day delinquency rate in an ABS report. The industry figure was 5.93% in October 2026.",
+     "source": {
+      "publisher": "Kontan",
+      "url": "https://keuangan.kontan.co.id/news/pembiayaan-fintech-lending-tumbuh-1425-per-oktober-2026-twp90-tembus-593"
+     }
+    },
+    {
+     "name": "Pindar",
+     "about": "The official name for licensed peer-to-peer online lending in Indonesia, as opposed to illegal apps loosely called pinjol. 94 platforms hold licences and had Rp106.16 trillion outstanding in October 2026, much of it funded by banks.",
+     "source": {
+      "publisher": "CNN Indonesia",
+      "url": "https://www.cnnindonesia.com/ekonomi/20261208152317-78-1436356/utang-pinjol-warga-ri-tembus-rp106-t-kredit-macet-naik-ke-593-persen"
+     }
+    },
+    {
+     "name": "Agusman",
+     "about": "OJK chief executive for supervision of finance companies, venture capital, microfinance and other non-bank lenders, including online lending platforms. He presents the sector's monthly figures, so his statements are the regulator's official read on online credit quality."
+    }
+   ]
   }
  ]
 }
