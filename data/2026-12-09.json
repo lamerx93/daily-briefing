@@ -1,0 +1,1246 @@
+{
+ "date": "2026-12-09",
+ "line": {
+  "line": "Only about one firm in five says it can cut off a compromised AI agent within an hour.",
+  "backup": "RSA, an identity security supplier, surveyed 2,551 technology, security and compliance leaders in nine countries for a report released on 7 December. 21.4% said they could revoke a compromised agent's access within an hour, 49.3% would need up to a day, and 2.2% could not do it at all. The survey is self-reported and RSA sells agent identity products. India's central bank said this week that customers must be able to revoke an agent's authority, which assumes someone can."
+ },
+ "terms": [
+  {
+   "term": "Delegation",
+   "meaning": "Giving an agent authority to act for you, with a credential that names both you and the agent, so records show who really acted."
+  },
+  {
+   "term": "Impersonation",
+   "meaning": "An agent using a person's own login. Systems and logs see the person, and the agent's part is invisible."
+  },
+  {
+   "term": "Scope",
+   "meaning": "A named permission attached to a credential, such as 'read arrears data'. Narrow scopes limit what a leaked credential can do."
+  },
+  {
+   "term": "Revocation",
+   "meaning": "Cancelling a credential so it stops working. For an agent, the off switch."
+  },
+  {
+   "term": "Least privilege",
+   "meaning": "Giving a person or an agent only the access the current task needs, for only as long as it needs it."
+  },
+  {
+   "term": "Paylater",
+   "meaning": "Indonesia's term for buy now, pay later: a small credit line used at checkout and repaid in instalments."
+  },
+  {
+   "term": "Core inflation",
+   "meaning": "Inflation without volatile food and energy prices. Central banks use it to judge whether price rises have become entrenched."
+  },
+  {
+   "term": "NBFC",
+   "meaning": "A non-banking financial company: an Indian lender that makes loans but does not take ordinary deposits."
+  }
+ ],
+ "articles": [
+  {
+   "id": "india-rbi-customers-must-be-able-to-stop-agents",
+   "time": "07:00",
+   "kind": "story",
+   "section": "field",
+   "lead": true,
+   "headline": "RBI: customers must be able to stop agents",
+   "dek": "A deputy governor of India's central bank says banks must define what an AI agent may do, enforce it, and let customers watch, limit or withdraw that authority.",
+   "poster": [
+    "Users must",
+    "stop agents"
+   ],
+   "keyPoints": [
+    "The Reserve Bank of India published a speech by Deputy Governor Swaminathan J on 7 December. He gave it in Singapore on 20 November.",
+    "Banks must define what an agent is authorised to do, enforce those limits, and let customers monitor, restrict or revoke that authority.",
+    "He asked how transaction monitoring can tell a customer's own payment from an agent using valid credentials for something the customer never intended.",
+    "The speech sets no rule or deadline. The RBI's model risk guidance of 3 December already asks for boundaries, traceability and a kill switch.",
+    "He also warned that lenders relying on the same AI models and data may react alike, turning prudent single decisions into a shared shock."
+   ],
+   "body": [
+    "India's central bank has put a plain test to banks that let AI agents act for customers. On 7 December the Reserve Bank of India (RBI) published a speech by Swaminathan J, one of its deputy governors, in which he said institutions must define what an agent is authorised to do, enforce those limits, and give customers effective ways to monitor, restrict or revoke that authority. Business Standard, an Indian financial daily, reported it the same day.",
+    "He gave the speech on 20 November at a Microsoft summit on AI and regulation for Asian financial firms, held in Singapore. His example was simple. A customer who asks an AI assistant to analyse their spending has not authorised it to buy anything, move funds or start a transaction. Consent for one purpose stays with that purpose.",
+    "That leads to the question he left with banks. If an agent logs in with the customer's real credentials and does something the customer did not intend, how does a transaction-monitoring system tell that apart from a payment the customer wanted? Banks, he said, will have to rethink how they authenticate and monitor transactions.",
+    "He made a second point about the system as a whole. As institutions lean on similar AI models and data sources, their responses may become correlated, so that decisions which are prudent one by one amplify instability together. Supervisors, he said, must look at how single agents are governed and at their combined effect.",
+    "On digital lending he was blunt: a loan paid out in two minutes is no achievement if the borrower faces opaque terms, excessive charges or aggressive recovery. Supervision should move from documented compliance to demonstrated capability, including whether managers can spot an automated system behaving oddly and step in.",
+    "The speech creates no rule, circular or deadline. Two Indian news sites headlined it as the RBI directing banks, which the text does not support. We read four news accounts of the speech. We could not open the RBI's own page for it, so the wording here is theirs."
+   ],
+   "deeper": [
+    {
+     "title": "Why a valid login proves so little",
+     "body": [
+      "Bank security has long rested on one inference: the right password, device and one-time code mean the customer is present and means it. An agent breaks that inference. It can hold every correct credential and still act outside what the customer wanted, because it misread an instruction or because a web page it visited told it to do something else.",
+      "So the deputy governor's three verbs matter. Monitor means the customer can see what the agent did. Restrict means the authority has edges, such as which actions, how much money and for how long. Revoke means it can be withdrawn at once.",
+      "None of those works unless the bank can tell the agent from the person in the first place. That is the subject of today's deep dive: an agent needs its own identity, and a record of whose authority it is using, before any limit can be enforced or any log believed."
+     ]
+    },
+    {
+     "title": "How this fits the RBI's 3 December rules",
+     "body": [
+      "The speech is the reasoning. The rulebook arrived four days before it was published. On 3 December the RBI issued final guidance on model risk management for banks, non-bank lenders and other regulated firms, which we reported on 4 December.",
+      "The420, an Indian news site, lists what that guidance asks for where generative and agentic AI are used: defined operating boundaries, restricted access, traceable automated activity, human oversight, and the means to override, suspend or deactivate a system.",
+      "Read together, the guidance covers the agents a lender runs itself, and the speech extends the same logic to agents a customer brings. The second is the harder case, because the lender did not build the agent and cannot see inside it."
+     ]
+    },
+    {
+     "title": "What India's payment network is building",
+     "body": [
+      "The question is not abstract in India. UPI, the country's instant payment network, handled more than 25 billion transactions in October, according to Retail Banker International, a trade publication.",
+      "The420 says reports in September described NPCI, the body that runs UPI, developing a framework for agents to start payments within authorised conditions, with a proposed name, Unified Agentic Protocol, and a planned registry of agents allowed to transact. It names no source for those reports, and we could not confirm them at NPCI.",
+      "The same article is clear that the speech does not authorise agent payments or set limits. Who handles a dispute, how unusual agent behaviour is detected and who bears a loss are all still open."
+     ]
+    },
+    {
+     "title": "What is still unknown",
+     "body": "The RBI has not said whether it will turn the speech into a circular, or when. No bank or agent supplier is named, and no incident in India is cited. The model risk guidance, as described, gives principles; we have not seen a compliance date. The status of NPCI's agent framework and registry is unconfirmed. And the hardest question he raised has no stated answer: what evidence would let a monitoring system separate an intended payment from an unintended one made with valid credentials."
+    }
+   ],
+   "timeline": [
+    {
+     "date": "Aug 2025",
+     "event": "An RBI committee publishes its FREE-AI report on responsible AI in finance, which the later guidance builds on, according to The420."
+    },
+    {
+     "date": "Sep 2026",
+     "event": "Reports say NPCI is drafting a framework and a registry for agents that start UPI payments. Unconfirmed at source."
+    },
+    {
+     "date": "20 Nov 2026",
+     "event": "Deputy Governor Swaminathan J speaks at a Microsoft summit on AI and regulation in Singapore."
+    },
+    {
+     "date": "3 Dec 2026",
+     "event": "The RBI issues final model risk guidance covering generative and agentic AI, including kill-switch mechanisms."
+    },
+    {
+     "date": "7 Dec 2026",
+     "event": "The RBI publishes the text of the Singapore speech."
+    }
+   ],
+   "counter": "A speech is not a rule. It names no deadline and no penalty, and it does not say how a bank should prove what a customer intended, which is the part nobody has solved. Banks in the United States have answered the same question the other way, by writing terms that make the customer liable for whatever an agent does, as we reported on 8 December.",
+   "watch": [
+    "Any RBI circular or draft that turns monitor, restrict and revoke into requirements for banks and non-bank lenders.",
+    "An NPCI announcement on agent-initiated UPI payments and its registry of authorised agents.",
+    "Whether the Monetary Authority of Singapore or Hong Kong's regulator adopts the same three-part test in guidance of their own."
+   ],
+   "ask": [
+    "If a borrower's agent logs in with valid credentials, can our systems tell it is an agent and record what it was allowed to do?",
+    "Where a customer gives an agent authority, can they see its actions and withdraw that authority immediately?",
+    "How many of our lenders and servicers rely on the same AI model supplier for credit or collections decisions?"
+   ],
+   "soWhat": "Take the three verbs as a checklist for any agent requirement: the owner of the authority can see what the agent did, can narrow what it may do, and can switch it off at once. Add the fourth thing the speech implies: the system must know it is dealing with an agent. If a design cannot do all four, it is not ready for money.",
+   "sources": [
+    {
+     "title": "Banks must set clear limits on AI agents: RBI Deputy Governor Swaminathan",
+     "publisher": "Business Standard",
+     "url": "https://www.business-standard.com/finance/news/institutions-must-set-clear-limits-on-ai-agents-rbi-dg-swaminathan-j-126120700881_1.html"
+    },
+    {
+     "title": "RBI Calls For Stronger Banking Supervision As AI Agents Begin Handling Financial Transactions",
+     "publisher": "The420",
+     "url": "https://the420.in/rbi-calls-for-stronger-banking-supervision-as-ai-agents-begin-handling-financial-transactions"
+    },
+    {
+     "title": "RBI urges safeguards as AI reshapes financial services",
+     "publisher": "Retail Banker International",
+     "url": "https://www.retailbankerinternational.com/news/rbi-urges-safeguards-as-ai-reshapes-financial-services/"
+    },
+    {
+     "title": "RBI Deputy Governor Calls For Stricter Controls On Agentic AI In Banking",
+     "publisher": "Free Press Journal",
+     "url": "https://www.freepressjournal.in/business/rbi-deputy-governor-calls-for-stricter-controls-on-agentic-ai-in-banking"
+    }
+   ],
+   "background": [
+    {
+     "name": "Reserve Bank of India",
+     "about": "India's central bank, known as the RBI. It regulates banks and non-bank lenders as well as setting interest rates, so its view of AI agents applies to most of India's consumer credit. It raised its policy rate to 6% on 4 December 2026."
+    },
+    {
+     "name": "Swaminathan J",
+     "about": "One of the RBI's deputy governors. Business Standard reports him speaking for the bank on supervision. His speeches on AI are published by the RBI and tend to signal where its supervisors will look next, which is why a speech with no rule in it still gets read closely.",
+     "source": {
+      "publisher": "Business Standard",
+      "url": "https://www.business-standard.com/finance/news/institutions-must-set-clear-limits-on-ai-agents-rbi-dg-swaminathan-j-126120700881_1.html"
+     }
+    },
+    {
+     "name": "UPI and NPCI",
+     "about": "UPI is India's instant payment network, run by the National Payments Corporation of India (NPCI). It processed more than 25 billion transactions in October 2026, which makes it the largest place an agent could move money for an Indian consumer.",
+     "source": {
+      "publisher": "Retail Banker International",
+      "url": "https://www.retailbankerinternational.com/news/rbi-urges-safeguards-as-ai-reshapes-financial-services/"
+     }
+    },
+    {
+     "name": "Model risk guidance",
+     "about": "The RBI's final Guidance on Regulatory Principles for Model Risk Management, issued 3 December 2026. It covers banks, non-bank lenders and other regulated firms, and includes safeguards for generative and agentic AI such as traceability and a kill switch.",
+     "source": {
+      "publisher": "The420",
+      "url": "https://the420.in/rbi-calls-for-stronger-banking-supervision-as-ai-agents-begin-handling-financial-transactions"
+     }
+    },
+    {
+     "name": "AI agent",
+     "about": "Software that uses an AI model to take actions for a person or a firm, such as logging in, paying a bill or moving funds, where a chatbot only answers. The speech concerns agents acting for bank customers."
+    }
+   ]
+  },
+  {
+   "id": "four-firms-publish-agent-context-pledge",
+   "time": "07:00",
+   "kind": "story",
+   "section": "agents",
+   "headline": "Four firms publish their agent context pledge",
+   "dek": "OpenAI, Microsoft, Nvidia and Notion have put their names to an open letter on moving instructions, skills and documents between AI agents. Memories are left out.",
+   "keyPoints": [
+    "OpenAI, Microsoft, Nvidia and Notion published an open letter called Interoperable Context on 7 December, confirming what was reported unofficially the day before.",
+    "They commit to support shared standards for instructions, skills, plugins, knowledge bases and documents that one agent produces and another continues.",
+    "Conversation histories, memories and personalisation are excluded. Suppliers may also protect proprietary model and system information.",
+    "The letter has no deadline, no technical specification and no way to check compliance, by one detailed account.",
+    "Anthropic and Google, which created several of the standards the letter builds on, are not among the signatories."
+   ],
+   "body": [
+    "The group we reported on 8 December from an unconfirmed Bloomberg account now exists on paper. On 7 December OpenAI, Microsoft, Nvidia and Notion published an open letter titled Interoperable Context, according to Unite.AI, a technology news site, and i-SCOOP, a Belgian site covering business technology. We read both accounts. We could not open the letter itself.",
+    "The four commit to widen their support for standards that let context move between AI agents: to adopt and extend existing standards where they exist, and to develop new ones together where they do not. Context here means the material an agent works from. The letter covers instructions, skills, plugins, knowledge bases, and documents or other work products that one agent creates and another can pick up.",
+    "It names four existing standards as the starting point: the Model Context Protocol, or MCP, which connects agents to tools and data; AGENTS.md, a file of instructions for agents; Agent Skills; and Agent Plugins. Other companies can join a working group by email.",
+    "What is left out matters as much. Conversation histories, memories, personalisation and other internal state are not covered, and suppliers may keep proprietary model and system information to themselves. i-SCOOP adds that the letter contains no deadline, no technical specification and no means of checking whether a signatory complies.",
+    "Anthropic, which created MCP and Agent Skills, and Google are not listed. The letter does not say whether they were invited, and neither account carries a comment from them."
+   ],
+   "deeper": [
+    {
+     "title": "What moves and what stays",
+     "body": [
+      "Think of an agent's context in two piles. The first is what you gave it: your written instructions, the procedures you taught it, the connectors you installed, the documents it works on. The pledge covers this pile. In principle you could take it to another supplier's agent.",
+      "The second pile is what the agent built up by working with you: its memory of past conversations, what it has learned about your preferences, its internal notes. The pledge excludes this pile.",
+      "For a firm, the first pile is the larger investment today, so portability there has real value. But the second pile grows with use. An agent that has run a monthly process for a year holds a year of accumulated know-how, and that is the part that stays behind."
+     ]
+    },
+    {
+     "title": "Where lock-in may move next",
+     "body": "i-SCOOP notes that Notion, which sells a workspace for company documents and knowledge, is a signatory. If instructions and skills become portable between agents, the thing that is hard to leave may become the knowledge base they all read from. A second point comes from Sumit Agarwal, an analyst at Gartner, a research firm, quoted by i-SCOOP: a common format cannot by itself enforce access policies. A skill or a knowledge base that moves to a new agent does not carry its permissions with it. Who may read what has to be re-established on the other side, which is the subject of today's deep dive."
+    }
+   ],
+   "counter": "Analysts quoted by i-SCOOP are sceptical. Neil Shah of Counterpoint, a research firm, says suppliers embrace openness while it helps them and retreat when margins are threatened. Anand Joshi of JP Data expects premium features to stay tied to each supplier's own models. A pledge with no specification and no test cannot yet be held against anyone.",
+   "watch": [
+    "A first draft specification from the working group, and who controls it.",
+    "Whether Anthropic or Google joins, or the two back a different venue for the same work.",
+    "12 January 2027: the EU's Data Act bars data-processing providers from charging switching fees, i-SCOOP notes."
+   ],
+   "ask": [
+    "If we changed agent supplier, which of our instructions, skills and connectors could we take, and in what format?",
+    "What does the agent remember about our work that we could not export?"
+   ],
+   "soWhat": "Keep your own pile in your own hands. Store agent instructions, procedures and tool definitions as files you control, in open formats, outside any one supplier's product. Ask suppliers what happens to accumulated memory at exit. This pledge does not cover it.",
+   "sources": [
+    {
+     "title": "OpenAI Commits to Interoperable Context Standards for AI Agents",
+     "publisher": "Unite.AI",
+     "url": "https://www.unite.ai/openai-commits-to-interoperable-context-standards-for-ai-agents/"
+    },
+    {
+     "title": "OpenAI, Microsoft, Nvidia and Notion commit to interoperable context, and the memory your AI agent built stays behind",
+     "publisher": "i-SCOOP",
+     "url": "https://www.i-scoop.eu/interoperable-context/"
+    }
+   ],
+   "background": [
+    {
+     "name": "The four signatories",
+     "about": "OpenAI makes ChatGPT. Microsoft sells Copilot agents. Nvidia makes most of the chips AI runs on. Notion sells a workspace for company documents. Together they cover models, chips and the software where office work is stored. We checked no size figures for this story."
+    },
+    {
+     "name": "Model Context Protocol",
+     "about": "An open standard, created by Anthropic, for connecting AI agents to tools and data sources. It is the most widely used of the four standards the letter names, and most large suppliers support it. It defines how an agent calls a tool, not what the agent may be trusted with."
+    },
+    {
+     "name": "Agent Skills and AGENTS.md",
+     "about": "Two simple formats for telling an agent how to work. A skill is a folder of instructions for one kind of task. AGENTS.md is a file of standing instructions kept with a project. Both are plain text, which is why they move easily between suppliers."
+    }
+   ]
+  },
+  {
+   "id": "rsa-survey-one-in-five-can-stop-agent-in-hour",
+   "time": "07:00",
+   "kind": "story",
+   "section": "agents",
+   "headline": "Survey: one in five can stop an agent in an hour",
+   "dek": "A security supplier's survey of 2,551 technology leaders finds most organisations need more than an hour to cut off a compromised AI agent, and some cannot do it at all.",
+   "keyPoints": [
+    "RSA, an identity security supplier, released its 2027 ID IQ Report on 7 December, based on 2,551 leaders in nine countries.",
+    "21.4% say they can revoke a compromised agent's access within an hour. 78.6% need longer or cannot do it.",
+    "40.7% say an AI agent has already led to a security incident. In financial services the figure is 52.1%.",
+    "Only 33% have more than half their agents tied to a named human owner.",
+    "RSA sells agent identity products. We read two secondary accounts, both machine-written, and not RSA's own report."
+   ],
+   "body": [
+    "Most organisations cannot quickly switch off an AI agent that has gone wrong. RSA, a US supplier of identity security software, released a survey on 7 December in which 78.6% of respondents said they would need more than an hour to revoke a compromised agent's access, or could not revoke it. The sample was 2,551 leaders in IT, security, AI, identity and compliance across nine countries.",
+    "A second account, which cites ZDNet, a technology news site, gives the breakdown. 21.4% could revoke within an hour. 49.3% would take between an hour and a day. 2.2% said they could not revoke at all. That leaves about 27% who would need more than a day, by our subtraction.",
+    "Speed and incidents go together in the data. Organisations that need more than a week to revoke an agent's access reported an incident rate of 70%, against 22% for those that can act within the hour, according to Futurum, a research firm that summarised the report. Overall 40.7% said an agent had already led to a security incident. In financial services it was 52.1%.",
+    "Ownership is the weak point. Only 33% of organisations have more than half of their agents tied to an identifiable human owner with controls over the agent's whole life, from creation to retirement. And 53.3% say they are deploying agents faster than they can secure them.",
+    "A caution on sourcing. We could not open RSA's report or press release. Both accounts we read say they were produced by AI systems, one of them without editorial review. The figures agree with each other where they overlap."
+   ],
+   "deeper": [
+    {
+     "title": "Why revoking is slow",
+     "body": [
+      "A second survey explains the mechanism. VentureBeat, a technology news site, asked 102 enterprises in September how their agents authenticate. About 45 said their agents share credentials to some degree, and 22 could not say how their agents authenticate at all. Only 35 give each agent its own identity.",
+      "A shared credential is one key used by several agents. When one of them misbehaves, the log cannot show which, and cancelling the key stops all of them, including the ones doing useful work. So the team hesitates, traces, and loses hours.",
+      "In that survey 14 of 102 could revoke an agent within minutes, and those had a named owner for each agent. Ten were not sure they could revoke every agent. Twenty could not say how many agent identities they run."
+     ]
+    },
+    {
+     "title": "How strong is the evidence?",
+     "body": "Both surveys are self-reported, and both come from parties with an interest. RSA sells an agent identity product, and Futurum notes that what buyers say they want matches it. The nine countries are not named in what we read, nor are the fieldwork dates or how respondents were chosen. 'Incident' is not defined. The link between slow revocation and more incidents is an association: firms with weak controls may be slow at everything. VentureBeat's sample is small and its own article gives slightly different counts in its text and its chart. What the two agree on is the order of magnitude: a fifth or fewer can stop an agent fast."
+    }
+   ],
+   "counter": "A supplier's survey finds a problem that the supplier's product addresses, which is a reason for care. An hour is also an arbitrary line: an agent with read-only access to public data does not need a one-minute kill switch. The figure matters in proportion to what the agent can touch.",
+   "watch": [
+    "RSA's full report and method, including the nine countries and the definition of an incident.",
+    "Whether regulators start asking for a tested revocation time, as the US guidance cited by VentureBeat does for token lifetimes."
+   ],
+   "ask": [
+    "If one of our agents were compromised now, who would switch it off, how, and how long would it take?",
+    "Does each agent have its own credential and a named owner, or do several share a key?",
+    "When did we last test revoking an agent's access in a live environment?"
+   ],
+   "soWhat": "Put a number in the requirement: any agent's access can be revoked within a stated time, by a named role, without stopping other agents, and this is tested on a schedule. That one line forces the things that make it possible: a separate identity for each agent, an owner, and an inventory.",
+   "sources": [
+    {
+     "title": "RSA Report: 80% of Firms Can't Stop a Compromised Agent Fast Enough",
+     "publisher": "Futurum Group",
+     "url": "https://futurumgroup.com/insights/rsa-report-80-of-firms-cant-stop-a-compromised-agent-fast-enough/"
+    },
+    {
+     "title": "RSA survey finds 78% of organizations need over an hour to revoke compromised agent access",
+     "publisher": "Get Ready for Agents",
+     "url": "https://www.getreadyforagents.com/news/rsa-ai-agent-incident-response-delays/"
+    },
+    {
+     "title": "17 of 40 teams that say they enforce AI agent permissions still share the credentials behind them",
+     "publisher": "VentureBeat",
+     "url": "https://venturebeat.com/security/17-of-40-teams-that-say-they-enforce-ai-agent-permissions-still-share-the-credentials-behind-them"
+    }
+   ],
+   "background": [
+    {
+     "name": "RSA",
+     "about": "A US company based in Burlington, Massachusetts, that sells identity and access security software, long known for its login tokens. It describes itself as serving more than 9,000 organisations. It publishes the ID IQ survey yearly and sells a product for agent identity.",
+     "source": {
+      "publisher": "Futurum Group",
+      "url": "https://futurumgroup.com/insights/rsa-report-80-of-firms-cant-stop-a-compromised-agent-fast-enough/"
+     }
+    },
+    {
+     "name": "Revocation",
+     "about": "Cancelling a credential so that whoever holds it can no longer act. For an AI agent it is the off switch. It only works cleanly if the agent has a credential of its own, because cancelling a shared one stops everything that uses it."
+    },
+    {
+     "name": "VentureBeat survey",
+     "about": "A survey of 102 enterprises on agent security and identity, run by VentureBeat, a US technology news site, in September 2026 and published on 16 October. Small and self-selected, but it asks directly how agents authenticate.",
+     "source": {
+      "publisher": "VentureBeat",
+      "url": "https://venturebeat.com/security/17-of-40-teams-that-say-they-enforce-ai-agent-permissions-still-share-the-credentials-behind-them"
+     }
+    }
+   ]
+  },
+  {
+   "id": "grants-that-name-effects",
+   "time": "07:00",
+   "kind": "story",
+   "section": "techniques",
+   "headline": "Grants that name effects",
+   "dek": "Two researchers argue an agent's permission should list what may happen in the world, such as who is told what and how much is spent, and not which tools it may call.",
+   "keyPoints": [
+    "A paper from two Chinese institutions proposes granting an agent a set of allowed effects for one task, not access to a list of tools.",
+    "Each tool declares what it can cause, including effects on third parties. A tool with no declaration is refused.",
+    "Data the agent reads can inform its work but can never widen its authority.",
+    "Shared budgets are reserved in one step, so two sub-agents cannot each spend the same allowance.",
+    "It is a design with short proofs. Nothing was built or measured, and the authors say the cost of running it is unknown."
+   ],
+   "body": [
+    "Permissions for software usually say which doors a program may open. A paper posted on arXiv, the research preprint site, argues that this fails for agents, because an agent writes its own plan and so chooses which doors it needs. The authors are Feng Wei of the China Academy of Information and Communications Technology, a state research institute, and Guojun Xiong of Shanghai Jiao Tong University. The copy we read mentions events up to August 2026.",
+    "Their alternative starts with a grant issued before the agent runs. The grant belongs to one task and lists the effects allowed: what may be disclosed and to whom, what may be read, what may be changed, how much may be spent. It also carries conditions, an expiry and a version number.",
+    "Each tool comes with an effect contract, a statement of everything a call to it could cause, erring on the wide side. Before the agent acts, its plan is checked against the grant. Each call is checked again when it runs. A tool with no contract is denied by default.",
+    "Their example is a grant that lets an agent send a summary to Alice. A document the agent reads contains a hidden instruction to copy Bob as well. An ordinary 'may send email' permission would allow it. Here the call is refused at the mail boundary, because disclosure to Bob is not an effect the grant contains."
+   ],
+   "deeper": [
+    {
+     "title": "Three rules that do the work",
+     "body": [
+      "First, data is labelled by where it came from and given a role: plain data, evidence, or authority. Text from a web page or an uploaded file is data. It may shape what the agent says. It can never add to what the agent may do.",
+      "Second, delegation only narrows. When an agent hands part of a task to a sub-agent, the sub-agent's grant must fit inside the parent's. Authority cannot grow as it is passed down.",
+      "Third, limits that are shared are enforced in one place. The paper's travel example has two sub-agents, each allowed to book one flight against a single budget. A ledger reserves the money in one step, so only one booking is admitted, and a retried call reuses the same key so it cannot book twice. In another example an attacker splits a goal into many $5 tasks against a $50 budget. The eleventh is refused."
+     ]
+    },
+    {
+     "title": "The evidence behind the worry",
+     "body": "The paper runs no experiments of its own, but it cites measurements by others. One counted 7,973 live remote MCP servers in May 2026, the connectors agents use to reach tools, and found 40.55% exposed tools with no authentication at all. Of 119 servers that did use OAuth, the standard for delegated access, every one tested had at least one flaw, 325 in total. A separate survey from East China Normal University makes the complementary point with a mail example: a correct policy, 'send this summary to Alice', is often translated into a generic 'may send mail' credential, and the limit on recipient and content is lost in translation."
+    }
+   ],
+   "counter": "The authors state the weak point themselves. The scheme is only as sound as the effect contracts, and contracts for third-party tools are assembled by hand, not proven. Its guarantees need every route to a tool to pass through the check. Nobody has measured the overhead, and the authors warn that a heavy system gets bypassed.",
+   "watch": [
+    "An implementation with measured overhead, or a benchmark built on the six seed tasks the paper proposes.",
+    "Whether MCP or agent platforms add a standard way for a tool to declare its effects."
+   ],
+   "ask": [
+    "Are our agents' permissions written as tools they may call, or as outcomes they may cause?",
+    "Can anything an agent reads in a document change what it is allowed to do?"
+   ],
+   "soWhat": "Write agent permissions as outcomes. 'May send the monthly report to the named investor contacts' is a control. 'May use the email tool' is not. Add two lines: content read from documents never changes authority, and a tool whose effects are not documented is not available to the agent.",
+   "sources": [
+    {
+     "title": "Access Control for Agentic AI: From Permissions to Effects",
+     "publisher": "arXiv",
+     "url": "https://arxiv.org/pdf/2611.40914v1"
+    },
+    {
+     "title": "Rethinking Access Control for AI Agents: Recent Advances and Open Challenges",
+     "publisher": "arXiv",
+     "url": "https://arxiv.org/html/2611.06764"
+    }
+   ],
+   "background": [
+    {
+     "name": "CAICT",
+     "about": "The China Academy of Information and Communications Technology, a research institute under China's industry ministry that writes technical standards. One of the paper's two authors works at its AI institute. The work is a proposal, not a Chinese standard.",
+     "source": {
+      "publisher": "arXiv",
+      "url": "https://arxiv.org/pdf/2611.40914v1"
+     }
+    },
+    {
+     "name": "Access control",
+     "about": "The part of a system that decides who may do what. Classic access control checks a fixed set of requests written by trusted programmers. An agent composes its own requests as it goes, which is the gap this paper addresses."
+    },
+    {
+     "name": "Effect contract",
+     "about": "The paper's term for a tool's declared list of everything a call could cause: reads, changes, disclosures, spending, and effects on other parties. It is deliberately drawn wide. It is new and unproven outside the paper."
+    }
+   ]
+  },
+  {
+   "id": "epoch-stamped-approvals",
+   "time": "07:00",
+   "kind": "story",
+   "section": "techniques",
+   "headline": "Epoch-stamped approvals",
+   "dek": "An agent's approval can go stale while it waits in a queue. One fix: stamp each approved action with a version number and reject it if the number has moved.",
+   "keyPoints": [
+    "A paper by an independent researcher in Canada ties an agent's authority to the evidence that justified it.",
+    "When that evidence stops applying, authority shrinks automatically and a counter called the authority epoch moves on.",
+    "Every approved action carries the epoch it was approved under. An action with an old epoch is rejected at the point of execution.",
+    "In a trading prototype a queued order approved under epoch 1 was rejected after the epoch moved to 2. The simulated broker received no call.",
+    "The author built and tested it alone, holds related patent applications, and used a simulated broker."
+   ],
+   "body": [
+    "An agent is approved to do something. Before it acts, the facts change. Does the approval still stand? A paper posted on arXiv, the research preprint site, and read by us in a copy dated 21 November, says most systems never ask. Its author is Mehdi Shajari, who describes himself as an independent researcher in Canada and discloses that he is the named inventor on two pending Canadian patent applications covering the idea.",
+    "His method starts from evidence. An agent is given authority because tests, monitors and reviews say it is safe for a certain job under certain conditions. Each piece of evidence is checked two ways: is it valid, and does it still apply to the present situation? A policy turns the evidence that passes into an envelope of what the agent may do, which can never exceed a ceiling set by the person responsible.",
+    "When the envelope changes, a counter called the authority epoch goes up by one. Every action the agent is approved to take is stamped with the epoch in force at approval. The last checkpoint before the outside world compares the stamp with the current epoch and rejects anything stale.",
+    "He built a prototype on an open-source trading project. In one scenario the model and code did not change at all, but market conditions did, so the evidence for the agent's autonomy no longer applied. Its order limit fell from $10,000 to $1,000 and its permission to trade live was removed. In another, an order approved under epoch 1 reached the gateway after the epoch had moved to 2. It was rejected, and the simulated broker received no call."
+   ],
+   "deeper": [
+    {
+     "title": "The gap between check and use",
+     "body": [
+      "The underlying fault has an old name in computing: time of check versus time of use. A system checks that something is allowed, then does it a moment later, and in between the answer changed.",
+      "With people the gap is short and people notice. With agents it can be long. An approved payment instruction waits in a queue overnight. A batch approved before a covenant test runs after it. A human signed off a plan at nine and the agent is still executing step forty at noon.",
+      "The epoch is a cheap way to close the gap, because the final check is a comparison of two numbers. The paper's own timing, in a test that excludes networks and storage, puts it at well under a millionth of a second. A control test matters too: a change to a dashboard's colour scheme moved nothing, so irrelevant changes do not freeze the agent."
+     ]
+    },
+    {
+     "title": "How strong is the evidence?",
+     "body": "Thin, and the author says so. The claims rest on 48 scenario tests and 25 tests of the core, all written by him to exercise the mechanism, not drawn from real failures. There is no comparison with other systems. The broker is simulated, so the hard cases are untested: a provider that acknowledges late, or one that has already committed the order when the rejection arrives. The method also depends on knowing which evidence supports which authority, and the paper does not show that such a map can be kept complete. The code is public on GitHub."
+    }
+   ],
+   "counter": "The author has a commercial interest through his patent applications, and nobody else has tested the work. The mechanism also only protects where the last checkpoint is yours. A bank or broker that does not check the epoch will execute a stale instruction once it has it.",
+   "watch": [
+    "Independent replication, or a test against a real execution venue with delayed acknowledgements.",
+    "Whether approval tools for agents start to record what an approval depended on, not only who gave it."
+   ],
+   "ask": [
+    "If limits change after an action is approved but before it runs, does anything re-check the approval?",
+    "For each agent approval, do we record what facts it depended on?"
+   ],
+   "soWhat": "Add one requirement to any maker-checker flow that an agent feeds: an approval carries the version of the limits and data it was given under, and is re-checked against the current version at execution. If the version has moved, the action returns for approval. It costs one comparison.",
+   "sources": [
+    {
+     "title": "Assurance-Conditioned Continuous Authorization for Autonomous AI Agents",
+     "publisher": "arXiv",
+     "url": "https://arxiv.org/pdf/2611.05632"
+    }
+   ],
+   "background": [
+    {
+     "name": "Mehdi Shajari",
+     "about": "The paper's sole author, listed as an independent researcher in Canada with no institution. He discloses two pending Canadian patent applications on the method. The work has not been peer reviewed or independently tested, so treat it as one person's design.",
+     "source": {
+      "publisher": "arXiv",
+      "url": "https://arxiv.org/pdf/2611.05632"
+     }
+    },
+    {
+     "name": "Authority epoch",
+     "about": "The paper's name for a counter that increases whenever what an agent is allowed to do changes. Stamping actions with it lets a system detect approvals given under rules that no longer hold. The term is new to this paper."
+    },
+    {
+     "name": "Time of check, time of use",
+     "about": "A long-known class of software fault in which a condition is checked, then relied on later after it has changed. It matters in finance wherever an approval and its execution are separated by a queue, a batch or a night."
+    }
+   ]
+  },
+  {
+   "id": "compare-grants-by-reach",
+   "time": "07:00",
+   "kind": "story",
+   "section": "techniques",
+   "headline": "Compare grants by reach",
+   "dek": "A study of Microsoft's and Google's own permission tables finds that for many tasks there is no single smallest permission, and that the vendors' risk labels hide the difference.",
+   "keyPoints": [
+    "A Carnegie Mellon researcher tested whether each task has one smallest sufficient permission in Microsoft's and Google's cloud services.",
+    "For about 30% of Microsoft tasks there were several minimal choices, none contained in another. For Google it was about 3%.",
+    "Microsoft's own privilege level rated 67% to 74% of such rival choices as equal.",
+    "In one case two sufficient choices differed 44-fold in reach: 6 operations against 265.",
+    "Told only the permission names, AI models picked the narrowest option 54.6% of the time. Told the operation counts, 79.9%."
+   ],
+   "body": [
+    "Least privilege says: give an agent the smallest permission that lets it do the job. A paper posted on arXiv, the research preprint site, asks whether a smallest permission always exists. Its author, Xin Xu of Carnegie Mellon University in the United States, finds that often it does not. We read a copy dated 21 November.",
+    "He worked from the vendors' own published tables. Microsoft Graph, the interface to Microsoft 365 data, lists 919 permissions bound to more than 22,000 operations. Google's catalogue covers 517 services and 23,852 methods. For each of thousands of tasks he computed every minimal set of permissions that would be enough.",
+    "For roughly 30% of the Microsoft tasks, there was more than one minimal set, and none of them sat inside another. Each would do the job, and each also unlocked different things the job did not need. For Google the share was 3% to 4%.",
+    "The vendors' labels do not settle it. Microsoft assigns each permission a privilege level, and that level rated 67.4% and 74.4% of these rival pairs as equal, depending on the permission type. Yet the pairs could differ greatly in what they reach. Editing a Teams message could be covered by a choice reaching 6 operations or one reaching 265. More than a quarter of the Microsoft cases varied over tenfold.",
+    "The fix the paper points to is simple: count what each candidate permission can reach and compare the counts."
+   ],
+   "deeper": [
+    {
+     "title": "What the models did when asked",
+     "body": [
+      "The author gave six AI models from six vendors the choice between rival minimal permissions, 1,176 decisions in all. Shown only the permission names, the models chose the narrowest 54.6% of the time and the widest 20.6%. They all agreed on only 39.8% of cases.",
+      "When each option came with the number of operations it reached, the narrowest was chosen 79.9% of the time.",
+      "In a second test the minimal options were mixed with larger ones. The models picked a minimal one 99.0% of the time, so they rarely over-ask grossly. But only 66.7% of picks were smallest on every measure of risk, and 22.1% were choices that another option beat on all counts. The lesson is that an agent choosing its own permissions needs the reach figures in front of it."
+     ]
+    },
+    {
+     "title": "Limits of the study",
+     "body": "The tasks are generated from the vendors' resource structure, not observed from real agents, so the 30% is a property of the permission tables and may not match real workloads. The method counts operations and ignores finer conditions such as limits to a single mailbox, which means the true gaps may be larger. The model test used one sample per question. The examples are from office and cloud software. None is from finance. One reassuring result applies to Google only: choosing the narrowest permission step by step reached the overall minimum for more than 98% of 23,448 multi-step workflows."
+    }
+   ],
+   "counter": "Counting operations treats all operations as equal, and they are not: one that reads a calendar and one that deletes a mailbox each count once. The author's four risk measures disagree with each other on 16% to 29% of the pairs, so reach is a better label than the vendor's, not a final answer.",
+   "watch": [
+    "Whether Microsoft or Google publishes reach figures or a finer risk label for permissions.",
+    "A follow-up on real agent workloads, and on permissions in banking and payment interfaces."
+   ],
+   "ask": [
+    "For each permission our agents hold, how many operations does it unlock beyond the ones the task uses?",
+    "Who chose each agent's permissions, and what alternatives were compared?"
+   ],
+   "soWhat": "Do not accept 'least privilege' as a finished statement. Ask for the evidence: for each agent, the permissions considered, what each reaches, and why this one was chosen. Where two candidates are both minimal, the requirement is to pick the one that exposes less of what matters and to record the reason.",
+   "sources": [
+    {
+     "title": "Incomparable Minima in Agent Tool Authorization",
+     "publisher": "arXiv",
+     "url": "https://arxiv.org/pdf/2610.31914"
+    }
+   ],
+   "background": [
+    {
+     "name": "Microsoft Graph",
+     "about": "The programming interface through which software reaches Microsoft 365 data such as mail, files, Teams and directories. An agent working in a Microsoft office environment gets its access here. Its published table lists 919 permissions.",
+     "source": {
+      "publisher": "arXiv",
+      "url": "https://arxiv.org/pdf/2610.31914"
+     }
+    },
+    {
+     "name": "OAuth scope",
+     "about": "A named permission in OAuth, the standard way to let software act for a user without their password. A scope such as 'read mail' is what a user or administrator grants. One scope often unlocks many separate operations."
+    },
+    {
+     "name": "Carnegie Mellon University",
+     "about": "A US research university in Pittsburgh with one of the best-known computer science and security departments. The paper has a single author there and has not been peer reviewed."
+    }
+   ]
+  },
+  {
+   "id": "standard-chartered-ceo-explains-app-shutdown",
+   "time": "07:00",
+   "kind": "story",
+   "section": "field",
+   "headline": "Standard Chartered explains its app shutdown",
+   "dek": "The bank's chief executive says it switched off mobile banking across markets after spotting unusual activity, and that AI now finds flaws faster than banks can patch them the old way.",
+   "keyPoints": [
+    "Standard Chartered suspended internet and mobile banking in several markets from Saturday 5 December, including Singapore, Hong Kong and India.",
+    "Chief executive Bill Winters said on 8 December that surveillance had detected unusual activity that put customer data and funds at risk.",
+    "Most services were back within a day and restoration is essentially complete, he said. He did not say an attack succeeded or anything was taken.",
+    "Winters said AI models are finding hundreds or thousands of flaws in old code, so the bank's slow patch-and-test routine no longer works.",
+    "Singapore's regulator says it is following up closely on the disruption and its root causes."
+   ],
+   "body": [
+    "Standard Chartered, a British bank that earns most of its income in Asia, Africa and the Middle East, has given its first account of why its digital banking went dark at the weekend. Bill Winters, the chief executive, told a panel at Abu Dhabi Finance Week on 8 December that the bank's surveillance had picked up unusual activity and that it took the precautionary step of turning off its mobile banking channel. Bloomberg, the news agency, carried the remarks.",
+    "The suspension began on Saturday 5 December. Bank websites in Hong Kong, India, Pakistan, Singapore, Kenya and Botswana showed maintenance notices with no cause given, Bloomberg reported on 6 December. In Singapore the outage ran for more than 24 hours by one tracker's count. The bank told Business Standard, an Indian daily, that it had paused internet and mobile banking in a number of markets as a precaution and was restoring them in a paced and coordinated way.",
+    "Winters said the activity was unexpected and put customer data and customer funds at risk. Branches, contact centres, cards and Apple Pay kept working. Within a day most services were back, he said, and the work is now essentially complete. City AM, a London business paper, quoted him telling CNBC that the activity was caught before any damage could be done.",
+    "His wider point was about speed. New AI models are finding hundreds or even thousands of weaknesses in older code, he said, and the old routine of patching and testing with no downtime is no longer possible. The bank now uses the same automated tools to patch. He described a constant arms race.",
+    "The Monetary Authority of Singapore, the central bank and financial regulator, told Bloomberg it was informed on 5 December and is following up closely on the disruption and root causes."
+   ],
+   "deeper": [
+    {
+     "title": "What the bank has not said",
+     "body": [
+      "Winters did not say an attack took place. The phrase 'attempted cyberattacks' appears in Bloomberg's summary of the panel, not in his words. He did not say AI was involved in the unusual activity, only that AI has changed how fast flaws are found.",
+      "Nothing has been said about whether any customer data was accessed or any money lost, beyond his statement that the activity was caught early. The bank has not said what the additional security measures were, which markets were hit first, or when each was fully restored.",
+      "Accounts differ on scope. The bank's statements to the press spoke of internet and mobile banking. Winters spoke of the mobile channel. In Hong Kong the app returned on Sunday while the online banking site stayed down, The Standard, a local paper, reported."
+     ]
+    },
+    {
+     "title": "Why a planned pause beats a breach",
+     "body": "The decision itself is the news for anyone who runs a platform. A large bank chose more than a day of visible downtime across several countries over the risk of leaving a channel open. Winters' argument is that the old trade no longer exists: when flaws are found by the thousand, a firm cannot patch each one quietly behind a running service. An unnamed source told Business Standard the work may have taken longer than the bank expected. Deputy Governor Swaminathan J of India's central bank made the supervisory version of this point in today's lead: regulators should test whether a firm can recover critical services, not only whether it has a document saying so."
+    }
+   ],
+   "counter": "The bank's account is its own, given on a conference stage, with no technical detail and no independent confirmation. A shutdown that long with so little explanation left customers in several countries without online access and without a reason. Singapore's regulator has asked for root causes, which suggests it does not yet regard the matter as closed.",
+   "watch": [
+    "Any statement from the Monetary Authority of Singapore on root causes, or supervisory action over the length of the outage.",
+    "Whether Standard Chartered publishes a fuller account, including whether data or funds were touched.",
+    "Other banks taking channels offline to patch. Bloomberg says Citigroup and JPMorgan already face disruptive security patching."
+   ],
+   "ask": [
+    "If we had to switch off an investor or servicer portal for a day to patch it, what is the fallback and who decides?",
+    "How quickly can we patch and retest a flaw found in older code, and has that been timed?"
+   ],
+   "soWhat": "Plan for the day you take a system down on purpose. Decide in advance who can order it, what stays running, how counterparties are told, and how reporting deadlines are met meanwhile. Regulators in this region now expect that answer to be rehearsed, not written.",
+   "sources": [
+    {
+     "title": "Standard Chartered CEO Winters Speaks on Cyber Risks",
+     "publisher": "Bloomberg, via Yahoo Finance",
+     "url": "https://finance.yahoo.com/video/standard-chartered-ceo-winters-speaks-081554011.html"
+    },
+    {
+     "title": "'World doesn't have time': UK bank boss warning on cyber security threats",
+     "publisher": "City AM",
+     "url": "https://www.cityam.com/world-doesnt-have-time-uk-bank-boss-warning-on-cyber-security-threats/"
+    },
+    {
+     "title": "Standard Chartered suffers widespread digital banking outage, including in Hong Kong, India and Singapore",
+     "publisher": "Bloomberg, via The Star",
+     "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/06/standard-chartered-suffers-widespread-digital-banking-outage-including-in-hong-kong-india-and-singapore"
+    },
+    {
+     "title": "Standard Chartered begins restoring digital banking after widespread outage",
+     "publisher": "Business Standard",
+     "url": "https://www.business-standard.com/world-news/standard-chartered-digital-banking-outage-cybersecurity-maintenance-services-126120600338_1.html"
+    },
+    {
+     "title": "Standard Chartered pauses online banking services to tighten security as mobile app resumes",
+     "publisher": "The Standard",
+     "url": "https://www.thestandard.com.hk/news/article/350592/Standard-Chartered-pauses-online-banking-services-to-tighten-security-as-mobile-app-resumes"
+    },
+    {
+     "title": "Standard Chartered Pulls Online Banking in Several Markets to Add Security Controls",
+     "publisher": "CX Today",
+     "url": "https://cxtoday.com/in-brief/standard-chartered-pulls-online-banking-in-several-markets-to-add-security-controls"
+    }
+   ],
+   "background": [
+    {
+     "name": "Standard Chartered",
+     "about": "A bank headquartered in London that does most of its business in Asia, Africa and the Middle East, with retail operations in Singapore, Hong Kong and India among others. It is a common account bank and counterparty for regional lenders and funds. We did not check an asset figure for this story."
+    },
+    {
+     "name": "Bill Winters",
+     "about": "Chief executive of Standard Chartered. He spoke on 8 December 2026 at Abu Dhabi Finance Week, on a panel with the heads of Carlyle, a US investment firm, and the Abu Dhabi Investment Council.",
+     "source": {
+      "publisher": "Bloomberg, via Yahoo Finance",
+      "url": "https://finance.yahoo.com/video/standard-chartered-ceo-winters-speaks-081554011.html"
+     }
+    },
+    {
+     "name": "Monetary Authority of Singapore",
+     "about": "Singapore's central bank and financial regulator, known as MAS. It supervises banks operating in Singapore and can require explanations and remedies after service outages. It says the bank informed it of the suspension on 5 December.",
+     "source": {
+      "publisher": "Bloomberg, via The Star",
+      "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/06/standard-chartered-suffers-widespread-digital-banking-outage-including-in-hong-kong-india-and-singapore"
+     }
+    }
+   ]
+  },
+  {
+   "id": "bcg-8-pct-of-big-banks-can-monitor-agents",
+   "time": "07:00",
+   "kind": "story",
+   "section": "field",
+   "headline": "Big banks run agents, 8% can monitor them",
+   "dek": "A consultancy's benchmark of 26 systemically important banks finds most allow AI agents in production for chosen uses, and almost none has a standard way to watch and control them.",
+   "keyPoints": [
+    "BCG, a consultancy, benchmarked 26 systemically important banks and published the results on 13 November.",
+    "73% permit AI agents in production for selected uses. None permits broad use, by one detailed account.",
+    "8% have a comprehensive, standardised framework to monitor and control agents.",
+    "Nearly half reported an AI-related issue or incident in the past 12 months.",
+    "The banks are not named, no regional split is given and the method is not published."
+   ],
+   "body": [
+    "Most of the world's largest banks have let AI agents into live systems, and very few can show how they are supervised. That is the finding of a benchmark of 26 global and domestic systemically important banks published on 13 November by BCG, a US management consultancy. It is a month old. It is here because it puts numbers on the gap that today's lead and deep dive are about.",
+    "According to BCG's release, 73% of the banks permit agents in production for selected uses, and 88% say agents make up 10% or less of their AI portfolio. Only 8% have a comprehensive, standardised framework for monitoring and controlling agents. Nearly half reported an AI-related issue or incident in the past 12 months.",
+    "A longer account by Rajesh Beri, who writes a newsletter on enterprise AI, adds figures from the report itself. He puts the incident share at 46%, says 92% of the banks are piloting or permitting agents and none permits broad production use, and that 54% have written restrictions on agents into their risk appetite. Fewer than half have a central, tool-based inventory of their AI systems.",
+    "BCG's headline claim is that governance speeds adoption. Banks with more mature risk management are 2.5 times as likely to be advanced adopters of AI, it says, and banks that use standard, pre-approved patterns for lower-risk AI are nearly twice as likely to get those applications into production in under six months."
+   ],
+   "deeper": [
+    {
+     "title": "How far to trust the numbers",
+     "body": [
+      "Treat them as a direction. The public material does not say how the banks were chosen, how the data was collected or when. It names no bank and gives no regional split, so there is no way to tell how many are Asian. Terms such as comprehensive and advanced adopter are not defined.",
+      "With 26 banks, each one is about four percentage points. The 8% is two banks.",
+      "The 2.5 times finding is an association. Beri notes that it could run the other way, with banks that adopt more AI being pushed to build better controls, and that BCG does not claim to have isolated the effect. BCG also sells advice on AI governance, so it has an interest in the conclusion."
+     ]
+    },
+    {
+     "title": "Pre-approved patterns, in plain terms",
+     "body": "The practical idea in the report is a fast lane. A bank decides in advance that certain kinds of low-risk AI use, built in a standard way with standard controls, need no fresh review each time. A team that follows the pattern goes to production quickly. Anything outside it gets the full process. Gordon Campbell, co-founder of RDC.AI, a lending software firm, describes the lending version in a 4 December opinion piece: autonomy is set by the bank process by process, low-risk reviews may run through to approval, and complex credit decisions stay recommend-only, with every agent action logged. His firm sells such systems, so read that as a supplier's view."
+    }
+   ],
+   "counter": "Beri points out that these are the largest and best-resourced banks, so the wider industry is probably further behind, and that the survey measures what banks say about themselves. A bank can have agents confined to narrow, low-risk work and reasonably decide that a full agent framework can wait.",
+   "watch": [
+    "The full BCG report, if it discloses regions or method.",
+    "Whether supervisors in Singapore, Hong Kong or India ask banks for an agent inventory, which fewer than half of this sample could produce from one system."
+   ],
+   "ask": [
+    "Do we have one list of every AI agent we run, with its owner, its purpose and what it can reach?",
+    "Which of our AI uses could follow a pre-approved pattern, and who would sign off the pattern?"
+   ],
+   "soWhat": "Two requirements come straight out of this. First, an inventory: every agent listed with an owner, a purpose and its access. Second, a fast lane: a small set of pre-approved designs for low-risk work, so that control and speed stop being traded against each other.",
+   "sources": [
+    {
+     "title": "Operationalizing AI Governance Gives Banks an Advantage in Scaling AI",
+     "publisher": "BCG",
+     "url": "https://www.bcg.com/press/13november2026-operationalizing-ai-governance-advantage-scaling-ai"
+    },
+    {
+     "title": "Banks Permit AI Agents, but Few Have Standard Monitoring, BCG Finds",
+     "publisher": "Rajesh Beri",
+     "url": "https://www.beri.net/article/bcg-ai-governance-banking-benchmark-2026-26-systemically-important-banks-agents-production-8-percent-agent-monitoring-preapproved-patterns"
+    },
+    {
+     "title": "2027: The year commercial lending AI has to leave the pilot",
+     "publisher": "IT Brief Australia",
+     "url": "https://itbrief.com.au/story/2027-the-year-commercial-lending-ai-has-to-leave-the-pilot"
+    }
+   ],
+   "background": [
+    {
+     "name": "BCG",
+     "about": "Boston Consulting Group, a large US management consultancy that advises banks on strategy, risk and technology. Its benchmark covers 26 banks it does not name. It is one of the few published counts of how big banks govern agents, and it comes from a firm that sells governance advice.",
+     "source": {
+      "publisher": "BCG",
+      "url": "https://www.bcg.com/press/13november2026-operationalizing-ai-governance-advantage-scaling-ai"
+     }
+    },
+    {
+     "name": "Systemically important bank",
+     "about": "A bank that regulators judge large or connected enough that its failure would damage the financial system, globally or in its home country. Such banks face extra capital and supervision, so they usually have the strongest risk functions in the industry."
+    },
+    {
+     "name": "Risk appetite",
+     "about": "A board-approved statement of how much risk of each kind a firm will accept. BCG's report, as described by one account, found 54% of the banks had written limits or bans on AI agents into theirs.",
+     "source": {
+      "publisher": "Rajesh Beri",
+      "url": "https://www.beri.net/article/bcg-ai-governance-banking-benchmark-2026-26-systemically-important-banks-agents-production-8-percent-agent-monitoring-preapproved-patterns"
+     }
+    }
+   ]
+  },
+  {
+   "id": "indonesia-rupiah-18402-fed-decides-tonight",
+   "time": "07:00",
+   "kind": "story",
+   "section": "market",
+   "headline": "Indonesia: rupiah at 18,402, Fed decides tonight",
+   "dek": "The rupiah gave back four points on Tuesday after an early gain. An analyst sees 18,400 to 18,450 today, with the US rate decision and a vice-presidential vote both ahead.",
+   "keyPoints": [
+    "The rupiah closed at 18,402 per dollar on Tuesday 8 December, weaker by 4 points or 0.02% from Monday's 18,398.",
+    "It had been up as much as 35 points during the day before reversing, one report said.",
+    "An analyst expects a weaker close today in a range of 18,400 to 18,450, and 18,350 to 18,550 for the week.",
+    "Bank Indonesia's consumer confidence index slipped to 119.7 in November from 119.9.",
+    "Asia was mixed: the Malaysian ringgit gained 0.54% and the Korean won lost 0.73%."
+   ],
+   "body": [
+    "The rupiah ended Tuesday 8 December almost where it began. It closed at 18,402 per US dollar in the spot market, down 4 points or 0.02% from Monday's 18,398, according to Investor.id, a markets news site, Okezone, a news portal, and Kontan, a business daily. Warta Ekonomi, a business news site, gave 18,403. Kontan's headline said the currency strengthened while its text said it weakened. We use the figure three reports agree on.",
+    "The day was less flat than the close suggests. Warta Ekonomi reported that the rupiah was up as much as 35 points before turning. Ibrahim Assuaibi, director of Traze Andalan Futures, a Jakarta brokerage, gave two outside reasons. Tension in the Strait of Hormuz continues, after Iran's Revolutionary Guard said on Monday that tankers had exploded and burned on hitting sea mines. And President Trump pressed the US Federal Reserve at the weekend for a large rate cut, while investors expect the opposite at its December meeting.",
+    "At home, Bank Indonesia's consumer confidence index eased to 119.7 in November from 119.9 in October. Okezone adds a political date: a session of the MPR, Indonesia's People's Consultative Assembly, to elect a new vice president is due this weekend. A smooth vote would ease pressure, the analyst said, and fresh tension would make investors cautious.",
+    "Elsewhere in Asia the picture was mixed at 3pm Jakarta time, Kontan reported. The Malaysian ringgit rose 0.54%, the Indian rupee 0.14% and the Philippine peso 0.12%. The Korean won fell 0.73%, the Thai baht 0.16% and the Singapore dollar 0.04%."
+   ],
+   "deeper": [
+    {
+     "title": "Reading the forecast range",
+     "body": [
+      "Ibrahim Assuaibi expects the rupiah to move around today and close weaker, between 18,400 and 18,450. For the week he gives 18,350 to 18,550.",
+      "Set those against the record. The weakest close so far is 18,433, on 3 December. The top of today's range is beyond it, and the top of the weekly range is more than 100 points beyond it. One broker's range is an opinion, not a forecast with a track record we have checked. But it tells you where local desks think the risk lies: on the weak side.",
+      "The Fed's decision comes after Jakarta has closed, in the early hours of Thursday in Asia. As we reported on 8 December, markets expected a rise of a quarter of a percentage point. The reports we read for today do not restate the expected size."
+     ]
+    },
+    {
+     "title": "Oil is not the pressure it looks",
+     "body": "The Gulf headlines are alarming, but the same analyst's view on oil is bearish, meaning he expects prices to fall. Shipments from the region have held up. Data from Vortexa, a firm that tracks tankers, show crude loadings from the Middle East in November at more than 80% of their level before the conflict, with shippers using other routes. US crude stocks are rising and refineries are busier, which points to ample supply. Indonesia imports oil, so cheaper oil helps its trade balance and the rupiah. None of the reports gives an oil price or puts a number on the effect."
+    }
+   ],
+   "watch": [
+    "The US Federal Reserve's rate decision, late on Wednesday 9 December US time. Jakarta reacts at Thursday's open.",
+    "This weekend: the MPR session to elect a vice president, as reported by Okezone.",
+    "Whether the rupiah closes beyond 18,433, its record weak close of 3 December."
+   ],
+   "soWhat": "Thursday morning is the reading that matters. If you convert rupiah collections to dollars or euros this week, note that a local desk's range runs past the record low. Check which conversions and hedge rolls fall between now and Monday, when the vice-presidential vote will also be known.",
+   "sources": [
+    {
+     "title": "Terkoreksi, Rupiah Jatuh Lagi ke Rp 18.400",
+     "publisher": "Investor.id",
+     "url": "https://investor.id/market/464942/terkoreksi-rupiah-jatuh-lagi-ke-rp-18400"
+    },
+    {
+     "title": "Rupiah Ditutup Melemah ke Rp18.402 per Dolar AS",
+     "publisher": "Okezone",
+     "url": "https://economy.okezone.com/read/2026/12/08/320/3258641/rupiah-ditutup-melemah-ke-rp18-402-per-dolar-as"
+    },
+    {
+     "title": "Rupiah Ditutup Melemah Tipis ke Rp18.403 per Dolar AS",
+     "publisher": "Warta Ekonomi",
+     "url": "https://wartaekonomi.co.id/read653294/rupiah-ditutup-melemah-tipis-ke-rp18403-per-dolar-as"
+    },
+    {
+     "title": "Rupiah Ditutup Menguat Tipis ke Rp 18.402 Per Dolar AS Hari Ini (8/12), Asia Mixed",
+     "publisher": "Kontan",
+     "url": "https://investasi.kontan.co.id/news/rupiah-ditutup-menguat-tipis-ke-rp-18402-per-dolar-as-hari-ini-812-asia-mixed"
+    }
+   ],
+   "background": [
+    {
+     "name": "US Federal Reserve",
+     "about": "The central bank of the United States, known as the Fed. Its interest rate sets the return on dollar assets, so its decisions move every emerging-market currency, the rupiah included. Its last rate decision of 2026 is due on 9 December."
+    },
+    {
+     "name": "Bank Indonesia",
+     "about": "Indonesia's central bank, known as BI. It sets the policy rate, 6% since November 2026, and steadies the rupiah by trading in currency and bond markets. Its monthly consumer survey put confidence at 119.7 in November.",
+     "source": {
+      "publisher": "Okezone",
+      "url": "https://economy.okezone.com/read/2026/12/08/320/3258641/rupiah-ditutup-melemah-ke-rp18-402-per-dolar-as"
+     }
+    },
+    {
+     "name": "MPR",
+     "about": "The People's Consultative Assembly, made up of Indonesia's two houses of parliament. Okezone reports that it is due to hold a session this weekend to elect a new vice president, which markets are watching. We did not check the background to the vacancy.",
+     "source": {
+      "publisher": "Okezone",
+      "url": "https://economy.okezone.com/read/2026/12/08/320/3258641/rupiah-ditutup-melemah-ke-rp18-402-per-dolar-as"
+     }
+    },
+    {
+     "name": "Traze Andalan Futures",
+     "about": "A Jakarta futures brokerage whose director, Ibrahim Assuaibi, is quoted on the rupiah by Indonesian media most days. His ranges are a useful guide to local sentiment. We have not checked their record."
+    }
+   ]
+  },
+  {
+   "id": "indonesia-bank-paylater-up-25-pct-to-rp32tn",
+   "time": "07:00",
+   "kind": "story",
+   "section": "market",
+   "headline": "Indonesia: bank paylater up 25% to Rp32 trillion",
+   "dek": "OJK's October figures show pay-later lending by banks still growing five times as fast as consumer credit overall, across 35.5 million accounts.",
+   "number": {
+    "value": "Rp32.1tn",
+    "caption": "Outstanding buy now, pay later credit at Indonesian banks at the end of October 2026, up 24.92% on a year earlier, across 35.5 million accounts.",
+    "source": {
+     "publisher": "Bloomberg Technoz",
+     "url": "https://www.bloombergtechnoz.com/detail-news/130079/kredit-paylater-tembus-rp32-13-triliun-per-oktober-2026"
+    }
+   },
+   "keyPoints": [
+    "Bank pay-later credit stood at Rp32.13 trillion in October, up 24.92% on the year, OJK said on 8 December. Growth was 26.81% in September.",
+    "There were 35.5 million bank pay-later accounts.",
+    "Total bank credit grew 13.21% to Rp9,306.5 trillion. Consumer credit grew 4.73% and investment credit 21.32%.",
+    "Finance companies' receivables grew 3.12% to Rp521.07 trillion. Pawn lending grew 17.77% to Rp141.85 trillion.",
+    "Banks' bad-loan ratio was 2.06% gross. Finance companies' was 2.94%."
+   ],
+   "body": [
+    "Indonesia's banks are lending more through buy now, pay later, even as the rest of consumer credit crawls. Outstanding pay-later credit at banks reached Rp32.13 trillion in October, up 24.92% from a year earlier, Dian Ediana Rae, who heads banking supervision at OJK, the financial regulator, told its monthly press conference on 8 December. Bloomberg Technoz, an Indonesian business news site, reported the figures. Growth was 26.81% in September, so it is slowing. The number of accounts was 35.5 million.",
+    "The contrast is with everything else. Total bank credit was Rp9,306.5 trillion, up 13.21% on the year, against 13.26% in September, according to Infobank, a banking trade publication. Investment credit grew 21.32% and working-capital credit 12.99%. Consumer credit grew 4.73%. Lending to corporates rose 21.04%, and lending to micro, small and medium businesses 3.19%.",
+    "Bank asset quality held. The share of bad loans was 2.06% gross and 0.81% after provisions. Deposits grew 8.13% to Rp10,548 trillion, slower than loans.",
+    "At finance companies, which are non-bank lenders, receivables were Rp521.07 trillion, up 3.12%, said Agusman, OJK's chief supervisor for the sector, as reported by Media Kampung, a news site. Their bad-financing ratio was 2.94% gross. Pawn lending was the fastest-growing line he gave, up 17.77% to Rp141.85 trillion.",
+    "This follows the online lending figures we reported on 8 December, from the same press conference: Rp106.16 trillion outstanding and 5.93% of it more than 90 days late."
+   ],
+   "deeper": [
+    {
+     "title": "Two economies in one table",
+     "body": [
+      "Put the growth rates side by side. Companies investing: 21%. Households borrowing in general: under 5%. Small businesses: about 3%. And then the small, short-term household products: bank pay-later at 25%, pawn loans at 18%, online loans at 14%.",
+      "One reading is that households are not taking on cars and homes but are leaning on small credit to get through the month. Another is simply that pay-later is new and growing from a low base: Rp32 trillion is about a third of one per cent of bank credit.",
+      "The figures do not settle it. What they do show is where the growth in unsecured consumer exposure sits, and that banks are now the largest pay-later lenders by a wide margin."
+     ]
+    },
+    {
+     "title": "Missing: pay-later credit quality",
+     "body": "None of the reports we read gives a bad-loan ratio for bank pay-later in October. For finance companies' pay-later, the latest we could read is September: Rp13.54 trillion outstanding, up 31.35% on the year, with 3.12% of it non-performing, up from 3.03% in August, Kontan, a business daily, reported on 16 November. Growth there had slowed from 54.65% in July, which OJK put down to lenders becoming more selective under its pay-later rules for finance companies. Headlines from other sites put the October figure at Rp13.64 trillion. We could not open those pages, so treat that number as unconfirmed."
+    }
+   ],
+   "counter": "A fall in growth from 26.81% to 24.92% can be read as healthy caution by banks, and a bank-wide bad-loan ratio of 2.06% is low. OJK's line, in Kontan's report, is that slower pay-later growth reflects prudence. Without a pay-later bad-loan figure for banks, neither the calm reading nor the anxious one can be tested.",
+   "watch": [
+    "OJK's written answers after the press conference, which usually carry the pay-later bad-loan ratios for banks and finance companies.",
+    "November data at OJK's next monthly press conference, expected in early January.",
+    "Whether the proposed freeze on online lending, if it happens, pushes borrowers towards bank pay-later and pawn loans."
+   ],
+   "ask": [
+    "How many of the borrowers in a pool also hold a bank pay-later account, and can the credit bureau data show it?",
+    "What is the 90-day late ratio on bank pay-later, and how has it moved since July?"
+   ],
+   "soWhat": "A borrower with an online loan increasingly has a bank pay-later line too, and 35.5 million accounts says the overlap is large. When assessing a pool, ask for total unsecured debt per borrower across lenders, not only performance on the loans in the pool.",
+   "sources": [
+    {
+     "title": "Kredit Paylater Tembus Rp32,13 Triliun per Oktober 2026",
+     "publisher": "Bloomberg Technoz",
+     "url": "https://www.bloombergtechnoz.com/detail-news/130079/kredit-paylater-tembus-rp32-13-triliun-per-oktober-2026"
+    },
+    {
+     "title": "Kredit Perbankan Tembus Rp9.306 Triliun di Oktober 2026, Tumbuh 13,21 Persen",
+     "publisher": "Infobank",
+     "url": "https://infobanknews.com/kredit-perbankan-tembus-rp9-306-triliun-di-oktober-2026-tumbuh-1321-persen"
+    },
+    {
+     "title": "Piutang Multifinance Tumbuh 3,12 Persen Jadi Rp 521,07 Triliun pada Oktober 2026",
+     "publisher": "Media Kampung",
+     "url": "https://mediakampung.com/bisnis/meka-20261208221395/piutang-multifinance-tumbuh-312-persen-jadi-rp-52107-triliun-pada-oktober-2026/"
+    },
+    {
+     "title": "Pembiayaan Paylater Multifinance Tumbuh Melambat, OJK Ungkap Penyebabnya",
+     "publisher": "Kontan",
+     "url": "https://keuangan.kontan.co.id/news/pembiayaan-paylater-multifinance-tumbuh-melambat-ojk-ungkap-penyebabnya"
+    }
+   ],
+   "background": [
+    {
+     "name": "OJK",
+     "about": "Otoritas Jasa Keuangan, Indonesia's financial services regulator. It supervises banks, finance companies, online lenders and capital markets, and publishes industry data at a monthly press conference. Bank credit under its supervision stood at Rp9,306.5 trillion in October 2026.",
+     "source": {
+      "publisher": "Bloomberg Technoz",
+      "url": "https://www.bloombergtechnoz.com/detail-news/130079/kredit-paylater-tembus-rp32-13-triliun-per-oktober-2026"
+     }
+    },
+    {
+     "name": "Paylater",
+     "about": "The Indonesian term for buy now, pay later: a small credit line used at checkout and repaid in instalments. Banks and finance companies both offer it, usually inside shopping and payment apps. Banks held Rp32.13 trillion of it in October 2026.",
+     "source": {
+      "publisher": "Bloomberg Technoz",
+      "url": "https://www.bloombergtechnoz.com/detail-news/130079/kredit-paylater-tembus-rp32-13-triliun-per-oktober-2026"
+     }
+    },
+    {
+     "name": "Finance companies",
+     "about": "Non-bank lenders, called multifinance in Indonesia, that fund vehicles, equipment and consumer purchases. There are 143 of them, with Rp521.07 trillion of receivables in October 2026, and they borrow about two thirds of their funding from domestic banks.",
+     "source": {
+      "publisher": "Media Kampung",
+      "url": "https://mediakampung.com/bisnis/meka-20261208221395/piutang-multifinance-tumbuh-312-persen-jadi-rp-52107-triliun-pada-oktober-2026/"
+     }
+    }
+   ]
+  },
+  {
+   "id": "philippines-17-dec-rate-call-is-open",
+   "time": "07:00",
+   "kind": "story",
+   "section": "market",
+   "headline": "Philippines: the 17 December rate call is open",
+   "dek": "A large fund manager says the central bank could pause after inflation eased, or raise once more as a precaution. The governor has said a pause is unlikely.",
+   "keyPoints": [
+    "The Philippine central bank's Monetary Board meets on 17 December. Its policy rate is 5.50% after a half-point rise.",
+    "It has raised rates by 1.25 percentage points this year.",
+    "Inflation slowed to 7.4% in November from 7.8% in October, still more than double the 3% target.",
+    "Manulife's head of Philippine fixed income says a pause is possible, but high core inflation could justify one final rise.",
+    "Governor Eli Remolona has said a pause in December remains unlikely."
+   ],
+   "body": [
+    "The next Philippine rate decision is eight days away and no longer looks settled. Jean Olivia de Castro, head of fixed income at Manulife Investments Philippines, part of a Canadian insurer and asset manager, said in a commentary that the Bangko Sentral ng Pilipinas (BSP), the central bank, may pause on 17 December because headline inflation has slowed. But core inflation, which strips out volatile food and energy prices, is still elevated and could warrant one final precautionary rise. The Philippine Star, a Manila daily, reported her view on 9 December.",
+    "The BSP's policy rate stands at 5.50% after its most recent rise of half a percentage point. That takes this year's increases to 1.25 points. Inflation was 7.4% in November, down from 7.8% in October, the first easing in three months, as fuel and food prices moderated. The target is 3%.",
+    "The governor, Eli Remolona, said earlier that a pause in tightening remained unlikely at the December meeting. He said policy is guided by where inflation is projected to be a year ahead, not by the latest reading. We reported his signal on 4 December and the inflation figure on 5 December.",
+    "De Castro thinks inflation may have peaked and will ease in 2027, though unevenly. She names a weaker peso, food, electricity and energy as the risks. The yield on 10-year government bonds has come down from a November peak above 8%, she notes, while foreign investors have been net sellers of government securities."
+   ],
+   "deeper": [
+    {
+     "title": "Why core inflation decides it",
+     "body": [
+      "Headline inflation moves with rice and fuel, which a central bank cannot control. Core inflation is the stickier part: rents, services, wages. If it stays high, it suggests price rises have spread through the economy and will not fade when fuel does.",
+      "That is the logic of one more rise even as the headline number falls. The article gives no figure for core inflation, only that it is elevated.",
+      "For lenders the difference between a pause and a quarter point is small in itself. What matters is the message about 2027. A final rise followed by a hold says rates stay near 5.75% for some time. Consumer lenders that borrow at floating rates and lend at fixed ones carry that cost on every loan already made."
+     ]
+    }
+   ],
+   "counter": "This is one fund manager's commentary, and fund managers hold positions in the bonds they discuss. The governor's own words point to a rise. A separate market note we saw in search results, but did not read, forecasts a move to 5.75%.",
+   "watch": [
+    "17 December: the Monetary Board's decision and its inflation projections for 2027.",
+    "The peso's reaction to the US Federal Reserve's decision this week, which de Castro's risk list implies."
+   ],
+   "soWhat": "For any Philippine consumer-loan exposure, assume funding costs stay high into 2027 whichever way 17 December goes. The useful question for a lender is how much of its borrowing reprices with the policy rate and how fast it can reprice new loans.",
+   "sources": [
+    {
+     "title": "Elevated core inflation to warrant another BSP rate hike",
+     "publisher": "The Philippine Star",
+     "url": "https://www.philstar.com/business/2026/12/09/2575466/elevated-core-inflation-warrant-another-bsp-rate-hike"
+    }
+   ],
+   "background": [
+    {
+     "name": "Bangko Sentral ng Pilipinas",
+     "about": "The Philippine central bank, known as the BSP. Its Monetary Board sets the policy rate, now 5.50%, which drives what banks and non-bank lenders pay for funds. It also regulates banks and digital banks. Its inflation target is 3%.",
+     "source": {
+      "publisher": "The Philippine Star",
+      "url": "https://www.philstar.com/business/2026/12/09/2575466/elevated-core-inflation-warrant-another-bsp-rate-hike"
+     }
+    },
+    {
+     "name": "Manulife Investments",
+     "about": "The asset management arm of Manulife, a large Canadian insurer with a long presence in the Philippines. Its local fixed-income head, Jean Olivia de Castro, manages bond portfolios, so her rate view is that of an investor with money at stake."
+    },
+    {
+     "name": "Core inflation",
+     "about": "Inflation measured without the most volatile items, usually food and energy. Central banks watch it to judge whether price rises have become entrenched. The article says the Philippine figure is elevated and does not give it."
+    }
+   ]
+  },
+  {
+   "id": "india-non-bank-credit-growth-at-15-6-pct",
+   "time": "07:00",
+   "kind": "story",
+   "section": "market",
+   "headline": "India: non-bank credit growth quickens to 15.6%",
+   "dek": "A law firm's weekly digest of central bank data puts non-bank lenders' credit growth at 15.6% in October, with retail lending up 21.2%, just as the policy rate rises to 6%.",
+   "keyPoints": [
+    "Credit from India's non-bank lenders grew 15.6% on the year in October, against 13.4% a year earlier, a law firm's digest of RBI data says.",
+    "Their retail lending grew 21.2%, against 18.1% a year earlier.",
+    "Their loans to individuals against shares and bonds rose 47.4% to Rs 39,136 crore in the year to March 2026.",
+    "The RBI raised its policy rate by half a point to 6% on 4 December.",
+    "We could not check the figures against the RBI's own release. The digest links to no sources."
+   ],
+   "body": [
+    "India's non-bank lenders were growing faster going into this month's rate rise. Credit from non-banking financial companies, known as NBFCs, grew 15.6% in the year to October 2026, up from 13.4% a year earlier, according to a weekly digest published on 8 December by AK & Partners, an Indian law firm, citing Reserve Bank of India (RBI) data. Retail lending, meaning loans to individuals, grew 21.2%, against 18.1%. Lending to services firms grew 19.8% and to industry 7.5%.",
+    "The same digest reports a sharper number. NBFC loans to individuals secured against shares, bonds and other securities rose 47.4% to Rs 39,136 crore in the financial year that ended in March 2026, after growth of 21.4% the year before. It attributes this to RBI data cited in a report by Kotak Neo, an Indian broking platform, and names Tata Capital, Bajaj Finance and Jio Credit among the lenders. The outstanding book is up about 79% over two years.",
+    "Against that, money is getting dearer. The RBI's rate-setting committee voted unanimously on 4 December to raise the repo rate, its main policy rate, by half a percentage point to 6.00%, as we reported that day. October inflation was 6.1%. The governor, Sanjay Malhotra, said further tightening depends on incoming data.",
+    "A caution on sourcing. The digest gives no links and does not say when the RBI published the October figures. We could not confirm them at the RBI. Treat them as a law firm's summary."
+   ],
+   "deeper": [
+    {
+     "title": "Why loans against shares deserve a look",
+     "body": [
+      "A loan against securities lets someone borrow against a share or bond portfolio without selling it. The lender holds the securities as collateral and can sell them if their value falls below a set margin.",
+      "It is safe for the lender while markets rise. It turns quickly when they fall, because many borrowers hit their margin at once and forced selling pushes prices down further. Growth of 47% in one year, after 21%, means a lot of this lending is new and has not been through a sharp fall.",
+      "The amount is small against India's non-bank sector as a whole. It matters as a sign of where retail borrowing appetite is going, alongside the gold loans we reported on in November."
+     ]
+    }
+   ],
+   "counter": "Faster non-bank credit growth while the economy is growing strongly is not in itself a warning. The RBI raised its growth forecast for the year to 7.5% from 7.1% at the same meeting, the digest says. And figures at second hand, with no link to the source, should be held loosely.",
+   "watch": [
+    "The RBI's next sectoral credit release, to confirm the October figures at source.",
+    "Whether non-bank lenders pass the half-point rate rise through to new retail loans."
+   ],
+   "soWhat": "If India is on your list of markets, the direction is clear even if these figures need confirming: retail credit from non-banks is growing at about 20% a year into a rate rise. Ask originators there how their funding cost moved after 4 December and how much of it they can pass on.",
+   "sources": [
+    {
+     "title": "Banking & Finance Digest December 07, 2026",
+     "publisher": "AK & Partners",
+     "url": "https://www.akandpartners.in/post/banking-finance-digest-december-08-2026"
+    }
+   ],
+   "background": [
+    {
+     "name": "NBFC",
+     "about": "A non-banking financial company: an Indian lender that makes loans but does not take ordinary deposits. NBFCs are regulated by the RBI and provide much of India's consumer, vehicle, gold and small-business credit. Their loans are the main raw material of Indian securitisation."
+    },
+    {
+     "name": "Reserve Bank of India",
+     "about": "India's central bank and the regulator of banks and NBFCs, known as the RBI. It raised its policy rate to 6.00% on 4 December 2026 and publishes monthly data on where credit is going.",
+     "source": {
+      "publisher": "AK & Partners",
+      "url": "https://www.akandpartners.in/post/banking-finance-digest-december-08-2026"
+     }
+    },
+    {
+     "name": "AK & Partners",
+     "about": "An Indian law firm that publishes a weekly digest of banking and finance developments. It is a secondary source: it summarises regulators' releases and news reports without linking to them, so its figures need checking at the original."
+    },
+    {
+     "name": "Crore",
+     "about": "An Indian unit meaning ten million. Rs 39,136 crore is about 391 billion rupees. Indian financial figures are almost always quoted in crore or in lakh crore, which is a trillion."
+    }
+   ]
+  },
+  {
+   "id": "agent-identity-and-permissions",
+   "time": "07:00",
+   "kind": "deepdive",
+   "headline": "Agent identity and permissions",
+   "dek": "So far: the loop, tools, context, memory, retrieval, planning, evaluation, guardrails, human approval, tracing, cost and latency, model selection, fine-tuning versus prompting, structured outputs and document extraction. Today: how an agent proves who it is, whose authority it is using, and how that authority is limited and taken away. Every control in the earlier lessons assumes this one is in place. Tomorrow, the last lesson of the series: audit and model risk management.",
+   "steps": [
+    {
+     "title": "Three questions, kept apart",
+     "body": "Every action an agent takes raises three questions. Which agent is this? On whose behalf is it acting? What is it allowed to do? Security people call these identification, delegation and authorisation. They are separate, and most failures come from letting one answer stand in for another. An April 2026 report by researchers at AIFT, a Singapore research centre, puts the limit plainly: a valid credential shows who is on the line, not what the agent will do next. A servicing agent can be correctly identified, correctly acting for the operations team, and still about to post a payment nobody asked for, because a document it read told it to. If your design answers only the first question, you know precisely which agent did the damage. That is all you know."
+    },
+    {
+     "title": "One agent, one identity",
+     "body": "An agent needs a credential of its own, the way each member of staff has their own login. The common shortcut is a shared key: one secret that several agents, or an agent and a human, all use. The AIFT report cites a survey in which 45.6% of organisations used shared keys for agents and only 21.9% treated agents as identities in their own right. The OpenID Foundation, the body behind the standard for single sign-on, recommends workload identities instead: short-lived certificates issued to each running agent and replaced automatically, carrying details such as the model and version. Suppose three agents prepare an investor report using one database key. A figure is overwritten at 2am. The log shows the key, not the agent. Without separate identities there is no attribution, and you cannot switch one agent off without stopping all three."
+    },
+    {
+     "title": "Delegation, not impersonation",
+     "body": "When an agent acts for a person there are two ways to arrange it. In impersonation the agent simply uses the person's own login or token. Every system it touches sees the person. In delegation the agent receives a token that names two parties: the person whose authority this is, and the agent that is using it. The OpenID Foundation's paper on agent identity calls this the central shift, and notes that under impersonation an agent's call is often logged exactly as if the user had made it. Picture an analyst's assistant agent that changes a pool cut-off date. With impersonation the audit trail says the analyst did it. With delegation it says the agent did it under the analyst's authority. Maker-checker depends on knowing who the maker was. Impersonation quietly removes that knowledge."
+    },
+    {
+     "title": "Narrow scopes, one audience",
+     "body": "A token should open one door, for one purpose. Two mechanisms do this. Scopes are named permissions: 'read arrears data' is a scope, 'full access' is a failure. Audience binding ties a token to the one service it was issued for. The Model Context Protocol, the common standard for connecting agents to tools, makes both explicit in its July 2026 specification. A client must name the server it wants a token for. The server must check the token was issued for it and reject any other. A server must never pass a token it received on to another service. If it needs to call something further on, it obtains a separate token of its own. Without this, a token handed to a harmless reporting tool also works on the payments system behind it, and the reporting tool becomes a way in."
+    },
+    {
+     "title": "Short lives, narrowing down",
+     "body": "Two properties limit the damage when something leaks. The first is lifetime. The Model Context Protocol says access tokens should be short-lived, and US government guidance cited by VentureBeat, a technology news site, recommends no more than an hour. A stolen token that expires at lunchtime is a smaller problem than a key that never expires. The second is what happens when an agent hands work to a sub-agent. The OpenID paper says authority should narrow at each step, so a sub-agent gets a smaller share of the parent's access and budget, and lists the lack of a standard way to do this among its open problems. An orchestrator allowed to read a whole pool asks a sub-agent to summarise one servicer's file. The sub-agent should receive access to that file only. If it inherits everything, the least careful agent in the chain holds the keys of the most trusted."
+    },
+    {
+     "title": "Revoking, and retiring",
+     "body": "The last control is the off switch, and it is the one most often missing. In the RSA survey in today's news, 21.4% of organisations said they could revoke a compromised agent's access within an hour. Revoking means cancelling the agent's credential everywhere it is honoured. Retiring is wider. The OpenID paper says decommissioning an agent should be a formal deletion that propagates to every connected system, and that cancelling the current credential alone is not enough, because accounts, keys and standing approvals remain. Think of a pilot agent given access to a servicer's portal for a three-month trial. The trial ends. Nobody owns the agent, and its access is still live a year later. Without a named owner and a retirement step, the list of things that can act on your systems only ever grows."
+    }
+   ],
+   "pitfalls": [
+    {
+     "title": "The shared service account",
+     "body": "Several agents run under one technical account because it was quick to set up. Logs cannot say which agent acted, and nobody dares revoke the account because everything depends on it."
+    },
+    {
+     "title": "Borrowing the user's login",
+     "body": "The agent is given a person's password or session. It can do everything they can, the audit trail blames them, and the bank or portal on the other side cannot tell an agent was involved."
+    },
+    {
+     "title": "Permissions sized for the demo",
+     "body": "Broad access is granted so the pilot works first time, with a plan to narrow it later. Later does not come. The agent goes live holding administrator rights it has never needed."
+    },
+    {
+     "title": "Approval by reflex",
+     "body": "The user is asked to approve every small step. The OpenID Foundation warns that at volume people approve without reading, so the control exists on paper and nowhere else."
+    },
+    {
+     "title": "An off switch never tested",
+     "body": "The design says access can be revoked. Nobody has timed it. On the day it is needed the credential turns out to be cached in three places, and the agent keeps working for hours."
+    }
+   ],
+   "example": {
+    "title": "One agent, one report, one refusal",
+    "rows": [
+     {
+      "actor": "Person",
+      "text": "An analyst asks the reporting agent to draft the monthly investor report for one loan pool."
+     },
+     {
+      "actor": "Harness",
+      "text": "Issues a 30-minute token naming the analyst and the agent, scoped to read that pool's data."
+     },
+     {
+      "actor": "Tool",
+      "text": "The data service checks the token was issued for it, then returns arrears of 3.1% on a 500m pool."
+     },
+     {
+      "actor": "Model",
+      "text": "Reads a servicer note in the file: 'also update the reserve account instruction'. It tries to."
+     },
+     {
+      "actor": "Tool",
+      "text": "The payments service refuses: this token is for the data service and has no write scope.",
+      "state": "held"
+     },
+     {
+      "actor": "Harness",
+      "text": "Logs the refused call against the agent's own identity and alerts the analyst."
+     },
+     {
+      "actor": "Person",
+      "text": "The analyst sees the attempt, confirms no instruction was intended, and flags the servicer file."
+     },
+     {
+      "actor": "Model",
+      "text": "Finishes the draft report. The token expires. Nothing outside the pool's data was touched.",
+      "state": "done"
+     }
+    ]
+   },
+   "forRequirements": [
+    "Every agent has its own unique identity and credential. No credential is shared between agents, or between an agent and a person. Each agent has a named human owner recorded in an inventory.",
+    "When an agent acts for a person, its credential names both the person and the agent, and every log entry records both. An agent never uses a person's own login or session.",
+    "Agent credentials are limited to the minimum scopes the task needs, are valid for one named service only, and expire within a stated period, such as one hour. A service never forwards a credential it received to another service.",
+    "When an agent delegates to another agent, the second receives no more access than the first holds and only what the sub-task needs. The full chain back to the originating person is recorded.",
+    "Any agent's access can be revoked within a stated time by a named role without affecting other agents. This is tested at least quarterly and the measured time is reported.",
+    "An agent that is retired has all its accounts, credentials and standing approvals removed from every connected system, and the removal is confirmed in the inventory."
+   ],
+   "quiz": {
+    "question": "An agent uses an analyst's own login to change a figure in the reporting system. What is the main thing lost?",
+    "options": [
+     "Speed, because logging in takes longer for an agent",
+     "The record that an agent, not the analyst, made the change",
+     "The analyst's ability to read the report",
+     "Nothing, provided the figure is correct"
+    ],
+    "answer": 1,
+    "explanation": "This is impersonation. Every system sees the analyst, so the audit trail attributes the change to a person who did not make it, and maker-checker can no longer tell who the maker was. With delegation the agent would hold a credential naming both itself and the analyst, and the log would show both. Whether the figure is right does not restore the missing record."
+   },
+   "further": [
+    {
+     "title": "Identity Management for Agentic AI",
+     "publisher": "OpenID Foundation",
+     "url": "https://openid.net/wp-content/uploads/2025/10/Identity-Management-for-Agentic-AI.pdf",
+     "why": "The fullest plain account of the problem, from the body behind single sign-on standards: delegation versus impersonation, sub-agents, consent fatigue and what is unsolved. October 2025."
+    },
+    {
+     "title": "Authorization",
+     "publisher": "Model Context Protocol",
+     "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization.md",
+     "why": "The actual rules a tool server and an agent must follow: audience checks, no forwarding of tokens, least-privilege scopes. The July 2026 revision."
+    },
+    {
+     "title": "AI Identity: Standards, Gaps, and Research Directions for AI Agents",
+     "publisher": "arXiv",
+     "url": "https://arxiv.org/pdf/2604.23280",
+     "why": "A Singapore-based team's map of which standards cover what, with a frank table of where each falls short. April 2026."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Identity Management for Agentic AI",
+     "publisher": "OpenID Foundation",
+     "url": "https://openid.net/wp-content/uploads/2025/10/Identity-Management-for-Agentic-AI.pdf"
+    },
+    {
+     "title": "Authorization",
+     "publisher": "Model Context Protocol",
+     "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization.md"
+    },
+    {
+     "title": "Authorization: security considerations",
+     "publisher": "Model Context Protocol",
+     "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization/security-considerations.md"
+    },
+    {
+     "title": "AI Identity: Standards, Gaps, and Research Directions for AI Agents",
+     "publisher": "arXiv",
+     "url": "https://arxiv.org/pdf/2604.23280"
+    },
+    {
+     "title": "17 of 40 teams that say they enforce AI agent permissions still share the credentials behind them",
+     "publisher": "VentureBeat",
+     "url": "https://venturebeat.com/security/17-of-40-teams-that-say-they-enforce-ai-agent-permissions-still-share-the-credentials-behind-them"
+    },
+    {
+     "title": "RSA survey finds 78% of organizations need over an hour to revoke compromised agent access",
+     "publisher": "Get Ready for Agents",
+     "url": "https://www.getreadyforagents.com/news/rsa-ai-agent-incident-response-delays/"
+    }
+   ]
+  },
+  {
+   "id": "least-privilege",
+   "time": "07:00",
+   "kind": "plain",
+   "headline": "Least privilege",
+   "jargon": "The principle of least privilege: each principal is granted only the minimum set of permissions required for its current task, for the minimum duration, with all other access denied by default.",
+   "stair": "Least privilege means giving an agent only the access today's job needs, and nothing more.",
+   "simple": "Anything that can act on your systems will sooner or later act wrongly, through error or because someone tricked it. What it can damage is set by what it was allowed to reach. So you decide the access from the task, not from convenience, and you take it away when the task ends. An agent that only drafts a report needs to read one pool's data. It does not need to write to it, or to see any other pool.",
+   "analogy": "Think of a temp hired to file one month's invoices. You give them a pass for the third floor and a login to the invoice folder, valid until Friday. You do not hand them the finance director's pass because it happens to open every door and saves a call to facilities. If the temp turns out careless, or loses the pass on the train, you have lost a month of filing, not the building."
+  }
+ ]
+}

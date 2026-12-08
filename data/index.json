@@ -1,6 +1,30 @@
 {
   "days": [
     {
+      "date": "2026-12-09",
+      "poster": [
+        "Users must",
+        "stop agents"
+      ],
+      "headline": "RBI: customers must be able to stop agents",
+      "ids": [
+        "india-rbi-customers-must-be-able-to-stop-agents",
+        "four-firms-publish-agent-context-pledge",
+        "rsa-survey-one-in-five-can-stop-agent-in-hour",
+        "grants-that-name-effects",
+        "epoch-stamped-approvals",
+        "compare-grants-by-reach",
+        "standard-chartered-ceo-explains-app-shutdown",
+        "bcg-8-pct-of-big-banks-can-monitor-agents",
+        "indonesia-rupiah-18402-fed-decides-tonight",
+        "indonesia-bank-paylater-up-25-pct-to-rp32tn",
+        "philippines-17-dec-rate-call-is-open",
+        "india-non-bank-credit-growth-at-15-6-pct",
+        "agent-identity-and-permissions",
+        "least-privilege"
+      ]
+    },
+    {
       "date": "2026-12-08",
       "poster": [
         "Agent loss",
