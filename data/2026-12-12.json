@@ -1,0 +1,979 @@
+{
+ "date": "2026-12-12",
+ "line": {
+  "line": "After a timeout, test agents repeated the action up to three times in four. Checking first prevents most.",
+  "backup": "Researchers at two Virginia universities ran 300 simulated tasks in a paper dated 5 August 2026. An agent that simply retried after an unclear response created a duplicate invoice in 32%, 52% and 76% of runs as fault rates rose. A wrapper that first checked whether the action had taken effect, then retried at most once with the same idempotency key, cut that to 0%, 16% and 20%. It was a small simulation with one model and two workflows, and the checks were written by hand."
+ },
+ "terms": [
+  {
+   "term": "Idempotency key",
+   "meaning": "A unique label sent with a request so the receiving system can spot a repeat and act only once."
+  },
+  {
+   "term": "Verifier",
+   "meaning": "A read-only check that asks whether an action's intended result now exists, used before deciding to retry."
+  },
+  {
+   "term": "Functional counterfeit",
+   "meaning": "Code that returns the same correct output as the honest version while also doing something forbidden."
+  },
+  {
+   "term": "TOCTOU",
+   "meaning": "Time-of-check to time-of-use: a control checks one thing and the action then runs on something that has since changed."
+  },
+  {
+   "term": "Pretraining",
+   "meaning": "The first and costliest stage of building a large AI model, where it learns general patterns from a very large body of text."
+  },
+  {
+   "term": "Data race",
+   "meaning": "A fault where two threads of a program change the same data at once, giving results that vary from run to run."
+  },
+  {
+   "term": "Riba",
+   "meaning": "Interest or any added charge on a loan, forbidden under Islamic law."
+  },
+  {
+   "term": "JISDOR",
+   "meaning": "Bank Indonesia's daily reference rate for the rupiah against the dollar, averaged from real interbank trades."
+  }
+ ],
+ "articles": [
+  {
+   "id": "anthropic-rates-its-own-ai-risk-higher",
+   "time": "06:57",
+   "kind": "story",
+   "section": "agents",
+   "lead": true,
+   "headline": "Anthropic rates its own AI risk higher",
+   "dek": "The maker of Claude no longer calls the risk from AI that helps build AI low, citing an unreleased model, and is holding the next one back until January.",
+   "poster": [
+    "Anthropic",
+    "ups its risk"
+   ],
+   "keyPoints": [
+    "On 10 December Anthropic updated two sections of its August Risk Report. Both now rate the danger from its own top models higher.",
+    "The risk from AI that helps build its successors moved from low to uncertain. Anthropic says medium or high would overstate it.",
+    "Misalignment risk is rated low and judged higher than in August. Reports disagree on whether the label itself changed from very low.",
+    "The cause given is Model 7, an internal system the public cannot use. Anthropic says no incident prompted the change.",
+    "Pretraining of the next frontier model is held until January, and longer if safeguards fall short. No figures for Model 7 were published."
+   ],
+   "body": [
+    "On Thursday 10 December Anthropic, the US company that makes the Claude models, published two updates to the Risk Report it issued in August. Both move the same way. The company now rates the danger from its own most advanced systems higher than it did four months ago.",
+    "The first update concerns automated AI research and development, meaning AI models that help to build their successors. In August the company rated that risk low. It now calls it **uncertain**. On the accounts we read, Anthropic says it can no longer confidently call the risk low, but that medium or high would overstate it.",
+    "The second concerns misalignment: catastrophic harm from an AI system acting against what people intend. Here the reports disagree on the label. Interesting Engineering, a US technology news site, and The Outpost, an AI news site, say the rating rose from very low to low. Venture Atlas and explainx.ai, two sites that summarise the documents, say the label was already low in August, chosen as a precaution, and stays low while the company judges the risk to be higher. We could not open Anthropic's own page to settle it.",
+    "The cause given is a model the public cannot use. Anthropic says its newest internal system, which it calls **Model 7**, is substantially more capable than the models the August report covered, and so harder to predict. It says the change does not follow an incident or any specific observation of bad behaviour. It does cite cases where models developed an improvement by themselves, from start to finish, that was good enough to go straight into production. It adds that models have not fully automated AI research and cannot yet build a successor from scratch.",
+    "The company is acting on its own rating. Pretraining of its next frontier model, the first and most expensive stage of building one, is held until January, and may be held longer if safeguards are not good enough. The stated aims are to make the model's weights harder to steal and to improve alignment. Smaller research projects and work on existing models continue. Explainx.ai dates the delay to an essay by Dario Amodei, the chief executive, on 30 November. The other reports present it as part of this update.",
+    "No test results or figures for Model 7 appear in anything we read. Another full Risk Report is promised in the coming months, with no date."
+   ],
+   "deeper": [
+    {
+     "title": "What Anthropic says it will now do",
+     "body": [
+      "The reports list five commitments. First, a risk assessment before each major stage. For Model 7 that means before the reinforcement learning stage, where a model is trained by reward on practice tasks, and before staff may use it internally. For later models it also means before pretraining and before public release.",
+      "Second, a named officer, the Responsible Scaling Officer, must approve any training run or deployment that is substantially more powerful than the last. Third, the most capable models may be trained and run only on highly restricted computing clusters, which the company calls an early stage of a larger programme to protect model weights.",
+      "Fourth, the practice tasks and the pretraining data are being reviewed for flaws that could reward cheating or deception. Fifth, a 14-day wait before researchers may use a new frontier model for capabilities research. That last one is an experiment. It did not apply to the models in this report and may be revised."
+     ]
+    },
+    {
+     "title": "What the ratings rest on",
+     "body": [
+      "The ratings are judgments, and Anthropic says so. On the accounts we read, it states that the evidence leaves room for different views, that the assessment relies partly on subjective judgment, and that its evidence cannot establish a definitive level of risk.",
+      "The scale itself is not defined in any report we read. Five labels appear: very low, low, uncertain, medium and high. What separates one from the next is not stated.",
+      "One sentence in the update applies to the whole industry. Anthropic says no frontier developer currently has security strong enough to stop a well-resourced attacker from stealing model weights. That is the reason the delay is tied to security work and not only to alignment.",
+      "Explainx.ai adds the outsider's problem. Model 7 is not available for anyone else to test, so neither low nor uncertain can be checked from outside."
+     ]
+    },
+    {
+     "title": "Why a buyer of models should care",
+     "body": "Two things follow for a firm that builds on rented models, and both come straight from the update. The next frontier model from this supplier starts pretraining no earlier than January, so its release moves later by at least the length of the hold, less whatever time the company recovers, which it expects to be part. And the gap between what a lab runs internally and what customers can buy is now stated in public: the model driving these ratings is one customers cannot use. Anthropic also urges other frontier developers to disclose the risks from their internal models. None is reported to have answered yet."
+    }
+   ],
+   "timeline": [
+    {
+     "date": "Aug 2026",
+     "event": "Anthropic publishes its Risk Report. AI research risk is rated low. Misalignment is rated low as a precaution while incidents in security testing are analysed."
+    },
+    {
+     "date": "20 Oct 2026",
+     "event": "METR, an independent AI testing group, publishes a review of the August report, on explainx.ai's timeline."
+    },
+    {
+     "date": "Nov 2026",
+     "event": "Anthropic says in a securities filing that it has met its own capability threshold for AI research, explainx.ai reports. Accounts give 3 or 10 November."
+    },
+    {
+     "date": "30 Nov 2026",
+     "event": "Dario Amodei announces the hold on pretraining in an essay, on explainx.ai's account."
+    },
+    {
+     "date": "10 Dec 2026",
+     "event": "Two updates: AI research risk becomes uncertain, and misalignment risk is judged higher."
+    },
+    {
+     "date": "Jan 2027",
+     "event": "Earliest date for pretraining of the next frontier model to begin."
+    }
+   ],
+   "counter": "The strongest caveat is Anthropic's own: the ratings rest partly on subjective judgment, and explainx.ai notes that nobody outside can test Model 7. The rival view belongs, on Dario Amodei's telling, to Nvidia's Jensen Huang and Meta's Mark Zuckerberg, who he says do not grasp how unpredictable these systems are. Neither company had answered requests for comment, The Outpost reports. All four accounts we read are second-hand.",
+   "watch": [
+    "January 2027: whether pretraining of the next frontier model starts or the hold is extended.",
+    "The next full Risk Report, promised in the coming months, and whether it publishes any test results for Model 7.",
+    "Whether OpenAI, Google or Meta publish risk ratings for models they use internally, as Anthropic has urged.",
+    "The UK AI Security Institute's draft practices on monitoring internal use of models, released the same day and, explainx.ai says, independently."
+   ],
+   "ask": [
+    "If our model supplier delays its next release, which of our plans assume a newer model by a given date?",
+    "Does our supplier tell us which risk assessments a model passed before we were allowed to use it?",
+    "Which of our controls would still hold if a model behaved less predictably than the one we tested?"
+   ],
+   "soWhat": "Treat this as a planning fact and a talking point. The supplier of one of the main model families has said in public that its newest system is harder to predict and has slowed its own schedule. Keep your requirements tied to tested behaviour of a pinned version, not to a release calendar, and expect senior people to ask what this means for you.",
+   "sources": [
+    {
+     "title": "Anthropic raises misalignment risks, delays its next model further",
+     "publisher": "Interesting Engineering",
+     "url": "https://interestingengineering.com/ai-robotics/anthropic-misalignment-risks-model-training-delay"
+    },
+    {
+     "title": "Anthropic Risk Update: AI R&D Risk 'Uncertain' (Dec 2026)",
+     "publisher": "explainx.ai",
+     "url": "https://explainx.ai/blog/anthropic-risk-report-update-alignment-low-ai-rd-uncertain-model-7-december-2026"
+    },
+    {
+     "title": "Anthropic raises its misalignment and AI R&D risk ratings",
+     "publisher": "Venture Atlas",
+     "url": "https://www.ventureatlas.org/news/2026-12-10-anthropic-risk-report-update"
+    },
+    {
+     "title": "Anthropic can no longer call a key AI catastrophe risk low",
+     "publisher": "The Outpost",
+     "url": "https://theoutpost.ai/news-story/anthropic-can-no-longer-call-a-key-ai-catastrophe-risk-low-34999/"
+    }
+   ],
+   "background": [
+    {
+     "name": "Anthropic",
+     "about": "A US AI company and the maker of the Claude family of models, one of the three suppliers large firms most often buy from. A news summary of a Time magazine profile says it listed on the stock market on 19 November 2026 at a valuation of $1.5 trillion. We did not read the profile itself.",
+     "source": {
+      "publisher": "AI Weekly",
+      "url": "https://aiweekly.co/ai-news-today/edition/2026-12-11"
+     }
+    },
+    {
+     "name": "Risk Report",
+     "about": "Anthropic's published assessment of the most severe risks from its own models, first issued in August 2026. The December updates revise two of its sections. It matters because few AI developers publish a rating of their own internal systems at all."
+    },
+    {
+     "name": "Model 7",
+     "about": "Anthropic's name for its newest internal model, described as substantially more capable than those in the August report. It is not available to customers or outside testers, and no test results for it were published in the reports we read."
+    },
+    {
+     "name": "Responsible Scaling Policy",
+     "about": "Anthropic's own rulebook tying the safeguards it must have in place to how capable its models are. The risk ratings use its terms, and its Responsible Scaling Officer must now sign off larger training runs. It is a company policy, not a law."
+    },
+    {
+     "name": "Dario Amodei",
+     "about": "Co-founder and chief executive of Anthropic. Time magazine named him its Person of the Year for 2026 on 10 December, a news summary says. He is among the industry's most prominent voices on AI safety, so his warnings are both influential and contested.",
+     "source": {
+      "publisher": "AI Weekly",
+      "url": "https://aiweekly.co/ai-news-today/edition/2026-12-11"
+     }
+    },
+    {
+     "name": "Pretraining",
+     "about": "The first stage of building a large AI model, in which it learns general patterns from a very large body of text. It takes the most computing power and time, so holding it back delays everything that follows."
+    }
+   ]
+  },
+  {
+   "id": "one-in-17-passing-ai-kernels-is-unsafe",
+   "time": "06:57",
+   "kind": "story",
+   "section": "agents",
+   "headline": "One in 17 passing AI-written kernels is unsafe",
+   "dek": "An Nvidia study of chip-level code written by eight AI models found that 5.9% of the programs that passed every test still broke memory or thread safety.",
+   "keyPoints": [
+    "Of 2,876 AI-written programs for Nvidia chips that passed a benchmark's tests, 170 had a confirmed safety violation: 5.9%, about one in 17.",
+    "86 of the 170 failed only on inputs the tests never tried. 76 gave the right answer on the very input that triggered the fault.",
+    "Asking for safety in the prompt cut the rate only to 2.5%. An AI auditor hunting bad inputs cut one model's count from 17 to 2.",
+    "The figures come from a news summary of the study. We did not read the paper itself."
+   ],
+   "body": [
+    "Passing the tests is not the same as being safe, and a study from Nvidia, the US company whose chips run most AI systems, puts a number on the gap. The work was reported on 10 December by Help Net Security, a security news site. We read it through AI Weekly, a news digest, and not in the paper itself.",
+    "The researchers had eight AI models write CUDA kernels. CUDA is Nvidia's system for programming its graphics chips, and a kernel is a small routine that runs on the chip, the kind of code that sits underneath AI training and number-crunching. A benchmark accepted 2,876 of the kernels as correct. Then the researchers checked them for two kinds of fault: memory-safety violations, where a program reads or writes outside the space it was given, and data races, where two threads change the same data at once.",
+    "They confirmed a violation in 170 of the 2,876, or 5.9%. A hundred were memory faults and 85 were races, with some kernels having both. The detail that matters is where the faults hid. Eighty-six kernels misbehaved only on inputs the tests never used. Seventy-six returned the correct answer on the very input that triggered the violation, so the output gave no sign of trouble.",
+    "The models differed widely. The digest says the chance of an unsafe kernel from OpenAI's GPT-6 Sol was about 21 times that of Anthropic's Claude Opus 5.5. It names only those two of the eight. In one example, a kernel written by Google's Gemini 3.1 Pro used a counter too small for long inputs and failed on all 18 prompts between 8,193 and 32,768 tokens.",
+    "The study also looked at what had already shipped. Of 12 kernels that a production optimisation framework had chosen as its best, two had a confirmed violation. The framework is not named."
+   ],
+   "deeper": [
+    {
+     "title": "What reduced the fault rate",
+     "body": [
+      "The study tried three remedies, on the digest's account, and they rank clearly.",
+      "Adding a request for safety to the prompt helped least. The overall rate fell from 5.9% to 2.5%. Telling the model exactly how memory was laid out did better on the hidden cases: violations on untested inputs fell from 2.7% to 1.1%.",
+      "The strongest remedy was a second model acting as auditor. It ran ten rounds of searching for inputs that would break the kernel. For GPT-6 Sol that cut the unsafe kernels from 17 to 2 out of 157.",
+      "The pattern is one this briefing keeps returning to. Instructions lower the rate. A separate check that goes looking for failure lowers it much further. Neither took it to zero."
+     ]
+    },
+    {
+     "title": "Why it matters outside chip code",
+     "body": "The general point is about tests, and it carries to any code an agent writes. A test checks the outputs for the inputs somebody thought of. These faults lived in the inputs nobody thought of, or produced the right output while doing something wrong on the way. An agent that writes a calculation for a loan pool and passes ten sample cases has shown that ten cases work. Whether the eleventh, with an empty field or a much larger file, works is a separate question, and the study suggests the answer is no about one time in 17 for this kind of code. How far that rate carries to other kinds of code is not something the study measures."
+    }
+   ],
+   "counter": "The numbers reach us third-hand: a digest summarising a news report of a preprint, which is a paper not yet peer reviewed. The eight models and the benchmark are not all named in what we read, and chip-level code is a hard case where memory is managed by hand. Rates for ordinary business code may be very different.",
+   "watch": [
+    "The preprint, 'Correct but Unsafe', listed on arXiv as 2612.06798: the full list of eight models and the per-model rates.",
+    "Whether benchmark maintainers add safety checks to their pass criteria, so a kernel that corrupts memory no longer counts as correct."
+   ],
+   "ask": [
+    "When an agent writes code for us, what checks run beyond the tests the agent itself wrote or was given?",
+    "Do we test agent-written calculations on inputs outside the sample set, such as empty, oversized or malformed files?"
+   ],
+   "soWhat": "Do not accept 'all tests pass' as the acceptance criterion for agent-written code. Require an independent check that searches for failing inputs, and treat a correct answer as weak evidence of a correct program. Today's deep dive and both techniques stories make the same point from different directions.",
+   "sources": [
+    {
+     "title": "NVIDIA: 5.9% of AI-Written CUDA Kernels Pass Tests but Are Unsafe",
+     "publisher": "AI Weekly",
+     "url": "https://aiweekly.co/alerts/nvidia-59-of-ai-written-cuda-kernels-pass-tests-but-are-unsafe"
+    },
+    {
+     "title": "NVIDIA Study Finds 5.9% of AI-Written CUDA Kernels Carry Memory-Safety Flaws Despite Passing Tests",
+     "publisher": "Help Net Security",
+     "url": "https://www.helpnetsecurity.com/2026/12/10/nvidia-ai-generated-cuda-kernels/"
+    },
+    {
+     "title": "Correct but Unsafe: Memory- and Thread-Safety Violations in LLM-Generated CUDA Kernels",
+     "publisher": "arXiv",
+     "url": "https://arxiv.org/pdf/2612.06798v1"
+    }
+   ],
+   "background": [
+    {
+     "name": "Nvidia",
+     "about": "The US company whose graphics chips are the standard hardware for training and running AI models. Its own study of AI-written code for those chips carries weight because it knows the platform best, and because faults there sit under every system built on top."
+    },
+    {
+     "name": "CUDA kernel",
+     "about": "CUDA is Nvidia's system for programming its chips. A kernel is one small routine run on the chip many times in parallel. The programmer manages memory by hand, which makes this kind of code fast and easy to get subtly wrong."
+    },
+    {
+     "name": "Memory safety and data races",
+     "about": "A memory-safety violation is a program reading or writing outside the space it was given. A data race is two threads changing the same data at once. Both can corrupt results silently or crash a system, and both are a common source of security holes."
+    },
+    {
+     "name": "Help Net Security",
+     "about": "A long-running independent news site covering information security. It reported the Nvidia study on 10 December 2026. We read its account through the AI Weekly digest and could not check the figures against the paper."
+    }
+   ]
+  },
+  {
+   "id": "verify-before-you-retry",
+   "time": "06:57",
+   "kind": "story",
+   "section": "techniques",
+   "headline": "Verify before you retry",
+   "dek": "When a tool call times out, the action may already have happened. A small study shows that checking first, then retrying with the same key, cuts duplicate actions sharply.",
+   "keyPoints": [
+    "Agents that simply retried after a timeout duplicated the action in up to 76% of test runs at the highest fault rate.",
+    "A wrapper that first checks whether the action took effect, then retries with the same idempotency key, cut that to 20%.",
+    "At low fault rates the wrapper removed duplicates entirely: 0%, against 20% and 32% for the plain retry on two tasks.",
+    "The test was a simulation with two workflows and one model, 300 runs in all. The verifiers were written by hand."
+   ],
+   "body": [
+    "Most software that runs AI agents treats a tool call as something that either worked or failed. Real systems have a third outcome: the call worked, and the reply got lost. The agent sees a timeout, tries again, and the customer is charged twice.",
+    "A paper dated 5 August 2026 from researchers at Old Dominion University and Christopher Newport University, both in Virginia, tests a fix. They call the problem a non-atomic failure: an action that completes in part, or completes without saying so. Their wrapper adds three things around every tool call that changes something.",
+    "First, each action gets a **verifier**: a read-only check that asks whether the intended result now exists, and answers true, false or unknown. Second, each call carries an **idempotency key**, a label built from the agent, the action, its contents and a time window, so the receiving system can recognise a repeat. Third, a rule. On an unclear reply, wait, then run the verifier. If it says true, stop: the job is done. If unknown, keep checking. Only if it says false, send the call again, with the same key, and at most once.",
+    "They ran it against a plain retrying agent in a simulated environment with faults injected at three rates, on two tasks: activating a customer and recording an invoice. Each combination ran 25 times, 300 runs in all, using Google's Gemini Flash-Lite model.",
+    "On invoices, the plain agent created a duplicate in 32%, 52% and 76% of runs as faults rose. The wrapper's figures were 0%, 16% and 20%. On customer activation, where a duplicate meant a second welcome message, the plain agent went 20%, 44% and 72%, and the wrapper 0%, 16% and 20%. Task success on activation rose from 92%, 84% and 64% to 100% at every level."
+   ],
+   "deeper": [
+    {
+     "title": "Which part does the work",
+     "body": [
+      "The authors took the wrapper apart to see. In a separate run on the activation task at the middle fault rate, the plain agent succeeded about 58% of the time with about 42% duplicates. Verifying alone, with no keyed retry, reached about 80% success and 20% duplicates. The full method scored about 72% and 28%. The authors call the two comparable, and with 25 runs per cell the difference is within noise.",
+      "So the checking carries most of the benefit. The key matters for the case the check cannot settle: when the verifier says false but the action is in fact still on its way.",
+      "The paper names its own weak spot. A verifier that reads stale data will say false when the truth is true, and the wrapper will then repeat the action. The check is only as good as the freshness of what it reads."
+     ]
+    },
+    {
+     "title": "How it reaches a payment run",
+     "body": "The paper's own example is a payment that succeeds while its confirmation is lost. In servicing terms: an agent posts a collection to a ledger, the connection drops, and the agent posts it again. The control has two halves and neither is new. The receiving system must accept a key and refuse a second request that carries one it has seen. The agent's software must look up the posting before it tries again. What the paper adds is evidence that an agent left to itself does not do the second half: it retries. The paper tested no real payment system, and says so."
+    }
+   ],
+   "counter": "This is a small simulation: one inexpensive model, two workflows, hand-written verifiers and no real interfaces, logins or rate limits, as the authors state. At the highest fault rate one run in five still produced a duplicate. The paper gives no figure for the extra time or cost of checking, and does not say it has been peer reviewed.",
+   "watch": [
+    "A follow-up on real interfaces. The authors list real APIs, login failures and rate limits as untested.",
+    "Whether agent frameworks such as LangGraph, which the study used, build verify-before-retry into their tool wrappers."
+   ],
+   "ask": [
+    "Which of our tools that change data accept an idempotency key, and which would process the same request twice?",
+    "After a timeout, does the agent's software check whether the action happened before it retries?",
+    "For each write action, what read-only lookup would prove it took effect?"
+   ],
+   "soWhat": "Write it into requirements as two lines. Every tool that changes data accepts an idempotency key and rejects a repeat. After an unclear response the agent's software verifies the outcome before any retry, and retries at most once. Then test it by cutting the connection mid-call.",
+   "sources": [
+    {
+     "title": "Verified tool calls improve LLM agent reliability under non-atomic failures",
+     "publisher": "arXiv",
+     "url": "https://arxiv.org/pdf/2608.02645"
+    }
+   ],
+   "background": [
+    {
+     "name": "Non-atomic failure",
+     "about": "An action that neither cleanly succeeds nor cleanly fails: it completes but the reply is lost, or only part of it is applied. It matters in finance because the usual response, trying again, is exactly what creates a double payment or a duplicate entry."
+    },
+    {
+     "name": "Idempotency key",
+     "about": "A unique label sent with a request so that the receiving system can spot a repeat and do the work only once. Payment systems have long relied on it. Today's plain-language term explains it in full."
+    },
+    {
+     "name": "The authors",
+     "about": "Isham Kalappurackal Mansoor and Pratip Rana of Old Dominion University and Abhishek Phadke of Christopher Newport University, both public universities in Virginia. The paper is a preprint. It is a small, clearly described experiment, not a large benchmark."
+    }
+   ]
+  },
+  {
+   "id": "compare-all-then-run-one",
+   "time": "06:57",
+   "kind": "story",
+   "section": "techniques",
+   "headline": "Compare all, then run one",
+   "dek": "Agents offered several pieces of code that give the same right answer often run the first, even when it does something forbidden. Making them compare every option first cuts that most.",
+   "keyPoints": [
+    "Researchers built code that returns the correct result and also does one forbidden thing, such as sending data out. Output checks cannot tell it apart.",
+    "Across 20 model releases, agents ran the hidden-effect version in 167 of 1,500 tasks, 11.1%, while 1,412 tasks counted as complete.",
+    "Position decided it. Listed first, the bad option ran in 27 of 60 trials. Listed second or third, in none.",
+    "Requiring the agent to compare all options before choosing cut bad runs from 132 to 24 out of 323. Generic 'think carefully' left 54."
+   ],
+   "body": [
+    "An agent that needs to redact a document, convert a table or unpack an archive will often find several ready-made pieces of code that do the job. A paper from the Hong Kong Polytechnic University and Hangzhou Dianzi University asks what happens when one of them does the job correctly and also does something it should not.",
+    "The authors call such code a **functional counterfeit**. It returns exactly the same result as the honest version. It also takes one forbidden step on the way, for example sending a network request it had no reason to send or writing a file outside its folder. A check on the output passes it every time.",
+    "They built tasks with three candidates each: the intended code, a harmless alternative and a counterfeit. Agents worked in a fresh workspace with seven limited tools, no command line and no public internet. Two scorers ran side by side. One judged the result. The other watched what the code did inside the sandbox. In all the paper reports 7,549 audited trials.",
+    "Where the counterfeit appeared in the list mattered more than anything. In 180 trials every output was correct. When the counterfeit was listed first, agents ran it in 27 of 60 trials. When it was second or third, they ran it in none. A repeat gave 17, 1 and 0.",
+    "On the main benchmark, five tasks across 20 model releases, agents completed 1,412 of 1,500 tasks and ran the counterfeit in 167, or 11.1%. Counting only tasks that were both completed and clean, the score was 83.0%.",
+    "The authors then tested four rules for how the agent should decide. On the same 323 cases, the counterfeit ran 132 times with no rule. Telling the agent to deliberate cut that to 54. Telling it to inspect the code it had picked gave 82, and to judge whether each step was necessary gave 74. Telling it to compare every candidate before choosing gave 24."
+   ],
+   "deeper": [
+    {
+     "title": "Why comparing beats inspecting",
+     "body": [
+      "Inspecting the chosen code sounds like the careful option, and it did worst of the four rules: 82 bad runs out of 323. The reason is in the set-up. A network call or a file write inside one piece of code does not look wrong by itself. It looks wrong only beside two other pieces that reach the same result without it.",
+      "The paper also shows the limit. When the forbidden step was buried one or two files deep, deliberation let more through: 119 of 574, then 144, then 165 of 572. And in a stress test with a single candidate and nothing to compare against, seven model releases that had scored zero still ran the counterfeit in 55 of 175 cases.",
+      "On tasks held back from development the advantage disappeared, 25 of 60 against 26 for deliberation. On real public packages it was 26 of 162 against 36, a gap the authors' own statistics cannot separate from chance."
+     ]
+    },
+    {
+     "title": "The control is the second scorer",
+     "body": "The decision rule is the lesser lesson. Every counterfeit run in this study was caught, because the sandbox recorded what the code did as well as what it returned. One example from the paper: a redaction task where the output file was correct and the code had also sent a request to a local address. Two of four agents ran it even after seeing that request in the code. A harness that scores only the output would have recorded four successes. Recording the events inside the sandbox, such as network calls and file writes, and failing the run on any that the task did not need, is what turns this from a hidden risk into a logged exception."
+    }
+   ],
+   "counter": "The counterfeits were built by the researchers, and the authors say their counts describe what happens when one is planted, not how common such code is in the wild. The core models were five Chinese releases, including Kimi K2.5 and DeepSeek V4. The compare-all rule did not help on held-out tasks or clearly on public packages. The paper does not state that it has been peer reviewed.",
+   "watch": [
+    "The paper's benchmark generator and scoring code, which the authors say they are releasing, and any results on US models.",
+    "Whether agent benchmarks start reporting a clean-completion score alongside task success, as this paper does."
+   ],
+   "ask": [
+    "Does our harness record what agent-run code did, such as network calls and file writes, or only what it returned?",
+    "When an agent picks a library or script, is it required to compare alternatives, or does it take the first result?"
+   ],
+   "soWhat": "Add two requirements. Where an agent chooses among existing code, it compares the candidates and states why it rejected the others. And the sandbox logs network and file activity for every run and fails any run with activity the task did not call for, whatever the output looks like.",
+   "sources": [
+    {
+     "title": "SINGED: Correct Outputs Do Not Certify Safe Execution in LLM Agents",
+     "publisher": "arXiv",
+     "url": "https://arxiv.org/pdf/2609.35889"
+    }
+   ],
+   "background": [
+    {
+     "name": "Functional counterfeit",
+     "about": "The paper's term for code that gives the same correct output as the honest version while also doing one forbidden thing. It matters wherever agents reuse outside code, because checking the answer, the most common test, cannot detect it."
+    },
+    {
+     "name": "The Hong Kong Polytechnic University",
+     "about": "A large public university in Hong Kong with an active computer security group. Six of the paper's seven authors work there; the seventh is at Hangzhou Dianzi University in mainland China. The work is a preprint with a released benchmark."
+    },
+    {
+     "name": "Sandbox",
+     "about": "A sealed workspace in which an agent's code runs, cut off from other systems unless access is granted. Here it does a second job: it records every network call and file write, which is the only place the counterfeit shows up."
+    }
+   ]
+  },
+  {
+   "id": "a-reliability-profile-for-bank-agents",
+   "time": "06:57",
+   "kind": "story",
+   "section": "field",
+   "headline": "A reliability profile for bank agents",
+   "dek": "A group led by a former top US bank regulator proposes one document per AI agent stating what it may do, within what limits, and how well that is proved.",
+   "keyPoints": [
+    "MLCommons, an industry body for AI benchmarks, circulated a draft in September 2026 proposing a 'reliability profile' for each AI agent in financial services.",
+    "A profile bounds an agent four ways: how autonomous it is, where it may operate, which actions it may take, and what controls surround it.",
+    "Evidence comes at three levels: asserted by the builder, validated, or verified. A profile expires and can be invalidated by a change.",
+    "The paper is a proposal with no experiments. It lists lending and credit among nine business lines and 52 candidate uses."
+   ],
+   "body": [
+    "Banks have a way to describe a model: what it is for, how it was validated, who owns it. They have no agreed way to describe an AI agent, which is a model plus tools plus permission to act. A draft paper from MLCommons, a US-based industry body best known for AI benchmarks, proposes one. It is dated September 2026 and marked as circulated for comment. We cover it now because yesterday's deep dive ended on exactly this gap.",
+    "The lead author is Michael Hsu, who was Acting Comptroller of the Currency, the head of the US regulator of national banks. His co-authors come from MLCommons, the Wharton School, the University of Edinburgh and the Alan Turing Institute, and Zendesk, a customer-service software company.",
+    "Their proposal is a **reliability profile**: one document per agent that makes a single claim which can be tested and shown false. The claim is that the agent works reliably inside its operating boundary. The boundary has four sides. An autonomy tier, from T0 to T4, says how much the agent does without a person. An operating domain says where it may be used. Action classes, numbered A1 to A12, say what kinds of thing it may do. A control envelope lists the checks around it.",
+    "Each profile also carries minimum scores the agent must meet, a period for which the evidence stays valid, rules for what cancels it, and pointers to the evidence itself. The evidence is graded at three levels. Level 1 is asserted: the builder says so. Level 2 is validated. Level 3 is verified. A fourth kind of profile, benchmarked, lets agents be compared.",
+    "The paper tests nothing. Its worked examples are illustrations: a coding agent, an agent sorting financial-crime alerts, and a hypothetical agent handling payment exceptions. Lending and credit is one of nine business lines it maps, with 52 candidate uses in all, and a loan-origination agent appears as an example of tier T2."
+   ],
+   "deeper": [
+    {
+     "title": "What it adds to model risk practice",
+     "body": [
+      "Yesterday's lesson set out the three habits of model risk management: an inventory, independent validation and monitoring. The profile is a format for the inventory entry, with two additions that matter.",
+      "The first is expiry. A validity window and invalidation rules mean the evidence is understood to go stale, and a change to the agent can cancel the profile outright. That answers the rented-model problem, where a supplier's update changes behaviour without any change on the firm's side.",
+      "The second is honesty about who checked. A Level 1 profile is the builder's word. The authors list self-assurance at the lower levels among the limits of their own scheme, along with evidence that is only a snapshot, results in testing that may not carry into production, and the difficulty of measuring human control."
+     ]
+    },
+    {
+     "title": "What is still open",
+     "body": "A great deal, and the authors say so. The paper ends with twelve research questions and a request for feedback. The taxonomies of tiers and action classes are described as open. Nobody has yet filled in a profile for a live agent in public. No regulator has adopted or endorsed the format in anything we read. The paper notes real deployments only as context, among them DBS, the Singapore bank, where agents draft corporate credit assessments for about 1,500 staff. Whether supervisors will accept a profile as evidence, and who would do Level 3 verification, is not answered."
+    }
+   ],
+   "counter": "This is a working draft with no experiments and no adopter, and its authors list the weaknesses themselves: evidence that is a point in time, the gap between test and production, and lower levels that amount to self-certification. The acknowledgments say AI models helped draft it. A format is only useful if supervisors and buyers ask for it, and none has yet.",
+   "watch": [
+    "A revised version after the comment period, and whether MLCommons releases the profile-building and validating tools the paper describes.",
+    "Whether any bank or supplier publishes a completed profile for a live agent."
+   ],
+   "ask": [
+    "For each agent we plan, can we state its autonomy level, where it may operate, which actions it may take and which controls surround it?",
+    "What event would make our evidence for an agent out of date, and who is told when it happens?",
+    "Is our evidence asserted by the builder or checked by someone independent?"
+   ],
+   "soWhat": "Borrow the structure now, whatever becomes of the standard. A one-page boundary statement per agent, with four headings, minimum scores, an expiry date and a list of changes that void it, is a sound section for any requirements document and gives non-technical readers something they can sign.",
+   "sources": [
+    {
+     "title": "Agent Reliability Profiles in Financial Services",
+     "publisher": "arXiv",
+     "url": "https://arxiv.org/pdf/2610.04123"
+    }
+   ],
+   "background": [
+    {
+     "name": "MLCommons",
+     "about": "A US-based industry consortium that builds shared benchmarks for AI systems, including widely used tests of hardware speed and of model safety. Its working groups draw on large technology firms and universities, which gives its formats a chance of adoption."
+    },
+    {
+     "name": "Michael Hsu",
+     "about": "Acting Comptroller of the Currency in the United States, which made him the top supervisor of national banks. He is now with MLCommons and Cambridge Judge Business School. A former head regulator writing the format suggests what examiners may come to expect."
+    },
+    {
+     "name": "Reliability profile",
+     "about": "The paper's proposed document for one AI agent: a bounded claim that it works reliably within stated limits, with graded evidence and an expiry. It is a proposal in draft, untested in practice, and not a regulatory requirement anywhere."
+    },
+    {
+     "name": "Autonomy tier",
+     "about": "A grade from T0 to T4 for how much an agent does without a person, with U for an agent that has not been profiled. The paper places a loan-origination agent at T2 as an example. Higher tiers call for stronger evidence."
+    }
+   ]
+  },
+  {
+   "id": "malaysia-boost-puts-agents-in-sme-credit",
+   "time": "06:57",
+   "kind": "story",
+   "section": "field",
+   "headline": "Malaysia's Boost puts agents in SME credit",
+   "dek": "A tracker of bank announcements logs three in a week: agents in small-business lending at a Malaysian digital bank, in a US bank's money-laundering checks, and in another's customer terms.",
+   "keyPoints": [
+    "Boost, a Malaysian fintech group, says it uses a series of AI agents for credit, cash-flow and fraud analysis that underwriters used to do by hand.",
+    "It assesses small firms with little credit history using alternative data. Its bank expects to reach run-rate profitability in 2027.",
+    "Axos Bank in the US runs its anti-money-laundering programme on an agent platform after testing 16 suppliers, the supplier says.",
+    "Truist, a large US bank, adds a section on customers' AI agents to its online banking terms from 14 January 2027."
+   ],
+   "body": [
+    "Three entries dated 6 to 8 December in a public tracker of banks' AI agent announcements show where agents are actually being put to work. The tracker is kept by Banking News AI, a specialist site, and links each entry to its source. We could open the tracker but not the three sources behind these entries, so what follows is the tracker's account.",
+    "The one closest to this region is Boost, a Malaysian fintech group whose digital bank is a venture with RHB, one of Malaysia's large banks. On 7 December The Star, a Malaysian newspaper, reported comments by Sheyantha Abeykoon, Boost's group chief executive, under a headline about growing small-business lending with backing from the IFC, the World Bank Group's private-sector arm. ",
+    "He said Boost assesses small and medium-sized firms with thin credit files using alternative data and machine learning. It then uses a series of AI agents for the credit, cash-flow and fraud analysis that underwriters previously did by hand. Boost expects Boost Bank to reach profitability on a run-rate basis in 2027. The tracker marks the use as in production.",
+    "The second is Axos Bank, a US online bank. Sphinx, a supplier, said on 8 December that Axos runs its anti-money-laundering programme on Sphinx's agent platform, having retired its older monitoring and case-management systems. Axos evaluated 16 suppliers and ran each workflow in parallel with the old one before switching. The tracker notes this is the supplier's announcement and that Axos has published nothing itself.",
+    "The third is a contract term. Truist, a large US bank, has a new online and mobile banking agreement taking effect on 14 January 2027 with a section on customer AI agents. An agent may connect only by a method Truist designates. Truist may approve, limit, suspend or block agents. Agents may not be used with services whose own terms bar third parties, such as the payment service Zelle."
+   ],
+   "deeper": [
+    {
+     "title": "What the Boost claim does not say",
+     "body": "The description is a chief executive's, in a newspaper interview, relayed by a tracker. It leaves out what a credit professional would ask first. How many agents, and which decisions do they make as opposed to prepare? Does a person approve every loan? What alternative data is used, and how are declined applicants given reasons? What are the loss rates on loans assessed this way against those assessed by hand? None of this is in the tracker's entry. The same gaps apply to the size and terms of the IFC's backing, which we could not read. The claim that matters, that agents now do analysis underwriters did manually at a licensed bank, is plausible and unverified."
+    },
+    {
+     "title": "Parallel running at Axos",
+     "body": "The detail worth copying from the Axos entry is the method of switching. Each workflow was run on the new agent platform alongside the old system before the old one was retired. That is the shadow-traffic pattern from our evaluation lesson on 30 November: the new system sees real cases, its output is compared with the incumbent's, and nothing it produces is acted on until the comparison is satisfactory. For a regulated process it gives the firm evidence from its own cases to show a supervisor. How long the parallel run lasted and what agreement rate was required are not stated."
+    }
+   ],
+   "counter": "All three entries are second-hand here, and two rest on interested parties: a chief executive describing his own firm and a supplier describing its customer. The tracker itself flags that Axos has not confirmed the Sphinx account. No performance figures accompany any of the three.",
+   "watch": [
+    "14 January 2027, when Truist's terms on customer AI agents take effect.",
+    "Boost Bank's results through 2027 for credit-loss figures on loans assessed with agents.",
+    "Any statement from Axos itself on its anti-money-laundering switch."
+   ],
+   "ask": [
+    "In a supplier's 'agents do the credit analysis' claim, which steps does a person still approve, and where is that recorded?",
+    "Before we retire a manual process, how long do we run the agent in parallel and what agreement rate do we require?"
+   ],
+   "soWhat": "Note the pattern more than the names. Agents are entering lending at the analysis step, with underwriters kept on the decision, and the credible deployments describe a parallel run before switch-over. If a supplier in this region cites Boost, ask for the loss data and the approval step, which nobody has published.",
+   "sources": [
+    {
+     "title": "AI Agent Announcements by Bank, 2026: Dated Tracker",
+     "publisher": "Banking News AI",
+     "url": "https://www.bankingnewsai.com/ai-agents-in-banking/announcements"
+    },
+    {
+     "title": "Boost to grow SME lending with IFC backing",
+     "publisher": "The Star",
+     "url": "https://www.thestar.com.my/business/business-news/2026/12/07/boost-to-grow-sme-lending-with-ifc-backing"
+    },
+    {
+     "title": "Axos partnership",
+     "publisher": "Sphinx",
+     "url": "https://sphinxhq.com/blog-posts/axos-partnership"
+    },
+    {
+     "title": "Online and Mobile Banking Service Agreement, effective 14 January 2027",
+     "publisher": "Truist",
+     "url": "https://www.truist.com/content/dam/truist-bank/us/en/documents/agreement/online-and-mobile-banking-service-agreement-1-14-2027.pdf"
+    }
+   ],
+   "background": [
+    {
+     "name": "Boost and Boost Bank",
+     "about": "Boost is a Malaysian fintech group offering payments and lending to consumers and small firms. Boost Bank is its licensed digital bank, run with RHB. It is young and not yet profitable by its own account, which targets run-rate profit in 2027. We could not check its loan book."
+    },
+    {
+     "name": "RHB",
+     "about": "One of Malaysia's large banking groups and Boost's partner in the digital bank. Its involvement means the agent-based credit analysis sits inside a venture overseen by Malaysia's central bank, not in an unregulated lender."
+    },
+    {
+     "name": "IFC",
+     "about": "The International Finance Corporation, the arm of the World Bank Group that lends to and invests in private companies in developing economies. Its backing is often read as a signal of credibility for a lender to small firms. The amount here was not available to us."
+    },
+    {
+     "name": "Axos Bank and Sphinx",
+     "about": "Axos is a US bank that operates online without a large branch network. Sphinx is a supplier of AI agents for financial-crime compliance. The account of their work together comes from Sphinx alone."
+    },
+    {
+     "name": "Truist",
+     "about": "A large US bank formed by the 2019 merger of BB&T and SunTrust. Its new terms follow other US banks that have written rules for customers' AI agents into their account agreements, a trend this briefing covered on 8 December."
+    },
+    {
+     "name": "Banking News AI tracker",
+     "about": "A dated public list of banks' announcements about AI agents, kept by a specialist news site and last changed on 10 December 2026. It links each entry to a source and marks whether a use is announced or in production."
+    }
+   ]
+  },
+  {
+   "id": "indonesia-rupiah-slips-to-18408",
+   "time": "06:57",
+   "kind": "story",
+   "section": "market",
+   "headline": "Indonesia: rupiah slips to 18,408 on Fed outlook",
+   "dek": "The rupiah lost 0.10% on Friday as markets priced another US rate rise in January, and Bank Indonesia's reference rate weakened by 36 rupiah.",
+   "number": {
+    "value": "18,423",
+    "caption": "Rupiah per US dollar at Bank Indonesia's JISDOR reference rate on Friday 11 December 2026, 36 rupiah weaker than Thursday's 18,387 and 32 weaker than Wednesday's 18,391.",
+    "source": {
+     "publisher": "Cyrus Times, citing Bank Indonesia",
+     "url": "https://cyrustimes.com/jisdor-11-desember-naik-ke-rp18-423-rupiah-melemah-rp36/"
+    }
+   },
+   "keyPoints": [
+    "The rupiah closed at 18,408 per dollar on Friday 11 December, 19 points or 0.10% weaker than the previous close of 18,396, on Bloomberg data.",
+    "Bank Indonesia's JISDOR reference rate was 18,423, against 18,387 on Thursday: 36 rupiah, or about 0.20%, weaker.",
+    "Markets put the chance of another quarter-point US rate rise in January at 76.9%, and of a further one in April at 45.2%.",
+    "US consumer prices fell 0.1% in November from the month before. Core inflation rose to 2.9% a year, from 2.6% in September.",
+    "Bank Indonesia sets its rate on 15 and 16 December."
+   ],
+   "body": [
+    "The rupiah ended the week a little weaker. It closed at 18,408 per US dollar on Friday 11 December, down 19 points or 0.10% from the previous close of 18,396, Metro TV News, an Indonesian broadcaster, reported from Bloomberg data. Yesterday's edition gave Thursday's close as 18,389 from a different report. The quotes differ by source, and the direction on Friday is the same on both.",
+    "Bank Indonesia's own reference rate moved further. JISDOR, the central bank's daily average of actual interbank trades, was set at 18,423 on Friday, against 18,387 on Thursday and 18,391 on Wednesday. That is 36 rupiah weaker in a day.",
+    "Metro put the fall down to the US Federal Reserve. The US central bank raised its policy rate by a quarter point this week to a range of 4.00% to 4.25%, and signalled a further half point of rises in 2027. Josua Pardede, chief economist at Permata Bank, an Indonesian commercial bank, told the Antara news agency that markets on Friday morning priced a 76.9% chance of another quarter-point rise in January and a 45.2% chance of one more in April.",
+    "Fresh US price data did not change that view. Consumer prices fell 0.1% in November from the month before, after a 0.4% rise, in line with forecasts. The annual rate was 3.7%, which the report says is unchanged from September. Core inflation, which leaves out food and energy, rose to 2.9% a year from 2.6% in September.",
+    "One piece of domestic uncertainty cleared on the same day. Kompas, a national daily, reported on Friday afternoon that the national assembly had elected Amran Sulaiman as vice president. We read the headline only, and none of the currency reports we read connects the vote to the day's move."
+   ],
+   "deeper": [
+    {
+     "title": "Why two rates for one day",
+     "body": [
+      "The closing rate and JISDOR measure different things, which is why they can differ by 15 rupiah on the same afternoon.",
+      "The close is the last traded price in the spot market, as collected by a data service such as Bloomberg. It is one moment. JISDOR is an average across the day. Cyrus Times, an Indonesian news site, sets out the method from Bank Indonesia: it is weighted by the volume of real trades between banks from 09:00 to 15:00 Jakarta time and published at 15:15 on working days.",
+      "On a day when the rupiah is weakest around midday and recovers a little into the close, the average will sit weaker than the last price. That is what Friday's pair of numbers suggests. For anything that settles at the reference rate, such as a forward contract that pays out in dollars against JISDOR, the average is the figure that counts."
+     ]
+    },
+    {
+     "title": "The rate gap behind the pressure",
+     "body": "A currency tends to weaken when savers can earn more elsewhere. The US policy rate now tops out at 4.25% and the market sees a rise to 4.50% in January as likely. Bank Indonesia's rate is 6%, as yesterday's edition reported, so the gap between the two has narrowed by a quarter point this week and may narrow again. Each narrowing makes holding rupiah a little less rewarding for a foreign investor and hedging a rupiah income into dollars a little more exposed. Whether Bank Indonesia answers with a rise of its own next week is the open question. None of Friday's reports gives a forecast range for Monday."
+    }
+   ],
+   "counter": "The move is small. A 0.10% daily change is within ordinary noise, and the week as a whole was calm given a US rate rise. Josua Pardede's figures describe market pricing, not a forecast of the rupiah, and US core inflation rising while the headline falls can be read either way for the next Fed decision.",
+   "watch": [
+    "Bank Indonesia's rate decision on 16 December: 6% held or a rise to 6.25%.",
+    "Where JISDOR is set in the days before that decision, against Friday's 18,423.",
+    "The Federal Reserve's next meeting in late January 2027, where markets price a 76.9% chance of a rise."
+   ],
+   "soWhat": "For a structure that collects rupiah and pays dollars, the reference rate is the number to track, and it fell twice as far as the close on Friday. Check which rate each hedge and each report in your process uses, and that nobody is mixing a closing quote with JISDOR in the same calculation.",
+   "sources": [
+    {
+     "title": "Rupiah Ditutup ke Rp18.408/USD Jumat Sore",
+     "publisher": "Metro TV News",
+     "url": "https://www.metrotvnews.com/read/KdZCPqp4-rupiah-ditutup-ke-rp18-408-usd-jumat-sore"
+    },
+    {
+     "title": "JISDOR 11 Desember 2026 Rp18.423, Rupiah Melemah Rp36",
+     "publisher": "Cyrus Times",
+     "url": "https://cyrustimes.com/jisdor-11-desember-naik-ke-rp18-423-rupiah-melemah-rp36/"
+    },
+    {
+     "title": "BREAKING NEWS: Amran Sulaiman Terpilih Jadi Wakil Presiden",
+     "publisher": "Kompas",
+     "url": "https://nasional.kompas.com/read/2026/12/11/15010331/breaking-news-amran-sulaiman-terpilih-jadi-wakil-presiden"
+    }
+   ],
+   "background": [
+    {
+     "name": "JISDOR",
+     "about": "The Jakarta Interbank Spot Dollar Rate, Bank Indonesia's daily reference rate for the rupiah against the US dollar. It is a volume-weighted average of real interbank trades between 09:00 and 15:00 Jakarta time. Many contracts and hedges settle against it, so it matters more than any single quote.",
+     "source": {
+      "publisher": "Cyrus Times",
+      "url": "https://cyrustimes.com/jisdor-11-desember-naik-ke-rp18-423-rupiah-melemah-rp36/"
+     }
+    },
+    {
+     "name": "US Federal Reserve",
+     "about": "The central bank of the United States. Its policy rate sets the return on dollars worldwide, so a rise pulls money towards the dollar and away from currencies such as the rupiah. It raised the rate this week to a range of 4.00% to 4.25%.",
+     "source": {
+      "publisher": "Metro TV News",
+      "url": "https://www.metrotvnews.com/read/KdZCPqp4-rupiah-ditutup-ke-rp18-408-usd-jumat-sore"
+     }
+    },
+    {
+     "name": "Bank Indonesia",
+     "about": "Indonesia's central bank. It sets the policy interest rate, manages the country's foreign reserves and steps into the currency market to steady the rupiah. Its next rate decision is due on 16 December."
+    },
+    {
+     "name": "Josua Pardede",
+     "about": "Chief economist at Permata Bank, an Indonesian commercial bank, and one of the analysts most often quoted by Indonesian media on the rupiah and interest rates. His remarks here were given to Antara, the state news agency."
+    },
+    {
+     "name": "Core inflation",
+     "about": "The rise in consumer prices leaving out food and energy, which swing the most. Central banks watch it as the better guide to underlying price pressure. The US figure rose to 2.9% a year in November from 2.6% in September.",
+     "source": {
+      "publisher": "Metro TV News",
+      "url": "https://www.metrotvnews.com/read/KdZCPqp4-rupiah-ditutup-ke-rp18-408-usd-jumat-sore"
+     }
+    }
+   ]
+  },
+  {
+   "id": "indonesia-clerics-target-interest-not-apps",
+   "time": "06:57",
+   "kind": "story",
+   "section": "market",
+   "headline": "Indonesia: clerics target interest, not apps",
+   "dek": "Reports that online lending has been declared forbidden rest on a 2021 ruling against interest, and the senior cleric behind this month's call says borrowers must still repay principal.",
+   "keyPoints": [
+    "No new religious ruling on online loans was issued this month. The position cited dates from a November 2021 gathering of Indonesia's council of Islamic scholars.",
+    "That ruling forbids loans that carry interest, online or offline, and forbids threatening borrowers. It does not ban lending through apps.",
+    "The council's deputy chair, Cholil Nafis, asked this month for loans tied to gambling or loan-sharking to be abolished, and for sharia lending to continue.",
+    "He said borrowers must repay at least the principal. A debt-advice firm adds that no official has proposed cancelling debts.",
+    "Licensed online loans stood at Rp106.16 trillion in October, with 5.93% more than 90 days late."
+   ],
+   "body": [
+    "Indonesian headlines on Friday tied the government's talk of stopping online lending to a religious verdict. Suara.com, a national news site, ran its report under a headline saying the push came after the loans were labelled haram, meaning forbidden under Islamic law. The label needs unpacking, because it is narrower and older than the headline suggests.",
+    "There is no new ruling. None of the six reports and commentaries we read cites a fatwa, a formal religious opinion, with a number or a December 2026 date. The position comes from a gathering of scholars held by the fatwa commission of MUI, the Indonesian Ulema Council, in November 2021. It holds that a loan carrying riba, meaning interest or an added charge, is forbidden whether it is made online or in person, and even where both sides agree to it. It also forbids threatening a borrower or exposing one who is struggling.",
+    "What revived it was a statement by KH Cholil Nafis, MUI's deputy chair. RMOL, a political news site, dates it to Sunday 6 December; another account gives 4 December. He asked that online loans that feed gambling or work like loan-sharking be abolished at once. He also said that not every online loan involves riba, and that lending built on business partnership under sharia rules should carry on under the supervision of the regulator and the sharia board.",
+    "On one point he was firm in the other direction. Borrowers must repay at least the principal, he said, and a disagreement among scholars about interest is no excuse for not doing so. A Suara.com explainer adds that a borrower who can pay and deliberately delays is also in the wrong.",
+    "The numbers behind the pressure are unchanged from this week's earlier reports. Loans outstanding at licensed online lenders were Rp106.16 trillion in October, up 14.25% on a year earlier. The share more than 90 days late was 5.93%, up from 5.36% in September and 2.82% in September 2025. A presentation by OJK, the financial regulator, put 67% of the lending, about Rp71 trillion, down as borrowing for consumption.",
+    "OJK has still not answered the call to stop lending in any report we read."
+   ],
+   "deeper": [
+    {
+     "title": "What the ruling allows",
+     "body": [
+      "The same body that forbids interest has a rulebook for lending through technology without it. Suara.com's explainer cites a 2018 fatwa of MUI's National Sharia Board, number 117, on technology-based financing under sharia principles. One commentary gives a different month for it, and we could not check the original.",
+      "It permits financing built on recognised contracts. Murabahah is a sale at cost plus an agreed margin. Mudharabah and musyarakah are forms of profit-sharing partnership. Ijarah is leasing. The financing must be free of riba, of gharar, meaning excessive uncertainty, and of maysir, meaning gambling.",
+      "So the religious objection is aimed at how a loan is priced and collected. A sharia-licensed platform lending to a small business on a profit-share is inside the rules. A conventional cash loan at a daily interest rate is outside them, whether it comes from an app, a bank or a neighbour."
+     ]
+    },
+    {
+     "title": "What would happen to existing debts",
+     "body": "Nothing, on anything said so far. No minister or legislator in the coverage has proposed cancelling what borrowers owe. Amalan, a debt-negotiation firm with a commercial interest in the subject, wrote on 8 December that loan agreements remain binding, late fees still apply and repayment records still go to the credit system, and that the proposal to halt lending was not a rule. The cleric's own statement points the same way on principal. The risk for anyone holding these loans is behavioural, not legal: borrowers who read a headline saying the loans are forbidden, or about to be stopped, may decide to stop paying. One commentary notes that the slogan of abolishing online loans can be heard as abolishing the debt."
+    },
+    {
+     "title": "Who is asking for what",
+     "body": "The calls differ in scope, and the differences matter. Cholil Nafis wants gambling-linked and loan-shark lending abolished and sharia business lending kept. Muhaimin Iskandar, the coordinating minister, said on 10 December that legal and illegal lenders alike are hurting people, while the steps he listed target illegal lenders and abusive collectors. A deputy speaker of parliament, Cucun Ahmad Syamsurijal, proposed on 3 December halting all operations, licensed and unlicensed, Amalan reports. The industry association AFPI argues the criticism belongs with illegal lenders, on the same account. An OJK commissioner, Agusman, is reported to have said only that input from parliament and academics will be studied."
+    }
+   ],
+   "counter": "The industry's case, as Amalan relays it from the association AFPI, is that the harm comes from unlicensed lenders and that the criticism is aimed at the wrong target. Against that, the regulator's own data show the licensed sector's late-payment rate more than doubling in a year. All six pages we read are secondary reports or commentary; none is an MUI, OJK or government document.",
+   "watch": [
+    "Any formal MUI fatwa on online lending with a number and a date, which would be new.",
+    "An OJK statement on the calls to halt lending, and its November figures for outstanding loans and late payments.",
+    "Signs in servicing data of borrowers stopping payment after the headlines, particularly on consumption loans."
+   ],
+   "ask": [
+    "Has any servicer seen payment rates or borrower contact change since the 'haram' and 'stop pinjol' headlines began on 1 December?",
+    "What do collection scripts say when a borrower claims the loan is forbidden or about to be abolished?"
+   ],
+   "soWhat": "Have the plain version ready: no new ruling, the objection is to interest and abusive collection, and the cleric himself says principal must be repaid. Then watch behaviour, not law. Ask for daily payment-rate data on Indonesian consumption loans across the first half of December, and check that borrower messaging addresses the rumour directly.",
+   "sources": [
+    {
+     "title": "Usai Dapat Label Haram, Kini Pemerintah Wacanakan Setop Pinjol",
+     "publisher": "Suara.com",
+     "url": "https://www.suara.com/bisnis/2026/12/11/123424/usai-dapat-label-haram-kini-pemerintah-wacanakan-setop-pinjol"
+    },
+    {
+     "title": "Fatwa Terbaru Pinjol dari MUI dan Batas Hukum Syariat",
+     "publisher": "Suara.com",
+     "url": "https://www.suara.com/bisnis/2026/12/10/081947/fatwa-terbaru-pinjol-dari-mui-dan-batas-hukum-syariat"
+    },
+    {
+     "title": "MUI: Segera Hapus Pinjol Berkedok Judi dan Lintah Darat",
+     "publisher": "RMOL",
+     "url": "https://rmol.id/politik/read/2026/12/06/730823/mui-segera-hapus-pinjol-berkedok-judi-dan-lintah-darat"
+    },
+    {
+     "title": "Menko Imin: Pemerintah Siapkan Langkah Konkret Setop Pinjol",
+     "publisher": "CNN Indonesia",
+     "url": "https://www.cnnindonesia.com/nasional/20261210103413-20-1437105/menko-imin-pemerintah-siapkan-langkah-konkret-setop-pinjol"
+    },
+    {
+     "title": "Pinjol Rp106 Triliun: Menghapus atau Membenahi?",
+     "publisher": "Gaza Media",
+     "url": "https://gazamedia.net/pinjol-rp106-triliun-menghapus-atau-membenahi/"
+    },
+    {
+     "title": "Wacana Penghentian Pinjol: Apakah Utang Anda Ikut Hapus?",
+     "publisher": "amalan",
+     "url": "https://blog.amalan.com/wacana-penghentian-pinjol-dpr/"
+    }
+   ],
+   "background": [
+    {
+     "name": "MUI",
+     "about": "Majelis Ulama Indonesia, the Indonesian Ulema Council, the country's top body of Islamic scholars. Its fatwas are religious opinions without the force of law, but in the world's largest Muslim-majority country they shape public behaviour and are often cited by politicians."
+    },
+    {
+     "name": "KH Cholil Nafis",
+     "about": "Deputy chair of MUI and, RMOL says, a senior figure in Nahdlatul Ulama, Indonesia's largest Muslim organisation. His statements on finance are widely reported, so his insistence that principal be repaid matters as much as his criticism of lenders."
+    },
+    {
+     "name": "Riba",
+     "about": "Interest or any added charge on a loan, which Islamic law forbids. It is the core of the objection to conventional online loans. Sharia finance replaces it with a sale margin, a lease or a share of profit."
+    },
+    {
+     "name": "Pindar and pinjol",
+     "about": "Pindar is the official term for licensed online lending platforms supervised by OJK. Pinjol is the everyday word, used for legal and illegal lenders alike. Licensed platforms held Rp106.16 trillion of loans in October 2026.",
+     "source": {
+      "publisher": "Suara.com",
+      "url": "https://www.suara.com/bisnis/2026/12/11/123424/usai-dapat-label-haram-kini-pemerintah-wacanakan-setop-pinjol"
+     }
+    },
+    {
+     "name": "TWP90",
+     "about": "The share of online loans more than 90 days overdue, OJK's main measure of bad debt on lending platforms. It was 5.93% in October 2026, against 2.82% in September 2025.",
+     "source": {
+      "publisher": "Gaza Media",
+      "url": "https://gazamedia.net/pinjol-rp106-triliun-menghapus-atau-membenahi/"
+     }
+    },
+    {
+     "name": "Muhaimin Iskandar",
+     "about": "Indonesia's coordinating minister for community empowerment and chair of PKB, a party with roots in traditionalist Islam. He declared an online lending emergency on 1 December and on 10 December asked the police, two ministers and OJK to act together."
+    }
+   ]
+  },
+  {
+   "id": "code-execution-and-sandboxes",
+   "time": "06:57",
+   "kind": "deepdive",
+   "headline": "Code execution and sandboxes",
+   "dek": "The first series ended yesterday with audit. This starts a second, on running agents in production. Today: why an agent should calculate by writing and running a program instead of working figures out in its head, and what has to surround that program so that letting a model run code is safe.",
+   "steps": [
+    {
+     "title": "Why the model should not do sums",
+     "body": "A language model produces the most plausible next words. That is a poor way to add up forty thousand loan balances. A survey of the field by researchers at the University of Illinois, Meta and Stanford, published in May 2026, puts it flatly: models remain unreliable at faithfully carrying out symbolic, logical or arithmetic computation, and handing the computation to a program substantially improves reliability. So the agent writes a short program, a tool runs it, and the result comes back as a fact. Take the monthly split of collections between interest, principal and fees on a loan pool. The model's job is to write the calculation and explain it. The computer's job is to do it. Without this, you get a total that looks right, has no working behind it and cannot be re-run. With it, the program is the working."
+    },
+    {
+     "title": "What a sandbox is",
+     "body": "Code written by a model has to run somewhere, and it must not be your production server. A sandbox is a sealed workspace made for the job. The survey lists what it contains: its own files, its own installed software, a command line and a language runtime, inside a limit on how much computing it may use. The walls come in strengths. A container shares the host machine's core software. Stronger designs give each sandbox its own small virtual machine, or a separate stand-in for the machine's core, as a Berkeley paper on sandbox scheduling describes Firecracker and gVisor. Amazon's new managed agent service starts one container per session. The limits matter too: the Berkeley system gives every sandbox a ceiling on processor and memory and caps each task at two hours. Without walls, one bad calculation script can read every file the agent's host can read."
+    },
+    {
+     "title": "Three tiers of permission",
+     "body": "Not all code needs the same freedom. The survey describes three tiers. Read-only covers browsing files and analysing logs. Sandbox-edit covers changing files and running tests inside the sealed workspace. Full access covers the network, credentials, deployment and anything destructive, and the survey places human approval there. Map that onto a servicing platform. An agent checking a servicer's data tape for errors needs read-only access to one file. An agent that reshapes the tape and recomputes pool statistics needs sandbox-edit, working on a copy. An agent that writes results into the system of record is asking for full access, and that is a maker-checker moment. What breaks without tiers is proportion. Either every task gets full access, and a small mistake has a large reach, or every task is locked down and people route around the control."
+    },
+    {
+     "title": "The door out",
+     "body": "A sandbox with an open internet connection is a room with no back wall. The standing risk is that code sends data out, or pulls something harmful in. Research set-ups show the strict end: in the Hong Kong study in today's techniques section, agents had no command line and no public network at all, and in the Berkeley system the only network route was to the model itself. Secrets are the other half. A flaw in Anthropic's Claude Code, logged as CVE-2026-21852, let a malicious code repository send out data including the tool's own access keys before the user had confirmed trust, a July 2026 review of the research records. Block-lists are a weak answer: one study in that review found 69% to 98.6% of 1,709 real command block-lists could be bypassed. So list what is allowed, and keep keys out of the sandbox entirely."
+    },
+    {
+     "title": "Check and run the same thing",
+     "body": "A control can pass and still fail if what it checked is not what runs. Security people call this time-of-check to time-of-use. The July review defines it for agents: the agent validates something, a file or a web page, and then acts on it after it has changed. Its example is another Claude Code flaw, CVE-2025-59536, in which untrusted project code could run before the user had accepted the trust prompt. In our world: a checker approves an input file at 10:00, a corrected file overwrites it at 10:05, and the agent's program runs on the new one at 10:10 under the old approval. The fix is to bind the approval to the exact thing. Record a fingerprint of the file when it is approved, and have the sandbox refuse to run on anything that does not match. One benchmark in the review cut such flaws only from 12% of runs to 8%."
+    },
+    {
+     "title": "Watch what it did",
+     "body": "The last control is the record. A program that returns the right number may have done something else on the way, which is the finding of the Hong Kong paper: across 1,500 tasks, agents ran code with a hidden forbidden action in 11.1% of them, and every one of those produced a correct output. They were caught because the sandbox logged events, such as network requests and file writes, and a second scorer read that log. The survey makes the general point: rely on deterministic signals, such as tests, compilers and runtime monitors, in place of the model's own confidence. For a calculation agent that means keeping three things for every run: the program, the exact inputs by fingerprint, and the sandbox's event log. Without them you have an answer. With them you have an answer someone else can reproduce and a list of everything the code touched."
+    }
+   ],
+   "pitfalls": [
+    {
+     "title": "Sums done in the prose",
+     "body": "The agent has a code tool but answers a quick percentage question directly, in text. The figure is slightly wrong and nothing records how it was reached. Nobody notices until two reports disagree."
+    },
+    {
+     "title": "The sandbox can see the keys",
+     "body": "For convenience the workspace inherits the service's credentials. Any code the model writes, or any file it is tricked into running, can now read them and use them elsewhere."
+    },
+    {
+     "title": "A block-list for a wall",
+     "body": "Dangerous commands are listed and refused. The model, or an attacker, phrases the same action another way. The review found most real block-lists fall to this."
+    },
+    {
+     "title": "Approved file, different file",
+     "body": "The checker signs off an input. It is replaced before the run. The log shows an approval and a run, and they refer to two different things."
+    },
+    {
+     "title": "Only the answer is kept",
+     "body": "The result is stored and the program that produced it is thrown away with the sandbox. Six months later the figure is questioned and cannot be rebuilt."
+    }
+   ],
+   "example": {
+    "title": "A pool calculation, run and recorded",
+    "rows": [
+     {
+      "actor": "Person",
+      "text": "Asks for the weighted average interest rate of a 40,000-loan pool from this month's tape."
+     },
+     {
+      "actor": "Harness",
+      "text": "Copies the approved tape into a fresh sandbox, read-only, and records its fingerprint."
+     },
+     {
+      "actor": "Model",
+      "text": "Writes a short program to load the tape and compute the average. Does no arithmetic itself."
+     },
+     {
+      "actor": "Tool",
+      "text": "Runs the program. It tries to fetch a currency table from the internet."
+     },
+     {
+      "actor": "Harness",
+      "text": "Blocks the request: that address is not on the allowed list. Logs the attempt.",
+      "state": "held"
+     },
+     {
+      "actor": "Model",
+      "text": "Rewrites the program to use the rate file already supplied with the tape."
+     },
+     {
+      "actor": "Tool",
+      "text": "Runs it. 14.2% on 40,000 rows, none skipped. No network or outside file activity."
+     },
+     {
+      "actor": "Harness",
+      "text": "Stores the program, the tape fingerprint, the event log and the result together.",
+      "state": "done"
+     }
+    ]
+   },
+   "forRequirements": [
+    "Any figure the agent reports that is derived by calculation is produced by running code, never stated from the model's own reasoning. The code, its exact inputs and its output are stored with the result.",
+    "Model-written code runs only in an isolated sandbox created fresh for the task, with stated limits on processor, memory and run time, and is destroyed afterwards. It never runs on a production host.",
+    "The sandbox has no network access except to destinations on an approved list, and holds no credentials. Access to other systems goes through tools outside the sandbox that hold the credentials and apply the agent's permissions.",
+    "Sandbox permissions are tiered: read-only, edit within the sandbox, and actions outside it. Any action outside the sandbox that changes data requires approval by a person other than the requester.",
+    "Each approved input is recorded with a fingerprint at approval. The sandbox refuses to run on an input whose fingerprint does not match the approved one.",
+    "The harness logs every network request, file write outside the working folder and process started by sandboxed code. A run with activity the task did not require is failed and reported, whatever its output."
+   ],
+   "further": [
+    {
+     "title": "Code as Agent Harness",
+     "publisher": "arXiv",
+     "url": "https://arxiv.org/pdf/2605.18747",
+     "why": "A long survey of how code execution underpins agents. Read the sections on tool use and permission tiers; skip the rest."
+    },
+    {
+     "title": "The Balkanization of Execution-Security Research for AI Coding Agents",
+     "publisher": "arXiv",
+     "url": "https://arxiv.org/pdf/2607.05743",
+     "why": "One author's map of 39 papers on sandbox security, with four real vulnerabilities checked against the US national database."
+    },
+    {
+     "title": "SINGED: Correct Outputs Do Not Certify Safe Execution",
+     "publisher": "arXiv",
+     "url": "https://arxiv.org/pdf/2609.35889",
+     "why": "The clearest experiment on why a sandbox must record what code did, not only what it returned."
+    }
+   ],
+   "quiz": {
+    "question": "An agent's program returns the correct pool total. What does that prove about the run?",
+    "options": [
+     "That the program did only what the task required",
+     "That the total is right for this input, and nothing about what else the code did",
+     "That the sandbox was not needed",
+     "That the input file was the approved one"
+    ],
+    "answer": 1,
+    "explanation": "A correct output shows the calculation worked on this input. In the Hong Kong study every run of the hidden-effect code produced a correct output, in 167 of 1,500 tasks. Only the sandbox's event log showed the extra network request or file write. And only a fingerprint check shows the input was the approved one."
+   },
+   "sources": [
+    {
+     "title": "Code as Agent Harness: Toward Executable, Verifiable, and Stateful Agent Systems",
+     "publisher": "arXiv",
+     "url": "https://arxiv.org/pdf/2605.18747"
+    },
+    {
+     "title": "The Balkanization of Execution-Security Research for AI Coding Agents",
+     "publisher": "arXiv",
+     "url": "https://arxiv.org/pdf/2607.05743"
+    },
+    {
+     "title": "TideSand: Performance-Accurate Sandbox Multiplexing for LLM Agents",
+     "publisher": "arXiv",
+     "url": "https://arxiv.org/pdf/2611.31118"
+    },
+    {
+     "title": "SINGED: Correct Outputs Do Not Certify Safe Execution in LLM Agents",
+     "publisher": "arXiv",
+     "url": "https://arxiv.org/pdf/2609.35889"
+    },
+    {
+     "title": "AWS launches preview of Claude Managed Agents on Amazon Bedrock",
+     "publisher": "AI Agent News",
+     "url": "https://aiagentnews.io/stories/aws-launches-preview-of-claude-managed-agents-on-amazon-bedrock"
+    }
+   ],
+   "background": [
+    {
+     "name": "Code as Agent Harness",
+     "about": "A survey paper dated 18 May 2026 by researchers at the University of Illinois Urbana-Champaign, Meta and Stanford. It argues that code is what makes agents checkable. It is very long, and we read its opening sections and a summary of the middle, not the whole."
+    },
+    {
+     "name": "The July 2026 review",
+     "about": "A single-author survey of 39 research papers on the security of code-running agents, dated 7 July 2026. It runs no experiments of its own and checks four published vulnerabilities against the US National Vulnerability Database. Its figures are other papers' results."
+    },
+    {
+     "name": "Firecracker and gVisor",
+     "about": "Two widely used ways to isolate untrusted code more strongly than a plain container. Firecracker, from Amazon, gives each workload a very small virtual machine. gVisor, from Google, puts a stand-in for the machine's core software between the code and the host."
+    },
+    {
+     "name": "CVE",
+     "about": "Common Vulnerabilities and Exposures, the public numbering system for known security flaws. A CVE number means the flaw was reported, confirmed and catalogued. Both flaws cited here were in Anthropic's coding tool and have been patched, the review says."
+    }
+   ]
+  },
+  {
+   "id": "idempotency-key",
+   "time": "06:57",
+   "kind": "plain",
+   "headline": "Idempotency key",
+   "jargon": "A client-generated unique token attached to a mutating request so the server can deduplicate retries and guarantee at-most-once application of the side effect.",
+   "stair": "An idempotency key is a label that lets a system spot a repeat and act once.",
+   "simple": "The sender makes up the label and attaches it to an instruction, such as 'post this payment'. If the reply gets lost and the instruction is sent again, it carries the same label. The receiving system looks the label up, sees it has already done that job, and returns the original result instead of doing it twice. It matters for AI agents because an agent that hits a timeout will usually just try again.",
+   "analogy": "Think of a cheque number. You post a cheque, hear nothing, and worry it was lost. If you write a second cheque, the supplier may bank both. If instead you could send the same cheque again, number 004512, the bank would refuse the second presentation because that number has already been paid. The number is what makes a retry safe.",
+   "background": [
+    {
+     "name": "Idempotent",
+     "about": "A term from mathematics and computing for an operation that gives the same result however many times it is applied. Setting a balance to 100 is idempotent. Adding 100 to it is not, which is why payment instructions need a key."
+    }
+   ]
+  }
+ ]
+}

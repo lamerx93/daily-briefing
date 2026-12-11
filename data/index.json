@@ -1,6 +1,26 @@
 {
   "days": [
     {
+      "date": "2026-12-12",
+      "poster": [
+        "Anthropic",
+        "ups its risk"
+      ],
+      "headline": "Anthropic rates its own AI risk higher",
+      "ids": [
+        "anthropic-rates-its-own-ai-risk-higher",
+        "one-in-17-passing-ai-kernels-is-unsafe",
+        "verify-before-you-retry",
+        "compare-all-then-run-one",
+        "a-reliability-profile-for-bank-agents",
+        "malaysia-boost-puts-agents-in-sme-credit",
+        "indonesia-rupiah-slips-to-18408",
+        "indonesia-clerics-target-interest-not-apps",
+        "code-execution-and-sandboxes",
+        "idempotency-key"
+      ]
+    },
+    {
       "date": "2026-12-11",
       "poster": [
         "Agents get",
