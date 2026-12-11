@@ -1349,6 +1349,175 @@
    "stair": "An audit trail is the record that lets a stranger rebuild what happened, step by step.",
    "simple": "The test is the stranger. Someone who was not there, and who does not take your word for it, should be able to follow one case from start to finish: what came in, what was done with it, by whom or by what, in what order, and who approved it. For an AI agent that means every action and tool call, the data it read, and the versions of the model and instructions in force. It also has to be written by something other than the agent, in a place the agent cannot edit.",
    "analogy": "Think of a bank statement beside a company's own cash book. The cash book is the company's account of itself. The statement is written by the bank, which has no reason to flatter the company and which the company cannot alter. An auditor reconciles the two, and the differences are where the questions start. An agent's own log is the cash book. An audit trail worth the name includes the statement."
+  },
+  {
+   "id": "anthropic-opens-its-always-on-work-agent",
+   "time": "11:50",
+   "kind": "story",
+   "section": "agents",
+   "headline": "Anthropic opens its always-on work agent",
+   "dek": "Claude Duet, an agent that watches email and calendars and picks up tasks unasked, has left research preview and is open to paying subscribers in more than 150 countries.",
+   "keyPoints": [
+    "Anthropic opened Claude Duet to Pro, Max, Ultra and Team subscribers in more than 150 countries on 10 December, ending a waitlist dating from October.",
+    "Duet checks connected tools through the day, takes on tasks without being asked and works in its own cloud computer and browser.",
+    "Anthropic says it now asks about a third less often for approval on routine work; payments and deletions still always need approval.",
+    "Users can set standing rules, such as posting in a team channel without asking. Europe, the UK and Switzerland are not yet covered."
+   ],
+   "body": [
+    "Anthropic, the US AI company behind the Claude models, said on Thursday 10 December that Claude Duet has left research preview and dropped its waitlist, SiliconANGLE, a US technology news site, reported. Duet launched in October for Pro and Max subscribers in the US.",
+    "Duet is a standalone app that keeps watch over connected tools such as email and calendar and picks up tasks without being asked. It runs on its own cloud computer and browser, sends a morning brief and takes direction through one continuing conversation. It reaches business software through more than 15,000 connectors and plugins, and uses its own browser where none exists.",
+    "The changes come from the preview. Anthropic said Duet had raised items that did not need attention and asked for approval too often on routine tasks. It now asks about a third less often before email, calendar and document work, and gives a recommendation when it does ask.",
+    "Users can now set standing rules, for example allowing Duet to post in a given Slack channel without asking. Payments and deletions still need approval every time. A separate classifier checks important actions against what the user asked for. Users can also watch the browser, take over and hand back.",
+    "It is now available on iOS, Android, Mac and the web to Pro, Max, Ultra and Team subscribers in more than 150 countries. Enterprise customers can ask for a private beta. Support for the European Economic Area, the UK and Switzerland is still in progress."
+   ],
+   "deeper": [
+    {
+     "title": "The approval design, in three tiers",
+     "body": [
+      "Duet's controls fall into three tiers. Routine actions the user has pre-approved with a standing rule go ahead. Other important actions are checked by a separate classifier, a second model that compares the action with what the user asked for, and may be put to the user with a recommendation. Payments and deletions always stop for a human.",
+      "The preview showed the cost of getting the middle tier wrong: too many requests, and people stop reading them. Anthropic's fix was fewer asks, each with a suggested answer. The one-third reduction is the company's own figure; how it was measured was not disclosed."
+     ]
+    },
+    {
+     "title": "What it means for agents in finance",
+     "body": [
+      "Always-on agents that act on a person's email and calendar are now a mass-market product from several labs; SiliconANGLE notes OpenAI launched always-on agents in ChatGPT in late September. Staff at lenders, servicers and arrangers will have them on personal or team plans before most firms have a policy.",
+      "The tier design is a ready template. A servicing or reporting agent can let routine reads run, put changes before a checker with a recommendation, and hard-stop anything that moves money or deletes records. That mirrors the maker-checker split finance teams already run."
+     ]
+    }
+   ],
+   "counter": "All the figures, including the reduction in approval requests, come from Anthropic and were not independently checked. Early coverage quotes customers, not critics. An agent that acts unasked across email and documents also widens the room for mistakes and data leaks, and enterprise admin controls were not described in the coverage.",
+   "watch": [
+    "Anthropic's promised support for the European Economic Area, the UK and Switzerland, which will need to satisfy European data rules.",
+    "Terms of the enterprise private beta, including admin controls and audit logs, when firms begin requesting it."
+   ],
+   "ask": [
+    "Do any staff already use always-on agents connected to work email or calendars, and under what policy?",
+    "Which actions should our agents be allowed to take on a standing rule, and which must always stop for a person?"
+   ],
+   "soWhat": "Expect staff to arrive with personal agents that act on email and calendars. Settle the policy before they do. For your own requirements, borrow the three tiers: standing rules for routine work, a checked request with a recommendation for important actions, and a hard stop on anything that moves money or deletes records.",
+   "sources": [
+    {
+     "title": "Anthropic's Claude Duet AI agent for work leaves research preview and drops its waitlist",
+     "publisher": "SiliconANGLE",
+     "url": "https://siliconangle.com/2026/12/10/anthropics-claude-duet-ai-agent-for-work-leaves-research-preview-and-drops-its-waitlist"
+    },
+    {
+     "title": "Anthropic introduces Claude Duet, a proactive AI agent for professionals",
+     "publisher": "SiliconANGLE",
+     "url": "https://siliconangle.com/2026/10/22/anthropic-introduces-claude-duet-a-proactive-ai-agent-for-professionals/"
+    }
+   ],
+   "background": [
+    {
+     "name": "Anthropic",
+     "about": "A US AI company that makes the Claude family of models, one of the three or four labs at the frontier alongside OpenAI and Google. Its models are widely used by businesses, including in finance, through apps and its developer platform."
+    },
+    {
+     "name": "Claude Duet",
+     "about": "Anthropic's proactive work agent, launched in research preview in October 2026 and opened more widely in December. It reaches business tools through more than 15,000 connectors and plugins and is sold inside existing subscriptions, with no separate price disclosed.",
+     "source": {
+      "publisher": "SiliconANGLE",
+      "url": "https://siliconangle.com/2026/12/10/anthropics-claude-duet-ai-agent-for-work-leaves-research-preview-and-drops-its-waitlist"
+     }
+    },
+    {
+     "name": "Classifier",
+     "about": "Here, a second AI model whose only job is to check an agent's proposed action against what the user asked for, before it runs. It is a common guardrail in agent design and the automated equivalent of a checker in a maker-checker control."
+    },
+    {
+     "name": "SiliconANGLE",
+     "about": "A US technology news site covering enterprise software and AI. Its account draws on Anthropic's own announcement and quotes no outside critics, so the figures are the company's.",
+     "source": {
+      "publisher": "SiliconANGLE",
+      "url": "https://siliconangle.com/2026/12/10/anthropics-claude-duet-ai-agent-for-work-leaves-research-preview-and-drops-its-waitlist"
+     }
+    }
+   ]
+  },
+  {
+   "id": "databricks-packages-credit-risk-for-agents",
+   "time": "11:50",
+   "kind": "story",
+   "section": "field",
+   "headline": "Databricks packages credit risk for agents",
+   "dek": "Databricks has launched Genie for Financial Services: ready-made definitions of credit risk, treasury and anti-money-laundering metrics that its AI agents map onto a firm's own data.",
+   "keyPoints": [
+    "Databricks launched Genie for Financial Services on 10 December, five packaged context engines for banks, insurers and investment firms.",
+    "The bank engines cover commercial credit risk, finance and treasury metrics such as net interest margin, and know-your-customer and anti-money-laundering work.",
+    "Each engine is read-only: it answers questions and traces every answer to source data, but does not approve credit, place trades or file reports.",
+    "It is available now through the Databricks Marketplace. No price was given."
+   ],
+   "body": [
+    "Databricks, a US data and AI platform company, launched Genie for Financial Services on Thursday 10 December, according to SiliconANGLE, a US technology news site. It is the first of a planned Genie for Industries line, with manufacturing, retail and healthcare versions due in January 2027.",
+    "The product is five context engines. Three are for banks: credit risk in the commercial loan book; finance and treasury measures such as net interest margin and capital headroom; and know-your-customer and anti-money-laundering (AML) operations. Insurers get one for underwriting and actuarial work, and portfolio managers one for investment research.",
+    "Each engine arrives with a model of business terms, reference definitions of the metrics, background pages, a set of benchmark questions with expected answers, and links to outside data. An installation step maps those definitions onto the firm's own tables. Where it cannot make a match with confidence, it sends the question to the firm's own experts.",
+    "The definitions live in the firm's own data catalogue, where it can change formulas or add its own filters. Every answer traces back to source data. The engines are read-only: Genie does not approve credit, place trades or file suspicious activity reports. Outside data from ten providers, including Moody's, S&P Global Market Intelligence and Dun & Bradstreet, is optional and licensed separately.",
+    "Named users include S&P Dow Jones Indices and the insurance broker Aon, which says it has more than 20 further Genie agents in the pipeline. The product is available now through the Databricks Marketplace. No price was disclosed."
+   ],
+   "deeper": [
+    {
+     "title": "What a context engine actually is",
+     "body": [
+      "An agent asked for the delinquency rate on a loan book has to know which table holds the loans, which field marks a missed payment and which definition the firm uses. Get any of those wrong and the answer is fluent and wrong.",
+      "Databricks is selling that knowledge pre-built: an agreed list of terms, the formulas behind each metric, and test questions with the answers a correct setup should give. The firm then maps its own data onto it, and anything the mapping step is unsure of goes to a human. The benchmark questions double as a test set, run before the agent goes live."
+     ]
+    },
+    {
+     "title": "How it reaches an Asian lender",
+     "body": [
+      "The engines described are built around commercial loans, bank treasury and AML. None is aimed at consumer loan pools, servicing or securitisation, and nothing in the launch mentions them.",
+      "The pattern still carries over. A securitisation platform has the same problem: an agent answering an investor's question about arrears or pool performance must use the deal's own definitions, not a generic one. Packaged definitions plus a firm-owned mapping plus benchmark questions is a design a requirements writer can ask any supplier for, whether or not it runs on Databricks."
+     ]
+    }
+   ],
+   "counter": "Every claim in the launch comes from Databricks and its named customers; no independent test of answer accuracy was published. Pre-built definitions can also pull firms toward a vendor's view of a metric, and a mapping step that routes unsure matches to experts is only as good as the experts' time to check them.",
+   "watch": [
+    "The January 2027 launches of Genie for manufacturing, retail and healthcare, which will show whether the industry packages are a real product line.",
+    "Whether Databricks publishes pricing or accuracy results from the benchmark questions for the financial services engines."
+   ],
+   "ask": [
+    "Which metric definitions does our agent use for arrears, defaults and prepayments, and who signs them off?",
+    "Does the supplier ship benchmark questions with known answers that we can run before go-live and after every change?"
+   ],
+   "soWhat": "The useful idea here is not the vendor but the shape: agreed metric definitions, owned by the firm, with test questions that have known answers. Write that into requirements for any agent that answers questions about pool or investor data, and require read-only access unless a human approves an action.",
+   "sources": [
+    {
+     "title": "Databricks launches Genie for Financial Services to tie AI agents to a firm's own data",
+     "publisher": "SiliconANGLE",
+     "url": "https://siliconangle.com/2026/12/10/databricks-launches-genie-for-financial-services-to-tie-ai-agents-to-a-firms-own-data/"
+    }
+   ],
+   "background": [
+    {
+     "name": "Databricks",
+     "about": "A US company selling a cloud platform for storing, processing and analysing data and building AI on it. It raised $5 billion at a $190 billion valuation in August and says it has more than 2,000 financial services customers, including nine of the ten largest global banks.",
+     "source": {
+      "publisher": "SiliconANGLE",
+      "url": "https://siliconangle.com/2026/12/10/databricks-launches-genie-for-financial-services-to-tie-ai-agents-to-a-firms-own-data/"
+     }
+    },
+    {
+     "name": "Genie",
+     "about": "Databricks' family of AI agents that answer business questions from a firm's data in plain language. The financial services package adds pre-built definitions and test questions for banks, insurers and investment firms. It is new, and accuracy has not been independently tested.",
+     "source": {
+      "publisher": "SiliconANGLE",
+      "url": "https://siliconangle.com/2026/12/10/databricks-launches-genie-for-financial-services-to-tie-ai-agents-to-a-firms-own-data/"
+     }
+    },
+    {
+     "name": "Anti-money laundering (AML)",
+     "about": "The checks banks and lenders must run to spot and report money from crime, alongside know-your-customer identity checks. Consumer lenders and servicers across Asia carry the same duties, which is why AML is a common early target for AI tools."
+    },
+    {
+     "name": "SiliconANGLE",
+     "about": "A US technology news site covering enterprise software and AI. Its account here draws on Databricks' own announcement and blog; it quotes no outside critics, so the claims are the company's.",
+     "source": {
+      "publisher": "SiliconANGLE",
+      "url": "https://siliconangle.com/2026/12/10/databricks-launches-genie-for-financial-services-to-tie-ai-agents-to-a-firms-own-data/"
+     }
+    }
+   ]
   }
  ]
 }
