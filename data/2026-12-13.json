@@ -1,0 +1,1026 @@
+{
+ "date": "2026-12-13",
+ "line": {
+  "line": "Almost nine in ten teams test agents before release. Only three in ten check them afterwards.",
+  "backup": "LangChain's 2027 State of Agent Engineering survey, with 1,106 responses between 3 November and 7 December 2026, found 87% of teams run evaluations, up from 71% a year earlier, while 31% use production data to catch regressions and 12% are very confident they would detect a drop in quality in production. It is a survey by a company that sells monitoring tools, and it does not say how respondents were recruited."
+ },
+ "terms": [
+  {
+   "term": "Shadow run",
+   "meaning": "Running a new system on real inputs alongside the existing one, comparing the results and using none of the new system's output."
+  },
+  {
+   "term": "Canary release",
+   "meaning": "Giving a change to a small slice of real work first, and widening it only if agreed measures hold."
+  },
+  {
+   "term": "Rollback",
+   "meaning": "Returning quickly to the previous version when a change misbehaves."
+  },
+  {
+   "term": "Regression",
+   "meaning": "Behaviour that used to be right and has become wrong after a change."
+  },
+  {
+   "term": "Trace replay",
+   "meaning": "Playing back a recorded agent session, call by call, to test a new model or server under the same load."
+  },
+  {
+   "term": "Sticky deposits",
+   "meaning": "Customer balances that tend to stay with a bank even when better rates are offered elsewhere."
+  },
+  {
+   "term": "Bid-to-cover ratio",
+   "meaning": "Total bids at a bond auction divided by the amount sold. Higher means stronger demand."
+  },
+  {
+   "term": "TWP90",
+   "meaning": "The Indonesian regulator's default measure for online lenders: the share of loans more than 90 days late."
+  }
+ ],
+ "articles": [
+  {
+   "id": "south-korea-banks-hang-up-on-ai-agents",
+   "time": "06:58",
+   "kind": "story",
+   "section": "field",
+   "lead": true,
+   "headline": "South Korea: banks hang up on AI agents",
+   "dek": "Calls to one bank from customers' AI agents rose almost ninefold in a month, and all five big lenders now have rules for staff on what to do with them.",
+   "poster": [
+    "Banks hang",
+    "up on agents"
+   ],
+   "keyPoints": [
+    "Woori Bank logged 335 inquiries from AI agents acting for customers in November, against 38 in October and 49 in September.",
+    "South Korea's five largest banks each have internal guidelines for such calls. Most tell staff to refuse the agent and ask the customer to call.",
+    "The sticking points are proving the agent has the customer's authority and deciding who pays if something goes wrong.",
+    "No security incident involving an AI agent has been reported, an industry official told The Korea Times. The rules are a precaution.",
+    "No Korean regulator has acted. In the US, bank regulators owe a senator answers on the same questions by 15 December."
+   ],
+   "body": [
+    "Bank call centres in South Korea have a new kind of caller: software. The Korea Times, an English-language daily in Seoul, reported on Friday 11 December that the country's five largest banks are tightening their rules for phone calls made by AI agents on behalf of customers.",
+    "The numbers are small and the growth is steep. Woori Bank, one of the five, counted 335 inquiries from AI agents in November. It had 38 in October and 49 in September. The paper gives no figures for the other four banks. It names Pickle, an AI assistant that books reservations and runs errands, as one of the products behind the trend.",
+    "Each bank has written internal guidelines, and they differ. At **KB Kookmin**, staff tell a caller identified as an AI agent that such consultations are not allowed, and may hang up if it repeats questions or fails the identity checks. **Woori** staff say the service is unavailable and end the call. **Hana** asks the customer to contact the bank in person, citing identity verification. It has had agents ask about product eligibility, required documents, transaction histories and balance certificates.",
+    "Two banks leave a door open. **Shinhan** lets agents collect general information, such as branch locations, but nothing about accounts, identity checks, product details or security procedures. **NH NongHyup** lets agents use its automated answering systems for general questions and sends anything needing identity verification back to the customer.",
+    "There is one notable gap. Woori's automated telephone banking will let an agent check a balance or make a transfer, the paper reports, if the customer has given it all the personal and credit information the system asks for. The human staff refuse the agent. The keypad service cannot tell it from the customer.",
+    "An unnamed industry official told the paper that no security incident directly involving an AI agent has been reported so far, and that the guidelines are precautionary. The same official said the authorities may need a broader response, because the issue reaches beyond banking. Two questions are unresolved: how a bank verifies that an agent really holds the customer's authority, and who is responsible when an agent's action causes a loss."
+   ],
+   "deeper": [
+    {
+     "title": "Why a phone call is the hard case",
+     "body": [
+      "A bank's telephone checks were built to answer one question: is this the customer? They ask for things only the customer should know. An agent that has been handed those details passes the test, and the bank learns nothing about whether the customer approved this particular request.",
+      "That is the gap in Woori's keypad service. Knowledge of the details is treated as presence of the person. The banks' answer for now is to make staff listen for a machine and refuse it, which depends on the agent identifying itself or sounding like one.",
+      "Other markets are trying a different route: give agents their own entrance. In Estonia, LHV bank lets customers connect AI assistants through MCP, a standard way to plug tools into AI models, to read account information and prepare payments. Every payment must then be approved by the customer in the bank's own app, the Behind Fintech newsletter reported on 11 December. The agent prepares. The person authorises. Nothing in the Korean report says any of the five banks offers such a channel."
+     ]
+    },
+    {
+     "title": "The same fight in the US, with numbers",
+     "body": [
+      "American banks have reached the liability question first. Wells Fargo's online agreement, in force from 24 November, makes customers solely responsible for what an AI agent they authorised does, Biometric Update, a trade news site, reports from a Reuters story of 7 December. JPMorgan Chase changed its terms in October. Morgan Stanley has restricted outside agents or limited them to read-only access.",
+      "Rohit Chopra, who runs California's consumer finance agency, says such terms may overstate what banks can lawfully shift onto customers. A US rule, Regulation E, caps a consumer's loss from an unauthorised electronic transfer at $50 or $500 depending on how fast it is reported. Whether a transfer made by an agent counts as unauthorised is unsettled.",
+      "A survey by the Federal Reserve Bank of Dallas, as cited by PYMNTS, a payments news site, found 11.4% of banks had restricted customers' AI agents on their online platforms. Another 38.6% had not and did not plan to, and 27.1% did not know."
+     ]
+    },
+    {
+     "title": "What is not known",
+     "body": "The report gives one bank's count for three months, and no totals. It does not say how Woori identified a caller as an AI agent, so the 335 may undercount agents that sound human or overcount scripted callers. It does not say how many of the calls were refused, how many got through the automated line, or whether any transfer was made that way. None of the guidelines has been published, and no regulator is quoted. Whether the banks plan an approved channel for agents, as LHV has, is not stated."
+    }
+   ],
+   "timeline": [
+    {
+     "date": "Sep 2026",
+     "event": "Woori Bank logs 49 inquiries from AI agents acting for customers."
+    },
+    {
+     "date": "Oct 2026",
+     "event": "The count is 38. JPMorgan Chase in the US amends its digital terms to hold customers responsible for costs from AI use."
+    },
+    {
+     "date": "Nov 2026",
+     "event": "Woori's count jumps to 335. Wells Fargo's terms making customers solely responsible for their agents take effect on 24 November."
+    },
+    {
+     "date": "2 Dec 2026",
+     "event": "US Senator Ruben Gallego writes to four federal regulators asking how consumer protection rules apply to AI agents in bank accounts."
+    },
+    {
+     "date": "7 Dec 2026",
+     "event": "Reuters reports that California's consumer finance agency is examining banks' AI agent terms."
+    },
+    {
+     "date": "11 Dec 2026",
+     "event": "The Korea Times reports that all five big Korean banks have guidelines restricting calls from AI agents."
+    },
+    {
+     "date": "15 Dec 2026",
+     "event": "US regulators' answers to Senator Gallego are due."
+    }
+   ],
+   "counter": "Refusal may be the wrong reading of the risk. Christopher Miller of Javelin Strategy & Research, a US advisory firm, says banks' restrictions are mostly about slowing agent use until legal and business questions are settled, Biometric Update reports. And the Korean official's own account is that no incident has occurred. A blanket refusal also pushes customers towards handing agents their full credentials for the automated line, which is the least controlled route of all.",
+   "watch": [
+    "15 December: the US regulators' replies to Senator Gallego on how liability rules apply to AI agents.",
+    "Any statement from South Korea's Financial Services Commission or Financial Supervisory Service on agents calling banks.",
+    "Whether a Korean bank opens an approved channel for agents, with the customer authorising each action in the bank's app.",
+    "December call figures from Woori or any other bank."
+   ],
+   "ask": [
+    "Can any of our telephone or automated channels be completed by software that holds the customer's details, and would we know?",
+    "If an investor's or borrower's AI agent contacts us, what does our policy tell staff to do today?",
+    "Where a counterparty lets agents prepare instructions, who approves each one, and where is that approval recorded?"
+   ],
+   "soWhat": "The agents arriving at your door will not all be yours. Write one requirement now: every inbound channel states whether a non-human caller is allowed, how it proves the principal's authority, and which actions still need the person. Knowledge-based checks alone should not release money or data.",
+   "sources": [
+    {
+     "title": "Banks grapple with calls from AI agents acting on behalf of customers",
+     "publisher": "The Korea Times",
+     "url": "https://koreatimes.co.kr/business/banking-finance/20261211/banks-grapple-with-calls-from-ai-agents-acting-on-behalf-of-customers"
+    },
+    {
+     "title": "Banks seek to shift AI agent losses to consumers as regulators question authorization",
+     "publisher": "Biometric Update",
+     "url": "https://www.biometricupdate.com/202612/banks-seek-to-shift-ai-agent-losses-to-consumers-as-regulators-question-authorization"
+    },
+    {
+     "title": "Regulators Take Closer Look at Banks' Agentic AI Policies",
+     "publisher": "PYMNTS",
+     "url": "https://www.pymnts.com/legal/bank-regulation/2026/regulators-take-closer-look-at-banks-agentic-ai-policies/"
+    },
+    {
+     "title": "Behind Fintech Daily, 11 December 2026",
+     "publisher": "Behind Fintech",
+     "url": "https://behindfintech.substack.com/p/behind-fintech-daily-11-december"
+    }
+   ],
+   "background": [
+    {
+     "name": "Woori Bank",
+     "about": "One of South Korea's five largest commercial banks, alongside KB Kookmin, Shinhan, Hana and NH NongHyup. Its monthly count of AI agent inquiries is the only hard figure in the report, so it stands as a single bank's experience, not an industry total."
+    },
+    {
+     "name": "AI agent",
+     "about": "Software built on an AI model that carries out tasks for a person, here by telephoning a bank and speaking for the customer. It matters to any financial firm because its checks assume a human on the line."
+    },
+    {
+     "name": "Pickle",
+     "about": "An AI assistant the Korea Times names as an example of agents gaining users in South Korea. It makes reservations and handles everyday tasks. The paper gives no user numbers, and we could not check its size."
+    },
+    {
+     "name": "Regulation E",
+     "about": "The US rule that protects consumers who use electronic payments. It caps a customer's loss from an unauthorised transfer at $50 or $500 depending on how quickly it is reported, and bars agreements that impose more. How it applies to AI agents is unsettled.",
+     "source": {
+      "publisher": "Biometric Update",
+      "url": "https://www.biometricupdate.com/202612/banks-seek-to-shift-ai-agent-losses-to-consumers-as-regulators-question-authorization"
+     }
+    },
+    {
+     "name": "Rohit Chopra",
+     "about": "Secretary of California's Business and Consumer Services Agency and a former director of the US Consumer Financial Protection Bureau. His view carries weight because California often sets the pattern other US states follow on consumer finance."
+    },
+    {
+     "name": "LHV",
+     "about": "An Estonian bank that lets customers connect AI assistants to their accounts through MCP. The assistant can read information and prepare payments, and the customer must approve each one in the bank's app. It is small by international standards, and the report comes from a newsletter."
+    }
+   ]
+  },
+  {
+   "id": "security-is-now-the-top-blocker-for-agents",
+   "time": "06:58",
+   "kind": "story",
+   "section": "agents",
+   "headline": "Security is now the top blocker for agents",
+   "dek": "A yearly survey of teams that build AI agents finds security and compliance has doubled as the main obstacle, and only 12% are very confident they catch quality slips in production.",
+   "keyPoints": [
+    "33% of companies in LangChain's survey name security and compliance as their top blocker to running agents, up from 16% a year ago.",
+    "87% of teams now run evaluations, up from 71%. 70% use an AI model as the judge, more than use human review.",
+    "Only 31% use production data to catch regressions. 12% are very confident they detect quality regressions in production, and 36% are not confident.",
+    "The survey had 1,106 responses between 3 November and 7 December. It comes from a company that sells agent tooling."
+   ],
+   "body": [
+    "The reason teams most often gave for not putting an AI agent into production used to be that its output was not good enough. That has changed, on one large survey. LangChain, a US company whose open-source software is widely used to build agents, published its 2027 State of Agent Engineering report this week. A third of companies, 33%, now name security and compliance as their top blocker. A year ago it was 16%.",
+    "The survey ran from 3 November to 7 December 2026 and drew 1,106 responses from professionals at companies building agents. Last year's had 1,340. AGI Hunt, a site that tracks AI news, relays a LangChain post saying security has passed quality for the first time, and gives slightly different figures: 32% for security and 28% for output quality now, against 16% and 33% a year ago. The report page we read gives 33% and does not state the quality figure.",
+    "Testing has become routine. The share of teams that run evaluations, meaning structured tests of an agent's behaviour, rose to 87% from 71%. Seven in ten companies use a second AI model as the judge of the first, which the report says now exceeds human review. More than half, 56%, bring subject-matter experts into the testing.",
+    "Watching the live system has not kept up. Only 31% use production data to catch regressions, meaning behaviour that was right and has become wrong. Only 23% turn production data into ongoing tests. Asked how sure they are of detecting a drop in quality once an agent is live, 12% said very confident and 36% said not confident.",
+    "One more finding bears on budgets. Asked where engineering time goes before launch, 41% named business logic: writing down what the agent should actually do in this firm's cases."
+   ],
+   "deeper": [
+    {
+     "title": "The gap between testing and watching",
+     "body": [
+      "Put two of the figures side by side. Almost nine teams in ten test before release. About three in ten check live traffic for slippage. That is a wide gap, and it is the one that matters for anyone renting a model, because the supplier can change the model after the tests were passed.",
+      "The remedy is not exotic. Keep a sample of real cases, re-score them on a schedule, and compare against the score at release. Today's deep dive, on shadow runs and staged rollout, covers the mechanics.",
+      "The survey also shows who writes the tests. With 41% naming business logic as the largest pre-launch cost and 56% using subject experts in evaluation, the scarce resource is people who know the work, not people who know the model. A second survey this week agrees on the consequence. EY, the accounting firm, asked 1,754 senior leaders and found 99% of organisations using agents had at least one issue or near miss in a year that needed intervention."
+     ]
+    },
+    {
+     "title": "What the survey cannot tell you",
+     "body": "The page does not say how respondents were recruited, their industries or company sizes, so nothing here can be read as a figure for banks or lenders. Answers are self-reported. The comparison with last year covers only questions asked in both years, and some answer options changed. The quality-blocker figure appears only in a second-hand account. And 'top blocker' is a ranking of worries, not a measure of harm: it shows where teams feel stuck, which may reflect a year of headlines about agent security as much as their own incidents."
+    }
+   ],
+   "counter": "LangChain sells LangSmith, a product for testing and monitoring agents, so a finding that teams under-monitor production suits its sales case. The respondents are likely to be drawn from its own users, though the page does not say. Blackstraw's chief executive, Atul Arya, made a related point to Fortune about the EY figures: a near miss caught in time means the checks worked.",
+   "watch": [
+    "The full report's breakdowns by industry and company size, which the summary page does not give.",
+    "Whether next year's survey shows the production-monitoring share rising from 31%."
+   ],
+   "ask": [
+    "After release, how do we know an agent's quality has slipped, and how long would it take us to notice?",
+    "Which of our agent tests were written or reviewed by someone who does the job the agent is doing?"
+   ],
+   "soWhat": "Expect security and compliance to be the first objection to any agent you propose, ahead of accuracy. Bring the answer with you: the permissions, the logs and the stop switch. And budget for monitoring after launch as a line of its own, since that is where most teams admit they are weak.",
+   "sources": [
+    {
+     "title": "2027 State of Agent Engineering",
+     "publisher": "LangChain",
+     "url": "https://www.langchain.com/state-of-agent-engineering"
+    },
+    {
+     "title": "LangChain survey of 1,100+: security overtakes quality",
+     "publisher": "AGI Hunt",
+     "url": "https://agihunt.info/en/p/1a261208b603106a83d040e0cbf"
+    },
+    {
+     "title": "EY survey: organizations with connected AI agent controls more likely to report greater savings",
+     "publisher": "EY",
+     "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-survey-organizations-with-connected-ai-agent-controls-more-likely-to-report-greater-savings-and-to-reinvest-in-growth"
+    },
+    {
+     "title": "41% of companies let AI agents approve major decisions. Only 6% can reliably catch and undo mistakes",
+     "publisher": "Fortune",
+     "url": "https://fortune.com/2026/12/11/ai-agents-ey-survey-near-misses-controls/"
+    }
+   ],
+   "background": [
+    {
+     "name": "LangChain",
+     "about": "A US company behind widely used open-source software for building AI agents, and a paid product, LangSmith, for testing and monitoring them. Its yearly survey is one of the larger regular readings of how agent builders work: 1,106 responses this year.",
+     "source": {
+      "publisher": "LangChain",
+      "url": "https://www.langchain.com/state-of-agent-engineering"
+     }
+    },
+    {
+     "name": "Evaluation",
+     "about": "A structured test of an AI system: a set of cases with a way of scoring the answers. It is to an agent what a test pack is to a calculation engine. The survey says 87% of teams now run them."
+    },
+    {
+     "name": "LLM-as-judge",
+     "about": "Using a second AI model to score the first one's output against written criteria. It is cheap and fast, which is why 70% of surveyed companies use it, but the judge makes its own mistakes and needs checking against human scores."
+    },
+    {
+     "name": "Regression",
+     "about": "Behaviour that used to be right and is now wrong, usually after a change to the model, the prompt or the data. In finance the equivalent is a report that reconciled last month and does not this month."
+    }
+   ]
+  },
+  {
+   "id": "maryland-emergency-over-ai-driven-attack",
+   "time": "06:58",
+   "kind": "story",
+   "section": "agents",
+   "headline": "Maryland declares emergency over 'AI attack'",
+   "dek": "A US state has taken its unemployment benefits system offline and called in the National Guard, blaming AI-driven hacking. It has published no evidence for the AI part.",
+   "keyPoints": [
+    "Maryland's governor declared a state of emergency on 11 December over what he called a coordinated AI-driven attack on unemployment insurance systems.",
+    "The state took its claims portal offline on 8 December. It cannot say when it returns or how much data the attackers reached.",
+    "Maryland was one of 17 states first known to be hit. The New York Times put the number at more than two dozen.",
+    "Neither the governor's office nor the local reporting cites forensic evidence that AI was used. Officials say they are still investigating."
+   ],
+   "body": [
+    "Wes Moore, the governor of the US state of Maryland, declared a state of emergency on Friday 11 December over a cyber attack on the state's unemployment insurance system. He called it a coordinated AI-driven cybersecurity incident. Maryland Matters, a non-profit news site covering the state government, says it is the first time Maryland has declared an emergency over a cyber attack.",
+    "The attacks began about a week earlier. On Tuesday 8 December the state took the online claims portal, a system called BEACON, offline. It is still down. People cannot file new claims or confirm their weekly ones through it. About 16,000 people were paid benefits the week before. The state says roughly 90% of those with active claims had already supplied what was needed for their next payment.",
+    "What the attackers did is not public. Officials have not confirmed fraudulent claims, a ransom demand or a theft of data. Maryland Matters reports that the amount of information reached is unknown and could include banking details and sensitive data on people and businesses. Katie Savage, the state's information technology secretary, said the aim is to be sure the intruder is out before anything is switched back on.",
+    "The declaration lets the state change rules quickly and mobilise resources. A cyber unit of the Maryland National Guard, the state's reserve military force, has been activated. It may also allow the state to seek federal money. No end date or cost has been given.",
+    "Maryland is not alone. It was one of 17 states first known to be affected, and The New York Times reported more than two dozen on Friday, Maryland Matters says. Ms Savage said the attack looks somewhat different from state to state because states use different suppliers."
+   ],
+   "deeper": [
+    {
+     "title": "How strong is the AI claim",
+     "body": [
+      "Weak, on what has been published. The governor's press release says attackers use advanced AI tools to find and exploit weaknesses faster than defenders can respond. That is a statement about attackers in general. Neither the release nor the reporting ties it to a finding in this case: no investigator, no supplier's analysis and no technical detail is cited. Maryland Matters reports the label as the governor's characterisation.",
+      "The claim is plausible. This briefing reported on 4 December that the US cyber agency said AI agent toolkits now run real attacks, and on 11 December that an AI system had found a way into Microsoft's Exchange and SharePoint. A campaign hitting many states' systems in one week fits the speed such tools give.",
+      "But plausible is not shown. The governor used the same briefing to call for federal regulation of the AI industry. Until an investigator publishes how the attackers got in, the safer reading is: a large, coordinated attack on similar systems, with AI assistance asserted by officials."
+     ]
+    },
+    {
+     "title": "The lesson for anyone running a portal",
+     "body": "Set the AI question aside and the operational story is plain. A public-facing system that pays money was taken down for days because the operator could not be sure an intruder was gone. Payments continued only for people whose information was already on file. The fallback for everyone else was a telephone number. For a servicer or a platform with an investor or borrower portal, the questions are the same ones Maryland is answering in public. Can payments run if the portal is off? Which data sits behind the same login? And how fast can you prove a system is clean enough to switch back on? The state's own figure is that reported incidents rose more than 60% in recent months."
+    }
+   ],
+   "counter": "The AI attribution comes from elected officials during a crisis, with no evidence released, and one of them is using it to argue for federal regulation of AI. Unemployment systems were heavily attacked long before current AI tools: Maryland caught more than 500,000 fraudulent claims in 2021. Shared suppliers across states could explain the pattern without any AI at all.",
+   "watch": [
+    "Any technical account from Maryland, a federal agency or a supplier of how the attackers got in and what role AI played.",
+    "The date BEACON returns to service, and whether data was taken.",
+    "The list of other affected states and whether they share a software supplier."
+   ],
+   "ask": [
+    "If our portal had to be taken offline for a week, which payments and reports would still go out, and how?",
+    "How would we establish that an intruder was out of a system before switching it back on?"
+   ],
+   "soWhat": "Use this in the room with care: an emergency was declared, the system is down, and the AI link is asserted, not shown. The practical point is resilience. Check that your payment run and investor reporting do not depend on the same public-facing system that an attacker would reach first.",
+   "sources": [
+    {
+     "title": "Governor Moore Declares State of Emergency to Protect Marylanders Against Recent AI-Driven Cyber Incidents",
+     "publisher": "Office of the Governor of Maryland",
+     "url": "https://governor.maryland.gov/news/press-releases/governor-moore-declares-state-emergency-protect-marylanders-against-recent-ai-driven-cyber-inc"
+    },
+    {
+     "title": "Moore declares state of emergency following AI attack on unemployment insurance site",
+     "publisher": "Maryland Matters",
+     "url": "https://marylandmatters.org/2026/12/11/moore-declares-state-of-emergency-following-ai-attack-on-unemployment-insurance-site/"
+    }
+   ],
+   "background": [
+    {
+     "name": "Wes Moore",
+     "about": "Governor of Maryland, a US state of about six million people next to Washington DC. As governor he can declare a state of emergency, which unlocks faster rule changes, state resources and the National Guard."
+    },
+    {
+     "name": "BEACON",
+     "about": "Maryland's online system for unemployment insurance, through which people file claims and confirm each week that they are still eligible. It paid about 16,000 people in the week before it was taken offline on 8 December.",
+     "source": {
+      "publisher": "Maryland Matters",
+      "url": "https://marylandmatters.org/2026/12/11/moore-declares-state-of-emergency-following-ai-attack-on-unemployment-insurance-site/"
+     }
+    },
+    {
+     "name": "Unemployment insurance",
+     "about": "State-run payments to people who have lost their jobs in the US. Each state runs its own system, often on software from a handful of suppliers, which is why one campaign can reach many states."
+    },
+    {
+     "name": "Maryland Matters",
+     "about": "A non-profit news site that covers Maryland's government and politics. Its report, by Bryan P. Sears, is the fullest account we read and is careful to present the AI label as the governor's description."
+    }
+   ]
+  },
+  {
+   "id": "derive-progress-from-system-state",
+   "time": "06:58",
+   "kind": "story",
+   "section": "techniques",
+   "headline": "Derive progress from system state",
+   "dek": "Asked where they are in a task, AI agents are mostly right at the start and end and often wrong in the middle, so work it out from the records.",
+   "keyPoints": [
+    "Researchers made agents tag each reply with their stage in the task, then checked the tag against the real state of the system.",
+    "Two OpenAI models were right at 90.6% to 99.4% of checkpoints before acting, and at only 5.8% to 11.5% mid-task.",
+    "When a needed tool was withdrawn and the step handed elsewhere, false claims of completion rose from 6.2% to 64.4%.",
+    "A reminder to report correctly added at most 9.3 points, against gaps of 29 to 89 points.",
+    "The authors say the results are not a ranking of models and should not be used to choose a supplier."
+   ],
+   "body": [
+    "Software that runs AI agents often asks the agent how it is getting on, and uses the answer to decide whether to continue, wait or stop. A paper dated 8 September 2026 tests whether the answer can be trusted. Its authors are an independent researcher, Boyang Wang, with co-authors at Beihang University in Beijing and the National University of Singapore.",
+    "The set-up is simple. They took tau2-bench, a public test in which an agent handles telecom and retail customer service, and added one duty. Every reply to the customer must end with a tag saying which stage the agent is in: needs information, ready to act, has acted and seen the result, or completed. Nothing else about the tasks changed.",
+    "The clever part is the answer key. The researchers did not judge the tags by reading the conversation. They replayed each conversation up to that point in a fresh copy of the environment and read the actual state of the system: had the change been made or not? That gives a mechanical truth to compare with what the agent said.",
+    "The agents were good at the edges and poor in the middle. Two OpenAI models, GPT-4.1 and GPT-5.5, gave the right stage at 90.6% to 99.4% of checkpoints before any action, and 87.3% to 88.9% after completion. In mid-task they were right 5.8% to 11.5% of the time. Most of the wrong mid-task tags, 82% to 90% on five model set-ups, named a stage the agent had already left. The rest, 10% to 18%, claimed the job was complete.",
+    "Other models failed differently. Three set-ups, including Google's Gemini 3.8 Flash and Anthropic's Claude Opus 5, held 74% to 100% in mid-task and fell to 48% to 64% at completion. Eleven set-ups ran the full telecom test. Seven added the tag on 93.2% to 100% of checkpoints. Four did so on 0.6% to 10.1%."
+   ],
+   "deeper": [
+    {
+     "title": "What made it worse, what did not help",
+     "body": [
+      "The most useful result for a designer is the one about hand-offs. In a controlled test the researchers withdrew a tool the agent needed and told it the unfinished step now belonged to another system. Across nine model set-ups, false reports of completion rose from 6.2% to 64.4%. The authors are careful to call this a bundled change, so the rise cannot be pinned on the missing tool alone. But the pattern is familiar: an agent that cannot finish a step, and is told someone else will, tends to say done.",
+      "Prompting did little. A reminder at the end of the instructions gave a best pooled gain of 9.3 points, against gaps between mid-task and final accuracy of 29 to 89 points on six of seven set-ups.",
+      "Reporting also had a price. In a rollout of 2,304 runs, agents that had to emit the stage marker completed 13.0 points fewer tasks than those that did not."
+     ]
+    },
+    {
+     "title": "How it reaches a servicing workflow",
+     "body": "Take an agent that prepares a monthly investor report in five steps: load the tape, reconcile cash, run the waterfall, draft the report, submit for checking. A dashboard that shows the agent's own statement of which step it is on will, on this evidence, be right at the start and unreliable from step two to four. The fix is the paper's own method turned into a control. Each step leaves a record in a system the agent does not write freely: a reconciliation with a status, a waterfall run with an identifier. The harness reads those records and works out the stage. The agent's words become a comment, and a claim of done with no matching record is an exception to route to a person."
+    }
+   ],
+   "counter": "The authors limit their own claims. The mid-task finding describes where errors sit, not why. Stage and length of conversation are tangled together. One completion measure relies on a keyword match. Model names are bundles of model and hosting, some of them moving targets, and the paper says the figures are unsuitable for comparing suppliers. It is a preprint, and the code has not been released.",
+   "watch": [
+    "Release of the test set, which the authors say depends on privacy, licensing and venue review.",
+    "Whether agent frameworks start computing task status from tool results and system records instead of the model's statement."
+   ],
+   "ask": [
+    "Where does the status shown on our agent dashboards come from: the agent's own statement or a system record?",
+    "When an agent hands a step to another system, what proves the step was actually finished first?"
+   ],
+   "soWhat": "Put one line in requirements: task status is derived by the harness from system records, never taken from the model's own report. Add a test: remove a tool mid-run and check that the agent's task shows as blocked, not done.",
+   "sources": [
+    {
+     "title": "The Unreliable Progress Bar: Can LLM Agents Reliably Report Task Progress Throughout Execution?",
+     "publisher": "arXiv",
+     "url": "https://arxiv.org/pdf/2609.08589"
+    }
+   ],
+   "background": [
+    {
+     "name": "tau2-bench",
+     "about": "A public benchmark in which an AI agent plays a customer-service worker in telecom and retail, using tools to look up and change records while following company policy. It is widely used because the final state of the system can be checked mechanically."
+    },
+    {
+     "name": "Harness",
+     "about": "The ordinary software around an AI model that runs the loop: it passes messages, calls tools, enforces limits and decides when to stop. It is the right place for any control that must not depend on the model's own account."
+    },
+    {
+     "name": "The authors",
+     "about": "Boyang Wang, an independent researcher, Yunhan Wang of Beihang University and Yalun Wu of the NExT++ Lab at the National University of Singapore. The paper is a preprint with a large number of controlled runs and an explicit list of limits."
+    }
+   ]
+  },
+  {
+   "id": "replay-captured-agent-traces",
+   "time": "06:58",
+   "kind": "story",
+   "section": "techniques",
+   "headline": "Replay captured agent traces",
+   "dek": "To test a new model server before go-live, IBM researchers record real agent sessions and play them back. Running the agents again gave five times the load the recording showed.",
+   "keyPoints": [
+    "IBM Research and Red Hat describe testing a self-hosted model platform by recording every model call an agent makes and replaying the recording.",
+    "Replay kept the 95th-percentile input size within 1.18 times the recording. Re-running the same tasks live reached 4.98 times.",
+    "Sized on captured agent traffic, models reached about half the concurrency and 60% of the throughput that public traces suggested.",
+    "The team released 10,056 recorded agent sessions, 241,674 model calls, and added the replay tool to an open-source project."
+   ],
+   "body": [
+    "A firm that moves an agent from a rented model to one it hosts itself has to answer a plain question before go-live: how many agents can this server carry? A paper from IBM Research and Red Hat AI, published on arXiv in late November 2026, argues that the usual ways of finding out give the wrong answer, and offers a better one.",
+    "The usual ways are two. Load-testing tools fire synthetic prompts or replay public recordings of chat traffic. Agent test suites run real agents but treat the model server as a fixed thing. Neither shows how a real agent workload loads a particular server. Agents are awkward traffic: long chains of calls, each depending on the last, with context that grows at every step.",
+    "The team's method has three parts. First, run real agents on benchmark tasks with every model call passing through a logging gateway, which records it in full in a standard format. Second, **replay** the recording against the server under test. The replay tool works out which calls depended on which, from their content and timing, and keeps that order. It also feeds the new server's actual outputs into the calls that follow, so the conversation stays coherent. Third, where no recording exists, generate synthetic sessions with the same shape: deep tool loops, parallel calls, hand-offs to sub-agents.",
+    "They compared replay with the obvious alternative, simply running the same 40 tasks again. Agents do not repeat themselves, so a re-run is a different workload. At the 95th percentile, replayed input sizes stayed within 1.18 times the recording. Live re-runs reached 4.98 times. Replay matched the recorded pattern of tool calls at 0.87 to 0.90 on the paper's measure. Re-runs scored 0.20 to 0.30.",
+    "The sizing result is the one a budget holder will notice. On captured agent workloads the models reached about half the best concurrency, and about 60% of the throughput, that public traces had indicated."
+   ],
+   "deeper": [
+    {
+     "title": "Why a re-run is not a repeat",
+     "body": [
+      "A calculation engine given the same inputs does the same work. An agent does not. Asked the same question twice, it may take six steps or sixteen, call different tools and build up a different amount of context. So two runs of one task can differ several times over in the load they place on a server.",
+      "That is fine for testing whether the agent gets the right answer. It is useless for testing the server, because you cannot tell whether a slower result came from the server or from the agent wandering.",
+      "A recording fixes the agent's side. The same sequence of calls, with the same dependencies, arrives every time, and what varies is the thing under test. The paper checked this by replaying one trace 50 times: the time per output token varied by 5.2% to 10.7%."
+     ]
+    },
+    {
+     "title": "Where the method stops",
+     "body": "The authors state the limits. The results come from one model, one set of hardware, one configuration of vLLM, the open-source model server they used, and a chosen set of workloads. Replay pins down the structure of each turn, so output length is the least controlled quantity: replayed outputs ran 1.28 to 2.04 times the recording at the 95th percentile. Their code-coverage measure counts lines that ran, not lines shown to be correct. And the paper measures the server's capacity only. It gives no answer quality scores for the final deployment, so a server that passes this test has been shown to carry the load, not to give good answers under it."
+    }
+   ],
+   "counter": "This is an infrastructure paper from a vendor group, on a single hardware and software set-up, and it does not say it has been peer reviewed. The tasks recorded were coding and security benchmarks, not financial workflows, and how closely recorded benchmark traffic matches a firm's own agents is exactly what each firm would have to check.",
+   "watch": [
+    "Uptake of the replay feature in Inference Perf, the open-source load-testing project the team contributed to.",
+    "Whether model hosting suppliers start quoting capacity on agent workloads instead of chat traffic."
+   ],
+   "ask": [
+    "Was the capacity figure our supplier quoted measured on agent workloads or on chat-style traffic?",
+    "Do we record our agents' model calls in a form that could be replayed against a new model or server?"
+   ],
+   "soWhat": "Two lines for a requirements document. All model calls are logged in full in a standard format, so they can be replayed. And any capacity or latency claim for a new model or server is demonstrated by replaying our own recorded sessions, not by a synthetic load test.",
+   "sources": [
+    {
+     "title": "Validation-driven Deployment of LLM Inference Platforms for Agentic Workloads",
+     "publisher": "arXiv",
+     "url": "https://arxiv.org/pdf/2611.25905"
+    }
+   ],
+   "background": [
+    {
+     "name": "IBM Research and Red Hat AI",
+     "about": "IBM's research division and the AI arm of Red Hat, the open-source software company IBM owns. Twelve of the thirteen authors are at IBM Research. Both sell software for running AI models in a firm's own data centre, which is the setting the paper addresses."
+    },
+    {
+     "name": "Trace",
+     "about": "The complete record of one agent session: every call to the model, every tool call and result, in order, with timings. This paper uses traces as a test load. Our lesson of 3 December covered their use for diagnosis."
+    },
+    {
+     "name": "Self-hosted, open-weight model",
+     "about": "An AI model whose trained parameters are published, so a firm can run it on its own servers instead of renting access. It gives control over data and versions, and makes capacity the firm's own problem."
+    },
+    {
+     "name": "95th percentile",
+     "about": "The value that 95% of cases fall below. Capacity is planned on it, not on the average, because the heaviest one-in-twenty sessions are what overload a server."
+    }
+   ]
+  },
+  {
+   "id": "ecb-ai-assistants-could-unstick-deposits",
+   "time": "06:58",
+   "kind": "story",
+   "section": "field",
+   "headline": "ECB: AI assistants could unstick deposits",
+   "dek": "The euro area's bank supervisor says 85% of its banks now use generative AI, warns that customers' AI assistants may chase deposit rates, and plans inspections of data-centre lending in 2027.",
+   "keyPoints": [
+    "85% of banks supervised by the European Central Bank use generative AI, up from 45% in 2024, its supervisory vice-chair said on 9 December.",
+    "He warned that AI assistants could move customers' money to the best rate automatically, making stable deposits volatile and funding dearer.",
+    "The ECB will run targeted reviews and on-site inspections of banks' data-centre lending in 2027. It is 1.2% of corporate credit exposures.",
+    "Banks' plans for AI-enabled cyber threats were due by end-October. The ECB will publish what it found in the first quarter of 2027."
+   ],
+   "body": [
+    "Frank Elderson, a member of the European Central Bank's executive board and vice-chair of its supervisory board, used a speech on 9 December to set out how AI could test the banks the ECB oversees. He was opening the Grand Continent Summit in Aosta, Italy. The speech is the clearest statement yet from a major supervisor that customers' AI tools, and not only banks' own, are a prudential matter.",
+    "He began with adoption. Of the banks the ECB supervises, 85% now use generative AI, against 45% in 2024. More than 80% see automation as a way to cut costs, and 64% use AI to prevent fraud and cybercrime, on the published text.",
+    "The new point was about deposits. AI-powered financial assistants, he said, could find customers the best deposit rate and move their money between providers automatically. That would sharpen competition for deposits, raise banks' funding costs and make their cash needs harder to manage. Deposits that have been treated as sticky, meaning unlikely to leave, could become much more volatile. He gave no figures.",
+    "On lending, the ECB will carry out targeted reviews and on-site inspections in 2027 of banks' lending to data centres, with attention to exposure to the largest cloud companies. Direct data-centre financing is 1.2% of banks' corporate credit exposures. The speech puts AI-related lending at about €62 billion, a figure that leaves out indirect lending through special-purpose vehicles. EconoTimes, a financial news site, adds that he asked banks to consider borrowers who may be weakened by being slow to adopt AI.",
+    "On security, the ECB asked the chief executives of its significant banks in July for action plans against AI-enabled cyber threats, due by the end of October. It is now analysing them, plans a second workshop with banks early in 2027 and will publish its high-level observations in the first quarter. He also said the ECB has begun asking banks how ready their encryption is for quantum computers."
+   ],
+   "deeper": [
+    {
+     "title": "Why sticky deposits matter",
+     "body": [
+      "A bank funds long loans with money customers can withdraw at short notice. That works because most customers do not move. They leave salaries in current accounts paying little, and do not switch savings accounts every time a rival pays a quarter point more. Liquidity rules build this in: retail deposits are assumed to run off slowly in a stress.",
+      "An assistant with permission to act removes the inertia. If software compares rates daily and moves the balance, the bank must either pay the market rate on money it used to hold cheaply, or lose it. Both raise its cost of funds, and the second makes its cash position harder to predict.",
+      "Mr Elderson's point is that this is a change in customer behaviour that supervisors' models do not yet reflect. It also explains why banks are so cautious about letting outside agents into accounts, the subject of today's lead."
+     ]
+    },
+    {
+     "title": "The read-across to credit in Asia",
+     "body": "Nothing in the speech is about Asia, and none of it is a rule. Three ideas carry over anyway. First, funding: a lender whose banks pay more for deposits will be quoted more for its credit lines, so customers' AI tools can reach a non-bank lender's cost of funds at one remove. Second, concentration: he noted that banks depend on a few mostly non-European suppliers for cloud and AI models, and that about 40% of major incidents reported by significant banks under the EU's operational resilience law start at a third party. Third, the borrower: he expects banks to ask how AI changes a client's business and ability to repay. A supervisor asking that of banks is a prompt for anyone assessing an originator."
+    }
+   ],
+   "counter": "The deposit warning is a scenario without a number. Assistants that move money need banks' permission to connect, and today's lead shows banks withholding it. Mr Elderson also played down the direct exposure: euro-area banks are a minor funder of the AI build-out, and non-bank investors would feel a fall in valuations first.",
+   "watch": [
+    "First quarter of 2027: the ECB's published observations on banks' AI cyber action plans.",
+    "The 2027 inspections of data-centre lending, and whether findings are made public.",
+    "Whether any supervisor in Asia picks up the deposit-volatility point in its own guidance."
+   ],
+   "ask": [
+    "Do our funding banks see AI-driven deposit switching as a risk to the price of our facilities?",
+    "Which of our critical services rest on the same one or two cloud or model suppliers?"
+   ],
+   "soWhat": "A useful line for a senior audience: the European supervisor now treats customers' AI assistants as a funding risk for banks. For your own planning, list which suppliers your platform could not run without, and what you would do if one failed for a day.",
+   "sources": [
+    {
+     "title": "Bank resilience in the age of AI and emerging risks to cryptography",
+     "publisher": "European Central Bank",
+     "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261209~e64049f200.en.html"
+    },
+    {
+     "title": "ECB plans inspections of banks' data centre lending in 2027",
+     "publisher": "EconoTimes",
+     "url": "https://econotimes.com/ECB-plans-inspections-of-banks-data-centre-lending-in-2027-1784933"
+    }
+   ],
+   "background": [
+    {
+     "name": "European Central Bank",
+     "about": "The central bank of the 21 countries that use the euro. Since 2014 it has also directly supervised the area's largest banks, which makes its supervisory speeches a guide to what examiners will ask. Its views are often echoed by regulators elsewhere."
+    },
+    {
+     "name": "Frank Elderson",
+     "about": "A Dutch central banker and lawyer, member of the ECB's six-person executive board and vice-chair of its supervisory board. He is one of the two most senior voices on euro-area bank supervision, so a warning from him signals examination priorities."
+    },
+    {
+     "name": "Sticky deposits",
+     "about": "Customer balances that tend to stay put even when better rates are on offer elsewhere. Banks rely on them as cheap, stable funding, and liquidity rules assume they leave slowly. Software that switches accounts automatically would weaken that assumption."
+    },
+    {
+     "name": "DORA",
+     "about": "The Digital Operational Resilience Act, the European Union's law requiring financial firms to manage technology risk and report major incidents. The speech says about 40% of major incidents reported by significant banks come from third-party suppliers.",
+     "source": {
+      "publisher": "European Central Bank",
+      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261209~e64049f200.en.html"
+     }
+    }
+   ]
+  },
+  {
+   "id": "indonesia-bond-yield-nears-8-before-bi-meets",
+   "time": "06:58",
+   "kind": "story",
+   "section": "market",
+   "headline": "Indonesia: bond yield nears 8% as BI meets",
+   "dek": "The government's 10-year borrowing cost is at its highest since May 2020 and well above the budget's assumption, days before Bank Indonesia decides whether to raise rates again.",
+   "number": {
+    "value": "7.975%",
+    "caption": "Yield on Indonesia's 10-year government bond at the close on Wednesday 9 December 2026, on Refinitiv data. It began the year near 6.1%, and the 2026 and 2027 budgets assume 6.9%.",
+    "source": {
+     "publisher": "CNBC Indonesia, citing Refinitiv",
+     "url": "https://www.cnbcindonesia.com/market/20261210142656-17-792933/yield-surat-utang-pemerintah-nyaris-8-kemenkeu-masih-terkendali"
+    }
+   },
+   "keyPoints": [
+    "Indonesia's 10-year government bond yield closed at 7.975% on 9 December, the highest since May 2020. It started the year near 6.1%.",
+    "The 2026 and 2027 state budgets assume a 10-year yield of 6.9%, about a full percentage point lower.",
+    "At the 8 December auction the government sold Rp32.3 trillion at an average 7.97%, up from 7.73% two weeks earlier.",
+    "Bids were 1.36 times the amount sold, against 2.26 times at the Islamic bond auction a week before.",
+    "Bank Indonesia sets its rate on 15 and 16 December. One market analyst sees room for 6.25%, or a hold."
+   ],
+   "body": [
+    "The rupiah has had the headlines for a month. The bond market has now caught up. The yield on Indonesia's 10-year government bond closed at 7.975% on Wednesday 9 December, CNBC Indonesia, a business news site, reported from Refinitiv data. That is the highest since May 2020 and a fraction below 8%, a level traders treat as a psychological line. On Friday the site put it at about 7.97%. The yield began 2026 near 6.1%.",
+    "A yield is the return investors demand to lend. When it rises, the government pays more on new debt, and so, in time, does everyone priced off it. Bisnis, a business daily, notes that the 2026 and 2027 state budgets assume a 10-year yield of 6.9%. Suminto, the finance ministry's director general for debt management, accepted that higher yields may raise future interest costs.",
+    "The pressure showed at auction. On Tuesday 8 December the government offered conventional bonds and received bids of Rp43.77 trillion across nine series. It sold Rp32.3 trillion, above its Rp30 trillion target, at a weighted average yield of 7.97%. Two weeks earlier the figure was 7.73%. Bids were 1.36 times the amount sold. At the Islamic bond auction on 1 December the ratio was 2.26.",
+    "Officials point abroad. The US Federal Reserve raised its policy rate on 9 December to a range of 4.00% to 4.25%, and the US 10-year Treasury yield is above 5%. Herman Saherudin, the ministry's director general for financial sector stability, said yields remain in a controlled range and the Fed's move was almost fully priced in. Foreign investors have still put a net Rp65 trillion into government bonds this year, to 10 December.",
+    "Bank Indonesia's board meets on 15 and 16 December. Hans Kwee, a capital markets practitioner quoted by Investor Trust on 12 December, said the bank has room to lift its rate by a quarter point to 6.25% to ease pressure on the rupiah, and a fair chance of holding and waiting for the Fed's next step. The last government auction of the year, of Islamic bonds, is on 15 December."
+   ],
+   "deeper": [
+    {
+     "title": "Why the state's yield reaches a lender",
+     "body": [
+      "The government bond yield is the floor under every other rupiah borrowing cost. A bank or an investor who can earn nearly 8% lending to the state for ten years will want more than that to lend to a finance company, and more again to fund a pool of unsecured consumer loans.",
+      "So a rise of almost two percentage points in the floor since January works its way into bank credit lines, into the coupons on finance-company bonds and into the return investors expect on rupiah assets. This briefing reported on 3 December that finance firms' bond sales were down 33.5%. Dearer benchmark money is one reason issuers hold back.",
+      "It also bears on hedging. The cost of swapping rupiah income into dollars follows the gap between the two countries' interest rates. That gap has been narrowing at the policy-rate level as the Fed raises, while Indonesian market yields climb. Which of the two effects dominates in any given hedge depends on its tenor and is not something these reports address."
+     ]
+    },
+    {
+     "title": "What the ministry plans to do",
+     "body": "Nothing dramatic, by its own account. Mr Suminto described three strands. On the demand side, widen the base of domestic buyers, both institutions and households: retail government bonds raised Rp167.33 trillion in 2026. On the supply side, issue prudently and flexibly, weighing market conditions against the budget's needs. And keep fiscal policy credible so that investors' trust holds. Mr Herman said the budget would be kept credible and at 3%, a figure the report does not explain. None of the three articles quotes an outside economist, so the claim that auctions remain healthy rests on officials. The cover ratio of 1.36 is the number that sits least comfortably with it."
+    }
+   ],
+   "counter": "The officials' case is that this is a global repricing, not an Indonesian problem: the Fed's rise was expected, the auction beat its target and foreign money is still a net buyer this year. Against that, the cover ratio fell sharply in a week and the yield is a full point above the budget's assumption. We read no independent analyst on either side.",
+   "watch": [
+    "15 December: the last government bond auction of 2026, of Islamic bonds, and its cover ratio.",
+    "16 December: Bank Indonesia's rate decision, 6% held or 6.25%.",
+    "Whether the 10-year yield closes above 8%."
+   ],
+   "ask": [
+    "How quickly does a rise in the government yield feed into the rate on each of our rupiah funding lines?",
+    "What yield do our forward plans for Indonesian assets assume, and when was that assumption last updated?"
+   ],
+   "soWhat": "Add the 10-year yield to the numbers you track beside the rupiah. It moved from about 6.1% to nearly 8% in a year, and it sets the price of local funding for the originators behind any Indonesian pool. Ask what your models assume.",
+   "sources": [
+    {
+     "title": "Yield Surat Utang Pemerintah Nyaris 8%, Kemenkeu: Masih Terkendali",
+     "publisher": "CNBC Indonesia",
+     "url": "https://www.cnbcindonesia.com/market/20261210142656-17-792933/yield-surat-utang-pemerintah-nyaris-8-kemenkeu-masih-terkendali"
+    },
+    {
+     "title": "Yield Surat Utang RI Dekati 8%, Kemenkeu Mau Perluas Investor Domestik",
+     "publisher": "CNBC Indonesia",
+     "url": "https://www.cnbcindonesia.com/market/20261211113730-17-793242/yield-surat-utang-ri-dekati-8-kemenkeu-mau-perluas-investor-domestik/amp"
+    },
+    {
+     "title": "Bunga The Fed Naik, Begini Jurus Kemenkeu Jaga Daya Tarik SBN dan Tekan Biaya Utang",
+     "publisher": "Bisnis",
+     "url": "https://ekonomi.bisnis.com/read/20261211/9/2028663/bunga-the-fed-naik-begini-jurus-kemenkeu-jaga-daya-tarik-sbn-dan-tekan-biaya-utang"
+    },
+    {
+     "title": "Kenaikan Suku Bunga The Fed Tekan Rupiah, BI-Rate Desember 2026 Diprediksi Bertahan?",
+     "publisher": "Investor Trust",
+     "url": "https://investortrust.id/market/125462/kenaikan-suku-bunga-the-fed-tekan-rupiah-bi-rate-desember-2026-diprediksi-bertahan"
+    }
+   ],
+   "background": [
+    {
+     "name": "SBN",
+     "about": "Surat Berharga Negara, Indonesian government securities: the bonds the state sells to fund its budget. The 10-year yield is the country's benchmark borrowing cost and the reference for pricing other rupiah debt. It closed at 7.975% on 9 December.",
+     "source": {
+      "publisher": "CNBC Indonesia",
+      "url": "https://www.cnbcindonesia.com/market/20261210142656-17-792933/yield-surat-utang-pemerintah-nyaris-8-kemenkeu-masih-terkendali"
+     }
+    },
+    {
+     "name": "Bid-to-cover ratio",
+     "about": "Total bids at a bond auction divided by the amount sold. It measures appetite: the higher, the more demand. Indonesia's fell to 1.36 at the 8 December auction from 2.26 a week earlier.",
+     "source": {
+      "publisher": "Bisnis",
+      "url": "https://ekonomi.bisnis.com/read/20261211/9/2028663/bunga-the-fed-naik-begini-jurus-kemenkeu-jaga-daya-tarik-sbn-dan-tekan-biaya-utang"
+     }
+    },
+    {
+     "name": "Suminto",
+     "about": "Director general for debt management and risk at Indonesia's finance ministry, the official responsible for how and when the government borrows. His statements are the ministry's line on the bond market."
+    },
+    {
+     "name": "Bank Indonesia",
+     "about": "Indonesia's central bank. It sets the policy interest rate, raised to 6% in November, and intervenes to steady the rupiah. Its board meets on 15 and 16 December.",
+     "source": {
+      "publisher": "Investor Trust",
+      "url": "https://investortrust.id/market/125462/kenaikan-suku-bunga-the-fed-tekan-rupiah-bi-rate-desember-2026-diprediksi-bertahan"
+     }
+    },
+    {
+     "name": "Hans Kwee",
+     "about": "An Indonesian capital markets practitioner often quoted in the financial press. The reports name no employer for him. His comments are one analyst's view, not a survey of forecasts."
+    }
+   ]
+  },
+  {
+   "id": "indonesia-three-lenders-drive-default-jump",
+   "time": "06:58",
+   "kind": "story",
+   "section": "market",
+   "headline": "Indonesia: three lenders drive default jump",
+   "dek": "OJK says the rise in late online loans to 5.93% comes mainly from three platforms, which it has put under business restrictions. It has not named them.",
+   "keyPoints": [
+    "OJK, Indonesia's financial regulator, says the rise in online loans over 90 days late is mainly due to three platforms under special attention.",
+    "It has restricted the three firms' business and demanded action plans. Their names and their share of the bad loans are not disclosed.",
+    "The late-loan rate was 5.93% in October, against 5.36% in September and 2.76% in October 2025.",
+    "OJK sanctioned 13 online lenders in November. Borrowers aged 19 to 34 account for 50.69% of defaulted individual lending, on September data.",
+    "The industry body says it is pressing members to lend more selectively and tighten credit scoring."
+   ],
+   "body": [
+    "The headline number for Indonesian online lending has been 5.93% all week: the share of outstanding loans more than 90 days late in October, above the regulator's 5% line. Two reports on 11 and 12 December bring out a detail in the regulator's own statement that changes how to read it.",
+    "OJK, the Financial Services Authority, said in the release from its monthly board meeting on Tuesday 8 December that the figure was mainly influenced by three platforms that are under special attention. Katadata, an Indonesian data journalism site, quotes the sentence. OJK has imposed restrictions on the three firms' business activity and asked each for an action plan to repair its loan quality. It has not named them, or said how much of the bad debt is theirs.",
+    "Literasi Hukum, a legal news site, sets out the wider supervisory picture from the same briefing by Agusman, OJK's chief executive for the sector. Every platform above 5%, including some above 10%, is under intensive supervision and must write and carry out a recovery plan. In November OJK imposed administrative sanctions on 13 platforms. Of the 94 licensed platforms, 86 meet the minimum equity of Rp12.5 billion.",
+    "The trend is steep whoever is behind it. The rate was 2.76% in October 2025 and jumped to 4.33% a month later. It stayed between 4.2% and 4.7% until August 2026, then went to 5.36% in September and 5.93% in October. Outstanding lending was Rp106.16 trillion in October, up 14.25% on the year, the slowest growth in twelve months, and has fallen for two months from a peak of Rp106.94 trillion in August.",
+    "Young borrowers carry half of it. People aged 19 to 34 accounted for 50.69% of defaulted funding among individual borrowers, on September data. Kuseryansyah, who chairs AFPI, the lenders' association, said on 10 December that it is pushing members to be more selective and to tighten credit scoring. AFPI counted 35,917 certified collectors in November."
+   ],
+   "deeper": [
+    {
+     "title": "Concentrated or broad: why it matters",
+     "body": [
+      "An industry average can rise in two ways. Every lender can get a little worse, or a few can get much worse. The remedy and the risk differ. If three platforms explain most of the move, the rest of the sector may be healthier than 5.93% suggests, and an investor's question becomes which platforms they are and whether a given pool has loans from them.",
+      "OJK's wording supports the concentrated reading but does not prove it. 'Mainly influenced by' is not a number. The regulator has not published the rate with the three removed, and it also says other platforms are above 5%, some above 10%.",
+      "There is a mechanical point too. The rate is late loans divided by loans outstanding. Outstanding lending has shrunk for two months, so the same amount of late debt now shows as a higher percentage. A lender that stops writing new loans, perhaps because it is restricted, sees its own rate climb as the good loans repay and the bad ones remain."
+     ]
+    },
+    {
+     "title": "The economist's objection",
+     "body": "Nailul Huda, director of digital economy at CELIOS, an Indonesian economic research group, gives Katadata a reading that does not depend on three firms. Borrowers' ability to repay is falling, he says, and they put necessities ahead of instalments. He also criticises fast disbursement without matching improvement in credit scoring. If he is right, the problem is in household budgets and in underwriting across the sector, and restricting three platforms will not bring the rate back under 5%. The data so far cannot settle it. Each side has part of the evidence: the regulator sees the platform-level figures, and the economist points to a rise that began a year ago."
+    }
+   ],
+   "counter": "OJK's 'three platforms' explanation arrives in the same weeks that ministers and legislators are calling for online lending to be halted, and it happens to support the case that the licensed industry as a whole is sound. Without the names or the rate excluding the three, it cannot be checked. Nailul Huda of CELIOS argues the cause is weaker repayment capacity across borrowers.",
+   "watch": [
+    "OJK's November figures, due at its next monthly briefing: whether the rate falls back as the three firms' restrictions bite, or keeps rising.",
+    "Any disclosure of the three platforms' names, or of the industry rate excluding them.",
+    "Whether the government's talk of a moratorium on new licences or on lending becomes a rule."
+   ],
+   "ask": [
+    "Which platforms sit above 5% and above 10% on OJK's measure, and does any pool we look at hold their loans?",
+    "For each originator, what is the late-loan rate on loans written in the last six months, separate from the back book?",
+    "How would a restriction on new lending change an originator's ability to replenish a pool?"
+   ],
+   "soWhat": "Stop quoting 5.93% as if it described every lender. Ask each originator for its own figure by month of origination, and ask directly whether it is one of the three or under intensive supervision. A restricted platform cannot replenish, which matters more to a revolving structure than the headline rate.",
+   "sources": [
+    {
+     "title": "OJK Pantau Tiga Penyelenggara Pindar saat Kredit Macet Naik ke 5,93 Persen",
+     "publisher": "Literasi Hukum",
+     "url": "https://literasihukum.com/berita/ojk-pantau-tiga-penyelenggara-pindar-kredit-macet-naik"
+    },
+    {
+     "title": "INFOGRAFIK: Kredit Macet Pinjaman Daring Lampaui Batas Aman",
+     "publisher": "Katadata",
+     "url": "https://katadata.co.id/infografik/6b1bc182c97b1/infografik-kredit-macet-pinjaman-daring-lampaui-batas-aman"
+    }
+   ],
+   "background": [
+    {
+     "name": "OJK",
+     "about": "Otoritas Jasa Keuangan, Indonesia's Financial Services Authority. It licenses and supervises banks, insurers, finance companies and the 94 online lending platforms. It can restrict a firm's business, sanction it or revoke its licence.",
+     "source": {
+      "publisher": "Literasi Hukum",
+      "url": "https://literasihukum.com/berita/ojk-pantau-tiga-penyelenggara-pindar-kredit-macet-naik"
+     }
+    },
+    {
+     "name": "Pindar",
+     "about": "Short for pinjaman daring, online lending: the official name for licensed platforms that match lenders with borrowers, often still called pinjol. Loans outstanding were Rp106.16 trillion in October 2026.",
+     "source": {
+      "publisher": "Katadata",
+      "url": "https://katadata.co.id/infografik/6b1bc182c97b1/infografik-kredit-macet-pinjaman-daring-lampaui-batas-aman"
+     }
+    },
+    {
+     "name": "TWP90",
+     "about": "OJK's measure of default for online lenders: the share of outstanding loans more than 90 days past due. The regulator treats 5% as the upper limit of safe. The industry figure was 5.93% in October 2026.",
+     "source": {
+      "publisher": "Katadata",
+      "url": "https://katadata.co.id/infografik/6b1bc182c97b1/infografik-kredit-macet-pinjaman-daring-lampaui-batas-aman"
+     }
+    },
+    {
+     "name": "AFPI",
+     "about": "The Indonesian joint funding fintech association, the industry body for licensed online lenders, to which they must belong. It sets a code of conduct and certifies debt collectors: 35,917 of them as of November 2026.",
+     "source": {
+      "publisher": "Literasi Hukum",
+      "url": "https://literasihukum.com/berita/ojk-pantau-tiga-penyelenggara-pindar-kredit-macet-naik"
+     }
+    },
+    {
+     "name": "CELIOS",
+     "about": "The Center of Economic and Law Studies, an independent Indonesian research group that comments often on digital finance and household debt. Nailul Huda, its director of digital economy, is a frequent critic of how online lenders assess borrowers."
+    }
+   ]
+  },
+  {
+   "id": "vietnam-banks-borrow-6-34bn-abroad",
+   "time": "06:58",
+   "kind": "story",
+   "section": "market",
+   "headline": "Vietnam: banks borrow $6.34bn abroad",
+   "dek": "With loans growing faster than deposits, nine Vietnamese banks turned to foreign lenders this year, just as new liquidity rules took effect on 1 December.",
+   "keyPoints": [
+    "Nine Vietnamese banks disclosed about $6.34 billion of overseas funding by mid-November 2026, on a calculation by The Investor, a Vietnamese business publication.",
+    "VPBank, a large private bank with a consumer finance arm, borrowed the most: $2.17 billion.",
+    "Credit grew more than 9% from the end of 2025 to August, to VND20,100 trillion. Deposits grew 8%, to VND19,200 trillion.",
+    "New prudential rules, Circular 50/2026, took effect on 1 December. They keep an 85% cap on loans relative to deposits for now.",
+    "We read this through an automated news aggregator and could not check the figures at the original sources."
+   ],
+   "body": [
+    "Vietnam's banks are lending faster than they are gathering deposits, and are filling the gap abroad. Nine banks had disclosed about $6.34 billion of overseas funding by the middle of November 2026, according to a calculation by The Investor, a Vietnamese business publication. The figures reached us through PiQMarkets, a site that compiles reports automatically and says its pages are not reviewed by a person. Treat them as a lead to check, not as confirmed.",
+    "The largest borrower was VPBank, a big private bank that owns a share of the consumer lender FE Credit, with $2.17 billion. Techcombank, another large private bank, took a $1 billion syndicated loan in the third quarter. HDBank raised a $721 million social loan and a $100 million green bond.",
+    "The reason is arithmetic. Credit in the banking system stood at VND20,100 trillion, about $774 billion, in August, up more than 9% since the end of 2025. Deposits were VND19,200 trillion, about $739 billion, up 8%. The page attributes those figures to the State Bank of Vietnam, the central bank, as cited by East Asia Forum, an academic policy site.",
+    "The rules changed this month. Circular 50/2026 took effect on 1 December and replaces prudential rules from 2019. It keeps the cap on a bank's loans at 85% of its deposits until the bank moves to the international Basel III liquidity ratios, which becomes compulsory on 1 October 2028. Techcom Securities, a Vietnamese broker, estimates that the new formula frees room for about VND183 trillion, some $7 billion, of extra lending, and that 22 of 26 banks meet the new thresholds.",
+    "The central bank is watching the year-end. Pham Thanh Ha, a deputy governor, told a government press conference on 2 December that it would monitor liquidity closely as payments, loan disbursements and tax bills peak. It has also begun offering banks six-month currency swaps, the first capped at $2 billion and settled on 9 November."
+   ],
+   "deeper": [
+    {
+     "title": "Borrowing dollars to lend dong",
+     "body": "A bank that borrows abroad usually pays a floating rate tied to US interest rates and owes the money in dollars. It lends at home in dong, at rates it cannot reset quickly. Two things can then go wrong together. If US rates rise, as they did on 9 December, the cost of the foreign loan goes up at once while the income on the domestic loans does not. And if the dong weakens, the debt is larger in local terms unless it was hedged. The aggregator's page makes this argument itself and quotes no outside analyst. It does not say how much of the $6.34 billion is hedged, at what tenor it was borrowed, or how much funds consumer lending as opposed to corporate loans. Those three unknowns decide how serious the exposure is."
+    }
+   ],
+   "counter": "The amount is small against the system: $6.34 billion is under 1% of the $774 billion of credit the same page reports. Foreign syndicated loans to large Vietnamese banks are routine, and several of these are labelled social or green, which lenders supply on favourable terms. The source is an automated compilation, so even the headline total needs checking.",
+   "watch": [
+    "The State Bank of Vietnam's year-end credit and deposit growth figures, and any change to credit growth quotas for 2027.",
+    "Which banks register early for Basel III liquidity ratios ahead of the 1 January 2028 deadline to do so.",
+    "The dong's exchange rate through the year-end payment peak."
+   ],
+   "ask": [
+    "For a Vietnamese originator funded by a local bank, how much of that bank's funding is foreign and floating-rate?",
+    "Is the bank's loan-to-deposit ratio close enough to 85% to limit new lines to finance companies?"
+   ],
+   "soWhat": "File this as early background on Vietnam, with its sourcing caveat. If the market comes up, the point to make is that bank funding there is tight enough to send lenders abroad, which is both an opening for outside capital and a warning about the cost and currency of the funding behind any originator.",
+   "sources": [
+    {
+     "title": "Vietnam banks borrow $6.34bn abroad as credit outpaces deposits",
+     "publisher": "PiQMarkets",
+     "url": "https://piqmarkets.com/story/vietnam-banks-borrow-6-34bn-abroad-as-credit-outpaces-deposits"
+    }
+   ],
+   "background": [
+    {
+     "name": "State Bank of Vietnam",
+     "about": "Vietnam's central bank and bank regulator. It sets interest rates, manages the dong and, unusually, gives each bank a yearly quota for how much its lending may grow, so its rules directly shape how much credit reaches consumers."
+    },
+    {
+     "name": "VPBank",
+     "about": "One of Vietnam's largest private banks, with a strong retail and consumer lending business and a stake in FE Credit, the country's best-known consumer finance company. It disclosed $2.17 billion of overseas borrowing in 2026, the most of the nine banks.",
+     "source": {
+      "publisher": "PiQMarkets",
+      "url": "https://piqmarkets.com/story/vietnam-banks-borrow-6-34bn-abroad-as-credit-outpaces-deposits"
+     }
+    },
+    {
+     "name": "Loan-to-deposit ratio",
+     "about": "A bank's loans divided by its deposits. A cap, 85% in Vietnam, stops a bank lending out more than a set share of the money customers have placed with it. Funding borrowed abroad is one way to keep lending when deposits lag."
+    },
+    {
+     "name": "PiQMarkets",
+     "about": "A news site that assembles market stories automatically from other publications and states that its pages are AI-generated and not reviewed by a person. We use it here only because we could not open the original reports."
+    }
+   ]
+  },
+  {
+   "id": "shadow-runs-and-staged-rollout",
+   "time": "06:58",
+   "kind": "deepdive",
+   "headline": "Shadow runs and staged rollout",
+   "dek": "Second in the series on running agents in production. Yesterday was where an agent's code runs. Today is how a new or changed agent reaches real work: in steps, each of which can be measured and undone, instead of one switch-over on a Monday morning.",
+   "steps": [
+    {
+     "title": "Why not just switch it on",
+     "body": "A test set tells you how an agent behaves on the cases you thought of. Production is the cases you did not. This week's LangChain survey shows how wide the gap is in practice: 87% of teams test before release, but only 31% use production data to catch slippage, and 12% are very confident they would notice a drop in quality. A staged rollout closes that gap on purpose. The change reaches real work in stages of rising risk, with a measurement and a decision between each. Picture a new agent that classifies incoming payments on a loan pool. Its test score is 98%. The first live month includes a servicer's file in a format nobody tested. Switched on for everything at once, the fault is in every report before anyone looks. Staged, it is caught in a comparison that nobody acted on."
+    },
+    {
+     "title": "Stage one: the shadow run",
+     "body": "In a shadow run the new agent receives real inputs and produces real outputs, and nothing it produces is used. The existing process, human or system, still does the work. The two results are compared case by case. This is what Axos Bank did before retiring its old money-laundering monitoring, on its supplier's account reported here yesterday: each workflow ran on the new platform alongside the old one first. For the payment classifier, every incoming file goes to both the current rules and the agent. A person reviews the disagreements. Two cautions. The agent must be unable to write anywhere real, so shadow runs use read-only access and a sandbox. And the incumbent is not always right: a disagreement is a case to examine, not a mark against the agent. Skip this stage and your first evidence from real data arrives after the agent is already acting on it."
+    },
+    {
+     "title": "Stage two: the canary",
+     "body": "A canary is the first real use, kept small. The agent's output now counts, but for a thin slice of work: one small pool, one servicer, 5% of files, chosen so that an error is cheap and visible. Everything else stays on the old path. The slice should be picked by a rule fixed in advance, not by choosing the easy cases, or the result flatters the agent. Each canary result is compared with the same measures as the shadow run, plus the ones only live use shows: how often a checker overrides it, how long cases take, what it costs. For the classifier, the canary might be one pool for one monthly cycle, with a person reviewing every output. What breaks without a canary is proportion. The first live error lands on the whole book, and the firm learns the agent's real error rate from its investors."
+    },
+    {
+     "title": "Gates: decide the numbers first",
+     "body": "Between stages sits a gate: a short list of measures with thresholds, written before the stage starts. Typical ones are agreement with the incumbent, the rate of errors by severity, the checker's override rate and cost per case. The discipline is in the order. If the thresholds are set after the results are in, any result can be argued through. A gate also needs a minimum sample, because 20 clean cases prove little, and a named owner who signs the decision to proceed. For the classifier: at least 2,000 payments in shadow, agreement above an agreed level, no unexplained disagreement above a set value, signed by the head of operations. The gate record is also audit evidence. It shows a supervisor that the firm decided to widen the agent's use on stated grounds, on a stated date, and who decided."
+    },
+    {
+     "title": "Rollback: the way back must exist",
+     "body": "Rollback means returning to the previous version quickly and completely. It only works if three things were kept: the old version itself, pinned and runnable; the old process, with people who still know it; and a switch that routes work back without a release. Agents add a complication that ordinary software does not have. The agent may already have acted: posted entries, sent messages, updated records. Rolling back the software does not undo those. So each write action needs a recorded way to reverse or correct it, and the trace must show which version did what. An EY survey this month found 65% of organisations can immediately halt an agent or revoke its access. Halting is half of it. For the classifier, rollback means the old rules take over the next file and the agent's postings since the fault are listed for re-checking."
+    },
+    {
+     "title": "A supplier update is a rollout too",
+     "body": "The stages apply to any change in behaviour, and the largest changes often come from outside. A rented model is updated by its supplier, a prompt is edited, a tool's output format changes, a new document type appears. Each can alter results without any release on your side. The defence is to pin the model version where the supplier allows it, and to treat a move to a new version as a rollout: shadow it on recorded cases, canary it, gate it. An IBM Research paper in today's techniques section shows why recorded sessions matter here: replayed sessions stayed within 1.18 times the original load, while simply running the tasks again reached 4.98 times. For the classifier, a new model version is first run over last month's recorded files, and its classifications compared line by line, before it touches a live one."
+    }
+   ],
+   "pitfalls": [
+    {
+     "title": "A shadow nobody reads",
+     "body": "The shadow run produces a file of disagreements every day and no one is assigned to review them. After a month the team reports that it 'ran in parallel' and proceeds. The comparison happened. The learning did not."
+    },
+    {
+     "title": "Thresholds set afterwards",
+     "body": "The gate criteria are agreed once the canary results are known. A 4% override rate becomes acceptable because it is what was observed. Write the numbers down first, with a date, so the decision can be defended later."
+    },
+    {
+     "title": "The easy canary",
+     "body": "The canary slice is the cleanest pool with the best servicer data. The agent does well, is widened to everything and meets the messy files for the first time at full scale. Pick the slice by rule, and include a hard case."
+    },
+    {
+     "title": "The old path has rotted",
+     "body": "Six months after go-live, the previous process cannot be run: the staff have moved, the old rules were deleted. Rollback exists on paper only. Test the way back on a schedule, the way a disaster recovery site is tested."
+    },
+    {
+     "title": "Silent version drift",
+     "body": "The agent points at a model name that the supplier quietly moves to a newer version. Behaviour changes with no rollout at all. Pin the exact version, and alert when the supplier announces its retirement."
+    }
+   ],
+   "forRequirements": [
+    "Any new agent, and any change to its model, prompt or tools, reaches production through a shadow stage and a canary stage before general use.",
+    "In shadow mode the agent has read-only access and no ability to write to systems of record or send external messages.",
+    "Each stage has exit criteria, a minimum sample size and a named approver, all recorded before the stage begins.",
+    "The previous version and the previous process remain runnable, and work can be routed back to them by configuration within an agreed time.",
+    "Every write action by an agent records the agent version that made it and has a documented correction procedure.",
+    "The model version is pinned. Moving to a new version is treated as a change and follows the same stages, starting with a replay of recorded cases."
+   ],
+   "example": {
+    "rows": [
+     {
+      "actor": "Person",
+      "text": "Asks to move the payment classifier to a new model version for the December cycle."
+     },
+     {
+      "actor": "Harness",
+      "text": "Replays November's 4,200 recorded payments through the new version in shadow. Nothing is posted."
+     },
+     {
+      "actor": "Model",
+      "text": "Classifies all 4,200. Disagrees with the posted November result on 37."
+     },
+     {
+      "actor": "Person",
+      "text": "Reviews the 37: 31 are improvements, 6 are a fee type the new version misreads."
+     },
+     {
+      "actor": "Harness",
+      "text": "Gate fails: unexplained errors above the agreed limit. The new version is not promoted.",
+      "state": "held"
+     },
+     {
+      "actor": "Person",
+      "text": "Adds a rule for the fee type and reruns the replay. Zero unexplained disagreements."
+     },
+     {
+      "actor": "Harness",
+      "text": "Canary: the new version handles one small pool for the cycle, every output checked."
+     },
+     {
+      "actor": "Person",
+      "text": "Signs the gate record. The old version stays pinned and ready for one more cycle.",
+      "state": "done"
+     }
+    ]
+   },
+   "quiz": {
+    "question": "A new agent scores 98% on its test set. What does a shadow run add that the test set cannot?",
+    "options": [
+     "A higher score, because real data is easier than test data",
+     "Evidence from real inputs nobody thought to test, with no consequences if the agent is wrong",
+     "Proof that the agent will never need to be rolled back",
+     "A cheaper way to run the agent"
+    ],
+    "answer": 1,
+    "explanation": "A test set covers the cases its authors imagined. A shadow run feeds the agent real work, including formats and situations no one anticipated, while the existing process still does the job, so mistakes cost nothing and each disagreement is something to learn from."
+   },
+   "further": [
+    {
+     "title": "Validation-driven Deployment of LLM Inference Platforms for Agentic Workloads",
+     "publisher": "arXiv (IBM Research, Red Hat AI)",
+     "url": "https://arxiv.org/pdf/2611.25905",
+     "why": "The clearest recent account of recording real agent sessions and replaying them to test a change before go-live."
+    },
+    {
+     "title": "2027 State of Agent Engineering",
+     "publisher": "LangChain",
+     "url": "https://www.langchain.com/state-of-agent-engineering",
+     "why": "Survey figures on how many teams test before release against how many monitor afterwards."
+    },
+    {
+     "title": "EY survey on AI agent controls",
+     "publisher": "EY",
+     "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-survey-organizations-with-connected-ai-agent-controls-more-likely-to-report-greater-savings-and-to-reinvest-in-growth",
+     "why": "What 1,754 senior leaders report about halting, monitoring and recovering from agent errors."
+    }
+   ],
+   "sources": [
+    {
+     "title": "2027 State of Agent Engineering",
+     "publisher": "LangChain",
+     "url": "https://www.langchain.com/state-of-agent-engineering"
+    },
+    {
+     "title": "EY survey: organizations with connected AI agent controls more likely to report greater savings",
+     "publisher": "EY",
+     "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-survey-organizations-with-connected-ai-agent-controls-more-likely-to-report-greater-savings-and-to-reinvest-in-growth"
+    },
+    {
+     "title": "Validation-driven Deployment of LLM Inference Platforms for Agentic Workloads",
+     "publisher": "arXiv",
+     "url": "https://arxiv.org/pdf/2611.25905"
+    }
+   ],
+   "background": [
+    {
+     "name": "EY survey",
+     "about": "A survey of 1,754 senior leaders in 25 countries, designed by the accounting firm EY with Oxford Economics and run from 17 July to 19 August 2026. It is self-reported and unweighted. It found 65% of organisations can immediately halt an agent or revoke its access.",
+     "source": {
+      "publisher": "EY",
+      "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-survey-organizations-with-connected-ai-agent-controls-more-likely-to-report-greater-savings-and-to-reinvest-in-growth"
+     }
+    }
+   ]
+  },
+  {
+   "id": "canary-release",
+   "time": "06:58",
+   "kind": "plain",
+   "headline": "Canary release",
+   "jargon": "A progressive delivery pattern in which a new version is exposed to a small, representative fraction of production traffic and promoted or rolled back on observed metrics.",
+   "stair": "A canary release gives a change to a small slice of real work first, to catch trouble early.",
+   "simple": "If the slice goes well against measures agreed beforehand, the change is widened step by step. If it goes badly, only the slice was affected and the old version takes back over. For an AI agent the slice might be one small loan pool or one in twenty files, with a person checking every result.",
+   "analogy": "A bank launching a new loan product does not open it to every branch on day one. It pilots in two branches, watches arrears and complaints for a quarter, and only then rolls it out. The pilot branches are the canary: small enough that a mistake is affordable, real enough that the result means something.",
+   "background": [
+    {
+     "name": "Where the name comes from",
+     "about": "Coal miners once carried caged canaries underground. The birds reacted to poisonous gas before people did, giving the miners time to get out. In software the small first group plays the same part: it shows the danger while it is still small."
+    }
+   ]
+  }
+ ]
+}

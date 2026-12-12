@@ -1,6 +1,27 @@
 {
   "days": [
     {
+      "date": "2026-12-13",
+      "poster": [
+        "Banks hang",
+        "up on agents"
+      ],
+      "headline": "South Korea: banks hang up on AI agents",
+      "ids": [
+        "south-korea-banks-hang-up-on-ai-agents",
+        "security-is-now-the-top-blocker-for-agents",
+        "maryland-emergency-over-ai-driven-attack",
+        "derive-progress-from-system-state",
+        "replay-captured-agent-traces",
+        "ecb-ai-assistants-could-unstick-deposits",
+        "indonesia-bond-yield-nears-8-before-bi-meets",
+        "indonesia-three-lenders-drive-default-jump",
+        "vietnam-banks-borrow-6-34bn-abroad",
+        "shadow-runs-and-staged-rollout",
+        "canary-release"
+      ]
+    },
+    {
       "date": "2026-12-12",
       "poster": [
         "Anthropic",
