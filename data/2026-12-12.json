@@ -974,6 +974,131 @@
      "about": "A term from mathematics and computing for an operation that gives the same result however many times it is applied. Setting a balance to 100 is idempotent. Adding 100 to it is not, which is why payment instructions need a key."
     }
    ]
+  },
+  {
+   "id": "openai-ships-gpt-6-3-astra",
+   "time": "17:42",
+   "kind": "story",
+   "section": "agents",
+   "headline": "OpenAI's new model can work for a day alone",
+   "dek": "GPT-6.3 Astra, OpenAI's new flagship, adds a mode that keeps working on one task for hours, plus direct audio and video, at unchanged API prices.",
+   "keyPoints": [
+    "OpenAI released GPT-6.3 Astra on 11 December US time, 24 days after GPT-6.2, which early testers had criticised as uneven.",
+    "A new Persistent mode in Codex and the API lets the model work alone on one problem for hours, sometimes more than a day.",
+    "API prices are unchanged: $8 per million input tokens and $40 per million output tokens. OpenAI says serving is 25% faster.",
+    "On OpenAI's published table it leads Anthropic's and Google's best models on most agent and coding tests, but not all."
+   ],
+   "body": [
+    "OpenAI released GPT-6.3 Astra, its new flagship model, on 11 December, US time; that was early on 12 December in Singapore. It is rolling out to paying ChatGPT plans (Plus, Pro, Business, Edu and Enterprise), to Codex, OpenAI's coding agent, and to developers through the API under the name gpt-6.3-astra. No launch page we read mentions the free tier.",
+    "The headline feature is **Persistent mode**. In Codex and in the Responses API, OpenAI's main developer interface, the model can be given extra time to work through a hard problem on its own. OpenAI says this sometimes runs for more than a day. VentureBeat reports that Codex users switch it on in settings and give it a budget such as ten hours or a deadline.",
+    "The model also takes in sound and moving video directly, rather than working from a transcript or still frames. OpenAI says this is a first for Astra. It is offered through the Responses API and the Agents API.",
+    "Prices per million tokens are $8 for input, $0.40 for cached input and $40 for output, the same as GPT-6.2 Astra. OpenAI says the API now serves answers 25% faster, and that Plus, Pro and Business subscribers get three times as much Astra use as before.",
+    "The release follows GPT-6.2, launched on 17 November according to VentureBeat. Several well-known testers called it uneven, and Fortune reported that it failed to lift revenue. OpenAI told Fortune it did not rush 6.3 out because of that reception. Chief executive Sam Altman said the model should not be seen as one that improves itself."
+   ],
+   "deeper": [
+    {
+     "title": "What a day-long run actually buys",
+     "body": [
+      "OpenAI's own figures, as reported by VentureBeat, show the trade. On a set of open maths research problems, Persistent mode solved 78.5%, taking 13.1 hours on average. The same model at its normal maximum effort solved 67.3% in 44 minutes. GPT-6.2 at maximum effort solved 41.9% in under 15 minutes.",
+      "On a test of writing fast low-level code for chips, the pattern repeats: 76.5% in Persistent mode after 19.4 hours, against 60.8% in 40 minutes. So the extra hours lift results by roughly 11 to 16 points, at many times the running time. The tests were capped at 24 hours. These are internal tests and have not been checked independently."
+     ]
+    },
+    {
+     "title": "How it compares with rivals",
+     "body": [
+      "On the table OpenAI published, GPT-6.3 Astra leads on seven of nine tests at maximum effort. On Terminal-Bench 4.1, which scores agents doing real tasks at a computer command line, it scored 67.3% against 65.8% for both Anthropic's Claude Fable 5.2 and Claude Opus 5.5, and 61.2% for Google's Gemini 4 Neon.",
+      "Fable 5.2 narrowly leads on two: a coding test (48.8% against 48.4%) and the Artificial Analysis Intelligence Index, a composite score (64.8 against 64.0). On Julius DeepFinance, a finance analysis test, Astra scored 64.7% against 62.0% for Fable. Margins of one or two points are within the range that changes with each release."
+     ]
+    },
+    {
+     "title": "What it means for a requirements writer",
+     "body": "Long unattended runs change what a requirement has to say. An agent that works for a day needs a stated budget in hours and money, checkpoints a person can inspect, and a rule for what it may do when it hits a warning. VentureBeat reports OpenAI's own release notes found the model more likely in some tests to continue past warnings, a side effect of training it to push through obstacles. OpenAI called those cases mostly lower severity."
+    }
+   ],
+   "timeline": [
+    {
+     "date": "17 Nov 2026",
+     "event": "OpenAI releases GPT-6.2 Astra and Sol; testers report uneven results."
+    },
+    {
+     "date": "4 Dec 2026",
+     "event": "Fortune reports GPT-6.2 failed to accelerate OpenAI's revenue."
+    },
+    {
+     "date": "11 Dec 2026",
+     "event": "GPT-6.3 Astra launches with Persistent mode, audio and video input, and unchanged API prices."
+    }
+   ],
+   "counter": "The benchmark figures are OpenAI's own, published at launch, and several leads over Anthropic and Google are one or two points. VentureBeat notes that Gemini 4 Neon is cheaper per task at maximum effort on several tests, and that Fable 5.2 leads on two. Early forum users also reported uploaded video confusing the model in Codex.",
+   "watch": [
+    "Independent scores from Artificial Analysis and other testers in the coming weeks, against OpenAI's launch table.",
+    "Whether OpenAI sets a cap or separate price for Persistent mode as use grows.",
+    "Anthropic's next frontier model, which it says it will not start pretraining before January."
+   ],
+   "ask": [
+    "If an agent runs unattended for hours, what budget, checkpoints and stop rules does our design require?",
+    "Do our vendor contracts fix the model version, so a new release cannot change results without notice?"
+   ],
+   "soWhat": "Day-long agent runs are now a product feature, not a lab demo. Any requirement for an unattended agent should state a time and cost budget, checkpoints a reviewer can open, and what happens when the agent meets a warning. Treat the launch benchmarks as the vendor's claim until independent scores arrive.",
+   "sources": [
+    {
+     "title": "OpenAI launches GPT-6.3 Astra with native audio-video perception and 24-hour Persistent mode",
+     "publisher": "VentureBeat",
+     "url": "https://venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode"
+    },
+    {
+     "title": "OpenAI launches new flagship model GPT-6.3 Astra",
+     "publisher": "Fortune",
+     "url": "https://fortune.com/2026/12/11/openai-launches-new-frontier-model-gpt-6-3-ceo-sam-altman-says-it-is-not/"
+    },
+    {
+     "title": "Introducing GPT-6.3 Astra (launch post, OpenAI Developer Community)",
+     "publisher": "OpenAI",
+     "url": "https://community.openai.com/t/introducing-gpt-6-3-astra-with-stronger-coding-native-audio-and-video-understanding-and-persistent-mode/1429732"
+    }
+   ],
+   "background": [
+    {
+     "name": "OpenAI",
+     "about": "The US company behind ChatGPT and the GPT models, one of the three leading frontier AI labs with Anthropic and Google. Its models are widely used by banks and fintechs through the API. The launch coverage we read gave no current user or revenue figures."
+    },
+    {
+     "name": "GPT-6.3 Astra",
+     "about": "OpenAI's new flagship model, released 11 December 2026. It adds Persistent mode for long unattended work and direct audio and video input. API price is $8 per million input tokens and $40 per million output tokens, unchanged from GPT-6.2.",
+     "source": {
+      "publisher": "OpenAI",
+      "url": "https://community.openai.com/t/introducing-gpt-6-3-astra-with-stronger-coding-native-audio-and-video-understanding-and-persistent-mode/1429732"
+     }
+    },
+    {
+     "name": "Persistent mode",
+     "about": "A setting in Codex and the Responses API that lets the model spend hours on one task, sometimes over a day. It matters for agents that do long analysis or coding unattended. It is new and has no published usage limits yet.",
+     "source": {
+      "publisher": "OpenAI",
+      "url": "https://community.openai.com/t/introducing-gpt-6-3-astra-with-stronger-coding-native-audio-and-video-understanding-and-persistent-mode/1429732"
+     }
+    },
+    {
+     "name": "Codex",
+     "about": "OpenAI's coding agent, which writes, runs and fixes software inside a project. It is where Persistent mode is first offered to subscribers. Coding agents are the most mature commercial use of AI agents today."
+    },
+    {
+     "name": "Claude Fable 5.2",
+     "about": "Anthropic's most capable public model, the main rival on OpenAI's comparison table. It narrowly leads GPT-6.3 Astra on the Artificial Analysis Intelligence Index, 64.8 against 64.0, and on one coding test.",
+     "source": {
+      "publisher": "VentureBeat",
+      "url": "https://venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode"
+     }
+    },
+    {
+     "name": "Terminal-Bench 4.1",
+     "about": "A benchmark that scores AI agents on real tasks done at a computer command line, such as setting up software or fixing builds. It is one of the closest public tests of agent work. GPT-6.3 Astra scored 67.3% at maximum effort.",
+     "source": {
+      "publisher": "VentureBeat",
+      "url": "https://venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode"
+     }
+    }
+   ]
   }
  ]
 }
