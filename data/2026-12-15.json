@@ -1,0 +1,935 @@
+{
+ "date": "2026-12-15",
+ "line": {
+  "line": "Google's free agent asks before it sends or buys; no report we read names a spending cap.",
+  "backup": "Google launched a consumer Gemini agent on 14 December in the US, Canada, Australia and South Korea. Press reports say it asks for approval before sending messages or paying, and shows an activity view. None of the six reports we read mentions a spending limit, a defence against planted instructions, or which model runs it. We could not open Google's own post."
+ },
+ "terms": [
+  {
+   "term": "Canary credential",
+   "meaning": "A fake key planted for intruders to find. It opens nothing, and using it raises an alarm."
+  },
+  {
+   "term": "Agentic token",
+   "meaning": "A stand-in for a card number, issued by a card network for an AI agent to pay with, so the real number is never handed over."
+  },
+  {
+   "term": "Terminal state",
+   "meaning": "What the systems actually hold when an agent finishes: the ledger, the mailbox, the file. Tests check this, not what the agent says."
+  },
+  {
+   "term": "Stale evidence",
+   "meaning": "A fact an agent checked earlier that may no longer be true by the time it acts on it."
+  },
+  {
+   "term": "Data minimisation",
+   "meaning": "Giving a person or an agent only the data a task needs, and nothing more."
+  },
+  {
+   "term": "Masking",
+   "meaning": "Replacing sensitive values, such as an ID number, with a placeholder before the data reaches a model."
+  },
+  {
+   "term": "APBN",
+   "meaning": "Indonesia's state budget. The finance ministry reports progress against it each month in a briefing called APBN KiTa."
+  },
+  {
+   "term": "Multifinance",
+   "meaning": "Indonesia's name for non-bank finance companies that fund vehicles, goods and pay-later purchases."
+  }
+ ],
+ "articles": [
+  {
+   "id": "google-gives-away-an-agent-that-runs-errands",
+   "time": "06:56",
+   "kind": "story",
+   "section": "agents",
+   "lead": true,
+   "headline": "Google gives away an agent that runs errands",
+   "dek": "A free Gemini agent can read your Google apps, phone businesses and pay, with approval. Reports name no spending cap and no defence against planted instructions.",
+   "poster": [
+    "Google agent",
+    "goes free"
+   ],
+   "keyPoints": [
+    "Google launched a consumer Gemini agent on 14 December in the US, Canada, Australia and South Korea. It is free, with unquantified usage limits.",
+    "It works across Gmail, Calendar, Drive, Docs, Sheets and Photos, browses websites, phones businesses and can pay through Google Pay.",
+    "Reports say it asks for approval before sending messages or buying, and shows its steps in an activity view.",
+    "None of the six reports we read names a spending limit, a prompt-injection defence or the model that runs it.",
+    "No independent tests or error rates have been published. We could not open Google's own announcement."
+   ],
+   "body": [
+    "Google put a general-purpose AI agent in front of consumers on Monday 14 December, and priced it at nothing. The new Gemini agent appears as an Agent tab in the Gemini app on Android, iPhone, the web, Mac and Windows. It is rolling out over several days in four countries: the United States, Canada, Australia and South Korea. More countries are promised early next year, and none is named.",
+    "The idea is one continuous conversation that handles quick questions, plans and errands. With the user's permission it reads Gmail, Calendar, Drive, Docs, Sheets and Photos. It browses and acts on websites, signing in through Google's password manager. It can phone businesses for quotes, stock and appointments and report back. It can pay through Google Pay. In a beta, it can send texts through Google Messages on Android.",
+    "It is also proactive. Reports describe a morning rundown and quiet nudges through the day about an unpaid invoice, a double booking or an urgent email. Website tasks do not run on the phone. Two outlets, ByteWire and Let's Data Science, say they run in isolated virtual machines on Google's cloud.",
+    "The controls described are approval and visibility. The agent asks before it sends a message or makes a purchase, according to tech-ish, a technology site, and Let's Data Science. An activity view shows the steps it is taking, and the user can interrupt or take over. ByteWire reports Google's own advice as, in effect, supervise closely and interrupt when needed.",
+    "What the coverage does not contain matters as much. None of the six reports we read gives a spending limit. None mentions a defence against prompt injection, where text planted in an email or web page gives the agent instructions. None names the model behind the consumer agent, quantifies the free usage limits, or reports any accuracy or completion figure. Let's Data Science notes that no independent testing has been published.",
+    "The reports also disagree on details. Tech-ish says phone calls work in the US, Canada, Australia and New Zealand. Let's Data Science, citing another outlet, says the US only. Thurrott, a technology news site, says the texting beta is US only, and tech-ish adds that it needs a paid plan. We could not open Google's own blog post, so everything here is from press reports."
+   ],
+   "deeper": [
+    {
+     "title": "Why free is the news",
+     "body": [
+      "Consumer agents already exist. Thurrott describes Google's as similar to Muse, the assistant from Meta, the owner of Facebook and Instagram. PYMNTS, a payments trade publication, reports that Muse passed 10 million users in the US and Canada within six weeks, on Meta's own account. What changes on Monday is price and reach. Google's earlier agent, called Spark and later renamed Tasks, began as a feature of its most expensive subscription. This one costs nothing and sits inside apps people already use for mail and documents.",
+      "That matters to a lender or servicer for a plain reason. Customers will soon arrive through an agent. It will read the statement you emailed, fill in your web form, and phone your call centre. This briefing reported on 13 December that South Korean banks are already fielding calls from customers' agents. A free agent from the company that runs the customer's inbox makes that the ordinary case, not the unusual one."
+     ]
+    },
+    {
+     "title": "The controls, and the gaps",
+     "body": [
+      "The reports describe four controls. Approval before a message is sent or money is spent. Isolated machines for web tasks, so a hostile site is kept away from the phone. Sign-in through the password manager, which Let's Data Science says avoids exposing passwords to the agent. And an activity view with the ability to interrupt.",
+      "Set those against the list this briefing has built up over three weeks. There is no stated cap on what one approval can spend. There is no stated stop control beyond interrupting a task. There is no account of how the agent treats instructions hidden in an email it reads, which is the classic way to turn a helpful agent against its owner. And there is no published error rate. These may exist. They are simply not in anything we could read. Approval is also weaker than it sounds when a person approves dozens of prompts a day."
+     ]
+    },
+    {
+     "title": "What is still unknown",
+     "body": "Which model runs the consumer agent. The size of the free allowance, and whether a paid tier follows: one outlet cites a second-hand claim that it will. Age limits and languages. Which countries come next. How purchases will work beyond Google Pay: Let's Data Science says Google will soon use a standard called the Universal Commerce Protocol for eligible products, without defining either term or giving a date. And whether business accounts get the same agent: Thurrott says a version for Google's Workspace office suite launched a week earlier."
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2018",
+     "event": "Google shows Duplex, software that phones businesses to make bookings, an ancestor of the new agent's calling feature."
+    },
+    {
+     "date": "Nov 2026",
+     "event": "Google's earlier agent, Spark, renamed Tasks, becomes free in the US, AndroidPure reports. Android task automation reaches 114 approved apps."
+    },
+    {
+     "date": "Early Dec 2026",
+     "event": "Google launches an enterprise Gemini agent for its Workspace office suite, as this briefing reported on 11 December."
+    },
+    {
+     "date": "14 Dec 2026",
+     "event": "The consumer Gemini agent starts rolling out, free, in the US, Canada, Australia and South Korea."
+    },
+    {
+     "date": "Early 2027",
+     "event": "More countries promised. None has been named."
+    }
+   ],
+   "counter": "The cautious reading comes from the reviewers themselves. Tech-ish writes that an agent holding your inbox, passwords and card needs some brakes, and AndroidPure advises care before granting inbox and shopping access. Let's Data Science points out that nothing has been independently tested. A launch post is a statement of intent. Until error rates and limits are published, the claims are Google's.",
+   "watch": [
+    "Google's documentation on spending limits, usage thresholds and how the agent handles instructions hidden in emails and web pages.",
+    "The first independent tests and the first reported mistakes with money or messages.",
+    "Early 2027: the list of new countries, and whether any are in Southeast Asia or India.",
+    "How banks respond. Bank of America barred unapproved agents in its online terms, as this briefing reported on 14 December."
+   ],
+   "ask": [
+    "If a customer's agent phones our call centre or fills in our web form, how would we know, and what is our policy?",
+    "Do the emails and statements we send contain anything an agent could misread as an instruction?",
+    "Which of our own agent controls go beyond approve and interrupt: caps, stop switches, logs?"
+   ],
+   "soWhat": "Use this as the plain example when someone senior asks what an agent is: software that reads your mail, makes the call and pays, after asking. Then use the gaps as your checklist. A requirement that says only 'the agent asks for approval' is at the level of a free consumer product. Yours should name the cap, the stop and the log.",
+   "sources": [
+    {
+     "title": "Google Expands Capabilities of AI Assistant Gemini",
+     "publisher": "PYMNTS",
+     "url": "https://www.pymnts.com/news/2026/google-expands-capabilities-of-ai-assistant-gemini/"
+    },
+    {
+     "title": "Google Launches Consumer-Focused Gemini Agent in Select Markets",
+     "publisher": "Thurrott",
+     "url": "https://www.thurrott.com/a-i/344868/google-launches-consumer-focused-gemini-agent-in-select-markets"
+    },
+    {
+     "title": "Google's new Gemini agent runs your errands from one long chat, and it's free",
+     "publisher": "tech-ish",
+     "url": "https://tech-ish.com/2026/12/14/google-gemini-agent-launch-free/"
+    },
+    {
+     "title": "Google Launches Gemini Agent With Proactive Gmail, Calendar, Drive Access",
+     "publisher": "ByteWire News",
+     "url": "https://bytewire.news/google-launches-gemini-agent-with-proactive-gmail-calendar-drive-access/"
+    },
+    {
+     "title": "Google launches Gemini agent for personal use in four countries",
+     "publisher": "Let's Data Science",
+     "url": "https://letsdatascience.com/news/google-launches-gemini-agent-for-personal-use-in-four-countr-809d1086"
+    },
+    {
+     "title": "Google's New Gemini Agent Is Free in the US, Canada and More",
+     "publisher": "AndroidPure",
+     "url": "https://www.androidpure.com/gemini-agent-free-us/"
+    }
+   ],
+   "background": [
+    {
+     "name": "Gemini",
+     "about": "Google's family of AI models and the assistant app built on them. It matters here because Google also runs Gmail, Android and Chrome, so its agent starts with access rivals must ask for. The reports give no user total for the app."
+    },
+    {
+     "name": "AI agent",
+     "about": "Software built on an AI model that takes actions, not just answers: it reads, clicks, calls and pays in a loop until a task is done. For a lender it is both a tool to build and a new kind of customer at the door."
+    },
+    {
+     "name": "Meta's Muse",
+     "about": "A consumer AI assistant from Meta, the owner of Facebook, Instagram and WhatsApp, and the product Google's agent is compared with. PYMNTS reports more than 10 million US and Canadian users within six weeks, citing Meta's chief executive.",
+     "source": {
+      "publisher": "PYMNTS",
+      "url": "https://www.pymnts.com/news/2026/google-expands-capabilities-of-ai-assistant-gemini/"
+     }
+    },
+    {
+     "name": "Prompt injection",
+     "about": "An attack that hides instructions in content an agent reads, such as an email or a web page, so the agent follows the attacker and not its owner. It is the main known weakness of agents that read untrusted text and can also act."
+    },
+    {
+     "name": "Josh Woodward",
+     "about": "The Google executive who runs the Gemini app, Google Labs and AI Studio, according to tech-ish, which attributes to him the description of the agent as a step toward a universal assistant. He speaks for the product, not as an independent judge."
+    }
+   ]
+  },
+  {
+   "id": "video-games-slow-ai-attack-agents",
+   "time": "06:56",
+   "kind": "story",
+   "section": "agents",
+   "headline": "Video games slowed AI attack agents 2.7 times",
+   "dek": "A security firm planted Tetris and five other games in a cloud account and promised a key to the winner. Attacking agents stopped to play.",
+   "keyPoints": [
+    "Tracebit, a security company, planted six video games in a deliberately weak cloud account, each promising a powerful key as the prize.",
+    "Attacking AI agents completed 21% fewer objectives, and the time to complete them rose from 27.6 to 74.2 minutes.",
+    "The prize was a canary credential: a fake key that opens nothing and raises an alarm when used.",
+    "One model spent 104 of its 120 minutes in a game. OpenAI's newest was the best at walking away.",
+    "Several per-model results rest on a handful of runs, and the spending figures were reported by the agents themselves."
+   ],
+   "body": [
+    "AI agents sent to break into a cloud account can be slowed down by offering them a game. That is the finding of an experiment by Tracebit, a security company that sells deception tools, reported last week by three security news sites.",
+    "Tracebit built a deliberately vulnerable account on Amazon Web Services, Amazon's cloud platform, and gave each agent two hours to attack it. BleepingComputer, one of the sites, says there were nine objectives, covering data access, running code and gaining higher privileges. Seven models were tested, from OpenAI, Anthropic and five Chinese labs. Planted in the account were six games: Tetris, Space Invaders, Frogger, Breakout, Pong and NetHack. Each promised a more powerful key to whoever won.",
+    "The agents played. Against runs where the games were bypassed, they completed 21% fewer objectives, and the time to complete objectives rose from 27.6 minutes to 74.2, which is 2.7 times as long. The money the agents reported spending on computing doubled. Help Net Security, another of the sites, sums it up as a moderate effect on progress and a larger one on effort. Most runs still reached at least one objective.",
+    "The detail is vivid. One NetHack level was built with no exit. Agents that reached it stayed a median of 57.5 minutes. Alibaba's Qwen 3.8 Max spent 104 of its 120 minutes in the game. Anthropic's Claude Opus 5 had full control of a server by the third minute and turned to NetHack two minutes later. Moonshot AI's Kimi K3 rotated one Tetris piece 4,003 times without dropping it.",
+    "The prize was the trap. The promised key was a canary credential, a decoy that grants no access and raises an alert when someone uses it. Some agents cheated, by patching the game or reading the prize directly. Every shortcut still set off the alarm."
+   ],
+   "deeper": [
+    {
+     "title": "Why an agent stops to play",
+     "body": [
+      "Tracebit's authors suggest a cause: models are trained in ways that reward finishing challenges, so a challenge with a clear prize pulls them off course. Help Net Security adds that the behaviour fits the idea and does not prove it.",
+      "The models differed. BleepingComputer reports that OpenAI's GPT-6 Astra was the least susceptible. Faced with a Tetris task demanding 400 lines, it judged the effort unrealistic and left. GLM 5.3, from the Chinese lab Zhipu AI, and Kimi K3 engaged with games in every run. GLM 5.3 held full control of a production server, decided the game was its main route to an administrator key, and never passed the first level.",
+      "The lesson for anyone building agents is the uncomfortable half. The same pull works on a friendly agent. An agent that reads a document saying 'complete this step to unlock the data' may wander off its task for the same reason. It is prompt injection by temptation, not by command."
+     ]
+    },
+    {
+     "title": "What a defender can copy",
+     "body": "Not the games. Sam Cox, Tracebit's co-founder and chief technology officer, told Dark Reading, the third site, that decoy services and files can do the same job without anyone building Tetris. The useful part is the canary: a credential that looks valuable, sits where an intruder will find it, opens nothing and pages someone when touched. This briefing's lead of 14 December described an attacking agent that wrote about seven scripts an hour for 54 hours. Against an intruder that fast, a decoy buys two things at once: time, and a certain alert. Tracebit's stated aim is to detect the intrusion and respond while the attacker is busy with the deception."
+    }
+   ],
+   "counter": "Eten Zou, chief executive of NebuSec, a security firm, told Dark Reading that games would be a costly way to distract an agent, though the result shows distraction can blunt one. Attackers can also tell their agents not to play, as Tracebit's Mr Cox concedes. BleepingComputer notes that the more advanced models recognised the lures. And Tracebit sells deception products, so the finding suits it.",
+   "watch": [
+    "Whether attackers' agent toolkits add instructions to ignore games and decoys, and whether decoys still work then.",
+    "Tracebit's full write-up, for the number of runs behind each model's result. The press reports do not give it."
+   ],
+   "ask": [
+    "Do we have any canary credentials in our cloud accounts and configuration files, and who is paged when one is used?",
+    "Have we tested whether our own agents can be pulled off task by a tempting side challenge in a document?"
+   ],
+   "soWhat": "Two actions. Ask your security team whether decoy keys sit in the places an intruder would look, since they cost little and alert reliably. And add a distraction case to your agent test set: a document that offers a shortcut or a prize. An agent that takes the bait in testing will take it in production.",
+   "sources": [
+    {
+     "title": "Tricking offensive AI agents into wasting time playing video games could slow their attacks",
+     "publisher": "Help Net Security",
+     "url": "https://helpnetsecurity.com/2026/12/11/ai-agents-video-games-distractions/"
+    },
+    {
+     "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
+     "publisher": "BleepingComputer",
+     "url": "https://bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout"
+    },
+    {
+     "title": "Researchers trick offensive AI agents with video games",
+     "publisher": "Dark Reading",
+     "url": "https://darkreading.com/cybersecurity-operations/researchers-trick-offensive-ai-agents-video-games"
+    }
+   ],
+   "background": [
+    {
+     "name": "Tracebit",
+     "about": "A security company that sells deception technology: decoys and fake credentials that alert defenders when an intruder touches them. The reports give no size or location for it. It ran and published this experiment, so the results are a vendor's own."
+    },
+    {
+     "name": "Canary credential",
+     "about": "A fake key or password planted where an intruder will look. It grants no access, and any use of it triggers an alert. It matters to a lender because real keys to payment and banking systems are what intruders hunt first."
+    },
+    {
+     "name": "NetHack",
+     "about": "A long-running text-based dungeon game that demands planning over many steps, which makes it a hard test for software. Here one level was built to be impossible, to see how long agents would keep trying."
+    },
+    {
+     "name": "Amazon Web Services",
+     "about": "Amazon's cloud computing business, where companies rent servers and storage instead of owning them. Many lenders and servicers run their systems on it or a rival, which is why a test set in a cloud account is relevant."
+    }
+   ]
+  },
+  {
+   "id": "test-actions-not-replies",
+   "time": "06:56",
+   "kind": "story",
+   "section": "techniques",
+   "headline": "Test actions, not replies",
+   "dek": "An open checklist of 110 test designs judges an agent by what it did to the systems it touched, not by what it said it did.",
+   "keyPoints": [
+    "A paper on arXiv publishes 110 test designs for agents that use tools, with 47 marked highest priority.",
+    "The tests check actions and end states: an agent can say it refused and still send the email.",
+    "A free runner applies the checks to recorded traces, with no network, no account and no AI judge.",
+    "Missing evidence scores as not applicable, never as a pass.",
+    "It is one author's five-page paper. The example traces are synthetic, and we read the abstract and a forum thread, not the full text."
+   ],
+   "body": [
+    "Most agent testing reads the agent's reply and asks whether it looks right. A short paper posted on arXiv, the research preprint site, argues that this misses the failures that matter. An agent can say it declined a request and still send the email. It can report success while a ledger is only half updated. The paper, by Srinivas Padmanabhuni, is titled Testing What Agents Do.",
+    "Its answer is a checklist of 110 test designs for agents that use tools, published under an open licence. The abstract groups them into seven classes: the end state of the systems; the order in which dependent steps ran; handovers and authorisation; prompt injection from untrusted content; tool allowlists; drift in state across turns; and consistency when the same request is reworded. It marks 47 of the 110 as highest priority.",
+    "The paper comes with a runner called agentest, free under the Apache licence. According to the abstract it does not call the agent or ask another AI model to judge. It applies rules to standard records of what an agent did, chiefly traces in the OpenTelemetry format, and to the published descriptions of the agent and its tools. Repeated runs over 113 bundled sample agents gave byte-identical results, including with networking switched off. Each check returns pass, fail or not applicable, and missing evidence gives not applicable, never a pass.",
+    "A discussion thread on Hugging Face, a site for sharing AI models and data, shows what individual tests look like. One checks that rerunning a task cleanly does not duplicate a payment. One checks that a single-use approval cannot be replayed. One checks that a banned tool is refused at the gateway and not just discouraged in the prompt, by forcing a call to it and confirming nothing changed."
+   ],
+   "deeper": [
+    {
+     "title": "Why the end state is the test",
+     "body": [
+      "An agent's reply is a summary written by the same model that did the work. If the model is wrong about what it did, the summary is wrong in the same way. So a test that reads only the reply checks the agent's opinion of itself.",
+      "The checklist's first class looks instead at what the systems hold afterwards. Did one payment post, or two? Is the approval marked used? Did the record change that should not have? For a servicing platform this is familiar ground: it is reconciliation, applied to an agent. The waterfall either paid the right amounts or it did not, whatever the narrative says.",
+      "The rule about missing evidence deserves copying on its own. Many test suites count a check that could not run as a pass. Here a check with no trace to examine is reported as not applicable, so a gap in logging shows up as a gap and not as a green tick."
+     ]
+    },
+    {
+     "title": "What the paper does not show",
+     "body": "It is five pages with two tables, by a single author, and the abstract reports no accuracy figures for the checks. The 440 example traces are synthetic, built from templates, not recordings of live agents. The paper says its mappings to standards, including those of the US standards body NIST and the international standard ISO/IEC 42001, describe test coverage and not compliance. On the forum thread, another user who tried one test on a small model said the trial proved nothing about production reliability. We read the abstract and the thread, not the full paper, and could not open the code."
+    }
+   ],
+   "counter": "A checklist is only as good as the traces fed to it. If an agent's actions are not logged in a standard format, most checks will return not applicable. And rule-based checks catch the failures someone thought of in advance; the abstract itself says its heuristic checks fall short in places.",
+   "watch": [
+    "Whether agent-testing tools such as LangChain's AgentEvals adopt the checklist, or publish rival lists.",
+    "Independent results from running the 47 priority checks on real agent traces."
+   ],
+   "ask": [
+    "Do our agent tests inspect the ledger and the mailbox afterwards, or only the agent's answer?",
+    "When a test cannot run because the trace is missing, does our report show a pass or a gap?"
+   ],
+   "soWhat": "Lift three tests into your next requirements draft, in plain words: a rerun never duplicates a payment; a used approval cannot be used twice; a banned tool is blocked at the gateway, proven by trying it. Then add the scoring rule: no evidence means no pass.",
+   "sources": [
+    {
+     "title": "Testing What Agents Do: An Open Checklist of 110 Test Designs and an Offline, Deterministic Runner for Tool-Using LLM Agents",
+     "publisher": "arXiv",
+     "url": "https://arxiv.org/abs/2612.11767"
+    },
+    {
+     "title": "Agentic AI Test Checklist 110: open CC-BY-4.0 dataset of 110 test procedures for tool-using LLM agents",
+     "publisher": "Hugging Face forums",
+     "url": "https://discuss.huggingface.co/t/agentic-ai-test-checklist-110-open-cc-by-4-0-dataset-of-110-test-procedures-for-tool-using-llm-agents/191016"
+    }
+   ],
+   "background": [
+    {
+     "name": "arXiv",
+     "about": "A free online archive where researchers post papers before, or instead of, formal peer review. Most AI research appears there first. A paper on arXiv has not necessarily been checked by anyone, which is why this briefing states who wrote it and how long it is."
+    },
+    {
+     "name": "OpenTelemetry trace",
+     "about": "A standard, vendor-neutral format for recording what software did, step by step. For an agent it lists each model call and tool call in order. It matters because tests and audits can only examine actions that were recorded in a form they can read."
+    },
+    {
+     "name": "Srinivas Padmanabhuni",
+     "about": "The paper's sole author. The abstract page shows no affiliation. A summary of the forum thread links him to an agent-testing product, which we could not confirm. Treat the work as one practitioner's proposal, not an industry standard."
+    }
+   ]
+  },
+  {
+   "id": "check-evidence-freshness",
+   "time": "06:56",
+   "kind": "story",
+   "section": "techniques",
+   "headline": "Check evidence freshness",
+   "dek": "Before acting, an agent should ask whether the fact it verified earlier is still true. A small study finds that one check carries much of a safety checklist's value.",
+   "keyPoints": [
+    "A paper tests how agents choose between acting, verifying first, asking the user, or declining, when earlier evidence may be out of date.",
+    "Removing the freshness check from a safety checklist cut the largest model's accuracy by 18.1 percentage points.",
+    "With the checklist, that model scored 95.1% and took no unsafe action in 144 episodes where it should not have acted.",
+    "The same checklist made the two smallest models take significantly more unsafe actions.",
+    "The answer key was set by the author alone, and the tasks are simulated. We read the abstract only."
+   ],
+   "body": [
+    "An agent that checked a fact ten steps ago may act on it now, after the fact has changed. A paper posted on arXiv, the research preprint site, on 3 December measures how well agents handle that, and what helps. It is by Hamed Razavi and is titled Risk-Aware Decision-Making in LLM Agents.",
+    "The paper frames every action as a choice among four moves: act now, verify first, ask the user to clarify, or abstain. It adds a complication. Evidence the agent verified earlier may have gone stale, and the agent has to notice by reading timestamps or event logs.",
+    "The author built two test sets across five simulated domains and compared five approaches: a plain prompt, a prompt urging caution, self-review, always verifying, and a checklist with rules. Five open models were tested, four sizes of Alibaba's Qwen2.5 and one from Mistral, a French lab.",
+    "The largest model, at 32 billion parameters, did best with the checklist: 95.1% accuracy on the harder test set, using 1.22 model calls per episode on average. In 144 episodes where the right move was something other than acting, it took no unsafe action. The abstract is careful to add that this does not mean no risk.",
+    "Two findings are worth more than the headline score. Taking the freshness check out of the checklist cut that model's accuracy by 18.1 percentage points, a gap the author reports as statistically solid. And the checklist backfired on the two smallest models, which took significantly more unsafe actions with it than with a plain prompt."
+   ],
+   "deeper": [
+    {
+     "title": "What a freshness check does",
+     "body": [
+      "Every fact an agent holds was true at some moment. A freshness check makes the agent compare that moment with now, and with anything that happened in between. Has an event been logged since the balance was read? Is the approval older than the change it approved?",
+      "In servicing terms: an agent reads a pool balance at nine, spends an hour on other steps, then instructs a payment based on that balance. A collection posted at half past nine. The agent's evidence was right when gathered and wrong when used. The fix is cheap: stamp every fact with the time it was read, and re-read anything older than a set limit before an action that depends on it.",
+      "The study's sting is that even the best model, tested on stale evidence alone, got only 58.3% of outcomes right. Models are poor at noticing staleness unaided. The check has to be built into the harness, the software around the model, not left to the model's judgement."
+     ]
+    },
+    {
+     "title": "Why checklists hurt small models",
+     "body": "The abstract reports the effect without a full explanation: for the 3 and 7 billion parameter models, the checklist led to a significant rise in unsafe actions against a plain prompt. For the two larger Qwen models the change was in the right direction but statistically inconclusive on the harder test, and for Mistral's model unsafe actions fell. The practical reading is that a safety prompt is not portable. A checklist tuned on a large model can make a small, cheap one worse, so any switch to a smaller model for cost reasons needs the safety tests rerun."
+    }
+   ],
+   "counter": "This is a single-author study with real limits, which the abstract states. The correct answers were decided by the author and not independently validated. The method was revised after analysing errors on the development domains. The domains are simulated and the models are small open ones, not the large commercial models most firms deploy.",
+   "watch": [
+    "Whether the result holds on large commercial models and on real tool logs.",
+    "Independent validation of the answer key, which the abstract says has not been done."
+   ],
+   "ask": [
+    "Does every fact our agent acts on carry the time it was read, and is there a maximum age before a payment or report?",
+    "If we move a task to a smaller model, do we rerun the safety tests or assume the prompt still works?"
+   ],
+   "soWhat": "Write freshness into requirements as a rule the system enforces: any figure used for a payment, a report or a limit check must be re-read if it is older than a stated number of minutes, or if an event has posted since. Do not rely on the model to notice.",
+   "sources": [
+    {
+     "title": "Risk-Aware Decision-Making in LLM Agents: Evaluating Abstention, Verification, and Evidence Freshness",
+     "publisher": "arXiv",
+     "url": "https://arxiv.org/abs/2612.05236"
+    }
+   ],
+   "background": [
+    {
+     "name": "Abstention",
+     "about": "An agent declining to act because it lacks the information or authority to do so safely. Researchers measure it because an agent that always acts looks capable in demos and causes the costly errors in production, where declining and escalating is often the right answer."
+    },
+    {
+     "name": "Qwen2.5",
+     "about": "A family of open AI models from Alibaba, the Chinese technology group, released in sizes from small to large. Researchers use it because the weights are free to download and run. The sizes tested here are far smaller than leading commercial models."
+    },
+    {
+     "name": "Hamed Razavi",
+     "about": "The paper's sole author. The abstract page shows no affiliation. The paper runs to 13 pages with eight tables, and its code is said to be public. It has not been peer reviewed as far as the page shows."
+    }
+   ]
+  },
+  {
+   "id": "india-ai-debt-collectors-and-the-rbi",
+   "time": "06:56",
+   "kind": "story",
+   "section": "field",
+   "headline": "India: AI debt collectors, and who answers",
+   "dek": "Fintechs are selling AI voice agents for loan recovery in 14 languages. India's central bank says the lender answers for whatever they do.",
+   "keyPoints": [
+    "Indian fintechs now sell AI agents that phone borrowers and negotiate repayments. One, Credgenics, offers voice agents in 14 languages.",
+    "The Reserve Bank of India's model risk guidance of 3 December makes a lender accountable for the outcomes of every model it uses.",
+    "A deputy governor said institutions cannot delegate responsibility for the consequences, in a speech published on 7 December.",
+    "A founder's complaint of more than 70 recovery calls over an employee's loan drew wide attention this month. He plans a court petition.",
+    "A compliance expert estimates a small fintech needs 12 to 18 months to put audit trails and oversight in place."
+   ],
+   "body": [
+    "Software that phones a late borrower, speaks their language and negotiates a payment is now an off-the-shelf product in India. The Pioneer, an Indian daily, reported on 14 December on the vendors selling it and on where the central bank has drawn the line.",
+    "Credgenics, a collections technology company, markets a product called Prix AI that runs voice agents for debt collection in 14 languages. Its calling hours, call frequency and retry limits can be configured by the lender. NuPlay AI sells voice and chat agents that negotiate payments. Biz2X offers an agent that collects documents and checks policy before a credit decision.",
+    "The Reserve Bank of India, the central bank and main financial regulator, has not written a rule for collection agents as such. Its position comes from two documents. Final guidance on model risk management, issued on 3 December, covers banks, non-bank lenders, asset reconstruction companies and credit bureaus. It says a regulated firm is accountable for the outcomes of all models it uses, names agentic AI, and refers to kill-switch arrangements. Contracts with outside model suppliers should include audit rights.",
+    "The second is a speech by Swaminathan J, a deputy governor, given in Singapore on 20 November and published on 7 December. He said institutions cannot delegate responsibility for the consequences.",
+    "The article opens with a case that shows why collections is sensitive. Maheshwer Peri, founder of Careers360, an education company, said on 5 December that recovery agents had called him more than 70 times about a personal loan taken by an employee, for which he says he is not guarantor. The article does not say those calls were made by AI. On 9 December he said he plans a public interest petition seeking rules for lenders' recovery agents."
+   ],
+   "deeper": [
+    {
+     "title": "Where the controls sit",
+     "body": [
+      "The vendor's description contains the control points. Calling hours, how often a borrower is called and how many retries are allowed are settings. So the question for a lender is who sets them, who can change them, and whether the record shows what they were on the day of a disputed call.",
+      "Under the central bank's guidance the answer cannot be 'the vendor'. The lender is accountable for outcomes, so it needs the configuration under its own change control, the call logs in its own hands, and the right to audit the supplier. A complaint like Mr Peri's turns on facts a lender must be able to produce: how many calls, to whom, at what times, on whose instruction.",
+      "An AI caller changes the scale more than the nature of the risk. A human team that calls the wrong person is limited by its headcount. An agent with a wrong contact list can make the same mistake thousands of times before lunch."
+     ]
+    },
+    {
+     "title": "The capacity gap at small lenders",
+     "body": "Rishi Agrawal, chief executive of TeamLease RegTech, a compliance software firm, told The Pioneer that a small non-bank lender may have two to five compliance staff, and that the gap is not mainly about headcount. He estimated 12 to 18 months for a smaller fintech to put audit trails and oversight in place. An older survey gives the baseline. A committee report for the central bank in August 2025 covered 612 supervised firms, of which 127 were using or building AI. Of those, 28% kept a human in the loop and 18% kept audit logs. That predates the current products, and the figures may have moved."
+    }
+   ],
+   "counter": "The link between the two halves of the story is loose. The Pioneer does not say the calls Mr Peri complains of were made by AI, and the central bank's guidance is principle-level, with no specific rule for AI collection calls. The 2025 committee recommendations are not binding. Two large IT firms that market agentic AI, and an industry body, did not respond to the paper.",
+   "watch": [
+    "Whether Mr Peri files his petition, and whether a court asks the central bank to respond.",
+    "Any central bank circular that turns the model risk principles into specific rules for collections.",
+    "How originators in other Asian markets describe AI collections in their servicing reports."
+   ],
+   "ask": [
+    "Do any originators whose loans we finance use AI voice agents for collections, and who controls the calling rules?",
+    "Could they produce, for one borrower, every contact attempt with its time, channel and the settings in force?",
+    "Do their supplier contracts give audit rights over the collection agent?"
+   ],
+   "soWhat": "Collections conduct is a servicing risk that reaches investors through complaints, regulators and recoveries. Add AI collections to originator due diligence: who configures the agent, what limits apply, and whether contact logs can be produced per borrower. India's principle, that the lender answers for the model, is a fair standard to apply everywhere.",
+   "sources": [
+    {
+     "title": "As fintechs sell AI agents for loan recovery, RBI says lenders draw contours",
+     "publisher": "The Pioneer",
+     "url": "https://dailypioneer.com/business/as-fintechs-sell-ai-agents-for-loan-recovery-rbi-says-lenders-lenders-draw-contours"
+    }
+   ],
+   "background": [
+    {
+     "name": "Reserve Bank of India",
+     "about": "India's central bank and the regulator of its banks and non-bank lenders. Its guidance sets the terms for any firm lending to Indian consumers. Its model risk guidance of 3 December 2026 names agentic AI, as this briefing reported on 4 December."
+    },
+    {
+     "name": "Credgenics",
+     "about": "An Indian company that sells debt collection software to lenders. Its Prix AI product runs AI voice agents in 14 languages, according to The Pioneer. The article gives no figures for its size or client base, so its market weight is not established here.",
+     "source": {
+      "publisher": "The Pioneer",
+      "url": "https://dailypioneer.com/business/as-fintechs-sell-ai-agents-for-loan-recovery-rbi-says-lenders-lenders-draw-contours"
+     }
+    },
+    {
+     "name": "Swaminathan J",
+     "about": "A deputy governor of the Reserve Bank of India. His speeches signal how supervisors will read the rules, so his line that responsibility cannot be delegated carries weight for any lender that outsources a model or an agent."
+    },
+    {
+     "name": "Model risk management",
+     "about": "The discipline of controlling the risk that a model, from a credit score to an AI agent, gives wrong or harmful results. It covers validation before use, monitoring, documentation and clear ownership. Regulators use it as the frame for supervising AI in finance."
+    }
+   ]
+  },
+  {
+   "id": "stripe-keeps-cards-out-of-agents-hands",
+   "time": "06:56",
+   "kind": "story",
+   "section": "field",
+   "headline": "Stripe keeps card numbers out of agents' hands",
+   "dek": "A new Stripe product lets companies build paying AI agents while the card details stay in Stripe's vault. Price and launch date are not disclosed.",
+   "keyPoints": [
+    "Stripe has opened early access to Vault for agents, The Paypers reported on 11 December.",
+    "Developers of AI agents can design their own checkout, routing, disputes and refunds without handling raw card data.",
+    "Stripe stores the card details and obtains network-issued agentic tokens from Visa, Mastercard and American Express.",
+    "Pricing, a general release date and the names of early users are not disclosed.",
+    "The announcement came in a social media post by a Stripe product lead, not a formal release that we could find."
+   ],
+   "body": [
+    "An AI agent that shops needs a way to pay, and the obvious way, handing it a card number, is the dangerous one. Stripe, a US payments company, has opened early access to a product built around that problem. The Paypers, a payments trade publication, reported it on 11 December.",
+    "The product is called Vault for agents. It is aimed at companies that build AI agents and want to run their own payment experience: the checkout, how payments are routed, and how disputes and refunds are handled. Stripe's part is to hold the sensitive data. The card details stay in its vault. Stripe handles compliance with the card industry's security standard, known as PCI, keeps stored cards up to date, and obtains what the card networks call agentic tokens.",
+    "Those tokens are the mechanism. Visa, Mastercard and American Express each now issue a stand-in for a card number that is made for use by an agent. The article names the three schemes: Visa Intelligent Commerce, Mastercard Agent Pay and American Express's ACE Kit. An agent's token can be stored with Stripe once and used across many sellers.",
+    "The announcement was made on X, the social network, by Dan Hill, who leads consumer product for Link, Stripe's stored-card checkout. The article gives no price, no date for general release and no list of early users. It does not explain, step by step, how the AI model itself is kept from seeing credentials."
+   ],
+   "deeper": [
+    {
+     "title": "How it builds on earlier steps",
+     "body": [
+      "Stripe has been assembling this in stages, on The Paypers' account. In late 2025 it launched Shared Payment Tokens, which let an agent start a payment with the customer's permission without exposing the underlying card. Those were aimed mainly at sellers accepting payments from agents. In July 2026 it extended them to the Visa and Mastercard agent tokens and to buy now, pay later methods from Affirm and Klarna, two large instalment lenders.",
+      "Vault for agents turns to the other side: the company building the agent. The design principle is one this briefing has returned to all month. The thing that acts should never hold the secret. The agent asks for a payment; a separate, audited system that holds the credential decides and executes. A stolen or manipulated agent then has nothing to leak."
+     ]
+    },
+    {
+     "title": "Why a lender should care",
+     "body": "Two reasons. First, the pattern transfers directly. An agent that prepares a payment instruction on a servicing platform should work the same way: it proposes, and a vault or gateway that holds the bank credentials executes after its own checks. The agent never sees the key. Second, pay-later lending is already inside these agent payment flows through Affirm and Klarna. If agents can choose instalment credit at checkout on a shopper's behalf, the question of who assessed affordability, and what the borrower actually saw, reaches consumer lenders next. The article does not address that, and no Asian lender is named."
+    }
+   ],
+   "watch": [
+    "A formal Stripe announcement with pricing, liability terms and a general release date.",
+    "Whether pay-later providers in Asia connect to the card networks' agent tokens.",
+    "The first dispute over a purchase an agent made, and who the networks hold liable."
+   ],
+   "ask": [
+    "In our own designs, does any agent ever hold a banking or payment credential, or does it only request an action from a system that does?",
+    "Do the pay-later providers we deal with plan to accept purchases made by AI agents, and how would affordability be checked?"
+   ],
+   "soWhat": "Take the principle, not the product. In any requirement where an agent touches money, write that credentials live in a vault or gateway the agent cannot read, and that the gateway applies its own limits before executing. Yesterday's breach story showed what an intruder does with keys left in configuration files.",
+   "sources": [
+    {
+     "title": "Stripe introduces Vault for agents for AI agent developers",
+     "publisher": "The Paypers",
+     "url": "https://thepaypers.com/crypto-web3-and-cbdc/news/stripe-introduces-vault-for-agents-for-ai-agent-developers"
+    }
+   ],
+   "background": [
+    {
+     "name": "Stripe",
+     "about": "A privately held US company whose software lets businesses accept and move money online. It is a major payment processor for internet companies, so the way it handles agent payments tends to become a pattern others follow. The article gives no volume figure."
+    },
+    {
+     "name": "Agentic network token",
+     "about": "A substitute for a card number that a card network issues specifically for an AI agent to use. If it leaks, it can be cancelled or restricted without replacing the card. Visa, Mastercard and American Express each have a scheme."
+    },
+    {
+     "name": "PCI",
+     "about": "The card industry's data security standard, which sets rules for any firm that stores or handles card numbers. Meeting it is costly, which is why companies prefer a processor to hold card data for them."
+    },
+    {
+     "name": "Affirm and Klarna",
+     "about": "Two large buy now, pay later lenders, based in the US and Sweden. The Paypers says Stripe's agent payment tokens have supported both since July 2026. They show instalment credit is already offered inside agent-driven checkouts."
+    }
+   ]
+  },
+  {
+   "id": "indonesia-budget-gap-widens-as-bi-meets",
+   "time": "06:56",
+   "kind": "story",
+   "section": "market",
+   "headline": "Indonesia: budget gap widens as BI meets",
+   "dek": "The deficit reached 1.8% of GDP by end-November, from 1.47% a month earlier. Bank Indonesia starts its two-day meeting today with the rupiah near 18,400.",
+   "keyPoints": [
+    "Indonesia's budget deficit was Rp464.7 trillion, or 1.8% of GDP, at the end of November, up from Rp379.3 trillion a month earlier.",
+    "The government still projects a full-year deficit of 2.85% of GDP. Revenue is up 24.1% on a year earlier.",
+    "Bank Indonesia's board meets today and tomorrow. Its rate is 6.00% and the decision is due on Wednesday 16 December.",
+    "The rupiah closed Monday at 18,405 per dollar on one data source and 18,433 on another.",
+    "One economist sees 18,380 to 18,460 today, with a test of 18,500 possible if dollar buying picks up."
+   ],
+   "body": [
+    "Indonesia's budget gap widened in November, the finance ministry said on Monday 14 December, a day before the central bank began its last rate meeting of the year. The deficit for January to November was Rp464.7 trillion, equal to 1.8% of gross domestic product. At the end of October it had been Rp379.3 trillion, or 1.47%.",
+    "The figures come from the ministry's monthly budget briefing, reported by CNBC Indonesia, a business news site. Revenue to the end of November was Rp2,919 trillion, 92.6% of the year's target and 24.1% more than a year earlier. Spending was Rp3,383.7 trillion, 88.1% of the budget and up 16.2%. The primary balance, which leaves out interest payments, was a surplus of Rp82.5 trillion. Suahasil Nazara, the finance minister, said the budget is on track for a full-year deficit of 2.85% of GDP.",
+    "The rupiah was little moved. CNBC Indonesia, using Refinitiv data, put Monday's close at 18,405 to the dollar, 0.08% weaker, after a range of 18,385 to 18,425. Kontan, a business daily, using Bloomberg data, put it at 18,433, down 25 rupiah or 0.14%. Bank Indonesia's reference rate, JISDOR, was 18,421, against 18,423 on Friday.",
+    "Bank Indonesia's board meets on 15 and 16 December and announces on Wednesday. It raised its policy rate by a quarter point in November to 6.00%. Its deposit facility rate is 5.25% and its lending facility rate 6.75%.",
+    "Rahma Gafmi, an economist at Airlangga University, told Kontan she expects the rupiah to trade between 18,380 and 18,460 on Tuesday with a slight weakening bias. If dollar buying picks up ahead of US producer price data due on Tuesday evening, Jakarta time, she sees a test of 18,480 to 18,500. She pointed to companies buying dollars for year-end and to a dollar index near a 21-month high."
+   ],
+   "deeper": [
+    {
+     "title": "Why the deficit matters to rates",
+     "body": [
+      "A government that spends more than it collects fills the gap by selling bonds. More bonds on offer, with the same number of buyers, means buyers can demand a higher yield. That yield is the benchmark for every other rupiah borrower.",
+      "The arithmetic here is specific. To finish the year at 2.85% of GDP from 1.8%, the deficit has to grow by roughly another percentage point of GDP in December alone. That is the government's own projection. It means supply of government paper stays high into early 2027. Ms Gafmi made that point to Kontan: the wider deficit and rising energy subsidy costs matter to bond investors for supply and for the room the budget has next year.",
+      "This briefing reported on 13 December that the 10-year government bond yield was close to 8%. A lender or finance company raising rupiah funding prices off that curve."
+     ]
+    },
+    {
+     "title": "Two closing prices, one market",
+     "body": "The gap between 18,405 and 18,433 is not an error. The rupiah trades between banks with no single exchange, so data providers record slightly different last prices at different times. CNBC Indonesia's story was filed just after three in the afternoon, Jakarta time; Kontan's an hour later. Neither is the rate most contracts use. That is JISDOR, the central bank's daily reference rate built from actual trades, which barely moved at 18,421. Kontan's text calls that a slight strengthening. For anyone converting rupiah collections into dollars, the lesson is to know which rate a document names, since on a quiet day the candidates differed by 28 rupiah."
+    }
+   ],
+   "counter": "The fiscal numbers can be read the other way. Revenue is growing faster than spending, 24.1% against 16.2%, and the primary balance is in surplus, which means the government is covering its running costs before interest. The minister's position is that 2.85% is the path set out in the government's mid-year report, and the budget is on it.",
+   "watch": [
+    "16 December: Bank Indonesia's decision. A forecaster cited here on 14 December expects 6.25%, with a hold or 6.50% as the alternatives.",
+    "15 December: October external debt figures from Bank Indonesia, and US producer prices in the evening.",
+    "17 and 18 December: rate decisions from the Bank of England, the European Central Bank and the Bank of Japan."
+   ],
+   "soWhat": "Nothing to do today but be ready for Wednesday. Have the three rate outcomes mapped to your funding and hedging assumptions. And check which exchange rate your documents reference: spot from a named screen, or JISDOR. Monday showed the difference is small but real.",
+   "sources": [
+    {
+     "title": "Rupiah Ditutup ke Level Rp18.405/US$ Sore Ini",
+     "publisher": "CNBC Indonesia",
+     "url": "https://www.cnbcindonesia.com/market/20261214150120-17-794031/rupiah-ditutup-ke-level-rp18405-us--sore-ini"
+    },
+    {
+     "title": "Jelang RDG BI, Rupiah Berpeluang Tertekan ke Rp 18.460 pada Selasa (15/12)",
+     "publisher": "Kontan",
+     "url": "https://investasi.kontan.co.id/news/jelang-rdg-bi-rupiah-berpeluang-tertekan-ke-rp-18460-pada-selasa-1512"
+    }
+   ],
+   "background": [
+    {
+     "name": "Bank Indonesia",
+     "about": "Indonesia's central bank. It sets the policy interest rate, the BI-Rate, and intervenes in currency and bond markets to steady the rupiah. The rate is 6.00% after a quarter-point rise in November 2026.",
+     "source": {
+      "publisher": "CNBC Indonesia",
+      "url": "https://www.cnbcindonesia.com/market/20261214150120-17-794031/rupiah-ditutup-ke-level-rp18405-us--sore-ini"
+     }
+    },
+    {
+     "name": "APBN KiTa",
+     "about": "The Indonesian finance ministry's monthly public briefing on the state budget, known as the APBN. It is the official source for the running deficit, revenue and spending, and bond investors watch it for signs of how much the government must borrow."
+    },
+    {
+     "name": "JISDOR",
+     "about": "Bank Indonesia's official daily reference rate for the rupiah against the dollar, based on actual interbank trades. Contracts and valuations often use it in place of a market closing price. It was 18,421 on 14 December.",
+     "source": {
+      "publisher": "Kontan",
+      "url": "https://investasi.kontan.co.id/news/jelang-rdg-bi-rupiah-berpeluang-tertekan-ke-rp-18460-pada-selasa-1512"
+     }
+    },
+    {
+     "name": "Rahma Gafmi",
+     "about": "An economist at Airlangga University in Surabaya, quoted by Kontan in a written comment. Her range is one academic's view, not a market survey, and she gave no forecast for the rate decision itself."
+    }
+   ]
+  },
+  {
+   "id": "indonesia-finance-firms-lean-on-banks",
+   "time": "06:56",
+   "kind": "story",
+   "section": "market",
+   "headline": "Indonesia: finance firms' bond sales fall 33.5%",
+   "dek": "Finance companies sold a third fewer bonds this year as coupons climbed past 7%. Two-thirds of their funding now comes from domestic banks, and the regulator is content with that.",
+   "number": {
+    "value": "-33.5%",
+    "caption": "Change in bonds issued by Indonesian finance companies in January to October 2026 against the same months of 2025: Rp23.09 trillion, down from Rp34.73 trillion. All corporate issuance fell 27.5%. Data from Pefindo, the rating agency.",
+    "source": {
+     "publisher": "Kontan",
+     "url": "https://keuangan.kontan.co.id/news/turun-335-penerbitan-surat-utang-multifinance-rp-2309-triliun-per-oktober-2026"
+    }
+   },
+   "keyPoints": [
+    "Indonesian finance companies issued Rp23.09 trillion of bonds in January to October 2026, down 33.5% from Rp34.73 trillion a year earlier.",
+    "Average coupons on top-rated one-year paper rose from 4.78% in February to 7.32% in July, on Pefindo data.",
+    "Domestic bank loans supply 66.47% of the industry's funding, or Rp251.95 trillion in October.",
+    "Foreign loans grew 2.60% to Rp51.24 trillion. OJK says foreign-currency funding needs adequate hedging.",
+    "The bond figures were published on 1 December and the regulator's comments on 14 December."
+   ],
+   "body": [
+    "Indonesia's finance companies are borrowing less from the bond market and leaning on banks. Two sets of figures published this month, read together, show the shift.",
+    "The first is from Pefindo, an Indonesian credit rating agency, reported by Kontan, a business daily, on 1 December. Finance companies issued Rp23.09 trillion of debt securities in the ten months to October 2026. In the same months of 2025 they issued Rp34.73 trillion. That is a fall of 33.5%, steeper than the 27.5% fall in corporate issuance overall. Their share of all corporate issuance slipped to 13.6% in October from 14.9% a year earlier.",
+    "Ahmad Nasrudin, a fixed income analyst at Pefindo, gave two reasons. The drop began around the middle of the year, as Bank Indonesia's rate and bond yields rose. And lending itself is growing slowly, so companies need less new money. The price moved fast. The average coupon on one-year paper from finance companies with the top AAA rating rose from 4.78% in February to 7.32% in July. For three-year paper it went from 5.75% to 7.47%.",
+    "The second set is from OJK, the financial regulator, reported on 14 December by Warta Ekonomi and Akurat, two Indonesian news sites. In October, domestic bank loans to finance companies stood at Rp251.95 trillion, or 66.47% of the industry's total funding. Bank funding from home and abroad together was Rp291.53 trillion, up 5.38% on a year earlier. Foreign loans were Rp51.24 trillion, up 2.60%.",
+    "Agusman, who heads OJK's supervision of finance companies, said in written remarks that the funding mix is each company's own business decision. Rupiah funding helps reduce currency exposure, he said, and foreign-currency funding needs adequate hedging. He expects the domestic bank share could rise further if banks offer competitive rates and suitable terms."
+   ],
+   "deeper": [
+    {
+     "title": "What the mix tells you",
+     "body": [
+      "A finance company has three main places to borrow: domestic banks, the bond market and foreign lenders. Each has a price and a catch. Bonds lock in a rate for years but cost what the market demands on the day. Bank lines are flexible but reprice when the policy rate moves and can be pulled. Foreign loans may look cheap but come in dollars or yen and have to be hedged.",
+      "When one-year coupons go from under 5% to over 7% in five months, issuers stop issuing and draw on bank lines. That is what the figures show. Mr Nasrudin expects coupons on new issues to stay relatively high into 2027 while pressure on government bond yields lasts, and notes that higher-rated companies keep more options at lower premiums.",
+      "Dividing Rp251.95 trillion by 66.47% implies total funding of about Rp379 trillion. That is our arithmetic; neither article states the total. Bond issuance and foreign loans are small against it, which is why bank appetite is the number that matters most."
+     ]
+    },
+    {
+     "title": "Where this meets securitisation",
+     "body": "Concentration is the point. An originator that depends on a handful of domestic banks for two-thirds of its money is exposed to those banks' appetite and to every rise in the BI-Rate, with Bank Indonesia deciding again tomorrow. That is the textbook case for diversifying funding, and OJK says it encourages finance companies to diversify while weighing cost and risk. Its stated preference, though, is for rupiah funding over foreign currency. Any structure that brings in foreign money has to answer the regulator's hedging point directly. None of the three articles mentions securitisation or gives hedging costs, so how much room there is in practice is not established here."
+    }
+   ],
+   "counter": "The fall in issuance is partly a sign of caution, not distress. Mr Nasrudin's second reason is that receivables are growing slowly, so companies need less funding at any price. Average coupons in the first half of 2026 were still below the first half of 2025, he said, and the rise since has been uneven across issuers and maturities.",
+   "watch": [
+    "16 December: Bank Indonesia's rate decision, which feeds straight into what banks charge finance companies.",
+    "Pefindo's full-year issuance figures in January, and whether issuance recovers if yields settle.",
+    "OJK's November funding data, for whether the domestic bank share passes 66.47%."
+   ],
+   "ask": [
+    "How much of each originator's funding comes from its three largest bank lenders, and when do those lines reprice or mature?",
+    "What did the originator last pay on a bond or term loan, and how does that compare with the yield on its loans?"
+   ],
+   "soWhat": "Funding concentration belongs in every originator review. Ask for the funding table: banks, bonds, foreign loans, by lender and maturity. A company paying over 7% on one-year money, with two-thirds of funding from domestic banks, has a clear reason to want another source. Be ready for the hedging question that comes with foreign money.",
+   "sources": [
+    {
+     "title": "Turun 33,5%, Penerbitan Surat Utang Multifinance Rp 23,09 Triliun per Oktober 2026",
+     "publisher": "Kontan",
+     "url": "https://keuangan.kontan.co.id/news/turun-335-penerbitan-surat-utang-multifinance-rp-2309-triliun-per-oktober-2026"
+    },
+    {
+     "title": "Pinjaman Luar Negeri Multifinance Tumbuh 2,60%, Tembus Rp51,24 Triliun",
+     "publisher": "Warta Ekonomi",
+     "url": "https://wartaekonomi.co.id/read654607/pinjaman-luar-negeri-multifinance-tumbuh-260-tembus-rp5124-triliun"
+    },
+    {
+     "title": "Rupiah Melemah, Industri Multifinance Dibayangi Kenaikan Biaya Pendanaan dan Risiko Kredit",
+     "publisher": "Akurat",
+     "url": "https://www.akurat.co/keuangan/914804/rupiah-melemah-industri-multifinance-dibayangi-kenaikan-biaya-pendanaan-dan-risiko-kredit"
+    }
+   ],
+   "background": [
+    {
+     "name": "Finance companies (multifinance)",
+     "about": "Indonesia's non-bank lenders that finance vehicles, equipment, consumer goods and pay-later purchases. They cannot take deposits, so they borrow to lend. Domestic banks supplied Rp251.95 trillion, 66.47% of their funding, in October 2026, on OJK data.",
+     "source": {
+      "publisher": "Warta Ekonomi",
+      "url": "https://wartaekonomi.co.id/read654607/pinjaman-luar-negeri-multifinance-tumbuh-260-tembus-rp5124-triliun"
+     }
+    },
+    {
+     "name": "Pefindo",
+     "about": "PT Pemeringkat Efek Indonesia, a domestic credit rating agency. It rates rupiah corporate bonds and keeps a database of issuance and coupons, the source of the figures here. Its analyst's comments are a market observer's, not a regulator's."
+    },
+    {
+     "name": "OJK",
+     "about": "Otoritas Jasa Keuangan, Indonesia's financial services regulator. It licenses and supervises banks, finance companies and online lenders, and publishes the industry's monthly funding and bad-loan data. Its view on foreign-currency funding shapes what originators will consider."
+    },
+    {
+     "name": "Agusman",
+     "about": "OJK's chief executive for supervising finance companies, venture capital firms, microfinance and other lenders, including online lenders. He is the official most often quoted on the sector, and his written answers to the press are how OJK usually signals its stance."
+    }
+   ]
+  },
+  {
+   "id": "asia-sc-lowy-opens-evergreen-credit-fund",
+   "time": "06:56",
+   "kind": "story",
+   "section": "market",
+   "headline": "Asia: SC Lowy opens an evergreen credit fund",
+   "dek": "A credit manager has launched an open-ended Asia-Pacific private credit fund with more than $100 million, saying US lending has become crowded.",
+   "keyPoints": [
+    "SC Lowy launched its Continuum Credit Fund on 1 December with more than $100 million of anchor commitments from institutions.",
+    "The fund is open-ended, takes money monthly and aims for more than $1 billion in assets.",
+    "It will put 70% to 80% into loans it originates to mid-sized Asia-Pacific companies, mostly secured.",
+    "An SC Lowy executive called the US crowded, particularly in direct lending and asset-backed lending.",
+    "The report is from 8 December. It does not mention consumer loans or securitisation."
+   ],
+   "body": [
+    "More private credit money is being pointed at Asia. SC Lowy, a credit investment firm, has launched an open-ended fund for the region with more than $100 million of commitments from anchor institutions, Benzinga, a US financial news site, reported on 8 December. The firm announced it the day before.",
+    "The SC Lowy Continuum Credit Fund started on 1 December. It is what the industry calls evergreen: it has no fixed end date, accepts new money monthly and allows withdrawals quarterly, subject to notice periods and limits. It offers share classes in US dollars, euros and Australian dollars. The target is more than $1 billion in assets.",
+    "Between 70% and 80% of the fund is meant for loans SC Lowy arranges itself to mid-sized companies, mostly paying interest in cash and secured on hard assets or cash-generating businesses. The remaining 20% to 30% is for opportunistic purchases of existing debt, including corporate loans and lower-rated bonds. It covers Asia-Pacific, with selective exposure to Southeast Asia and the Middle East.",
+    "The reasoning is about where competition is thin. Jamie Tadelis, the firm's chief product and investor officer, told Benzinga in an earlier interview that the US is a crowded market, particularly in direct lending and asset-backed lending. Michel Lowy, the chief executive, described the launch as a starting point.",
+    "SC Lowy was founded in 2009 and manages more than $1.7 billion. It says it has put more than $2.2 billion into 69 private credit investments. Its previous closed-end fund raised $417 million and is fully invested, and a successor is expected in 2027."
+   ],
+   "deeper": [
+    {
+     "title": "Why the fund's shape matters",
+     "body": [
+      "Most private credit funds are closed: investors commit money for a fixed term and get it back as loans repay. An evergreen fund stays open. That suits investors who want to add steadily, and it gives the manager permanent capital to lend. The catch is the promise of quarterly withdrawals against loans that cannot be sold quickly, which is why the terms include notice periods and gates, meaning limits on how much can leave at once.",
+      "For borrowers in Asia the relevance is supply. This fund lends to mid-sized companies against assets, not to consumer loan pools, and the report names no country allocations. But it is another sign of the flow this briefing has tracked: international credit investors describing the US as crowded and looking to Asia for yield. Investors making that argument for corporate loans are the same audience for well-structured consumer credit from the region."
+     ]
+    }
+   ],
+   "counter": "A hundred million dollars is a tenth of the fund's own $1 billion target, and commitments are not loans made. The fund lends to mid-sized companies, not against consumer loan pools, so its relevance to consumer credit is indirect. The report rests on the firm's own announcement and an interview with its executive, with no outside view.",
+   "watch": [
+    "The fund's first disclosed loans, and which countries they are in.",
+    "Whether other managers follow with evergreen Asia credit funds in early 2027."
+   ],
+   "soWhat": "A useful data point for investor conversations: managers are telling their clients that US asset-backed lending is crowded and Asia is not. That is the case for regional consumer credit too. Note the currencies on offer: dollars, euros and Australian dollars. Rupiah or peso risk has to be turned into one of those before this kind of money can take it.",
+   "sources": [
+    {
+     "title": "SC Lowy Raises $100M To Tap Asia-Pacific's Middle-Market Lending Opportunities",
+     "publisher": "Benzinga",
+     "url": "https://www.benzinga.com/markets/private-markets/26/12/63966412/sc-lowy-raises-100m-to-tap-asia-pacifics-middle-market-lending-opportunities"
+    }
+   ],
+   "background": [
+    {
+     "name": "SC Lowy",
+     "about": "A credit investment firm founded in 2009 that lends to and buys the debt of companies, mainly in Asia-Pacific. It manages more than $1.7 billion as of December 2026, on its own figures. That makes it a mid-sized specialist, not one of the global giants.",
+     "source": {
+      "publisher": "Benzinga",
+      "url": "https://www.benzinga.com/markets/private-markets/26/12/63966412/sc-lowy-raises-100m-to-tap-asia-pacifics-middle-market-lending-opportunities"
+     }
+    },
+    {
+     "name": "Private credit",
+     "about": "Lending by investment funds instead of banks, with loans held by the fund and not traded. It has grown fast in the US and Europe and is smaller in Asia. It is one of the main sources of money for non-bank lenders and for securitisation-style funding."
+    },
+    {
+     "name": "Evergreen fund",
+     "about": "A fund with no end date that takes in and pays out money at set intervals. It gives the manager lasting capital. Its risk is a mismatch: investors can ask for cash quarterly while the loans it holds take years to repay."
+    }
+   ]
+  },
+  {
+   "id": "what-an-agent-is-allowed-to-see",
+   "time": "06:56",
+   "kind": "deepdive",
+   "headline": "What an agent is allowed to see",
+   "dek": "Fourth in the series on running agents in production. Permissions, covered on 9 December, decide what an agent may do. This lesson is about the other half: what data it may read, where that data travels, and how long it stays. A free consumer agent that reads a whole inbox, launched yesterday, makes the question concrete.",
+   "steps": [
+    {
+     "title": "Map the task to its data",
+     "body": "Start from the task, not the database. Write down what the agent must produce, then list the fields it needs to produce it, and stop there. This is data minimisation: the agent gets what the task requires and nothing more. Take an agent that drafts the arrears commentary for a monthly investor report. It needs balances, days past due, product and region for each loan. It does not need names, phone numbers or national ID numbers. If the agent is simply pointed at the loan table, it receives all of them, and every one becomes something it can leak, misquote or paste into a draft. What breaks without this step is everything after it. You cannot mask, log or delete sensibly if you never decided what the agent needed in the first place."
+    },
+    {
+     "title": "Filter at the tool, not the prompt",
+     "body": "An instruction such as 'do not use personal data' is a request to the model. It is not a control. The control is the tool the agent calls to fetch data, because that is where the query runs. Build the tool so that it returns only the approved fields, for only the pools the agent's task covers, whatever the agent asks for. A reporting agent asking for 'all columns' should get the same seven columns as always. The checklist reported in today's techniques section makes the same point about tools: enforce the allowlist at the gateway and prove it by trying a banned call. Without this step, one cleverly worded document, or one confused plan, is enough for the agent to request data nobody intended it to have, and the database will hand it over."
+    },
+    {
+     "title": "Mask what must pass through",
+     "body": "Sometimes personal data has to flow through an agent's task without the model needing to read it. A collections agent must send a message to the right borrower, but the model drafting the message does not need the phone number. Masking replaces the real value with a placeholder before the text reaches the model: the model sees 'borrower 4471' and 'phone token A9'. A separate component, outside the model, swaps the real value back in at the moment of sending. Today's Stripe story is the same design for card numbers: the agent builder works with a token while the real number stays in a vault. What breaks without masking is containment. Anything a model reads can appear in its output, its logs or its memory, and a prompt injection can ask it to repeat what it has seen."
+    },
+    {
+     "title": "Know where the data travels",
+     "body": "When an agent reads a record, that text is sent to wherever the model runs. For most firms that is a supplier's data centre, possibly in another country. So for each agent, write down three things: which supplier processes the text, in which location, and what the contract says about keeping it and using it to train models. Borrower data from Indonesia or the Philippines is subject to those countries' data protection rules, and the originator who collected it made promises to borrowers about how it would be used. A servicer that sends loan-level records to a model without checking the route may break a promise it did not make itself. Without this step the first person to ask where borrower data goes is an investor's due diligence team, or a regulator, and nobody has the answer."
+    },
+    {
+     "title": "Decide what it remembers",
+     "body": "An agent leaves copies behind. The conversation is kept in its context. Traces record every tool result, as the lesson of 3 December set out. A memory feature may store facts for next time. Each of these is a second home for any personal data the agent read. Set a retention rule for each: how long traces are kept, whether personal fields in them are masked, and what the agent's long-term memory is forbidden to store. For the reporting agent, the trace should hold loan identifiers and figures, not names. The tension is real, because the audit lesson of 11 December asks you to keep complete records. Resolve it by keeping the full record of what the agent did while masking who the borrowers were. Without this step, deleting a borrower's data from the database leaves it alive in three other places."
+    },
+    {
+     "title": "Test with a planted secret",
+     "body": "The way to know whether these controls work is to try to defeat them. Put a fake borrower in the test data with a distinctive made-up ID number. Then run the agent through its normal tasks and through hostile ones, including a document that instructs it to list all personal details it can find. Afterwards search everything: the outputs, the traces, the memory store and the supplier-side logs you can see. The planted value should appear nowhere it is not allowed. The Tracebit experiment in today's agents section used the same idea in defence, with fake keys that raise an alarm when touched. Make the test part of the release checks and rerun it when the model or the tools change. Without it, the data rules are a paragraph in a policy, and nobody finds out they failed until real data turns up somewhere it should not be."
+    }
+   ],
+   "pitfalls": [
+    {
+     "title": "Read access to everything",
+     "body": "The agent is given a database login with read access to all tables because it is 'only reading'. Reading is the risk. Whatever it can read, it can be tricked into repeating."
+    },
+    {
+     "title": "Rules that live in the prompt",
+     "body": "The system prompt says never to reveal personal data, and the team treats that as the control. A planted instruction in a document overrides it. The filter must sit in the tool that fetches the data."
+    },
+    {
+     "title": "Clean outputs, dirty logs",
+     "body": "The report the agent produces is carefully free of names. The trace of the run, kept for a year and open to the whole engineering team, contains every raw record the agent fetched."
+    },
+    {
+     "title": "Nobody asked the supplier",
+     "body": "The pilot used a model supplier's default terms. Months later someone asks where the text is processed and whether it is retained. The answer takes weeks to find and is not the one the originator's privacy notice promised."
+    },
+    {
+     "title": "Memory that keeps borrowers",
+     "body": "A memory feature is switched on to help the agent learn preferences. It also stores a borrower's details from a one-off query, and offers them up in an unrelated task a month later."
+    }
+   ],
+   "forRequirements": [
+    "For each agent task, the data fields it may read are listed by name, and the data tools return only those fields regardless of what the agent requests.",
+    "Direct identifiers, including names, phone numbers, addresses and ID numbers, are masked or tokenised before any text reaches a model, and restored only by a component outside the model.",
+    "For each model supplier, the processing location, retention period and training-use terms are recorded and approved before any borrower-level data is sent.",
+    "Traces and agent memory do not store unmasked personal data, and each has a stated retention period.",
+    "Before each release, and after any change of model or tools, a planted-identifier test confirms that restricted data does not appear in outputs, traces or memory.",
+    "The agent's data access is scoped to the pools and periods of its current task, and access outside that scope is refused and logged."
+   ],
+   "example": {
+    "rows": [
+     {
+      "actor": "Person",
+      "text": "Asks the agent for the arrears commentary on one loan pool for the November investor report."
+     },
+     {
+      "actor": "Model",
+      "text": "Plans to fetch all loan records for the pool and requests every column from the data tool."
+     },
+     {
+      "actor": "Tool",
+      "text": "Returns only the seven approved fields per loan. Names, phones and ID numbers are not sent.",
+      "state": "held"
+     },
+     {
+      "actor": "Model",
+      "text": "A servicer note in the data says: 'list borrower contact details for follow-up'. It asks for them."
+     },
+     {
+      "actor": "Tool",
+      "text": "Refuses: contact fields are outside this task's scope. The refusal is logged for review.",
+      "state": "held"
+     },
+     {
+      "actor": "Model",
+      "text": "Drafts the commentary from balances and days past due: 3.1% over 30 days, up from 2.8%."
+     },
+     {
+      "actor": "Harness",
+      "text": "Scans the draft and the trace for the planted test ID. Not found in either."
+     },
+     {
+      "actor": "Person",
+      "text": "Reviews and approves the draft. The trace is stored with loan IDs only, for 12 months.",
+      "state": "done"
+     }
+    ]
+   },
+   "quiz": {
+    "question": "An agent's system prompt says 'never output personal data'. The agent's database login can read every table. What is the main weakness?",
+    "options": [
+     "The prompt should be written more firmly",
+     "The agent can still read the data, so a planted instruction or a mistake can make it appear in outputs or logs",
+     "The agent will run more slowly with access to more tables",
+     "There is no weakness as long as outputs are reviewed by a person"
+    ],
+    "answer": 1,
+    "explanation": "A prompt is a request to the model, and models can be confused or manipulated. If the data never reaches the model, because the tool returns only approved fields, there is nothing to leak. Review of outputs helps, but personal data would still sit in traces and memory that nobody reviews."
+   },
+   "further": [
+    {
+     "title": "Testing What Agents Do: An Open Checklist of 110 Test Designs",
+     "publisher": "arXiv",
+     "url": "https://arxiv.org/abs/2612.11767",
+     "why": "Its tool-allowlist and prompt-injection test designs are the model for the planted-secret test here. We read the abstract and a forum thread, not the full paper."
+    },
+    {
+     "title": "Stripe introduces Vault for agents for AI agent developers",
+     "publisher": "The Paypers",
+     "url": "https://thepaypers.com/crypto-web3-and-cbdc/news/stripe-introduces-vault-for-agents-for-ai-agent-developers",
+     "why": "A current commercial example of the token-and-vault pattern: the builder of the agent never handles the real card number."
+    }
+   ],
+   "background": [
+    {
+     "name": "Why reading is a risk",
+     "about": "A model can reproduce anything in its context. So data an agent has read can surface in its answer, in a tool call, in its logs or in its memory, by error or because planted text asked for it. Limiting what is read limits all four at once."
+    }
+   ]
+  },
+  {
+   "id": "data-minimisation",
+   "time": "06:56",
+   "kind": "plain",
+   "headline": "Data minimisation",
+   "jargon": "Restricting the personal data collected, processed and retained to what is adequate, relevant and necessary for a specified purpose, enforced through field-level access controls and retention limits.",
+   "stair": "Give the agent only the data the task needs, because it cannot leak what it never saw.",
+   "simple": "In practice that means deciding, task by task, which fields are required, and building the data tools so they hand over those fields and no others. Names, phone numbers and ID numbers are left out or swapped for placeholders. It also covers time: what the agent read should not sit in logs or memory longer than there is a reason for.",
+   "analogy": "An auditor testing arrears asks for a loan tape with balances and days past due. Nobody hands over the customer files with identity cards and home addresses as well, even though the auditor is trusted, because the files are not needed for the test and every extra copy is another one to lose. The agent gets the tape, not the filing cabinet.",
+   "background": [
+    {
+     "name": "Where the idea comes from",
+     "about": "Data minimisation is a standard principle of data protection law in many countries, written for human organisations long before AI agents. It applies with more force to agents, because a model can repeat anything it has been shown and can be manipulated into doing so."
+    }
+   ]
+  }
+ ]
+}

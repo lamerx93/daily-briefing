@@ -1,6 +1,27 @@
 {
   "days": [
     {
+      "date": "2026-12-15",
+      "poster": [
+        "Google agent",
+        "goes free"
+      ],
+      "headline": "Google gives away an agent that runs errands",
+      "ids": [
+        "google-gives-away-an-agent-that-runs-errands",
+        "video-games-slow-ai-attack-agents",
+        "test-actions-not-replies",
+        "check-evidence-freshness",
+        "india-ai-debt-collectors-and-the-rbi",
+        "stripe-keeps-cards-out-of-agents-hands",
+        "indonesia-budget-gap-widens-as-bi-meets",
+        "indonesia-finance-firms-lean-on-banks",
+        "asia-sc-lowy-opens-evergreen-credit-fund",
+        "what-an-agent-is-allowed-to-see",
+        "data-minimisation"
+      ]
+    },
+    {
       "date": "2026-12-14",
       "poster": [
         "Agent loose",
