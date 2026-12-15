@@ -1,6 +1,29 @@
 {
   "days": [
     {
+      "date": "2026-12-16",
+      "poster": [
+        "Agent sees",
+        "live screen"
+      ],
+      "headline": "OpenAI's agent drives a Mac from live video",
+      "ids": [
+        "openai-agent-drives-a-mac-from-live-video",
+        "uk-orders-meta-to-keep-rival-agents-on-whatsapp",
+        "deepseek-open-model-learns-to-use-a-computer",
+        "witness-the-users-request",
+        "fault-injection-for-tools",
+        "fannie-mae-ai-rules-bind-servicers-18-jan",
+        "us-banks-set-seven-terms-for-agents-at-accounts",
+        "indonesia-bi-decides-today-forecasters-split",
+        "indonesia-external-debt-rises-to-461-3bn",
+        "indonesia-18-online-lenders-over-the-5-pct-line",
+        "malaysia-atome-raises-rm695m-from-ten-banks",
+        "agents-that-use-a-screen",
+        "computer-use"
+      ]
+    },
+    {
       "date": "2026-12-15",
       "poster": [
         "Google agent",
