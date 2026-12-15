@@ -930,6 +930,125 @@
      "about": "Data minimisation is a standard principle of data protection law in many countries, written for human organisations long before AI agents. It applies with more force to agents, because a model can repeat anything it has been shown and can be manipulated into doing so."
     }
    ]
+  },
+  {
+   "id": "south-korea-launches-free-public-ai-agents",
+   "time": "09:40",
+   "kind": "story",
+   "section": "agents",
+   "headline": "South Korea launches free AI agents for all",
+   "dek": "Three state-backed agents, built by SK Telecom, KT and Kakao on Korean models, went live today to answer questions and handle public-service tasks for citizens.",
+   "keyPoints": [
+    "South Korea officially launched three government-backed AI agents on 15 December, built by consortia led by SK Telecom, KT and Kakao.",
+    "Two are reached by texting or calling a special number; the third, Dr.TalkTalk, runs inside the KakaoTalk messenger.",
+    "The government plans to spend 250 billion won, about $189 million, next year on unlimited free access, at least until 2030.",
+    "The agents can carry out public-service tasks for users, such as tax matters and government certificates, not only answer questions.",
+    "Who pays for the computing over time is unresolved; industry officials have questioned the funding model since July."
+   ],
+   "body": [
+    "South Korea switched on free, state-backed AI agents for the public on Tuesday, 15 December. Yonhap, the national news agency, reports that three services went live after a launch event the day before. They come from the \"AI for all\" project run by the Ministry of Science and ICT (information and communications technology).",
+    "Each service is built by a consortium led by a large Korean technology company: A.ll from SK Telecom, eeumcube from KT, and Dr.TalkTalk from Kakao. All run on domestically developed AI models. A.ll and eeumcube are reached by text message or by calling a special number. Dr.TalkTalk works inside KakaoTalk, Kakao's messaging app.",
+    "They are meant to do more than chat. Yonhap says the agents can handle tasks for users, mainly public services. Reuters reported on 2 December that the service would help with taxation and the issuing of government certificates, and would use a user's location to offer relevant services. None of the reports mentions banking or payments.",
+    "The government plans to spend 250 billion won ($188.98 million) next year to keep general chatbot use and the government-linked services unlimited and free, at least until 2030. Specialised services, such as health counselling or education help, may be charged for.",
+    "The project has political weight. Reuters quotes President Lee Jae Myung saying public AI is being built so that national data is managed and used at home. He also floated an alternative to a fully free service: paying users a \"data dividend\" in return for records of their AI use."
+   ],
+   "deeper": [
+    {
+     "title": "How the scheme is built",
+     "body": [
+      "The state does not build the models. The ministry picked operators, and the Korea Times reported in July that each would receive 256 Nvidia B200 chips, the high-end processors used to run AI. Operators had to estimate user numbers and query volumes and invest to match.",
+      "There are rules on origin. Operators must use foundation models developed and trained in Korea for at least half of the service, and give at least 30% of usage to Korean models built by other companies. The plan, set out in July, was a chatbot in December and agents next, with one agent for every citizen from 2027."
+     ]
+    },
+    {
+     "title": "Why this matters beyond Korea",
+     "body": [
+      "This is the first national-scale case of a government handing every resident an agent that acts on its behalf, not just answers. About 23 million Koreans, 44.5% of the population, already used generative AI by the government's July estimate.",
+      "For a lender, the relevant shift is who stands between the customer and the institution. On 13 December this briefing reported Korean banks struggling with calls from agents acting for customers. A state-endorsed agent on every phone makes that traffic normal, and the same question follows to any market that copies it: how does a servicer confirm an agent really speaks for the borrower?"
+     ]
+    }
+   ],
+   "timeline": [
+    {
+     "date": "Jul 2026",
+     "event": "Ministry sets out the plan: pick operators in August, beta in September, full service in December, agents for every citizen from 2027."
+    },
+    {
+     "date": "1 Sep 2026",
+     "event": "Cabinet approves a 2027 budget raising the ministry's AI spending 84% to $6.3 billion."
+    },
+    {
+     "date": "2 Dec 2026",
+     "event": "Science minister Bae Kyung-hoon says the public AI service will launch on 15 December."
+    },
+    {
+     "date": "15 Dec 2026",
+     "event": "Three agents from SK Telecom, KT and Kakao consortia officially launch."
+    }
+   ],
+   "counter": "Funding and capacity are the open doubts. In July an official at an AI company told the Korea Times it was unclear how computing costs would be covered or the service kept financially sustainable, and industry officials questioned an advertising model for a state service. The paper estimated 256 chips per operator might serve about 18.4 million daily users under light use, falling sharply with bigger models. Henry Haggard of KEIA, a Washington think tank, notes the capacity to evaluate such systems is still being built.",
+   "watch": [
+    "Early usage figures for A.ll, eeumcube and Dr.TalkTalk, and whether demand outruns the chips allocated to each operator.",
+    "Which government services the agents can complete end to end in 2027, and whether any financial services are added.",
+    "Whether President Lee's \"data dividend\" idea turns into policy, changing the free-and-unlimited model."
+   ],
+   "ask": [
+    "If a customer's government-issued agent contacts us for a statement or payoff figure, how would we verify it is authorised?",
+    "Do any of our Asian markets have a public digital-ID or AI programme that could follow Korea's lead?"
+   ],
+   "soWhat": "Treat this as the template other Asian governments will study. Agents acting for consumers stop being a tech-company product once a state hands them out. Add to your requirements a rule for handling requests from a borrower's third-party agent: what it may ask, how its authority is proven, and what still needs the borrower directly.",
+   "sources": [
+    {
+     "title": "S. Korea rolls out free govt.-backed AI agents for public use",
+     "publisher": "The Korea Herald (Yonhap)",
+     "url": "https://koreaherald.com/article/10969618"
+    },
+    {
+     "title": "South Korea to introduce public AI service on December 15, minister says",
+     "publisher": "The Star (Reuters)",
+     "url": "https://www.thestar.com.my/tech/tech-news/2026/12/02/south-korea-to-introduce-public-ai-service-on-december-15-minister-says-"
+    },
+    {
+     "title": "'AI for everyone' govt initiative faces feasibility questions",
+     "publisher": "The Korea Times",
+     "url": "https://www.koreatimes.co.kr/business/tech-science/20260717/ai-for-everyone-govt-initiative-faces-feasibility-questions"
+    },
+    {
+     "title": "Why South Korea is giving 51 million people unlimited AI",
+     "publisher": "Korea Economic Institute of America",
+     "url": "https://keia.org/analysis/why-south-korea-is-giving-51-million-people-unlimited-ai/"
+    }
+   ],
+   "background": [
+    {
+     "name": "Ministry of Science and ICT",
+     "about": "South Korea's ministry for science, technology and telecoms, which runs the \"AI for all\" project. Its AI budget for 2027 rises 84% to $6.3 billion, which makes this one of Asia's largest state AI programmes.",
+     "source": {
+      "publisher": "KEIA",
+      "url": "https://keia.org/analysis/why-south-korea-is-giving-51-million-people-unlimited-ai/"
+     }
+    },
+    {
+     "name": "SK Telecom and KT",
+     "about": "Two of South Korea's three mobile carriers, both building their own AI models. SK Telecom's A.X K1 has 500 billion parameters, a measure of model size. Each leads a consortium behind one of the agents, reached by text or phone call.",
+     "source": {
+      "publisher": "The Korea Times",
+      "url": "https://www.koreatimes.co.kr/business/tech-science/20260717/ai-for-everyone-govt-initiative-faces-feasibility-questions"
+     }
+    },
+    {
+     "name": "Kakao and KakaoTalk",
+     "about": "Kakao is a Korean internet company whose KakaoTalk messenger is the channel for its agent, Dr.TalkTalk. Running a state agent inside a chat app mirrors how many Asian lenders already reach borrowers, through super-apps and messengers."
+    },
+    {
+     "name": "AI Basic Act",
+     "about": "South Korea's AI law, in full effect since January 2026. It sets rules for high-impact uses of AI, including public services, so these agents fall under it. It is one of the first comprehensive AI laws in Asia.",
+     "source": {
+      "publisher": "KEIA",
+      "url": "https://keia.org/analysis/why-south-korea-is-giving-51-million-people-unlimited-ai/"
+     }
+    }
+   ]
   }
  ]
 }
