@@ -1049,6 +1049,145 @@
      }
     }
    ]
+  },
+  {
+   "id": "rabobank-ai-mortgage-servicing-cognizant",
+   "time": "19:44",
+   "kind": "story",
+   "section": "field",
+   "headline": "Rabobank outsources loan admin to Cognizant",
+   "dek": "The Dutch bank signed a ten-year deal for Cognizant, an IT services firm, to handle part of its mortgage processing with AI, and will invest in the new servicing business.",
+   "keyPoints": [
+    "Rabobank and Cognizant announced a ten-year agreement today to modernise how the bank's mortgages are issued and serviced.",
+    "Cognizant will do the administrative processing for one Rabobank mortgage brand and part of the bank's own book. Some bank staff move across in late 2027.",
+    "Cognizant also closed its purchase of Ohpen, a Dutch lending software firm whose platform handles mortgages and consumer loans. The price is not disclosed.",
+    "AI is to work within defined limits and under human oversight. Neither company says which tasks it will do.",
+    "Rabobank will take a minority stake in the new servicing business, expected to close in 2027."
+   ],
+   "body": [
+    "Rabobank, a large Dutch cooperative bank, said today that it has signed a ten-year agreement with Cognizant, a US-listed IT services company. Cognizant will supply new mortgage systems and take over part of the administrative work.",
+    "The systems come from Ohpen, a Dutch company whose online platform runs loans and savings for financial firms. Cognizant completed its purchase of Ohpen today. Middle- and back-office systems will move in phases: first Vista Hypotheken, then Rabobank itself, then Obvion. Vista and Obvion are mortgage brands covered by the deal. No dates are given for the phases.",
+    "Cognizant will handle administrative processing for Vista and for part of Rabobank's own mortgage operations. Some Rabobank employees will transfer to Cognizant, planned for the fourth quarter of 2027. Customers keep their existing adviser or broker.",
+    "Cognizant is packaging the same service for other lenders as a \"Mortgage Utility\": one platform, the staff to run it, and AI inside the process. It starts in the Netherlands and is meant to reach the rest of Europe, including the UK and Ireland. Rabobank has agreed to take a minority stake. That is expected to close in 2027, subject to regulatory requirements.",
+    "Much is left out. The companies do not disclose the contract value, the size of the stake, the number of loans or the number of staff who will move."
+   ],
+   "deeper": [
+    {
+     "title": "What a bounded workflow means",
+     "body": [
+      "Cognizant says it is shifting from supporting clients' operations to running them, through what it calls bounded workflows. It names four conditions a process should meet: structured inputs, measurable outcomes, high volumes and short feedback loops. It argues that mortgage processing meets all four.",
+      "The four conditions work as a filter for any AI requirement. Structured inputs mean the agent is not guessing what a document is. Measurable outcomes mean errors can be counted. High volume makes the set-up cost worthwhile. Short feedback loops mean a mistake shows up in days, not at the end of a loan's life.",
+      "By that test, checking a payment file or matching a borrower's documents fits well. Deciding whether a borrower in difficulty should get a restructuring fits badly, because the outcome is slow to appear and hard to score. That reading is ours; the companies do not list which tasks qualify."
+     ]
+    },
+    {
+     "title": "Who answers when the operator errs",
+     "body": [
+      "European supervisors have just restated the rule for this kind of contract. The European Banking Authority, which writes common standards for EU bank supervisors, published final guidelines in September on services bought from outside firms, other than technology services, which have their own law.",
+      "According to a summary by the law firm Norton Rose Fulbright, a bank stays fully responsible for its obligations whoever does the work. It must not become an empty shell. It must keep a register of suppliers. For critical functions it must be able to move the work elsewhere, bring it back in-house or stop it within a suitable time.",
+      "The last point is the hard one here. After staff have moved and the old systems are gone, bringing the work back would mean rebuilding both. The releases do not describe an exit plan. An application date for the guidelines has not been set."
+     ]
+    },
+    {
+     "title": "How this reaches consumer loans",
+     "body": "Ohpen's platform is not only for mortgages. Cognizant says it supports origination and servicing for consumer loans, savings and investments too. The Utility itself is sold for mortgages in Europe, and nothing has been announced for Asia. The model is what travels: a supplier that brings the platform, the people and the AI, and is paid to run the process. An investor in a loan pool would then depend on a servicer, and behind it on an operator the investor never chose."
+    }
+   ],
+   "timeline": [
+    {
+     "date": "Jan 2026",
+     "event": "Dutch press reports that Rabobank plans to outsource part of its mortgage support work, with Cognizant and Ohpen selected. Unions cite 150 jobs."
+    },
+    {
+     "date": "Sep 2026",
+     "event": "The European Banking Authority publishes final guidelines on outside suppliers of non-technology services."
+    },
+    {
+     "date": "15 Dec 2026",
+     "event": "Cognizant completes the Ohpen purchase, signs the ten-year Rabobank agreement and launches its Mortgage Utility."
+    },
+    {
+     "date": "2027",
+     "event": "Rabobank's minority investment is expected to close. Some staff are due to move to Cognizant in the fourth quarter."
+    }
+   ],
+   "counter": "The evidence so far is two company press releases. Faster decisions and lower unit costs are stated as expectations, with no measured results. The effect on jobs is also unclear: in January, Dutch unions put the jobs at stake at 150, a figure Rabobank then called premature. Today's release says only that some employees will transfer. And a supplier that is also part-owned by its first big client may be harder for that client to challenge.",
+   "watch": [
+    "The first migration, Vista Hypotheken. It will show whether the platform and the AI work on live loans.",
+    "Whether the companies say which tasks AI performs, and publish error rates or turnaround times.",
+    "The closing of Rabobank's investment, expected in 2027, and any conditions regulators attach.",
+    "A second lender joining. Without one, the Utility is an outsourcing contract for a single bank."
+   ],
+   "ask": [
+    "Which steps in our servicing process meet all four tests: structured inputs, measurable outcomes, high volume and quick feedback?",
+    "If a servicer passes work to an AI-enabled operator, do our contracts require it to tell us and let us audit that operator?",
+    "How long would it take to move servicing back or elsewhere, and has anyone tested it?"
+   ],
+   "soWhat": "Borrow the four conditions as an entry test in your AI requirements: a process that fails one needs a person deciding, not an agent. Then look one layer down in servicing contracts. Ask for notice when a servicer hands work to an operator, audit rights over that operator, and a tested exit.",
+   "sources": [
+    {
+     "title": "Rabobank and Cognizant enter into a strategic partnership on mortgages",
+     "publisher": "Rabobank and Cognizant, via PR Newswire",
+     "url": "https://www.prnewswire.com/news-releases/rabobank-and-cognizant-enter-into-a-strategic-partnership-to-make-applying-for-and-managing-mortgages-faster-and-easier-302967717.html"
+    },
+    {
+     "title": "Cognizant launches AI-enabled Mortgage Utility for European financial institutions",
+     "publisher": "Cognizant, via PR Newswire",
+     "url": "https://www.prnewswire.com/news-releases/cognizant-launches-ai-enabled-mortgage-utility-for-european-financial-institutions-302967719.html"
+    },
+    {
+     "title": "Rabobank gaat hypotheekbedrijf deels uitbesteden (January 2026)",
+     "publisher": "Financieel Management",
+     "url": "https://financieel-management.nl/artikel/rabobank-gaat-hypotheekbedrijf-deels-uitbesteden/"
+    },
+    {
+     "title": "EBA finalises guidelines on third-party risk for non-ICT services",
+     "publisher": "Norton Rose Fulbright",
+     "url": "https://www.regulationtomorrow.com/2026/09/eba-finalises-guidelines-on-third-party-risk-for-non-ict-services-a-more-proportionate-framework-aligned-with-dora/"
+    }
+   ],
+   "background": [
+    {
+     "name": "Rabobank",
+     "about": "A Dutch bank owned by its members, with more than 9 million customers in 34 countries. It describes itself as the leading mortgage provider in the Netherlands, so its choice of operator will be noticed by other European lenders. Its current market share could not be confirmed for this article.",
+     "source": {
+      "publisher": "Rabobank and Cognizant",
+      "url": "https://www.prnewswire.com/news-releases/rabobank-and-cognizant-enter-into-a-strategic-partnership-to-make-applying-for-and-managing-mortgages-faster-and-easier-302967717.html"
+     }
+    },
+    {
+     "name": "Cognizant",
+     "about": "A US-listed company that runs technology and back-office work for large firms, banks included. It says it has worked with Rabobank for more than 20 years. It matters here because it is moving from advising on loan processing to operating it, which makes it a possible hidden link in a servicing chain.",
+     "source": {
+      "publisher": "Rabobank and Cognizant",
+      "url": "https://www.prnewswire.com/news-releases/rabobank-and-cognizant-enter-into-a-strategic-partnership-to-make-applying-for-and-managing-mortgages-faster-and-easier-302967717.html"
+     }
+    },
+    {
+     "name": "Ohpen",
+     "about": "An Amsterdam software company founded in 2009. Its online platform runs mortgages, consumer loans, savings and investments for financial firms. It is small: Wikipedia gives between 240 and just over 300 staff, without a clear date. Cognizant now owns it and says existing clients will still be served.",
+     "source": {
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Ohpen"
+     }
+    },
+    {
+     "name": "Mortgage Utility",
+     "about": "Cognizant's name for a shared service that combines Ohpen's lending platform, processing staff and AI, sold to several lenders at once. The idea is that cost per loan falls as more lenders join. It was launched today and is unproven, with Rabobank the only lender named so far.",
+     "source": {
+      "publisher": "Cognizant",
+      "url": "https://www.prnewswire.com/news-releases/cognizant-launches-ai-enabled-mortgage-utility-for-european-financial-institutions-302967719.html"
+     }
+    },
+    {
+     "name": "European Banking Authority",
+     "about": "The EU agency that writes common standards for national bank supervisors. Its guidelines on outside suppliers shape what banks must demand in outsourcing contracts. They do not bind firms in Asia, but they are a useful checklist for any servicing contract: a supplier register, clear accountability and a workable exit.",
+     "source": {
+      "publisher": "Norton Rose Fulbright",
+      "url": "https://www.regulationtomorrow.com/2026/09/eba-finalises-guidelines-on-third-party-risk-for-non-ict-services-a-more-proportionate-framework-aligned-with-dora/"
+     }
+    }
+   ]
   }
  ]
 }
