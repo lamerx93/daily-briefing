@@ -1557,6 +1557,179 @@
      }
     }
    ]
+  },
+  {
+   "id": "indonesia-bi-raises-rate-to-6-25",
+   "time": "15:49",
+   "kind": "story",
+   "section": "market",
+   "headline": "Indonesia: BI raises rate to 6.25%",
+   "dek": "The central bank added a quarter point this afternoon, its second rise in two months, to defend the rupiah. Forecasters had been split down the middle.",
+   "keyPoints": [
+    "Bank Indonesia raised its policy rate by a quarter point to 6.25% on 16 December, the second monthly rise in a row.",
+    "Its deposit facility rate goes to 5.50% and its lending facility rate to 7.00%.",
+    "Rates have now risen by 1.5 percentage points since May.",
+    "The rupiah firmed to 18,380 per dollar just after the announcement, from 18,415 before it. It touched a record low of 18,440 on Tuesday.",
+    "The bank says it is ready to tighten further if needed."
+   ],
+   "body": [
+    "Bank Indonesia, the central bank, raised its policy rate by a quarter of a percentage point to 6.25% this afternoon. This morning's edition said forecasters were split on whether it would move. It did.",
+    "The two rates around it moved by the same amount. The deposit facility, which banks earn on spare cash left at the central bank overnight, is now 5.50%. The lending facility, which they pay to borrow from it, is 7.00%. Reuters, the news agency, counts 1.5 percentage points of rises since May.",
+    "Governor Destry Damayanti called it a further step to strengthen the rupiah while global uncertainty stays high. She also called it pre-emptive, meant to keep 2027 inflation inside the government's target of 2.5%, plus or minus one point. Kontan, a business daily, reports that the bank is ready to tighten again if needed.",
+    "The currency reacted at once, though not by much. On Refinitiv data quoted by CNBC Indonesia, a business news site, the rupiah was at 18,415 to the dollar before the announcement and 18,380 at 14:21 Jakarta time, 0.16% stronger on the day. It had opened at 18,438. On Tuesday it touched 18,440, a record low by Reuters' account, which also calls it the worst-performing currency in emerging Asia."
+   ],
+   "deeper": [
+    {
+     "title": "A coin toss for forecasters",
+     "body": [
+      "The polls disagreed about which way it would go. CNBC Indonesia polled 12 institutions: six expected a hold, six a rise. Reuters found more than 60% of economists expecting a hold.",
+      "Opinion was moving in the last day. Pintu, an Indonesian investment app, citing Bloomberg Technoz, reported that on Tuesday morning 16 of 37 forecasters expected a rise. By this morning it was 21 of 43, with another 21 expecting a hold and one a half-point rise. The middle forecast shifted from 6.00% to 6.25% overnight.",
+      "So the rise was neither a shock nor fully expected. That fits the modest move in the currency."
+     ]
+    },
+    {
+     "title": "What it does to lenders' funding",
+     "body": [
+      "Indonesia's finance companies, the non-bank lenders behind vehicle loans and much pay-later credit, borrow mainly from domestic banks. That was Rp251.95 trillion in October, or 66.47% of their funding, on figures from OJK, the financial regulator. If banks passed on the full quarter point across all of it, the extra cost would be about Rp630 billion a year. That is our arithmetic and an upper-end case: fixed-rate lines do not reprice, and banks may absorb some of it.",
+      "OJK was asked about this today, in a report published before the decision. Agusman, its head of finance company supervision, said higher rates are a challenge in two ways: they raise funding costs, and they raise instalments on floating-rate loans. He still expects the industry's lending to grow in 2027. He gave no percentage."
+     ]
+    },
+    {
+     "title": "The gap with the dollar widens again",
+     "body": [
+      "The US Federal Reserve, the American central bank, raised its range to 4.00% to 4.25% on 9 December. That cut Indonesia's lead over the top of that range to 1.75 percentage points. Today's rise restores it to 2.00.",
+      "The lead is what foreign investors are paid for holding rupiah and taking the currency risk. A wider one supports the rupiah. It also tends to make hedging dearer, because the price of swapping rupiah into dollars follows the difference between the two countries' rates. Anyone funding rupiah loans with dollars gets some of each: a steadier currency, and a costlier hedge. None of the reports gives hedging prices after the decision."
+     ]
+    }
+   ],
+   "timeline": [
+    {
+     "date": "20 May 2026",
+     "event": "Bank Indonesia raises its rate by half a point to 5.25%."
+    },
+    {
+     "date": "Jun 2026",
+     "event": "Two rises in the month, the first a surprise on 9 June, take the rate to 5.75%."
+    },
+    {
+     "date": "18 Nov 2026",
+     "event": "A quarter-point rise to 6.00%."
+    },
+    {
+     "date": "9 Dec 2026",
+     "event": "The US Federal Reserve raises its range to 4.00% to 4.25%."
+    },
+    {
+     "date": "15 Dec 2026",
+     "event": "The rupiah touches 18,440 per dollar, a record low by Reuters' account."
+    },
+    {
+     "date": "16 Dec 2026",
+     "event": "Bank Indonesia raises to 6.25%."
+    }
+   ],
+   "counter": "LPEM FEB UI, the University of Indonesia's economic research institute, argued this morning for a hold. Its economist Teuku Riefky said the November rise had come before the Fed's, which left room to wait, and that January was the time to act if the rupiah weakened further. Inflation gave no push: it slowed to 3.01% in November from 3.23% in October, inside the target band.",
+   "watch": [
+    "The full statement on Bank Indonesia's website, which we have not read, for any change to hedging incentives or bank liquidity rules.",
+    "21 January 2027: the next rate decision, according to IUX24, a markets site. We found no second source for the date.",
+    "26 and 27 January 2027: the next US Federal Reserve meeting.",
+    "End-2027 forecasts: Bank Danamon's economist sees 6.75%, two more quarter-point rises."
+   ],
+   "ask": [
+    "Which of each originator's bank lines float with the policy rate, and on what date does each one reprice?",
+    "Has our hedge provider changed its rupiah quotes since this afternoon, and by how much at each maturity?"
+   ],
+   "soWhat": "Move the 6.25% case from scenario to base case. Re-run originators' cost of funds and excess spread, the margin left after funding and losses, with a quarter point more on floating bank lines. Keep a 6.75% case beside it for end-2027. Ask for fresh hedge quotes before relying on last week's.",
+   "sources": [
+    {
+     "title": "Indonesia central bank hikes rates again to support rupiah",
+     "publisher": "Reuters via Yahoo Finance",
+     "url": "https://finance.yahoo.com/economy/policy/articles/indonesia-central-bank-hikes-rates-072551911.html"
+    },
+    {
+     "title": "BI naikkan BI-Rate 25 bps jadi 6,25 persen pada RDG Desember 2026",
+     "publisher": "ANTARA News",
+     "url": "https://www.antaranews.com/berita/5923646/bi-naikkan-bi-rate-25-bps-jadi-625-persen-pada-rdg-desember-2026"
+    },
+    {
+     "title": "Bank Indonesia Naikkan BI-Rate Jadi 6,25% pada RDG Desember 2026",
+     "publisher": "Kontan",
+     "url": "https://nasional.kontan.co.id/news/bank-indonesia-naikkan-bi-rate-jadi-625-pada-rdg-desember-2026"
+    },
+    {
+     "title": "Rupiah Berbalik Menguat ke Rp18.380/US$, Usai BI Rate Naik 25 Bps",
+     "publisher": "CNBC Indonesia",
+     "url": "https://www.cnbcindonesia.com/market/20261216141113-17-794776/rupiah-berbalik-menguat-ke-rp18380-us--usai-bi-rate-naik-25-bps"
+    },
+    {
+     "title": "BI-Rate Hari Ini Diumumkan Jam Berapa? Konsensus Geser ke 6,25%",
+     "publisher": "Pintu News",
+     "url": "https://pintu.co.id/news/308986-bi-rate-hari-ini-jam-berapa-konsensus-6-25-persen-16-desember-2026"
+    },
+    {
+     "title": "BI Diminta Tahan Suku Bunga di Level 6 Persen pada RDG Desember 2026",
+     "publisher": "Okezone",
+     "url": "https://economy.okezone.com/read/2026/12/16/320/3260149/bi-diminta-tahan-suku-bunga-di-level-6-persen-pada-rdg-desember-2026"
+    },
+    {
+     "title": "Di Tengah Ancaman Kenaikan BI Rate, Industri Multifinance Diproyeksi Tetap Tumbuh di 2027",
+     "publisher": "Warta Ekonomi",
+     "url": "https://wartaekonomi.co.id/read655134/di-tengah-ancaman-kenaikan-bi-rate-industri-multifinance-diproyeksi-tetap-tumbuh-di-2027"
+    },
+    {
+     "title": "Pinjaman Luar Negeri Multifinance Tumbuh 2,60%, Tembus Rp51,24 Triliun",
+     "publisher": "Warta Ekonomi",
+     "url": "https://wartaekonomi.co.id/read654607/pinjaman-luar-negeri-multifinance-tumbuh-260-tembus-rp5124-triliun"
+    },
+    {
+     "title": "Indonesia hikes rates to support rupiah",
+     "publisher": "IUX24",
+     "url": "https://www.iux24.com/news/indonesia-central-bank-raises-benchmark-interest-rate-by-25-basis-points-to-support-weakening-rupiah-20261216/"
+    },
+    {
+     "title": "Suku Bunga BI Naik Kelima Kali Tahun Ini",
+     "publisher": "AFU",
+     "url": "https://afu.id/ekonomi/suku-bunga-bi-naik-kelima-kali-tahun-ini-cek-dampaknya-ke-kpr-kredit-motor-dan-deposito"
+    }
+   ],
+   "background": [
+    {
+     "name": "Bank Indonesia",
+     "about": "Indonesia's central bank. It sets the policy rate, the BI-Rate, and intervenes in currency and bond markets to steady the rupiah. Its rate is the base for what banks charge finance companies and online lenders. It has gone from 4.75% to 6.25% since May 2026.",
+     "source": {
+      "publisher": "AFU",
+      "url": "https://afu.id/ekonomi/suku-bunga-bi-naik-kelima-kali-tahun-ini-cek-dampaknya-ke-kpr-kredit-motor-dan-deposito"
+     }
+    },
+    {
+     "name": "Destry Damayanti",
+     "about": "Governor of Bank Indonesia, who announced the decision. She speaks for the board that sets the rate, so her wording on further rises is the closest thing to official guidance. In late November she said stability would stay the bank's priority in 2027.",
+     "source": {
+      "publisher": "ANTARA News",
+      "url": "https://www.antaranews.com/berita/5923646/bi-naikkan-bi-rate-25-bps-jadi-625-persen-pada-rdg-desember-2026"
+     }
+    },
+    {
+     "name": "US Federal Reserve",
+     "about": "The American central bank, known as the Fed. Its rate sets the return on dollars, which every emerging-market currency competes with. Its range is 4.00% to 4.25% after a rise on 9 December 2026, and its officials' middle forecast is for two more rises in 2027.",
+     "source": {
+      "publisher": "Univest",
+      "url": "https://univest.in/blogs/fomc-outcome-december-2026-fed-hikes-25-bps-dot-plot-kevin-warsh-us-stocks"
+     }
+    },
+    {
+     "name": "OJK",
+     "about": "Otoritas Jasa Keuangan, Indonesia's financial services regulator. It licenses and supervises banks, finance companies and online lenders. It does not set interest rates, but its monthly data shows how rate rises reach lenders' funding and borrowers' repayments."
+    },
+    {
+     "name": "LPEM FEB UI",
+     "about": "The economic and social research institute at the University of Indonesia's economics faculty. It publishes a recommendation before each Bank Indonesia meeting that the local press reports widely. It is an academic view with no formal role in the decision.",
+     "source": {
+      "publisher": "Okezone",
+      "url": "https://economy.okezone.com/read/2026/12/16/320/3260149/bi-diminta-tahan-suku-bunga-di-level-6-persen-pada-rdg-desember-2026"
+     }
+    }
+   ]
   }
  ]
 }
