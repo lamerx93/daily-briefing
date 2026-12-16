@@ -1730,6 +1730,181 @@
      }
     }
    ]
+  },
+  {
+   "id": "india-bofa-cleared-for-half-of-jio-credit",
+   "time": "21:45",
+   "kind": "story",
+   "section": "market",
+   "headline": "India: BofA cleared to buy 49.9% of Jio Credit",
+   "dek": "India's central bank and competition regulator have both approved Bank of America's plan to put up to $1.9 billion into a fast-growing non-bank lender.",
+   "keyPoints": [
+    "Jio Financial said today that both Indian regulators approved the deal on 15 December. No closing date was given.",
+    "Bank of America may invest up to 182.68 billion rupees, about $1.9 billion: 26.5% of the lender first, rising to 49.9% through warrants.",
+    "Jio Credit managed 373.2 billion rupees of loans at 30 September, up 154% in a year. Mortgages and business loans make up 89%.",
+    "Fitch, a rating agency, warned in November that foreign money could push Indian finance companies into faster, riskier lending."
+   ],
+   "body": [
+    "Bank of America, one of the largest US banks, has the two regulatory approvals it needed to buy up to 49.9% of Jio Credit. Jio Credit is the lending arm of Jio Financial Services, the finance group spun out of the Indian conglomerate Reliance Industries.",
+    "The Competition Commission of India, the merger regulator, approved the deal at its meeting on Tuesday 15 December. The Reserve Bank of India (RBI), the central bank, approved it in a letter of the same date. Jio Financial told the stock exchanges today, 16 December.",
+    "The deal was first announced on 12 August. Bank of America will put in up to 182.68 billion rupees, about $1.9 billion. The money goes into Jio Credit itself as new capital. It does not go to the parent for old shares.",
+    "Nothing has been paid yet, as far as the reports show. They mention no completed share issue, and the filing is said to give no closing date. One report says the deal documents expected the money within 60 days of the last approval.",
+    "We did not open the exchange filing. The central bank's approval comes from two market-news sites that summarise it. Business Standard, an Indian business daily, separately confirms the competition approval."
+   ],
+   "deeper": [
+    {
+     "title": "How the two-step purchase works",
+     "body": [
+      "Step one is ordinary shares. Bank of America pays up to 66.13 billion rupees for 26.5% of the enlarged company.",
+      "Step two is warrants, which are rights to buy more shares later. They cost up to 116.55 billion rupees in all and must be converted within 18 months of being issued. Full conversion takes the holding to 49.9%, so Jio Financial keeps a bare majority.",
+      "The split matters for funding. The full $1.9 billion does not arrive on day one. Jio Financial told investors in October to expect a first tranche of about 95 billion rupees.",
+      "Control is shared more evenly than the stake suggests. Each side gets equal representation on the board, according to the August announcement, while the current managers keep running the business."
+     ]
+    },
+    {
+     "title": "What is in the loan book",
+     "body": [
+      "This is mainly a secured and business lender, not a cash-loan or pay-later firm. At the end of September, 44.5% of its loans were mortgages, 44.2% went to companies and small businesses, and 11.3% were loans to individuals against shares and other securities.",
+      "The average mortgage ticket was 14 million rupees and the average term 15.9 years. The October investor call did not mention unsecured consumer loans.",
+      "Growth is steep. Loans rose from 306.67 billion rupees in June to 373.2 billion in September. A book this young has had little time to show its true loss rate, and the call gave no bad-loan ratio."
+     ]
+    },
+    {
+     "title": "What the money changes",
+     "body": [
+      "Jio Credit has grown on debt. Borrowings passed 420 billion rupees in September, up 250% in a year, against equity of 73.79 billion. That is about 5.7 rupees borrowed for each rupee of equity, by our arithmetic.",
+      "Its capital ratio, the cushion regulators require against losses, was 18.50% in September, down from 22.35% in June. If the full sum arrives, equity would more than triple before counting profits.",
+      "It already borrows cheaply, at an average 7.08% last quarter. Banks supply about half its funding, down from 60% a year earlier. The call did not mention securitisation. A better-capitalised lender with cheap debt has less need to sell loans, and can undercut rivals that do. That last point is our reading."
+     ]
+    }
+   ],
+   "timeline": [
+    {
+     "date": "Dec 2025",
+     "event": "MUFG, a Japanese bank, agrees to buy 20% of Shriram Finance, another Indian non-bank lender, for $4.4 billion."
+    },
+    {
+     "date": "12 Aug 2026",
+     "event": "Bank of America and Jio Financial announce the Jio Credit deal."
+    },
+    {
+     "date": "25 Nov 2026",
+     "event": "Fitch's warning on foreign money and risk appetite at Indian finance companies is reported."
+    },
+    {
+     "date": "15 Dec 2026",
+     "event": "The competition regulator and the central bank both approve."
+    },
+    {
+     "date": "16 Dec 2026",
+     "event": "Jio Financial discloses the approvals to the exchanges."
+    }
+   ],
+   "counter": "Fitch sees a cost to this wave of money. It said in November that rising foreign investment in Indian finance companies may increase their appetite for risk and speed up lending, which could weaken credit checks. It did not single out Jio Credit in the report we read. It also kept a neutral outlook on Indian finance companies for 2027 and expects their bad-loan ratio to stay near 2.3%.",
+   "watch": [
+    "The share issue itself. One report puts it within 60 days of the approvals, which would mean by mid-February 2027.",
+    "The competition regulator's detailed order, which had not been published on 15 December.",
+    "Jio Financial's next quarterly results, for a bad-loan ratio and any move into unsecured lending."
+   ],
+   "ask": [
+    "Which Indian originators we follow compete with Jio Credit for the same borrowers, and at what rate?",
+    "If a lender can raise equity and bank debt this cheaply, what would make it sell loans into a securitisation?"
+   ],
+   "soWhat": "Use this as a marker for where large foreign banks are entering Asian credit: buying into the lender, not its loan pools. When you assess an Indian originator, add three fields to the review: who its strategic shareholder is, its borrowing cost against Jio Credit's 7.08%, and how old its loans are. Fast growth flatters loss rates.",
+   "sources": [
+    {
+     "title": "Jio Financial reports CCI and RBI clearance for BofA",
+     "publisher": "Multibagg AI",
+     "url": "https://www.multibagg.ai/market-pulse/articles/jio-financial-services-bofa-clearance-announcement"
+    },
+    {
+     "title": "Jio Financial gets RBI and CCI approval: deal terms",
+     "publisher": "Multibagg AI",
+     "url": "https://www.multibagg.ai/market-pulse/articles/jio-financial-bofa-approvals"
+    },
+    {
+     "title": "Jio Financial secures CCI and RBI approval",
+     "publisher": "Sahi",
+     "url": "https://www.sahi.com/news/jio-financial-secures-cci-and-rbi-approval-for-18-268-crore-bofa-deal"
+    },
+    {
+     "title": "CCI clears Bank of America arm's bid for Jio Credit stake",
+     "publisher": "Business Standard",
+     "url": "https://www.business-standard.com/industry/banking/cci-clears-bank-of-america-arm-s-bid-for-up-to-49-9-stake-in-jio-credit-126121501292_1.html"
+    },
+    {
+     "title": "Bank of America and Jio Financial joint venture announcement (August 2026)",
+     "publisher": "PR Newswire",
+     "url": "https://www.prnewswire.com/news-releases/bank-of-america-enters-into-a-joint-venture-agreement-with-jio-financial-services-limited-to-acquire-up-to-49-9-in-jio-credit-limited-302849845.html"
+    },
+    {
+     "title": "BofA to take 49.9% stake in Jio Credit (August 2026)",
+     "publisher": "Reuters, via Lufkin Daily News",
+     "url": "https://lufkindailynews.com/news_reuters/business/bofa-to-invest-1-9-billion-for-49-9-stake-in-jio-financial-nbfc-unit/article_a14980df-7582-588c-8ce1-5fd1a5c0b972.html"
+    },
+    {
+     "title": "Jio Financial results call transcript, quarter to September 2026",
+     "publisher": "National Stock Exchange of India",
+     "url": "https://nsearchives.nseindia.com/corporate/JIOFINANCIAL_22102026153806_Transcript_of_Presentation_on_Unaudited_Financial_Results_Q2_2026-27.pdf"
+    },
+    {
+     "title": "Leverage and capital ratio at June 2026 (August 2026)",
+     "publisher": "INDmoney",
+     "url": "https://www.indmoney.com/blog/stocks/bank-of-america-jio-credit-deal-jio-financial-share-explained"
+    },
+    {
+     "title": "Foreign investment in Indian finance companies: Fitch view (November 2026)",
+     "publisher": "The Tribune",
+     "url": "https://www.tribuneindia.com/news/asset-quality/rising-foreign-investment-in-indian-nbfcs-may-fuel-aggressive-lending-pose-asset-quality-risks-fitch-ratings"
+    },
+    {
+     "title": "MUFG buys 20% stake in Shriram Finance (December 2025)",
+     "publisher": "Reuters, via MarketScreener",
+     "url": "https://in.marketscreener.com/news/japan-s-mufg-buys-20-stake-in-india-s-shriram-finance-ce7d50ddd889f12c"
+    }
+   ],
+   "background": [
+    {
+     "name": "Jio Credit",
+     "about": "The non-bank lender inside Jio Financial Services. It makes mortgages, business loans and loans against securities. It is young but growing fast, with 373.2 billion rupees of loans at September 2026. That is still small beside Shriram Finance, which managed about 2.8 trillion rupees a year earlier.",
+     "source": {
+      "publisher": "National Stock Exchange of India",
+      "url": "https://nsearchives.nseindia.com/corporate/JIOFINANCIAL_22102026153806_Transcript_of_Presentation_on_Unaudited_Financial_Results_Q2_2026-27.pdf"
+     }
+    },
+    {
+     "name": "Jio Financial Services",
+     "about": "An Indian finance group, listed in 2023 after being split from Reliance Industries, a conglomerate. It spans lending, payments, insurance broking and asset management, and has joint ventures with BlackRock, a US fund manager, and Allianz, a German insurer. It matters because it sells finance digitally to a mass market.",
+     "source": {
+      "publisher": "Reuters, via Lufkin Daily News",
+      "url": "https://lufkindailynews.com/news_reuters/business/bofa-to-invest-1-9-billion-for-49-9-stake-in-jio-financial-nbfc-unit/article_a14980df-7582-588c-8ce1-5fd1a5c0b972.html"
+     }
+    },
+    {
+     "name": "Bank of America",
+     "about": "One of the largest US banks, with more than 69 million clients and operations in over 35 countries or jurisdictions. It is buying through NB Holdings, a wholly owned subsidiary. Its entry signals that a global bank is ready to share ownership of an Indian lender, not only to finance one.",
+     "source": {
+      "publisher": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/bank-of-america-enters-into-a-joint-venture-agreement-with-jio-financial-services-limited-to-acquire-up-to-49-9-in-jio-credit-limited-302849845.html"
+     }
+    },
+    {
+     "name": "Reserve Bank of India",
+     "about": "India's central bank, which also supervises banks and non-bank lenders. Anyone buying a large stake in a non-bank lender needs its approval. Its consent was one of the two main hurdles here, and its rules shape every Indian loan pool an investor might buy."
+    },
+    {
+     "name": "Competition Commission of India",
+     "about": "India's competition regulator. It reviews large mergers and stake purchases to see whether they harm competition. It matters to credit investors mainly as a step in the timetable: a big purchase of a lender cannot close without it."
+    },
+    {
+     "name": "Fitch Ratings",
+     "about": "One of the three big global credit rating agencies. Its ratings help set what lenders and securitisations pay to borrow. For 2027 it expects loan growth at 19 large Indian finance companies to slow to 17%, from an estimated 18%.",
+     "source": {
+      "publisher": "The Tribune",
+      "url": "https://www.tribuneindia.com/news/asset-quality/rising-foreign-investment-in-indian-nbfcs-may-fuel-aggressive-lending-pose-asset-quality-risks-fitch-ratings"
+     }
+    }
+   ]
   }
  ]
 }
