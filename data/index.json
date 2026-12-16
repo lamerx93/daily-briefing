@@ -1,6 +1,27 @@
 {
   "days": [
     {
+      "date": "2026-12-17",
+      "poster": [
+        "Google locks",
+        "bug finder"
+      ],
+      "headline": "Google keeps its bug-finding AI under lock",
+      "ids": [
+        "google-locks-up-its-bug-finding-model",
+        "suspected-ai-agent-hits-citrix-flaw-in-five-days",
+        "decision-models-as-gatekeepers",
+        "memory-that-says-undetermined",
+        "us-insurers-disclose-attacks-allstate-blames-ai",
+        "craftt-puts-lender-finance-on-tokens-and-ai",
+        "indonesia-rupiah-edges-up-after-fifth-rate-rise",
+        "indonesia-banks-fund-two-thirds-of-online-loans",
+        "philippines-bank-loans-up-13-pct-as-bsp-decides",
+        "confidence-and-when-to-escalate",
+        "calibration"
+      ]
+    },
+    {
       "date": "2026-12-16",
       "poster": [
         "Agent sees",

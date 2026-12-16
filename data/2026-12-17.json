@@ -1,0 +1,1143 @@
+{
+ "date": "2026-12-17",
+ "line": {
+  "line": "Google's new security model found over 100 critical flaws in 48 hours. Finding now outruns fixing.",
+  "backup": "Google DeepMind launched Gemini Titanium on 16 December for vetted partners only. Google says five outside researchers with 48 hours of access found more than 100 previously unknown critical flaws. The flaws themselves were not published, so nobody outside has checked the count. The head of one early user, Chainguard, said the drawback is far more bugs to fix in code already scanned."
+ },
+ "terms": [
+  {
+   "term": "Zero-day",
+   "meaning": "A software flaw that the maker does not yet know about, so no fix exists. Attackers and defenders race to find them first."
+  },
+  {
+   "term": "Decision model",
+   "meaning": "A small AI model that does not write text. It is given a situation, a question and a fixed list of options, and returns a probability for each."
+  },
+  {
+   "term": "Calibration",
+   "meaning": "How well a model's stated confidence matches how often it is right. Of answers given at 90%, about nine in ten should be correct."
+  },
+  {
+   "term": "Form 8-K",
+   "meaning": "The filing a US-listed company makes to the securities regulator to report a significant event between its regular reports."
+  },
+  {
+   "term": "Warehouse facility",
+   "meaning": "A credit line a lender draws on to fund new loans, secured on those loans, until they are sold or securitised."
+  },
+  {
+   "term": "Forward flow",
+   "meaning": "An agreement in which an investor commits to buy the loans a lender originates, as they are made, on agreed terms."
+  },
+  {
+   "term": "KPR",
+   "meaning": "Kredit Pemilikan Rumah, an Indonesian home loan. Many carry a floating rate that follows the central bank's rate after a fixed period."
+  }
+ ],
+ "articles": [
+  {
+   "id": "google-locks-up-its-bug-finding-model",
+   "time": "06:57",
+   "kind": "story",
+   "section": "agents",
+   "lead": true,
+   "poster": [
+    "Google locks",
+    "bug finder"
+   ],
+   "headline": "Google keeps its bug-finding AI under lock",
+   "dek": "Gemini Titanium, launched on 16 December, found more than 100 critical flaws in 48 hours, Google says. Only vetted partners may use it.",
+   "keyPoints": [
+    "Google DeepMind launched Gemini Titanium on 16 December, a model trained for security work. It is not on general sale.",
+    "Google says five outside researchers with 48 hours of access found more than 100 unknown critical flaws. The flaws were not published.",
+    "Access runs through a vetted programme, Fairwind Beacon, and through products such as Wiz Red Agent, which is in private preview.",
+    "Google, OpenAI and Anthropic now each sell a restricted security model beside their general ones, VentureBeat notes.",
+    "An early user's warning: the model finds bugs faster than teams can fix them."
+   ],
+   "body": [
+    "Google DeepMind, Google's AI laboratory, launched a model on Wednesday 16 December built for one job: finding and fixing security holes in software. It is called Gemini Titanium. Unlike the rest of the Gemini family it is not for general sale. Raluca Ada Popa, who leads security for Gemini at DeepMind, told VentureBeat, a US technology news site, that there are no plans at present to release it as a mainstream model.",
+    "The headline claim is about speed. Google says five outside security researchers were given 48 hours with the model and found more than 100 previously unknown critical flaws, in open-source software, web frameworks, Linux and browser technology. VentureBeat reports that the researchers have reported them, or are reporting them, to the software's maintainers. Google has not published the individual flaws, so nobody outside can check the count or the severity.",
+    "CyberScoop, a US security news site, adds figures from Google's own announcement. The model found 140 unknown flaws in Chromium, the open-source base of the Chrome browser. At Wiz, a cloud security company that VentureBeat lists among Google's own teams, it chained several weaknesses into unauthenticated access to a cloud system in 15 minutes. At Mandiant, Google's incident response arm, it completed every known route to higher privileges on a test network in under two hours.",
+    "Google says Titanium was given extra training on tasks that help attackers as much as defenders, which is why it is held back. CyberScoop lists seven: finding flaws, exploiting them, penetration testing, patching, taking malware apart, running security operations and attacking AI systems. The ordinary Gemini models keep the defensive skills, such as writing safer code.",
+    "Access comes two ways. Direct use is through Fairwind Beacon, a stricter tier of an existing Google programme, for a small number of partners that protect critical infrastructure or do specialist security testing. Everyone else reaches it through products: Wiz Red Agent, an automated security assessment in private preview, and CodeMender, a repair tool that approved partners are due to get in the coming weeks. A scheme called Scan for Good offers free assessments to hospitals, utilities, local governments and maintainers of open-source software.",
+    "The reports disagree on price. CyberScoop gives $6 per million tokens of input and $30 per million of output. VentureBeat says Google has not disclosed pricing. We could not open Google's own post to settle it. No bank or financial firm is named as a partner in any of the three reports we read."
+   ],
+   "deeper": [
+    {
+     "title": "What the scores do and do not show",
+     "body": [
+      "Google gave VentureBeat a set of preliminary test results. The model found the planted flaw on the first attempt in 92.2% of cases on one discovery test. It scored 76.9% on a repair test, which Google says beats the newest general models from Anthropic and OpenAI. It scored 63.5% on a preview version of a test of whether a flaw can actually be exploited.",
+      "Three cautions come with them. The tests use different data and scoring, so they cannot be added up. CyberScoop notes that Google largely chose the tests itself. And VentureBeat points out that there is no result on Vals AI's CyberBench, an independent test, and that the exploitation score comes from a different version of the test than OpenAI used. Its conclusion is that there is not enough evidence to name a winner.",
+      "One number concerns safety, not skill. In a test of instructions hidden in the material the model reads, 0.3% of attacks succeeded. That is Google's figure, on Google's test."
+     ]
+    },
+    {
+     "title": "The fixing problem",
+     "body": [
+      "Finding a flaw is the cheap half. Someone then has to write a fix, test it and roll it out to every system that runs the code. Dan Lorenc, chief executive of Chainguard, a software security company that tested the model, said it was the best they had tried on cost, speed and depth. He added the catch: far more bugs to fix in code that had already been scanned.",
+      "Google's answer is to automate the repair as well. VentureBeat reports that Google's security models have produced more than 10,000 patches inside the company and that engineers accepted more than 85% of them. Chrome's team found Titanium's patches better than those of the ordinary Gemini model in 97% of comparisons. No sample size or scoring method was given.",
+      "For any firm that runs its own platform, the practical effect is on the patching calendar. Two other stories today show the same squeeze from the attacker's side."
+     ]
+    },
+    {
+     "title": "How this reaches a lender or servicer",
+     "body": [
+      "Not directly. A securitisation platform or a loan servicer is not critical infrastructure in the sense Google describes, and no financial firm is named among the testers.",
+      "It arrives through suppliers. PYMNTS, a payments news site, lists the security companies that Google says have tested Titanium: CrowdStrike, Palo Alto Networks, Fortinet, Zscaler, Snowflake, Menlo Security, Armadin and Chainguard. Many firms already buy from at least one of them. Expect their products to find more, sooner, in the software you run and the software you buy.",
+      "It also arrives through the open-source code inside almost every business system. If the more than 100 flaws are real, fixes will follow in the coming weeks, and each is a patch somebody has to apply. This is our reading of the launch, not something Google said."
+     ]
+    }
+   ],
+   "timeline": [
+    {
+     "date": "18 Nov 2026",
+     "event": "Allstate, a US insurer, first sees suspicious activity that it later calls AI-driven cyberattacks. MetLife finds a security event the same day."
+    },
+    {
+     "date": "10 Dec 2026",
+     "event": "Citrix patches a critical flaw in its NetScaler appliances. A security firm reports it being exploited, apparently by an AI agent, about 115 hours later."
+    },
+    {
+     "date": "15 Dec 2026",
+     "event": "Allstate and MetLife file their disclosures with the US securities regulator. Google briefs reporters on Titanium."
+    },
+    {
+     "date": "16 Dec 2026",
+     "event": "Google DeepMind launches Gemini Titanium for vetted partners. CyberScoop reports that four US states sued AI companies, Google included, over hacking safeguards the same day."
+    }
+   ],
+   "counter": "The evidence is Google's. It has not published the flaws, the tests were mostly of its choosing and the patch comparison has no stated sample size, as VentureBeat and CyberScoop both point out. Dan Lorenc of Chainguard, a satisfied tester, raises the practical objection: discovery may now outpace the work of fixing and deploying. And a model trained to exploit flaws is only as safe as the vetting of those allowed to use it.",
+   "watch": [
+    "Whether the flaws found by the five researchers are published once fixed, which would let outsiders check the count of more than 100.",
+    "A Titanium result on Vals AI's CyberBench, the independent test VentureBeat says is missing.",
+    "CodeMender reaching approved partners in the coming weeks, and Wiz Red Agent leaving private preview.",
+    "Whether Google confirms a price. CyberScoop reports $6 and $30 per million tokens; VentureBeat says none was disclosed."
+   ],
+   "ask": [
+    "How many days does it take us to apply a critical patch to an internet-facing system, measured, not estimated?",
+    "Which of our security suppliers are testing restricted models such as Titanium, and what will change in what they send us?",
+    "Do we hold a current list of the open-source components inside our platform, so a new flaw can be matched to our systems the same day?"
+   ],
+   "soWhat": "Read this as a notice that the time between a flaw being found and being used is shrinking on both sides. Ask your infrastructure team for the measured time to patch a critical flaw on anything that faces the internet. Then ask your security suppliers whether they are in programmes like this one. You will not buy this model, but you will receive its findings.",
+   "sources": [
+    {
+     "title": "Google unveils Gemini Titanium, a cybersecurity AI model that found more than 100 critical vulnerabilities in 48 hours",
+     "publisher": "VentureBeat",
+     "url": "https://venturebeat.com/security/google-unveils-gemini-titanium-a-cybersecurity-ai-model-that-found-more-than-100-critical-vulnerabilities-in-48-hours"
+    },
+    {
+     "title": "Google debuts Titanium, a restricted-access AI model for cyber defense",
+     "publisher": "CyberScoop",
+     "url": "https://cyberscoop.com/google-debuts-gemini-titanium-ai-cyber-defense-fairwind-beacon/"
+    },
+    {
+     "title": "Google Debuts Gemini Model to Counter AI-Powered Cyberattacks",
+     "publisher": "PYMNTS",
+     "url": "https://www.pymnts.com/news/artificial-intelligence/2026/google-debuts-gemini-model-to-counter-ai-powered-cyberattacks/"
+    },
+    {
+     "title": "Defused Cyber: AI Agent Spent 6 Hours Inside Citrix NetScaler",
+     "publisher": "AI Weekly",
+     "url": "https://aiweekly.co/alerts/defused-cyber-ai-agent-spent-6-hours-inside-citrix-netscaler"
+    },
+    {
+     "title": "Allstate blames service disruptions on AI-driven cyberattacks",
+     "publisher": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/"
+    }
+   ],
+   "background": [
+    {
+     "name": "Google DeepMind",
+     "about": "Google's AI research laboratory and the maker of the Gemini models. It is one of the few labs whose models other software companies build on, so what it restricts or releases shapes what security suppliers can offer their customers."
+    },
+    {
+     "name": "Gemini Titanium",
+     "about": "A separate Google model trained for security tasks, including ones that help attackers, such as exploiting flaws. It sits outside the general Gemini 4 family. Google says it used 40% fewer tool calls than Gemini 4 Neon, a general model, on some security tasks.",
+     "source": {
+      "publisher": "VentureBeat",
+      "url": "https://venturebeat.com/security/google-unveils-gemini-titanium-a-cybersecurity-ai-model-that-found-more-than-100-critical-vulnerabilities-in-48-hours"
+     }
+    },
+    {
+     "name": "Fairwind Beacon",
+     "about": "The vetted programme through which Titanium is offered: a stricter tier of Google's existing Fairwind Program, with added checks and security controls. CyberScoop says it covers critical infrastructure operators, allied governments and authorised security testers. It is new and its size is not disclosed.",
+     "source": {
+      "publisher": "CyberScoop",
+      "url": "https://cyberscoop.com/google-debuts-gemini-titanium-ai-cyber-defense-fairwind-beacon/"
+     }
+    },
+    {
+     "name": "Raluca Ada Popa",
+     "about": "The DeepMind researcher who leads security for Gemini and, according to CyberScoop, wrote Google's announcement. Her statements here are the company's account of its own product, given at a press briefing on 15 December."
+    },
+    {
+     "name": "Chainguard and Dan Lorenc",
+     "about": "Chainguard is a US company that sells hardened versions of open-source software components. Dan Lorenc is its chief executive. It tested Titanium early, so his praise comes from a partner, which makes his warning about the fixing workload the more notable."
+    },
+    {
+     "name": "VentureBeat and CyberScoop",
+     "about": "Two US trade news sites and the main sources here. VentureBeat attended Google's briefing and was given the test scores. CyberScoop worked from Google's published post. They disagree on price, and neither could verify the flaws independently."
+    }
+   ]
+  },
+  {
+   "id": "suspected-ai-agent-hits-citrix-flaw-in-five-days",
+   "time": "06:57",
+   "kind": "story",
+   "section": "agents",
+   "headline": "Suspected AI agent hit Citrix flaw in five days",
+   "dek": "A security firm says one automated agent exploited a newly patched NetScaler hole about 115 hours after the fix came out. The claim rests on a single post.",
+   "keyPoints": [
+    "Citrix patched a flaw rated 9.4 out of 10 in NetScaler appliances on 10 December. A security firm reported exploitation about 115 hours later.",
+    "The firm, Defused Cyber, says a single AI agent ran a public exploit, altered it to work and spent about six hours inside the device.",
+    "The attribution to an AI agent rests on one social media post. No vendor has confirmed it and the agent's software is not named.",
+    "Only appliances whose management interface can be reached by an attacker are exposed."
+   ],
+   "body": [
+    "An AI agent appears to have broken into a widely used network appliance less than five days after its maker published a fix, according to a security firm's account reported by The Hacker News, a security news site, and summarised by AI Weekly, an AI news digest. We read the digest and not the original article, so treat the detail as second-hand.",
+    "The appliance is NetScaler, made by Citrix, a US software company. Firms put it at the edge of their networks to manage remote access and to spread traffic across servers. On 10 December Citrix disclosed 14 flaws, six of them critical, and released fixed versions. One of them, rated 9.4 out of 10, lets an attacker who can reach the device's management interface get past its login.",
+    "About 115 hours after the patch, a firm called Defused Cyber reported the flaw being used. Its account is that a single automated agent took exploit code that had been published as a demonstration and ran it, rotating across three internet addresses. When the published code did not work as written, the agent changed the format of the request and tried again. It then spent roughly six hours inside the device: mapping it, copying configuration, testing which outbound connections were allowed, opening a way back in and altering settings.",
+    "The limits of the claim matter. The digest says the attribution to an AI agent rests on one social media post by Defused Cyber, with no confirmation from Citrix or anyone else. Neither write-up names the agent software, publishes the addresses or confirms that data left the device. One outlet cited in the digest says the observation came from a honeypot, a decoy system set up to attract attackers. If so, no real firm was breached in this case.",
+    "Citrix has urged customers to patch quickly, above all where the appliance faces the internet or its management access is exposed."
+   ],
+   "deeper": [
+    {
+     "title": "Why five days is the number to note",
+     "body": [
+      "The digest makes the point directly: 115 hours falls inside a normal corporate patch cycle. Many firms test a fix for a week or two before rolling it out. That routine assumed attackers needed time and skill to turn a published flaw into a working attack.",
+      "What is described here is the removal of the skill. The exploit code was public. The agent's contribution was to notice that it failed, adjust it and carry on through the dull steps that follow a break-in. None of that is advanced. It is patient, and patience is what software has in unlimited supply.",
+      "Set beside today's lead story, the direction is the same from both sides. Defenders' models find flaws faster. Attackers' agents use published ones faster. The window in between belongs to whoever patches."
+     ]
+    },
+    {
+     "title": "What is not established",
+     "body": "Three things. First, that it was an AI agent at all: the evidence offered is behaviour, such as the mid-attack change of request format, which an ordinary script written by a careful person could also produce. Second, who was behind it. Third, whether any real organisation was affected. The digest notes that a European Union security team reported no active exploitation when the patch came out on 10 December, so the first known use came afterwards. A report of this kind is best read as an early warning about speed, not as a confirmed incident."
+    }
+   ],
+   "counter": "The claim comes from one small firm's social media post, relayed through two news outlets, and we read only the second. Behaviour that looks adaptive is weak proof of an AI agent. Security firms have a commercial interest in alarming findings. The patch timing and the flaw's rating are solid, since they come from Citrix. The agent is the unproven part.",
+   "watch": [
+    "Whether Citrix or a national cyber agency confirms exploitation of the flaw and adds it to a list of known exploited flaws.",
+    "Whether Defused Cyber publishes the technical evidence behind the AI agent attribution, including the addresses used."
+   ],
+   "ask": [
+    "Do we run NetScaler or a similar edge appliance, and is its management interface reachable from outside our network?",
+    "For a critical flaw in an internet-facing device, can we patch inside 72 hours, and who decides to skip the usual test period?"
+   ],
+   "soWhat": "Check two things this week. Whether any edge device you run has its management screen reachable from the internet, which is the precondition here. And whether your patch policy has a fast lane for critical flaws on such devices. A two-week test cycle was designed for slower attackers. If a supplier hosts your platform, ask them the same two questions in writing.",
+   "sources": [
+    {
+     "title": "Defused Cyber: AI Agent Spent 6 Hours Inside Citrix NetScaler",
+     "publisher": "AI Weekly",
+     "url": "https://aiweekly.co/alerts/defused-cyber-ai-agent-spent-6-hours-inside-citrix-netscaler"
+    },
+    {
+     "title": "Suspected AI Agent Chains Public PoC to Six-Hour Autonomous Citrix NetScaler Breach",
+     "publisher": "The Hacker News (original report, not read by us)",
+     "url": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html"
+    }
+   ],
+   "background": [
+    {
+     "name": "Citrix NetScaler",
+     "about": "A network appliance from Citrix, a US software company, that manages remote access and balances traffic across servers. It sits at the edge of many corporate networks, banks included, so a flaw in it is a way in from outside. Its flaws have been used in major breaches before."
+    },
+    {
+     "name": "Defused Cyber",
+     "about": "The security firm behind the report. The digest we read describes it only as the source of the account and says its observation was posted on social media. We found no figure for its size, and its finding has not been confirmed by a vendor."
+    },
+    {
+     "name": "AI Weekly and The Hacker News",
+     "about": "The Hacker News is a widely read security news site that first reported the claim. AI Weekly is a digest that summarised it and added cautions from other outlets. We relied on the digest, so details may have been lost or changed along the way."
+    },
+    {
+     "name": "Proof-of-concept exploit",
+     "about": "Demonstration code that shows a flaw can be used. Researchers publish it to prove a problem is real. It usually needs adapting before it works against a real target, which used to require a skilled person and is the step an agent is said to have done here."
+    }
+   ]
+  },
+  {
+   "id": "decision-models-as-gatekeepers",
+   "time": "06:57",
+   "kind": "story",
+   "section": "techniques",
+   "headline": "Decision models as gatekeepers",
+   "dek": "Nvidia's new open model writes no text. It picks from a fixed list and gives each option a probability, in about 18 milliseconds.",
+   "keyPoints": [
+    "Nvidia released Nemotron 3.5 Decision on 15 December: a small open model that chooses among fixed options and returns a probability for each.",
+    "Nvidia reports about 18 milliseconds per decision. A tester's safety check took 0.48 seconds, against 14.2 seconds with a general model.",
+    "In a banking-assistant test by Thoughtworks it caught 59 of 66 hidden prompt injections and all 72 sensitive-data cases.",
+    "Every figure comes from Nvidia or its launch partners. Nobody has yet tested whether the probabilities can be trusted."
+   ],
+   "body": [
+    "Nvidia, the US chip maker, released a model this week that does one narrow thing. Nemotron 3.5 Decision does not write. It is given three inputs: a situation, such as a support ticket, a document or an action an agent proposes to take; a question about it; and a closed list of possible answers. It returns a probability for each answer. Two AI news sites, Creati.ai and AI Weekly, reported the launch on 15 and 16 December. We could not open Nvidia's own post.",
+    "The idea is to stop using a large, slow, expensive model for the many small judgements an agent system makes. Is this message an attempt to hijack the agent? Is this tool call safe? Which model should handle this request? Which queue does this invoice belong in? A general model answers such questions in prose that then has to be read by more software. A decision model answers with numbers.",
+    "It is small, about 8 billion parameters, and the model files are free to download from Hugging Face, a public repository, and other services. Neither report names the licence. Nvidia says the median time per decision is about 18 milliseconds on one of its workstation graphics cards.",
+    "The launch came with results from early users. SAP, the German business software company, reported 98.7% accuracy on 4,062 held-back decisions about paying invoices. Thoughtworks, a technology consultancy, tested it guarding a banking assistant: it caught 59 of 66 hidden prompt injections and all 72 cases involving sensitive data, at 0.48 seconds a message against 14.2 seconds for a general Nvidia model. CrowdStrike, a security company, reported a 15% relative gain in sorting alerts for about a fifth of the computing cost.",
+    "The probability is the point of the design. A confident answer is acted on. An unsure one is passed to a larger model or to a person."
+   ],
+   "deeper": [
+    {
+     "title": "Where it sits in an agent system",
+     "body": [
+      "Picture an agent that reads incoming servicer emails and files and decides what to do with each. Three kinds of small decision surround every step.",
+      "Before the agent reads anything, a check: does this text contain instructions aimed at the agent? Before the agent acts, a gate: is this action within policy, and does it need a person's approval? And at the start, a router: is this a job for the cheap model or the expensive one?",
+      "Each of these is a choice from a short list, made thousands of times a day. Done by a large model they add seconds and cost to every step. Done by a small model in milliseconds they can run on every step without anyone noticing. The model has two settings: one reads the situation once and answers several questions together, the other re-reads it for each question, which AI Weekly says is slower but copes better with long inputs."
+     ]
+    },
+    {
+     "title": "The catch: is 95% really 95%?",
+     "body": [
+      "The whole pattern depends on the probability meaning something. If the model says it is 95% sure a payment instruction is safe, are 95 in 100 such instructions safe? That property is called calibration, and it is today's deep dive.",
+      "Neither report contains any measurement of it. Creati.ai says so plainly: the launch evidence is largely controlled by the vendor, there is no independent test of the confidence scores, and teams will have to set their own thresholds and watch for errors hiding behind high probabilities. AI Weekly adds that the partner results use different data sets and cannot be compared with each other.",
+      "Look at the Thoughtworks result with that in mind. Fifty-nine of 66 is 89%. Seven hidden instructions got through a model sold for guarding. As one layer among several that is useful. As the only guard it is not enough."
+     ]
+    },
+    {
+     "title": "A category, not one product",
+     "body": "Nvidia is not alone. The Neuron, an AI newsletter, reports that Google released Gemini Decision 2 the same week, a routing and classification model for text, images, audio and documents, priced at $0.10 per million tokens of input with no charge for output. Creati.ai lists a third, Clef 2 from Cloudflare, a US internet infrastructure company. It also cites data from OpenRouter, a service that passes requests to many models, in which decision models made up more than 20% of requests between mid-September and late October, and notes that no method was given for that figure. The direction is clear enough: suppliers will increasingly quote a system built from one large model and several small ones."
+    }
+   ],
+   "counter": "Creati.ai, which reported the launch, is also its sharpest critic: the test set-ups, costs and behaviour in production have not been verified by anyone outside Nvidia and its partners. A speed measured on a test bench says little about a whole agent, where networks, look-ups and tools take most of the time. And a wrong security check does not stay small; it lets the next step proceed.",
+   "watch": [
+    "An independent test of whether Nemotron 3.5 Decision's probabilities match its real accuracy.",
+    "Whether agent platforms you already use add a decision model as a built-in guard or router, and what threshold they set by default."
+   ],
+   "ask": [
+    "Which checks in the proposed design are made by a small model, and what was its measured miss rate on our kind of data?",
+    "At what confidence does a decision go to a person, who chose that number and on what evidence?",
+    "If the small guard model is wrong, what second control catches the action before it takes effect?"
+   ],
+   "soWhat": "When a supplier's design shows a fast guard or router in front of the main model, this is what it is. Write three things into requirements: the miss rate measured on your own examples, the confidence threshold and who set it, and a second control behind any guard that protects money or data. A guard that catches nine in ten is a layer, not a lock.",
+   "sources": [
+    {
+     "title": "NVIDIA Releases Nemotron 3.5 Decision Model for Faster AI Agent Routing and Safety Checks",
+     "publisher": "Creati.ai",
+     "url": "https://creati.ai/ai-news/2026-12-16/nvidia-releases-nemotron-3-5-decision-model-for-faster-ai-agent-routing-and-safety-checks/"
+    },
+    {
+     "title": "Nvidia's open Nemotron 3.5 Decision hits 18ms median latency",
+     "publisher": "AI Weekly",
+     "url": "https://aiweekly.co/alerts/nvidias-open-nemotron-35-decision-hits-18ms-median-latency"
+    },
+    {
+     "title": "Everything That Happened in AI Today, Wednesday December 16",
+     "publisher": "The Neuron",
+     "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-16-2026/"
+    }
+   ],
+   "background": [
+    {
+     "name": "Nvidia",
+     "about": "The US company whose chips run most AI models. It also publishes its own models, the Nemotron family, free to download, partly to sell more hardware. Its launch figures here were measured on its own equipment."
+    },
+    {
+     "name": "Nemotron 3.5 Decision",
+     "about": "Nvidia's new decision model, about 8 billion parameters, though AI Weekly also gives 8.5 billion. It was trained on more than 19 million example decisions, according to its model card as cited by AI Weekly. Nine companies were named as using it at launch.",
+     "source": {
+      "publisher": "AI Weekly",
+      "url": "https://aiweekly.co/alerts/nvidias-open-nemotron-35-decision-hits-18ms-median-latency"
+     }
+    },
+    {
+     "name": "Thoughtworks",
+     "about": "A global technology consultancy that builds software for large companies, banks among them. It ran the banking-assistant test quoted here as one of Nvidia's launch partners, so the result is a partner's, not an independent auditor's.",
+     "source": {
+      "publisher": "Creati.ai",
+      "url": "https://creati.ai/ai-news/2026-12-16/nvidia-releases-nemotron-3-5-decision-model-for-faster-ai-agent-routing-and-safety-checks/"
+     }
+    },
+    {
+     "name": "Prompt injection",
+     "about": "Text placed in an email, document or web page that is written to look like an instruction to an AI agent. It is the main security weakness of agents that read outside content, and catching it is one of the jobs decision models are sold for."
+    },
+    {
+     "name": "Creati.ai and AI Weekly",
+     "about": "Two AI news sites that reported the launch from Nvidia's announcement. Neither tested the model. We could not open Nvidia's own post, so the parameter count and the licence remain unconfirmed."
+    }
+   ]
+  },
+  {
+   "id": "memory-that-says-undetermined",
+   "time": "06:57",
+   "kind": "story",
+   "section": "techniques",
+   "headline": "Memory that says 'undetermined'",
+   "dek": "A paper dated 15 December gives agents a memory that answers only when every reading of the evidence agrees. Wrong answers fell from 19% to 51% down to 4% to 7%.",
+   "keyPoints": [
+    "CertMem, from researchers in China and Singapore, stores conflicting facts side by side and answers only when the evidence settles the question.",
+    "On one test it answered 84% to 95% of questions correctly, with 4% to 7% wrong. Rival memory methods were wrong on 19% to 51%.",
+    "When a fact depended on something that had since changed, the best rival got at most 34% right. CertMem got 79% to 91%.",
+    "The results are the authors' own, on test sets, one of which they built. The paper is a preprint and has not been peer reviewed."
+   ],
+   "body": [
+    "Most agent memory works like a notebook where the newest entry wins. The agent is told a fact, later told a different one, and overwrites the first. A paper posted on arXiv, the open research archive, and dated 15 December argues that this rule fails in ordinary business situations, and proposes a memory that knows when it does not know.",
+    "The authors, from Zhejiang University in China, Nanyang Technological University in Singapore and Hong Kong Polytechnic University, give three cases where newest-wins goes wrong. A fact is recorded late, so the newest entry describes the older event. A report comes from a source nobody has verified. A statement carries no date at all. In each case the entries cannot be put in a clean order. A fourth case is worse: a stored fact was worked out from another fact that has since changed, and nobody updated it.",
+    "Their system, CertMem, borrows a rule from database research. Store every version. Rank them where the evidence allows: a more trusted source beats a less trusted one, and between equally trusted sources the later one wins. Where two versions cannot be ranked, keep both. When asked a question, return a value only if it holds under every reasonable way of resolving the conflicts. Otherwise answer 'undetermined', with the reason.",
+    "On a public test of 1,168 questions, CertMem answered 84.3% to 94.7% correctly across three AI models, and gave a wrong answer 4.1% to 6.8% of the time. Seven other approaches, including feeding the model the whole history, gave wrong answers on 19.0% to 51.3% of questions. With one model, giving it everything produced 70.6% right and 27.7% wrong.",
+    "It was also cheaper. The agent read between 2 and 46 times fewer tokens per question than when given the full history. The code is public."
+   ],
+   "deeper": [
+    {
+     "title": "A servicing example",
+     "body": [
+      "Take a borrower's status in a loan pool. On 3 March the servicer file says the loan is current. On 10 March a collections note, undated in the system, says the borrower asked for a payment holiday. On 12 March a corrected file arrives for 1 March that marks the loan 30 days late.",
+      "A newest-wins memory reports whatever arrived last. A memory that hands everything to the model lets the model pick, and it will pick confidently. CertMem's rule would return the status only if every consistent reading agrees. Here they do not, so the answer is 'undetermined: conflicting servicer file and undated note', which is the correct thing to tell a person.",
+      "The dependency case is the one that bites in reporting. If a pool's delinquency ratio was computed from that loan's old status and stored, it is now stale. The paper's system records the dependency and re-derives the figure when the source changes. This example is ours, built on the paper's rules."
+     ]
+    },
+    {
+     "title": "What the paper does not settle",
+     "body": "The first step still relies on a model reading each session and pulling out facts, dependencies and deletions. If that extraction is wrong, the careful logic afterwards works on bad inputs. The trust level of a source and the date a fact applies to are taken from the channel the data came through, which assumes your systems record both. One of the three test sets was built by the authors to contain exactly the kind of conflict their method handles. We read the first half of the paper in full and the later tables in summary, and did not find a section on limitations. On tests where facts do have a clean order, CertMem was within 2.4 points of the best method, so its advantage is specific to messy evidence."
+    },
+    {
+     "title": "A second finding on agent checklists",
+     "body": "A separate preprint posted on 11 December looks at an agent checking a batch of invoices or tickets. When its history of earlier tool results is cleared to save space, the agent tends to re-read pages it has already checked. The authors compared two ways of writing the agent's running checklist. Listing items in order with a tally led to 10.21 repeat reads over the next 20 actions. Grouping the same items under headings by status, such as checked and still to check, cut that to 4.73. Clean completion rose from 30 of 48 runs to 43 of 48. The test used 12 made-up batches and one small model, and we read only the abstract."
+    }
+   ],
+   "counter": "An agent that often answers 'undetermined' can be useless in a different way: people stop asking it. The paper measures wrong answers and right answers, and the gap between them is the share of questions it declined. On its hardest setting that is roughly one question in ten. Whether that is acceptable depends on what a wrong answer costs in the task.",
+   "watch": [
+    "Whether memory products such as Mem0 and Zep, both used as comparisons in the paper, add an option to return 'undetermined'.",
+    "Peer review or an independent rerun of the results. The code is public, which makes that possible."
+   ],
+   "ask": [
+    "When two records about the same loan disagree, what does the agent's memory do: pick the newest, let the model choose, or flag the conflict?",
+    "Does the system record where each stored fact came from and the date it applies to, separately from when it was written?",
+    "If a stored figure was calculated from data that later changed, what marks it as stale?"
+   ],
+   "soWhat": "Put one sentence in any requirement that involves agent memory: when stored facts conflict and the evidence does not settle which is right, the agent must say so and show both, not choose. Then ask how the system knows the source and effective date of each fact. In servicing data, late corrections are routine, so newest-wins is the wrong default.",
+   "sources": [
+    {
+     "title": "CertMem: Towards Reliable Long-Term Memory for LLM Agents via Certain Answers",
+     "publisher": "arXiv",
+     "url": "https://arxiv.org/abs/2612.24625"
+    },
+    {
+     "title": "State-Grouped Task Memory and Repeated Reads in LLM Agents for Batch Verification",
+     "publisher": "arXiv",
+     "url": "https://arxiv.org/abs/2612.16239"
+    }
+   ],
+   "background": [
+    {
+     "name": "CertMem",
+     "about": "A research system for agent memory from eight authors at Zhejiang University, Nanyang Technological University and Hong Kong Polytechnic University. It is a preprint with public code, not a product. It matters because wrong answers given confidently from memory are a main reason agents cannot be trusted with records.",
+     "source": {
+      "publisher": "arXiv",
+      "url": "https://arxiv.org/abs/2612.24625"
+     }
+    },
+    {
+     "name": "arXiv",
+     "about": "The open archive where researchers post papers before peer review. Most AI research appears there first. A paper on arXiv has been checked for format, not for correctness, so its results are the authors' claims until others reproduce them."
+    },
+    {
+     "name": "Agent memory",
+     "about": "The store of facts an agent keeps between sessions, outside the model itself. Products such as Mem0 and Zep sell this as a service. It decides what the agent believes about a customer or a loan next week, so its rules for conflicting facts matter more than its size."
+    },
+    {
+     "name": "MEME v1.1",
+     "about": "The public test used for the headline figures: 100 scenarios and 1,168 questions about facts that change, conflict or depend on each other. Answers were graded by a small AI model that agreed with human graders on 140 of 144 samples, the paper says.",
+     "source": {
+      "publisher": "arXiv",
+      "url": "https://arxiv.org/abs/2612.24625"
+     }
+    }
+   ]
+  },
+  {
+   "id": "us-insurers-disclose-attacks-allstate-blames-ai",
+   "time": "06:57",
+   "kind": "story",
+   "section": "field",
+   "headline": "US insurers report attacks; Allstate blames AI",
+   "dek": "Allstate told the US securities regulator on 15 December that AI-driven attacks caused its weeks of outages. It gave no evidence for the label.",
+   "keyPoints": [
+    "Allstate filed with the US securities regulator on 15 December, saying it now believes activity first seen on 18 November was AI-driven cyberattacks.",
+    "Agents could not quote, sell or take payments for much of three weeks, a trade publication reports. Claims handling continued on backup plans.",
+    "The filing does not say what part AI played, who attacked or whether data was taken.",
+    "MetLife, Athene and Principal disclosed separate incidents within weeks. Investigators have not linked them.",
+    "Allstate has set aside about $10 million for its agencies, with payments of up to $15,000 each."
+   ],
+   "body": [
+    "Allstate, one of the largest US home and car insurers, has told the Securities and Exchange Commission, the US markets regulator, that the outages that crippled its systems from late November were caused by what it now believes were AI-driven cyberattacks. The statement came in a filing on Tuesday 15 December, reported by BleepingComputer, a security news site.",
+    "The company first saw suspicious activity on 18 November. It took applications offline and suspended access to some systems. Customer service, support for its agents and sales of new policies were disrupted. Claims and roadside assistance kept running on backup plans, the filing says. Insurance Business, a trade publication, reports that agents were unable to quote, issue policies or take payments for much of three weeks. On 1 December Allstate said nearly all customer support was back, though some systems were still offline.",
+    "What the filing leaves out is as notable as what it says. It does not explain what role AI played. It does not name an attacker. It does not say whether anyone got into its systems or took customer data. No ransomware group had claimed the attack when BleepingComputer published. Tom Wilson, the chief executive, wrote in an open letter that the company had been attacked almost continuously by AI tools, according to Cybersecurity Dive, another trade site. That is his description, with no technical detail behind it.",
+    "Allstate says it does not expect a material effect on its finances. It has promised that no customer will lose cover or pay late fees because of the disruption. For its agencies it has set aside about $10 million, with individual payments of up to $15,000. Some agents say that is well short of what they lost, Insurance Business reports.",
+    "Three other insurers disclosed incidents in the same period. MetLife found a security event on 18 November in a portal for workplace benefits; the disruption lasted under a day and some data was exposed. Athene, an annuity company owned by Apollo, detected unusual activity on 9 December and believes personal data of a substantial number of people was reached. Principal, a retirement plan provider, shut customer systems on 3 December, and savers were locked out for about 12 days. Investigators have not linked the cases."
+   ],
+   "deeper": [
+    {
+     "title": "What 'AI-driven' could mean",
+     "body": [
+      "The phrase covers very different things. It could mean attackers used AI to write convincing emails to staff. It could mean automated tools probing for weaknesses at a volume no human team could match, which is what the chief executive's words suggest. It could mean an agent acting on its own inside the network, as a security firm claims happened to a Citrix device this week.",
+      "Allstate has not said which. Insurance Business notes that the filing simply does not explain it, and that Athene, which also filed, does not claim its attackers used AI at all. Athene's chief executive did say that AI agents let attacks move with unprecedented speed and scale.",
+      "There is a reason to be careful with the label. An attack by AI sounds less like a failure of basic controls than a stolen password does. Until a technical account appears, 'AI-driven' is a company's belief, stated in a legal filing, and no more."
+     ]
+    },
+    {
+     "title": "The lesson is in the outage",
+     "body": [
+      "Whatever caused it, the damage came from weeks of systems being down, not from any confirmed theft. Allstate's own response did much of that: it pulled applications offline to contain the problem.",
+      "The parts that kept working were the ones with a backup plan. Claims and roadside assistance carried on. Sales and payments, which ran through the affected systems, did not. Jess Burn, an analyst at Forrester, a research firm, told Cybersecurity Dive that customers need to know how to file a claim and pay a premium when the portal is off.",
+      "For a loan servicer the parallel is direct. Collections, payment posting and investor reporting all have dates attached. The question to borrow is which of them could run by hand, or from a second system, for three weeks."
+     ]
+    }
+   ],
+   "counter": "No outside expert in the reports we read disputes the AI label, but none confirms it either, and the filing offers no evidence. Allstate chose to report under a general heading for other events, not the one reserved for material cyber incidents, Insurance Business notes, and says the effect is not material. Agents who went three weeks without selling a policy describe it differently.",
+   "watch": [
+    "A technical account from Allstate or its investigators of what the attackers did and what, if anything, was taken.",
+    "Whether any link emerges between the Allstate, MetLife, Athene and Principal incidents, or a shared supplier.",
+    "State insurance regulators' response. Oklahoma legislators had already asked Allstate in November to waive late fees."
+   ],
+   "ask": [
+    "If our platform had to be taken offline for three weeks, which payment and reporting dates would we miss, and which could we meet by hand?",
+    "Do our servicers and data suppliers have a tested plan to keep collecting and reporting while their main systems are down?",
+    "In a contract, who decides to disconnect a system during an attack, and who bears the cost of the downtime?"
+   ],
+   "soWhat": "Take the continuity lesson and leave the AI label until there is evidence. Ask which of your dated obligations, such as collections sweeps, waterfall runs and investor reports, could be met with the main platform switched off, and for how long. Then put the same question to each servicer. Three weeks is now a documented case, not a theoretical one.",
+   "sources": [
+    {
+     "title": "Allstate blames service disruptions on AI-driven cyberattacks",
+     "publisher": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/"
+    },
+    {
+     "title": "Allstate blames AI for its outage as MetLife and Athene report breaches",
+     "publisher": "Insurance Business",
+     "url": "https://www.insurancebusinessmag.com/us/news/breaking-news/allstate-blames-ai-for-its-outage-as-metlife-and-athene-report-breaches-601369.aspx"
+    },
+    {
+     "title": "Allstate, MetLife, Athene all impacted by wave of attacks targeting insurance sector",
+     "publisher": "Cybersecurity Dive, via Yahoo Finance",
+     "url": "https://finance.yahoo.com/technology/ai/articles/allstate-metlife-athene-impacted-wave-163706934.html"
+    }
+   ],
+   "background": [
+    {
+     "name": "Allstate",
+     "about": "A large US insurer of homes and cars that sells mainly through a network of agencies. It matters here as a regulated financial firm whose customer-facing systems were down for weeks, and as the first big one to blame AI in a regulatory filing."
+    },
+    {
+     "name": "Form 8-K",
+     "about": "The filing a US-listed company makes to report a significant event between regular reports. Allstate and MetLife used the general section for other events, not the section for material cyber incidents, Insurance Business reports. The choice signals that they judge the financial effect small.",
+     "source": {
+      "publisher": "Insurance Business",
+      "url": "https://www.insurancebusinessmag.com/us/news/breaking-news/allstate-blames-ai-for-its-outage-as-metlife-and-athene-report-breaches-601369.aspx"
+     }
+    },
+    {
+     "name": "MetLife",
+     "about": "One of the largest US life insurers and a major provider of workplace benefits, serving more than 100 million customers worldwide according to Insurance Business. Its incident affected a benefits portal for under a day.",
+     "source": {
+      "publisher": "Insurance Business",
+      "url": "https://www.insurancebusinessmag.com/us/news/breaking-news/allstate-blames-ai-for-its-outage-as-metlife-and-athene-report-breaches-601369.aspx"
+     }
+    },
+    {
+     "name": "Athene",
+     "about": "A US annuity company owned by Apollo, a large investment firm that is also a major buyer of asset-backed credit. Athene had total assets of about $478 billion at the end of September, Insurance Business reports. It is the kind of institution that funds securitisations.",
+     "source": {
+      "publisher": "Insurance Business",
+      "url": "https://www.insurancebusinessmag.com/us/news/breaking-news/allstate-blames-ai-for-its-outage-as-metlife-and-athene-report-breaches-601369.aspx"
+     }
+    },
+    {
+     "name": "Tom Wilson",
+     "about": "Allstate's chief executive. His open letter is the source of the claim that the company was attacked almost continuously by AI tools. He speaks for the company under attack, and the letter gives no technical evidence."
+    }
+   ]
+  },
+  {
+   "id": "craftt-puts-lender-finance-on-tokens-and-ai",
+   "time": "06:57",
+   "kind": "story",
+   "section": "field",
+   "headline": "A start-up pitches AI-run lender finance",
+   "dek": "Craftt, launched in Abu Dhabi on 9 December, says AI will analyse and monitor loan pools behind tokenised warehouse lines. It names no deals or clients.",
+   "keyPoints": [
+    "Craftt, a start-up, launched a platform on 9 December to fund specialty lenders through warehouse and forward-flow facilities, issued as digital tokens.",
+    "It says AI does the credit analysis and the ongoing monitoring, using live loan-by-loan data.",
+    "The source is the company's own press release. It names no lenders, no investors, no volumes and no track record.",
+    "An established rival, dv01, launched AI agents for collateral analysis and cashflow modelling on 6 October."
+   ],
+   "body": [
+    "A start-up called Craftt has launched a platform that applies AI and digital tokens to the kind of financing that sits one step before a securitisation. The announcement was made at Abu Dhabi Finance Week and published on 9 December as a company press release, carried by Mid-East.Info, a regional business news site. Everything in this story is the company's own account. We found no independent reporting.",
+    "The product is lender finance, starting in the United States. A specialty lender, such as a consumer loan company, borrows against the loans it has made. Craftt says it will structure two standard forms: warehouse facilities, which are credit lines secured on a pool of loans, and forward-flow agreements, in which an investor commits to buy loans as they are made. Investors would put money in using dollars or stablecoins, which are digital tokens pegged to the dollar. Their positions would be issued as tokenised notes that eligible holders can transfer to each other.",
+    "The AI claim is specific and narrow. The release says AI is used for credit analysis and for ongoing monitoring, working from live data on each loan. Administration, payments and transfers are described as automated, but not as AI. A registry is meant to let investors see the individual loans behind what they hold.",
+    "The team is the main credential offered. The founder is Peggy Choi. The release says staff come from the investment firms Sixth Street and Silver Lake, from Goldman Sachs, and from technology employers including LinkedIn. Craftt joined Hub71, Abu Dhabi's government-backed start-up programme, this year.",
+    "What is missing is any evidence of use. No lender, investor, deal size or performance figure is named. The only number is borrowed: an estimate by KKR, a US investment firm, that private asset-based finance could grow from $6.1 trillion in 2024 to $9.2 trillion by 2029. The release's own small print says the notes are unregistered, sold only by private placement, and may lose value."
+   ],
+   "deeper": [
+    {
+     "title": "Where AI fits in a warehouse line",
+     "body": [
+      "A warehouse facility runs on rules. Each loan must meet eligibility criteria. The pool must stay within concentration limits. The lender may borrow only a set share of the eligible balance. If losses or late payments pass a trigger, the terms tighten. Checking all this means reading a tape of every loan, usually monthly or weekly.",
+      "Most of that checking is arithmetic, and software has done it for years without AI. The parts that call for judgement are fewer: spotting that a lender's data has quietly changed meaning, noticing a pattern in new loans before it shows in the ratios, reading a servicer's commentary against its numbers.",
+      "So the useful question for any vendor who says AI does the monitoring is which of these it means. If a model decides whether a loan is eligible, that is a calculation handed to something that can be wrong. If a model reads the exceptions that the calculations throw up and explains them, that is a sensible use. The release does not say."
+     ]
+    },
+    {
+     "title": "The incumbent got there first",
+     "body": "dv01, a US loan-data platform widely used in securitisation, launched its own AI agents on 6 October, Asset Securitization Report, a trade publication, reported at the time. They run collateral analysis and cashflow projections and support two dv01 products, one for structuring deals and one for managing credit facilities. Firms can run them inside their own AI set-up, with models including Claude and ChatGPT. That report too was based on a company announcement, with no users or results named. The difference is the starting point. dv01 adds agents to data and tools that the market already uses. Craftt is building the funding vehicle, the investor base and the AI at once, and adding tokens. Neither has published an error rate."
+    }
+   ],
+   "counter": "This is a press release from a company with no disclosed deals, and it should be weighed as one. Tokenised notes solve a transfer problem that institutional lenders to warehouses rarely have; they hold to maturity. The claim that the model will lower funding costs is untested. Launch announcements at finance conferences are cheap, and many such platforms never fund a facility.",
+   "watch": [
+    "A first named facility: which lender, what size, and who the investors are.",
+    "Craftt's stated plan to extend to exchanges, digital wallets and treasury platforms in 2027.",
+    "Whether dv01 or Craftt publishes how often its AI analysis was wrong against a human check."
+   ],
+   "ask": [
+    "When you say AI monitors the pool, which checks are fixed calculations and which are made by a model?",
+    "Where a model reads loan-level data, how is its output checked before it affects a borrowing base or a report?",
+    "Can we see the list of live facilities and the investors in them?"
+   ],
+   "soWhat": "File this under competitors' language, not competitors' results. The pitch that AI analyses and monitors loan pools from live loan-level data is now standard, from a new entrant and from the incumbent. Your advantage in a requirements document is precision: state which steps are deterministic calculations, which are model judgements, and how each model judgement is checked. Neither announcement does.",
+   "sources": [
+    {
+     "title": "Craftt Launches AI-Enabled Asset-Based Finance Platform at Abu Dhabi Finance Week",
+     "publisher": "Mid-East.Info (company press release)",
+     "url": "https://mid-east.info/craftt-launches-ai-enabled-asset-based-finance-platform-at-abu-dhabi-finance-week/"
+    },
+    {
+     "title": "Capital markets fintech dv01 launches agentic platform",
+     "publisher": "Asset Securitization Report",
+     "url": "https://asreport.americanbanker.com/news/capital-markets-fintech-dv01-launches-agentic-platform"
+    }
+   ],
+   "background": [
+    {
+     "name": "Craftt",
+     "about": "A start-up building tokenised asset-based finance, founded by Peggy Choi and part of Hub71's 2026 intake in Abu Dhabi. It is new and unproven: its funding, backers, staff numbers and deal volumes are not disclosed in its launch release.",
+     "source": {
+      "publisher": "Mid-East.Info",
+      "url": "https://mid-east.info/craftt-launches-ai-enabled-asset-based-finance-platform-at-abu-dhabi-finance-week/"
+     }
+    },
+    {
+     "name": "Lender finance",
+     "about": "Lending to lenders: credit lines and purchase agreements secured on pools of loans. It is how non-bank consumer lenders fund themselves before, or instead of, a public securitisation, and it is a core product of private credit funds."
+    },
+    {
+     "name": "Hub71",
+     "about": "Abu Dhabi's government-backed technology start-up programme, which offers young companies support and access to local investors. Membership shows a company was selected for a cohort. It is not a regulatory approval or a sign of commercial traction."
+    },
+    {
+     "name": "dv01",
+     "about": "A US loan-data and analytics platform used by issuers and investors in securitisation to see loan-level performance. It is an established name in the field. Its AI agents, launched on 6 October 2026, were announced without named users or results.",
+     "source": {
+      "publisher": "Asset Securitization Report",
+      "url": "https://asreport.americanbanker.com/news/capital-markets-fintech-dv01-launches-agentic-platform"
+     }
+    },
+    {
+     "name": "KKR's market estimate",
+     "about": "KKR, a large US investment firm, estimates private asset-based finance at $6.1 trillion in 2024, rising to $9.2 trillion by 2029. The figure is quoted in Craftt's release. It is a forecast by a firm that raises money to invest in that market.",
+     "source": {
+      "publisher": "Mid-East.Info",
+      "url": "https://mid-east.info/craftt-launches-ai-enabled-asset-based-finance-platform-at-abu-dhabi-finance-week/"
+     }
+    }
+   ]
+  },
+  {
+   "id": "indonesia-rupiah-edges-up-after-fifth-rate-rise",
+   "time": "06:57",
+   "kind": "story",
+   "section": "market",
+   "headline": "Indonesia: rupiah edges up after fifth rate rise",
+   "dek": "The currency closed at 18,404 per dollar on 16 December, a gain of 0.09%, after Bank Indonesia's rise to 6.25%. Bankers' economists see up to two more.",
+   "keyPoints": [
+    "The rupiah closed at Rp18,404 per dollar on 16 December, up 16 points or 0.09%, after Bank Indonesia raised its rate to 6.25%.",
+    "It was the fifth rise of 2026, taking the rate up 150 basis points from 4.75% a year ago.",
+    "The banking association's chief economist sees up to two more rises if the US keeps tightening, to as high as 6.5%.",
+    "The share index fell 0.87% to 5,076. Floating-rate home loans at big banks already cost 11% to 13.5%."
+   ],
+   "body": [
+    "The rupiah gained a little on Wednesday 16 December after Bank Indonesia, the central bank, raised its policy rate by a quarter point to 6.25%, a decision this briefing reported yesterday afternoon. The currency closed at Rp18,404 per US dollar, up 16 points or 0.09%, according to CNN Indonesia and IDX Channel, the stock exchange's news service. CNBC Indonesia, reporting earlier in the afternoon from Refinitiv data, had it at Rp18,385, up 0.14%, and said the move ended three days of losses. During the day it traded between Rp18,375 and Rp18,438.",
+    "The gain was small because the dollar was strong against almost everything. The dollar index, which measures it against other major currencies, was up 0.30% at 106.043, near a 21-month high. The Singapore dollar lost 0.32% and the Korean won 1.08% on the day, CNN Indonesia reported. The rupiah was one of few Asian currencies to rise.",
+    "Destry Damayanti, the governor, called the increase a further step to steady the rupiah and a pre-emptive move to keep inflation in 2027 inside the target of 2.5%, give or take one point. Inflation was 3.01% in November. The two rates that bracket the policy rate also rose, to 5.50% for banks' deposits at the central bank and 7.00% for borrowing from it.",
+    "CNA Indonesia, a news site, counts this as the fifth rise of 2026 and puts the total at 150 basis points, from 4.75% in December 2025. On Monday the rupiah stood at Rp18,433, about 9.48% weaker than a year earlier, when it was Rp16,685.",
+    "More may follow. Winang Budoyo, chief economist of Perbanas, the national banks' association, sees room for up to two further rises if the US Federal Reserve keeps tightening, with the rate between 6% and 6.5%, CNA Indonesia reported. The Fed raised its own rate to a range of 4.00% to 4.25% on 9 December. Futures markets put the chance of another US rise in January at 81.5%, CNBC Indonesia said.",
+    "Shares did not welcome it. The Jakarta composite index fell 0.87% to 5,076, according to Owrite, a news site, and Kontan's market ticker."
+   ],
+   "deeper": [
+    {
+     "title": "Why a rate rise bought so little",
+     "body": [
+      "A higher rate supports a currency by paying foreign investors more to hold its bonds. It cannot stop a currency falling when the cause lies elsewhere.",
+      "Analysts named the other causes. Lukman Leong of Doo Financial Futures, a brokerage, told CNN Indonesia the rise helps but that investors are avoiding risk, foreigners are net sellers of Indonesian shares and the dollar keeps climbing. Ibrahim Assuaibi, a currency analyst quoted by IDX Channel, said the rise is meant to keep government bonds attractive to foreigners, and that the rupiah also depends on US rates, geopolitics and how investors see Indonesia's budget.",
+      "That last point connects to recent editions: the widening budget gap and a government bond yield near 8%. A central bank can raise rates. It cannot close a fiscal gap."
+     ]
+    },
+    {
+     "title": "What 150 basis points does to borrowers",
+     "body": [
+      "The policy rate reaches households slowly and unevenly. Home loans with floating rates move first: CNA Indonesia, citing a November report by Bisnis, a business daily, puts them at 11% to 13.5% at major banks already.",
+      "Unsecured consumer credit is different. Pay-later and online loans carry rates far above the policy rate, set by caps and by risk, so a quarter point changes little for the borrower. It changes more for the lender. Banks provide about two thirds of online lenders' funding, as a separate story today shows, and banks' own costs rise with each increase.",
+      "IDX Channel's report makes the general point: higher rates raise banks' cost of funds and can weigh on lending, investment and spending. The squeeze lands on the lender's margin first and on credit supply second."
+     ]
+    },
+    {
+     "title": "The hedging arithmetic",
+     "body": "For anyone funding rupiah assets with dollars or euros, two numbers matter and they have moved in opposite directions. The gap between Indonesian and US policy rates is now about two percentage points, measured from 6.25% to the top of the Fed's range at 4.25%. A year ago Indonesia was at 4.75%. Meanwhile the rupiah has lost about 9.5% in twelve months. A wider rate gap generally makes hedging the currency more expensive, because the cost of a hedge follows the difference in interest rates. An unhedged position would have lost far more. None of the reports we read gives a quoted hedging cost, so treat this as the direction, not the price."
+    }
+   ],
+   "timeline": [
+    {
+     "date": "Dec 2025",
+     "event": "Bank Indonesia holds its rate at 4.75%. The rupiah is at Rp16,685 per dollar."
+    },
+    {
+     "date": "18 Nov 2026",
+     "event": "The rate reaches 6.00% after the fourth rise of the year."
+    },
+    {
+     "date": "9 Dec 2026",
+     "event": "The US Federal Reserve raises its rate to a range of 4.00% to 4.25% and signals possibly two more rises in 2027."
+    },
+    {
+     "date": "14 Dec 2026",
+     "event": "The rupiah stands at Rp18,433, about 9.48% weaker than a year earlier."
+    },
+    {
+     "date": "16 Dec 2026",
+     "event": "Bank Indonesia raises to 6.25%, the fifth rise and 150 basis points in all. The rupiah closes at Rp18,404."
+    }
+   ],
+   "counter": "Half the forecasters polled by CNBC Indonesia before the meeting expected no change, and the case for holding has not gone away. Ibrahim Assuaibi warned that steadying the rupiah must not weigh too heavily on growth. Inflation, at 3.01%, is inside the target. On that reading the central bank is tightening into a slowing economy to defend a currency that a quarter point barely moved.",
+   "watch": [
+    "The US Federal Reserve's January meeting. Futures put the chance of another rise at 81.5%, which would narrow the rate gap again.",
+    "Bank Indonesia's January meeting, the first test of the Perbanas view that up to two more rises are possible.",
+    "Banks' lending and deposit rates over the next month, and whether floating home loan rates move above 13.5%."
+   ],
+   "ask": [
+    "What does our current hedge cost assume about the gap between Indonesian and US rates, and when does it reset?",
+    "Have the banks that fund our originators changed their pricing or limits since November?"
+   ],
+   "soWhat": "Plan on rates staying high into 2027. The bankers' own economist allows for 6.5%. Check two exposures. The cost of rolling currency hedges, which moves with the rate gap. And originators' funding costs, which rise with each increase while their lending rates are capped. A thinner margin at the originator is a credit question for whoever buys its loans.",
+   "sources": [
+    {
+     "title": "Rupiah Menguat ke Rp18.404 per Dolar Usai BI Rate Naik ke 6,25 Persen",
+     "publisher": "CNN Indonesia",
+     "url": "https://www.cnnindonesia.com/ekonomi/20261216160702-78-1439606/rupiah-menguat-ke-rp18404-per-dolar-usai-bi-rate-naik-ke-625-persen"
+    },
+    {
+     "title": "BI Rate Naik: Rupiah Ditutup ke Posisi Rp18.385 per Dolar AS",
+     "publisher": "CNBC Indonesia",
+     "url": "https://www.cnbcindonesia.com/market/20261216150442-17-794799/bi-rate-naik-rupiah-ditutup-ke-posisi-rp18385-per-dolar-as"
+    },
+    {
+     "title": "Rupiah Ditutup Menguat ke Rp18.404 per USD Usai BI Kerek Suku Bunga ke 6,25 Persen",
+     "publisher": "IDX Channel",
+     "url": "https://www.idxchannel.com/market-news/rupiah-ditutup-menguat-ke-rp18404-per-usd-usai-bi-kerek-suku-bunga-ke-625-persen"
+    },
+    {
+     "title": "BI rate naik lagi, sudah 5 kali sepanjang 2026",
+     "publisher": "CNA Indonesia",
+     "url": "https://www.cna.id/indonesia/bi-rate-suku-bunga-desember-2026-rupiah-kpr-54361"
+    },
+    {
+     "title": "Bunga Acuan BI Naik Jadi 6,25 Persen per Desember",
+     "publisher": "CNN Indonesia",
+     "url": "https://www.cnnindonesia.com/ekonomi/20261216142235-78-1439562/bunga-acuan-bi-naik-jadi-625-persen-per-desember"
+    },
+    {
+     "title": "Rupiah Ditutup Menguat Rp18.404 per Dolar AS Usai BI Rate Naik, IHSG Loyo 0,87 Persen",
+     "publisher": "Owrite",
+     "url": "https://www.owrite.id/ekbis/2026/12/16/rupiah-ditutup-menguat-rp18-404-per-dolar-as-usai-bi-rate-naik-ihsg-loyo-087-persen/"
+    }
+   ],
+   "background": [
+    {
+     "name": "Bank Indonesia",
+     "about": "Indonesia's central bank. It sets the policy rate, known as the BI-Rate, and manages the rupiah. Its decisions drive the cost of rupiah funding for every lender and the cost of hedging for every foreign investor in Indonesian assets. The rate is now 6.25%.",
+     "source": {
+      "publisher": "CNN Indonesia",
+      "url": "https://www.cnnindonesia.com/ekonomi/20261216142235-78-1439562/bunga-acuan-bi-naik-jadi-625-persen-per-desember"
+     }
+    },
+    {
+     "name": "Destry Damayanti",
+     "about": "The governor of Bank Indonesia, who announced the decision at a press conference in Jakarta on 16 December. Her description of the rise as pre-emptive is the bank's official reasoning and a signal that it is prepared to act before inflation leaves its target."
+    },
+    {
+     "name": "Perbanas and Winang Budoyo",
+     "about": "Perbanas is the association of Indonesia's national banks, and Winang Budoyo is its chief economist. His forecast carries weight because it reflects what the banks themselves are planning for, and banks are the main funders of consumer lenders.",
+     "source": {
+      "publisher": "CNA Indonesia",
+      "url": "https://www.cna.id/indonesia/bi-rate-suku-bunga-desember-2026-rupiah-kpr-54361"
+     }
+    },
+    {
+     "name": "Why two closing rates",
+     "about": "Indonesian outlets quote the rupiah from different data providers at different times of day. CNBC Indonesia's Rp18,385 came from Refinitiv shortly after 3pm Jakarta time. CNN Indonesia and IDX Channel published Rp18,404 later and name no provider. The gap is a quarter of one percent of the rate.",
+     "source": {
+      "publisher": "CNBC Indonesia",
+      "url": "https://www.cnbcindonesia.com/market/20261216150442-17-794799/bi-rate-naik-rupiah-ditutup-ke-posisi-rp18385-per-dolar-as"
+     }
+    },
+    {
+     "name": "Dollar index",
+     "about": "A measure of the US dollar against a basket of other major currencies, often written DXY. When it rises, most emerging-market currencies fall together, whatever their own central banks do. It stood at 106.043 on 16 December, near a 21-month high.",
+     "source": {
+      "publisher": "CNBC Indonesia",
+      "url": "https://www.cnbcindonesia.com/market/20261216150442-17-794799/bi-rate-naik-rupiah-ditutup-ke-posisi-rp18385-per-dolar-as"
+     }
+    }
+   ]
+  },
+  {
+   "id": "indonesia-banks-fund-two-thirds-of-online-loans",
+   "time": "06:57",
+   "kind": "story",
+   "section": "market",
+   "headline": "Indonesia: banks fund two thirds of online loans",
+   "dek": "Banks supplied Rp71.73 trillion of online lenders' funding in October, up 20% on the year. The regulator says dearer money will not automatically cut it.",
+   "number": {
+    "value": "67.56%",
+    "caption": "Share of Indonesian online lenders' funding that came from banks in October 2026: Rp71.73 trillion, up 20.05% on a year earlier. Foreign lenders supplied 13.98%.",
+    "source": {
+     "publisher": "Kontan, citing OJK",
+     "url": "https://keuangan.kontan.co.id/news/bi-rate-naik-pendanaan-perbankan-ke-fintech-lending-tetap-melaju"
+    }
+   },
+   "keyPoints": [
+    "Banks supplied Rp71.73 trillion to Indonesia's licensed online lenders in October, 67.56% of the industry's funding and 20.05% more than a year earlier.",
+    "Foreign lenders supplied Rp14.84 trillion, 13.98% of the total, up 12.51%.",
+    "Bank funding grew faster than the loans themselves, which rose 14.25% to Rp106.16 trillion.",
+    "OJK says higher rates do not automatically reduce bank funding, and told platforms to diversify their sources."
+   ],
+   "body": [
+    "Banks now provide just over two thirds of the money that Indonesia's licensed online lenders lend out. Figures from OJK, the financial services authority, reported by Kontan, a business daily, on Monday 14 December, put bank funding at Rp71.73 trillion in October. That was 67.56% of the industry's total funding and 20.05% more than a year earlier.",
+    "Foreign lenders are the second source. They supplied Rp14.84 trillion, or 13.98% of the total, up 12.51% on the year. The two together account for more than 81%. Everything else, under a fifth, comes from all other sources, including the individuals the platforms were first built to serve.",
+    "The figures were published with a question attached: will rising interest rates cut this funding off? When the article appeared the policy rate was 6%. It has since risen to 6.25%. Agusman, the OJK executive who supervises non-bank lenders, answered in writing that a higher rate can raise banks' cost of funds but does not automatically reduce what they channel to online lenders. Banks also weigh a platform's risk profile, the quality of its loans and its performance, he said.",
+    "On foreign money he gave a similar answer. A weaker rupiah may weigh on foreign lenders, but it does not automatically reduce their interest. He urged platforms to diversify where their funding comes from, to build partnerships with banks, financial institutions and investors at home and abroad, and to manage liquidity prudently.",
+    "The background is a loan book that is still growing while its quality slips. Outstanding online loans were Rp106.16 trillion in October, up 14.25%. The share more than 90 days late rose from 5.36% in September to 5.93%."
+   ],
+   "deeper": [
+    {
+     "title": "Faster than the loan book",
+     "body": [
+      "Bank funding grew 20.05% in a year in which the loans grew 14.25%. Funding from foreign lenders grew 12.51%, slower than the loans. So banks' share is rising and everyone else's is shrinking.",
+      "That has two sides. Bank money is cheaper and steadier than money from individuals, which is why platforms want it. But it concentrates the industry's fate in a few credit committees. A bank that funds a platform sets limits, eligibility rules and triggers much as a warehouse lender does. If its view changes, the platform's lending stops within weeks.",
+      "It also changes who is exposed when loans go bad. With late loans at 5.93% and 18 platforms above the 5% line, as this briefing reported yesterday, much of that risk sits with banks, depending on what protection each arrangement gives them. The article does not break down which banks, or on what terms."
+     ]
+    },
+    {
+     "title": "What the regulator left unsaid",
+     "body": "Agusman's phrase was that higher rates do not automatically cut funding. That is a statement about the link, not a forecast. The data are for October, before the November and December rate rises. The article quotes no bank, no platform and no industry association, and says nothing on what banks charge platforms or how that has moved. Nor does it say whether the bank figure counts the banks' own digital lending arms working through affiliated platforms, which would make part of the growth an internal transfer. His advice to diversify can be read as an acknowledgement that two thirds from one kind of funder is a concentration."
+    },
+    {
+     "title": "Where outside funders fit",
+     "body": "For an international investor the foreign share is the relevant line: 13.98% of funding, Rp14.84 trillion, growing more slowly than the market. It is the regulator's own measure of how much offshore money is in the product. The article does not define the category, so structured funding that reaches borrowers through finance companies or other channels may not be counted in it. A rupiah that has lost about 9.5% in a year, as CNA Indonesia reported this week, is the obvious drag on unhedged foreign money."
+    }
+   ],
+   "counter": "The reassurance comes from the regulator, whose job includes keeping confidence in the sector, and it is about a month in which rates were lower than now. Bank funding that grows faster than the loan book can also mean platforms are replacing lenders who have left. No banker is quoted. The test is the figures for November and December, which are not yet out.",
+   "watch": [
+    "OJK's November funding figures, due in January: whether bank funding still grows near 20% after two more rate rises.",
+    "Any bank that states publicly it is cutting or repricing its lines to online lenders.",
+    "The foreign lender share, now 13.98%, as the rupiah and hedging costs move."
+   ],
+   "ask": [
+    "For each originator we deal with, what share of funding comes from banks, from how many banks, and when do those lines come up for renewal?",
+    "What triggers in those bank lines could stop new lending, and would we be told if one were close?",
+    "Has any funding bank changed its pricing or eligibility rules since the November rate rise?"
+   ],
+   "soWhat": "Add funding concentration to what you ask of every Indonesian originator. Two thirds of the industry's money comes from banks, so a typical platform depends on a handful of bank lines. Ask how many, the renewal dates and the triggers. An originator that loses a line stops lending, and a pool that stops being replenished changes shape quickly.",
+   "sources": [
+    {
+     "title": "BI Rate Naik, Pendanaan Perbankan ke Fintech Lending Tetap Melaju",
+     "publisher": "Kontan",
+     "url": "https://keuangan.kontan.co.id/news/bi-rate-naik-pendanaan-perbankan-ke-fintech-lending-tetap-melaju"
+    },
+    {
+     "title": "BI rate naik lagi, sudah 5 kali sepanjang 2026",
+     "publisher": "CNA Indonesia",
+     "url": "https://www.cna.id/indonesia/bi-rate-suku-bunga-desember-2026-rupiah-kpr-54361"
+    }
+   ],
+   "background": [
+    {
+     "name": "OJK",
+     "about": "Otoritas Jasa Keuangan, Indonesia's financial services authority. It licenses and supervises banks, finance companies and online lenders, and publishes the monthly industry data used here. It can restrict a lender's business or revoke its licence."
+    },
+    {
+     "name": "Pindar",
+     "about": "Short for pinjaman daring, online lending: OJK's term for licensed platforms that connect funders with borrowers. Outstanding loans were Rp106.16 trillion in October 2026. It is the main channel for small unsecured consumer loans outside banks.",
+     "source": {
+      "publisher": "Kontan",
+      "url": "https://keuangan.kontan.co.id/news/bi-rate-naik-pendanaan-perbankan-ke-fintech-lending-tetap-melaju"
+     }
+    },
+    {
+     "name": "Agusman",
+     "about": "The OJK chief executive who supervises finance companies, venture capital, microfinance and other lenders, including online platforms. His monthly written answers to the press are the regulator's main running commentary on consumer lending outside banks."
+    },
+    {
+     "name": "TWP90",
+     "about": "The share of online lenders' outstanding loans that are more than 90 days late, OJK's main measure of loan quality for the industry. It was 5.93% in October 2026, up from 5.36% in September. Above 5%, a platform must file a plan to improve.",
+     "source": {
+      "publisher": "Kontan",
+      "url": "https://keuangan.kontan.co.id/news/bi-rate-naik-pendanaan-perbankan-ke-fintech-lending-tetap-melaju"
+     }
+    },
+    {
+     "name": "Kontan",
+     "about": "An Indonesian business and financial daily, and a regular first reporter of OJK's written answers. The figures here are OJK's as Kontan reported them on 14 December. We did not check them against OJK's own statistical release."
+    }
+   ]
+  },
+  {
+   "id": "philippines-bank-loans-up-13-pct-as-bsp-decides",
+   "time": "06:57",
+   "kind": "story",
+   "section": "market",
+   "headline": "Philippines: bank loans up 13% as BSP decides",
+   "dek": "Bank assets hit a record 31.67 trillion pesos in October on consumer lending. The central bank is expected to raise its rate to 5.75% today.",
+   "keyPoints": [
+    "Philippine banks' assets reached a record 31.67 trillion pesos at the end of October, up 11.9% on a year earlier.",
+    "Net loans rose 12.8% to 17.59 trillion pesos. An economist at RCBC, a large bank, credits consumer loans especially.",
+    "Property seized from borrowers who defaulted rose 26.3% to 171.9 billion pesos, by one newspaper's count.",
+    "The central bank decides today. Economists expect a fifth straight rise, to 5.75%, with inflation at 7.4% and growth at 2.1%."
+   ],
+   "body": [
+    "Philippine banks kept growing through October in an economy that has almost stopped. Their combined assets reached a record 31.67 trillion pesos at the end of the month, 11.9% more than a year earlier, according to central bank data reported by the Manila Bulletin, a national daily, on 16 December.",
+    "Lending drove it. Net loans stood at 17.59 trillion pesos, up 12.8% from 15.60 trillion a year before. Lending by the big universal and commercial banks grew 11.8%, the fastest since May. Michael Ricafort, chief economist of RCBC, one of the larger Philippine banks, told the paper that the growth reflects steady double-digit lending, consumer loans above all. Deposits grew more slowly, by 8% to nearly 22.5 trillion pesos, the Philippine Daily Inquirer reported.",
+    "One line points the other way. Real and other properties acquired, the assets banks take over when borrowers default, rose 26.3% in a year to 171.9 billion pesos, the Manila Bulletin reports. The Inquirer gives a different figure for the same heading, 219.3 billion pesos, up more than 22%. The two papers appear to count different things. Both show seized property growing much faster than loans. Neither report gives the ratio of bad loans.",
+    "All this comes on the day the Bangko Sentral ng Pilipinas, the central bank, makes its last rate decision of the year. Its policy rate is 5.50% after four rises since April, including a half-point move in October. Economists expect a quarter point more. Emilio Neri Jr., lead economist at Bank of the Philippine Islands, told the Daily Tribune that tightening is still needed. Diwa Guinigundo, a former deputy governor of the central bank who is now an analyst at GlobalSource Partners, told the Philippine Star the rise should be at least a quarter point.",
+    "The setting is harsh. Inflation was 7.4% in November, down from 7.8% in October, against a target of 2% to 4%. The economy grew 2.1% in the third quarter, which the Tribune calls the slowest in 17 years outside the pandemic."
+   ],
+   "deeper": [
+    {
+     "title": "Borrowing more as incomes shrink",
+     "body": [
+      "Loans growing at 13% in an economy growing at 2% is not a sign of confidence. Mr Guinigundo, arguing that rate rises are not to blame for weak growth, pointed to falling household purchasing power. When prices rise 7% and pay does not, households borrow to cover the gap.",
+      "That fits what this briefing reported on 11 December: bank lending up 11.8% and credit card balances up 21.9%. It also fits the seized-property line. Assets taken from defaulting borrowers are rising much faster than the loan book, which is what you see when earlier lending starts to fail.",
+      "The data here cover banks only. Non-bank and app-based lenders, which serve the borrowers banks turn away, are not in these figures."
+     ]
+    },
+    {
+     "title": "What a fifth rise would mean",
+     "body": [
+      "The central bank's own governor has framed the choice. Eli Remolona Jr. has said rates will rise as much as needed to tame inflation, the Inquirer reports, but that further tightening becomes less likely if the economy keeps falling further below its capacity.",
+      "Mr Neri expects inflation to stay near 7% before easing later in 2027. He names three risks: the El Nino weather pattern, which hurts crops and electricity supply, volatile oil prices and a weak peso. The Tribune attributes much of this year's inflation to disrupted oil shipments through the Strait of Hormuz, the route for nearly all Philippine fuel imports.",
+      "No economist in the reports we read argues for holding. The debate is between a quarter point and a half. The decision will be known by the time many readers see this."
+     ]
+    }
+   ],
+   "counter": "Mr Ricafort's reading is the optimistic one: banks are among the most profitable industries in the country and lending is healthy. Record assets partly reflect inflation itself, since 12% growth in pesos is under 5% after 7.4% inflation. And the two newspapers' figures for seized property differ by nearly 50 billion pesos, so that line needs confirming at the central bank before much is built on it.",
+   "watch": [
+    "Today's decision by the Bangko Sentral ng Pilipinas, and whether the statement signals more rises in 2027.",
+    "The central bank's bad-loan ratio for October and November, which neither report gives.",
+    "December inflation, due in early January. Bank of the Philippine Islands expects it to stay near 7%."
+   ],
+   "ask": [
+    "What do Philippine consumer lenders' recent loan vintages look like against those written before inflation passed 7%?",
+    "How are Philippine originators funded, and how much of their cost of funds floats with the policy rate?"
+   ],
+   "soWhat": "Read Philippine consumer credit growth as a stress signal. Loans are rising because incomes are falling behind prices, and the collateral banks are seizing is rising faster than lending. If the Philippines is on your list of next markets, ask for performance by month of origination and look hardest at loans written since April, when rates began to climb.",
+   "sources": [
+    {
+     "title": "Philippine bank assets hit record P31.7 trillion as lending picks up",
+     "publisher": "Manila Bulletin",
+     "url": "https://mb.com.ph/2026/12/16/philippine-bank-assets-hit-record-317-trillion-as-lending-picks-up"
+    },
+    {
+     "title": "Banking industry assets climb to record high",
+     "publisher": "Philippine Daily Inquirer",
+     "url": "https://business.inquirer.net/626858/banking-industry-assets-climb-to-record-high"
+    },
+    {
+     "title": "BSP seen delivering fifth straight rate hike on Thursday, says BPI",
+     "publisher": "Daily Tribune",
+     "url": "https://tribune.net.ph/2026/12/14/bsp-seen-delivering-fifth-straight-rate-hike-on-thursday-bpi"
+    },
+    {
+     "title": "Inflation limits BSP's room to revive growth",
+     "publisher": "The Philippine Star",
+     "url": "https://www.philstar.com/business/2026/12/15/2576842/inflation-limits-bsps-room-revive-growth"
+    }
+   ],
+   "background": [
+    {
+     "name": "Bangko Sentral ng Pilipinas",
+     "about": "The Philippine central bank, known as the BSP. It sets the policy rate, supervises banks and publishes the monthly banking data used here. Its rate is 5.50% after four rises since April 2026, and its inflation target is 2% to 4%.",
+     "source": {
+      "publisher": "Daily Tribune",
+      "url": "https://tribune.net.ph/2026/12/14/bsp-seen-delivering-fifth-straight-rate-hike-on-thursday-bpi"
+     }
+    },
+    {
+     "name": "Michael Ricafort and RCBC",
+     "about": "RCBC, Rizal Commercial Banking Corporation, is one of the larger Philippine banks. Michael Ricafort is its chief economist and one of the most quoted commentators in the Philippine business press. He speaks for a bank, so his view of bank lending is an insider's."
+    },
+    {
+     "name": "Emilio Neri Jr. and BPI",
+     "about": "Bank of the Philippine Islands, BPI, is one of the country's largest and oldest banks. Emilio Neri Jr. is its lead economist. His rate forecasts are widely followed because BPI is a major lender whose own pricing depends on getting them right."
+    },
+    {
+     "name": "Diwa Guinigundo",
+     "about": "A former deputy governor of the Philippine central bank, now the country analyst at GlobalSource Partners, a research firm. Having helped set policy for years, he is read as a guide to how the central bank reasons."
+    },
+    {
+     "name": "ROPA",
+     "about": "Real and other properties acquired: land, houses and other collateral that a bank has taken over from borrowers who defaulted. A rising figure shows past loans going bad. The Manila Bulletin puts it at 171.9 billion pesos in October 2026, up 26.3%.",
+     "source": {
+      "publisher": "Manila Bulletin",
+      "url": "https://mb.com.ph/2026/12/16/philippine-bank-assets-hit-record-317-trillion-as-lending-picks-up"
+     }
+    }
+   ]
+  },
+  {
+   "id": "confidence-and-when-to-escalate",
+   "time": "06:57",
+   "kind": "deepdive",
+   "headline": "Confidence and when to escalate",
+   "dek": "Sixth in the series on running agents in production. Almost every control in the earlier lessons ends with the same instruction: if the agent is unsure, send it to a person. That only works if 'unsure' can be measured. Two of today's stories turn on it: a model that returns a probability with every decision, and a memory that answers 'undetermined'. This lesson covers where confidence comes from, how to test it and how to set the line.",
+   "steps": [
+    {
+     "title": "A score is not yet a probability",
+     "body": "Many AI components return a number with their answer: 0.97 that this document is a bank statement, 0.62 that this payment instruction is within policy. It looks like a probability. It is one only if it has been checked. The check is called calibration: collect the cases where the system said about 90%, and count how many were right. If about nine in ten were, the score means what it says. Models are often overconfident, saying 95% when they are right 80% of the time. Take an agent that matches incoming payments to loans and auto-posts anything it scores above 0.95. If 0.95 really means 0.85, three in every twenty auto-posted payments are wrong, and nobody is looking at them. Without calibration a threshold is a guess with a decimal point."
+    },
+    {
+     "title": "Where the number comes from",
+     "body": "There are four common sources, and they are not equally good. First, the model's internal probability for a choice among fixed options, which is what the new decision models return. This is the most direct and the easiest to test. Second, asking a general model to state its confidence in words or as a figure. This is the weakest: the figure is generated like any other text. Third, agreement: run the task several times, or with two different models, and treat disagreement as doubt. Fourth, evidence checks that are not opinions at all: do the totals reconcile, does the account number exist, do two sources conflict. For a servicer file, a control total that does not match is better evidence of a problem than any model's feeling. Without knowing which source a score comes from, you cannot judge how much to lean on it."
+    },
+    {
+     "title": "Set the line from the costs",
+     "body": "A threshold is a business decision, not a technical one. It trades two errors. Set it high and more correct items go to people, which costs time. Set it low and more wrong items pass, which costs whatever a mistake costs. So the line depends on the task. Filing an email in the wrong folder is cheap; the line can be low. Releasing a payment is expensive; the line should be high or the step should always need a person. In practice use two lines and three zones: above the upper line, proceed; below the lower line, reject or stop; in between, a person decides. For exceptions on a pool report, the middle zone might hold one item in ten. Without an explicit cost on each kind of error, the vendor's default threshold becomes your risk appetite by accident."
+    },
+    {
+     "title": "Let it say 'I cannot tell'",
+     "body": "Confidence is not only a number. Sometimes the honest output is no answer. Today's memory paper is an example: when stored records conflict and nothing settles which is right, the system returns 'undetermined' with the reason. That is abstention, and it should be a designed, first-class outcome with its own route. A system that must always produce an answer will produce one. Take an agent asked for a borrower's current status when the servicer file and a later correction disagree. Forced to answer, it picks one. Allowed to abstain, it reports the conflict and shows both records. Measure abstention like anything else: how often it happens, and whether the cases it declined were truly unclear. Without that route, uncertainty does not disappear. It is converted into confident errors."
+    },
+    {
+     "title": "Measure it on your own data",
+     "body": "A supplier's accuracy figure was measured on the supplier's examples. Calibration shifts when the data changes, so it has to be tested on yours. The method is simple. Take a few hundred real cases with known correct answers. Run them through. Sort the results into bands by score, such as 50 to 60%, 60 to 70% and so on, and in each band compare the average score with the share actually correct. A table of ten rows shows at once where the scores can be trusted. For a document classifier on loan files, you may find it is reliable above 0.9 on payslips and badly overconfident on bank statements from one particular bank. Then set the lines per document type. Without this table, a quoted 98% accuracy tells you nothing about which 2% is wrong or how sure the system was about them."
+    },
+    {
+     "title": "Keep checking the confident ones",
+     "body": "Once thresholds are live, people see only the doubtful cases. The confident ones flow through unseen, and that is where drift hides. A new model version, a servicer changing its file layout or a new loan product can make the scores wrong without making them lower. Two habits guard against it. Sample a small share of the confident, auto-approved items every week and have a person check them. And track the mix: if the share going to people drops from 10% to 2% with no change in the work, be suspicious, not pleased. Re-run the calibration table after any model or data change. Without sampling the items that passed, the first sign of a problem is an investor query or a reconciliation break weeks later."
+    }
+   ],
+   "pitfalls": [
+    {
+     "title": "Asking the model how sure it is",
+     "body": "The design has the main model add a confidence figure to its own answer. It says 90% almost every time. The figure was never compared with outcomes, and the threshold built on it filters nothing."
+    },
+    {
+     "title": "One threshold for everything",
+     "body": "A single line of 0.9 is used for filing emails and for approving payment matches. It is needlessly strict for the first and far too loose for the second."
+    },
+    {
+     "title": "The vendor's default",
+     "body": "Nobody chose the threshold. It came with the product. Months later it emerges that it was tuned on another industry's documents."
+    },
+    {
+     "title": "Escalation nobody can absorb",
+     "body": "The line is set so cautiously that a third of items go to people. The queue backs up, reviewers start approving without reading, and the control exists only on paper."
+    },
+    {
+     "title": "Never looking at what passed",
+     "body": "Review covers only flagged items. A file format change makes the system confidently wrong, and because nothing is flagged, nobody notices for a month."
+    }
+   ],
+   "forRequirements": [
+    "Every automated decision returns a confidence measure, and the supplier states how it is produced: model probability, stated estimate, agreement between runs, or rule-based checks.",
+    "Confidence scores are tested for calibration on a labelled sample of our own data before go-live and after any change of model, prompt or input format; the results table is delivered to us.",
+    "Each decision type has an upper and a lower threshold set by the business owner from the cost of each kind of error; items between them go to a named human queue.",
+    "The system may return 'undetermined' with a stated reason wherever inputs conflict or are missing, and that outcome has its own handling route.",
+    "A random sample of automatically approved items, of an agreed size, is reviewed by a person each week, and the error rate found is reported.",
+    "The share of items escalated is monitored; a change beyond an agreed band triggers a review of the thresholds."
+   ],
+   "example": {
+    "rows": [
+     {
+      "actor": "Person",
+      "text": "Sets rules for matching payments to loans: post above 0.97, reject below 0.60, review in between."
+     },
+     {
+      "actor": "Harness",
+      "text": "Loads the day's servicer file: 2,000 payments to match against one loan pool."
+     },
+     {
+      "actor": "Model",
+      "text": "Scores each match. 1,820 land above 0.97, 150 in the middle zone, 30 below 0.60."
+     },
+     {
+      "actor": "Tool",
+      "text": "Checks control totals. One payment scored 0.99 would push a loan's balance below zero."
+     },
+     {
+      "actor": "Harness",
+      "text": "Holds that payment despite its score: a failed rule outranks model confidence.",
+      "state": "held"
+     },
+     {
+      "actor": "Model",
+      "text": "Returns 'undetermined' on 4 items: two files give different amounts for the same reference."
+     },
+     {
+      "actor": "Person",
+      "text": "Reviews the 150 middle items, the 4 undetermined and the held one. Also checks 40 sampled passes."
+     },
+     {
+      "actor": "Harness",
+      "text": "Posts approved items, logs every score and decision, reports 1 error among the 40 sampled.",
+      "state": "done"
+     }
+    ]
+   },
+   "quiz": {
+    "question": "A supplier says its agent is 98% accurate and auto-approves anything it scores above 0.9. What is the most useful thing to ask next?",
+    "options": [
+     "Whether the accuracy can be raised to 99%",
+     "Of the items it scored above 0.9 on our own data, what share were actually correct?",
+     "How many items per second it can process",
+     "Which company trained the underlying model"
+    ],
+    "answer": 1,
+    "explanation": "Overall accuracy says nothing about whether the confident answers are the correct ones. The auto-approve rule relies entirely on the score meaning what it says, which is calibration, and that has to be measured on your data. If items above 0.9 are right only 85% of the time, the threshold is waving errors through."
+   },
+   "further": [
+    {
+     "title": "CertMem: Towards Reliable Long-Term Memory for LLM Agents via Certain Answers",
+     "publisher": "arXiv",
+     "url": "https://arxiv.org/abs/2612.24625",
+     "why": "A worked design for abstention: the memory answers only when every reading of conflicting evidence agrees, and reports 'undetermined' with a reason otherwise."
+    },
+    {
+     "title": "NVIDIA Releases Nemotron 3.5 Decision Model for Faster AI Agent Routing and Safety Checks",
+     "publisher": "Creati.ai",
+     "url": "https://creati.ai/ai-news/2026-12-16/nvidia-releases-nemotron-3-5-decision-model-for-faster-ai-agent-routing-and-safety-checks/",
+     "why": "Describes the pattern of acting on confident decisions and passing unsure ones up, and notes that no independent calibration test exists yet."
+    }
+   ],
+   "background": [
+    {
+     "name": "Where the figures come from",
+     "about": "The numbers in the steps and the worked example are illustrative, chosen to show the arithmetic. They are not measurements of any product. The two real systems referred to, a decision model from Nvidia and a research memory called CertMem, are covered in today's techniques stories with their sources."
+    }
+   ]
+  },
+  {
+   "id": "calibration",
+   "time": "06:57",
+   "kind": "plain",
+   "headline": "Calibration",
+   "jargon": "The degree to which a model's predicted probabilities match observed outcome frequencies, usually assessed with a reliability diagram or expected calibration error on held-out labelled data.",
+   "stair": "When it says ninety percent sure, it should be right nine times in ten.",
+   "simple": "A calibrated system's confidence can be taken at face value. An uncalibrated one may say ninety percent and be right seven times in ten, and you cannot tell from the number alone. You find out by collecting cases where it gave a score and counting how many were correct. Calibration is separate from accuracy: a system can be right often and still have no idea which of its answers are the wrong ones.",
+   "analogy": "Think of a credit scorecard. A good one does not only rank borrowers; its bands mean something. If the band labelled 2% expected default actually defaults at 6%, every price and limit built on it is wrong, even if the ranking is perfect. Lenders check scorecards against real outcomes for exactly this reason. An AI system's confidence score deserves the same back-test before anyone sets an approval limit on it.",
+   "background": [
+    {
+     "name": "Why it is in the news",
+     "about": "Nvidia and Google both released small decision models this week that return a probability with every choice, so that confident answers proceed and doubtful ones go to a person. No independent test of whether those probabilities are reliable has been published yet."
+    }
+   ]
+  }
+ ]
+}
