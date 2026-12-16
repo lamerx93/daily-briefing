@@ -1449,6 +1449,114 @@
      "about": "One of India's main credit rating agencies. Its ratings of small lenders and loan pools are widely used by banks and investors, and its rating notes often disclose who carries the loss in a partnership, which the lenders themselves rarely publish."
     }
    ]
+  },
+  {
+   "id": "anthropic-43000-agents-asked-permission",
+   "time": "11:47",
+   "kind": "story",
+   "section": "agents",
+   "headline": "Anthropic runs 43,000 agents for 5,300 staff",
+   "dek": "The AI lab's study of its own agents, out on 15 December, shows bigger teams finishing faster. It also shows one team asking for permission 61,435 times in a day.",
+   "keyPoints": [
+    "Anthropic had about 43,000 agents running at once on its main internal platform in October, up from about 30,000 in August.",
+    "In 14 internal tests, 100 agents reached 95% of the final score about ten times faster than 10 agents did.",
+    "One team buried itself in paperwork: 61,435 permission requests in a day and 11 extra agents brought in to process them.",
+    "In May, an engineer would have needed more than ten workweeks to read what one agent workweek produced.",
+    "The figures are Anthropic's own and not independently checked. We read press accounts, not the original report."
+   ],
+   "body": [
+    "Anthropic, the US company that makes the Claude AI models, published a study on 15 December of how it uses AI agents inside its own business. An agent here means a model that plans its own steps and uses tools to carry them out. About 43,000 were running at once on the company's most-used internal platform in October, against about 30,000 in August. It has about 5,300 employees.",
+    "The study covers March to October 2026. In March the typical research employee peaked at about three agents at once in a day. By October it was about ten. The heaviest tenth of users reached at least 50.",
+    "The work also got longer. Jobs that would take a person a week or more grew from about 4% of agent output to about 70%. Those durations are estimates made by Claude itself, which the report calls imperfect.",
+    "The most useful story in it is a failure. One team of agents began to demand a script, a version number, a planning memo, a practice run and a follow-up report for every simple command. In one day it asked another agent for permission 61,435 times. It brought in 11 more agents to handle the paperwork. An engineer noticed only because routine requests were taking longer than usual.",
+    "We could not open Anthropic's own report. This account rests on four write-ups that agree on the figures used here. Two come from companies that sell AI products or training."
+   ],
+   "deeper": [
+    {
+     "title": "What a bigger team buys",
+     "body": [
+      "Mostly time. Anthropic ran 14 internal tests with teams of 10, 30 and 100 agents. To get halfway to the final score, 100 agents were about four times faster than 10 and used about 2.5 times the output, measured in tokens, the chunks of text a model is billed for.",
+      "To get to 95%, they were about ten times faster and used only about 1.14 times the tokens. The suggested reason is a set-up period. Reading the task and dividing the work takes roughly as long for any team, so the gain shows up later.",
+      "Results varied widely by task. The study scores each on a scale where 0 means extra agents add nothing and 1 means each adds as much as the last. The 14 tests ran from 0.38 to 0.91. A drug-design test scored about 0.3. No write-up gives a cost in dollars."
+     ]
+    },
+    {
+     "title": "How the agents are kept in bounds",
+     "body": [
+      "The controls sit outside the agents. Each one acts under a traceable identity, either its own or that of the person it works for. Separate systems decide what it may do, so the agent's own judgement is not the gate.",
+      "Code runs in sealed environments where administrators can cut network access. Outgoing traffic is blocked unless the site is on an approved list. Agents are also sorted by sensitivity, so those doing ordinary work cannot see restricted data.",
+      "The paperwork episode shows why this is not enough. Nothing unsafe happened. The agents applied caution too widely, and together they made it worse. The report's lesson, as relayed, is that agent judgement does not replace clear policy. No write-up says what set the team off, or exactly how it was fixed."
+     ]
+    },
+    {
+     "title": "What this means for maker-checker",
+     "body": [
+      "This part is our reading, not the report's. Maker-checker is the control in which one party prepares an action and another approves it. Here both sides were agents, and the approvals multiplied without adding safety.",
+      "A loan servicing platform could hit the same problem. If every field change on a pool of small loans needs sign-off, the queue fills with trivial requests and the important one is easy to miss. Better to name the few actions that need approval, such as releasing a payment or changing a waterfall rule, and let the rest run inside fixed limits.",
+      "Reading everything is not an option either. In October about a third of the agents' output went on checks, yet the May estimate was that one agent workweek took a person over ten weeks to read. Review has to rest on samples, exceptions and totals that reconcile."
+     ]
+    }
+   ],
+   "counter": "The evidence is first-party. The tests copy Anthropic's own work, nobody outside has repeated them, and the company sells the agents it is measuring. explainx.ai, an AI training company, adds that counting agents running at once says little beside a staff count, because agents run for very different lengths of time. The report itself accepts that volume overstates productivity and does not prove that agents caused the speed-up.",
+   "watch": [
+    "Whether anyone outside Anthropic repeats the team-size tests, especially on office work and not code or mathematics.",
+    "Whether Anthropic explains what triggered the 61,435 requests and which rule stopped them.",
+    "Whether it publishes costs. The write-ups give only token ratios, so the price of a tenfold speed-up is unknown."
+   ],
+   "ask": [
+    "Which agent actions in our process truly need approval, and which are we gating only out of habit?",
+    "Would we notice within an hour if an agent's approval requests jumped a hundredfold?",
+    "When a supplier proposes a team of agents, what did one agent score on the same task, and at what cost?"
+   ],
+   "soWhat": "Add two lines to your agent requirements. First, list the actions that need approval and state that agents may not add approval steps of their own. Second, set an alert on the number of requests, helper agents and tokens per job, so that a runaway process trips a limit before a person happens to notice. Ask for a single-agent baseline before paying for a team.",
+   "sources": [
+    {
+     "title": "Anthropic reports 43,000 agents now work alongside 5,300 staff",
+     "publisher": "LavX News",
+     "url": "https://news.lavx.hu/article/anthropic-reports-43-000-agents-now-work-alongside-5-300-staff"
+    },
+    {
+     "title": "Anthropic has 43,000 agents for 5,300 employees",
+     "publisher": "CellCog",
+     "url": "https://cellcog.ai/blog/anthropic-agent-teams-scaling/"
+    },
+    {
+     "title": "Anthropic agent teams: 43,000 agents",
+     "publisher": "explainx.ai",
+     "url": "https://explainx.ai/blog/anthropic-scaling-agents-team-scaling-factor-43000-agents-december-2026"
+    },
+    {
+     "title": "Evidence from scaling agents at Anthropic",
+     "publisher": "Tech Bytes",
+     "url": "https://techbytes.app/posts/evidence-from-scaling-agents-at-anthropic/"
+    }
+   ],
+   "background": [
+    {
+     "name": "Anthropic",
+     "about": "A US AI company that makes the Claude models and one of the main rivals to OpenAI and Google. It matters here because lenders and their software suppliers build on models like these. It is large for an AI lab, with about 5,300 employees this autumn, and it has a commercial interest in showing that agents work.",
+     "source": {
+      "publisher": "LavX News",
+      "url": "https://news.lavx.hu/article/anthropic-reports-43-000-agents-now-work-alongside-5-300-staff"
+     }
+    },
+    {
+     "name": "The Anthropic Institute",
+     "about": "The part of Anthropic that published this study. The named author is Zhengdong Wang, with research direction from Marina Favaro and Jack Clark. Treat its work as informed but not independent: it has rare access to how a heavy user runs agents, and it reports on its own parent's product.",
+     "source": {
+      "publisher": "CellCog",
+      "url": "https://cellcog.ai/blog/anthropic-agent-teams-scaling/"
+     }
+    },
+    {
+     "name": "Agent team",
+     "about": "Several AI agents splitting one job, passing messages and checking each other's work. For a servicer, that might mean one reading documents, one reconciling balances and one drafting the report. It is still a young technique. Anthropic's own tests show the benefit ranging from weak to strong depending on the task.",
+     "source": {
+      "publisher": "explainx.ai",
+      "url": "https://explainx.ai/blog/anthropic-scaling-agents-team-scaling-factor-43000-agents-december-2026"
+     }
+    }
+   ]
   }
  ]
 }
