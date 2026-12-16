@@ -1303,6 +1303,152 @@
      "about": "OpenAI launched a faster version for Macs on 14 December, driven by live video of the screen, and DeepSeek added the feature to a freely downloadable model the same day. OpenAI's first version dates from January 2025. Earlier tools worked from one screenshot per step and were slow."
     }
    ]
+  },
+  {
+   "id": "india-bank-agents-barred-from-credit-risk",
+   "time": "09:50",
+   "kind": "story",
+   "section": "market",
+   "headline": "India bars bank agents from sharing loan losses",
+   "dek": "From 1 April 2027, the outside agents who find and service small loans for Indian banks may no longer guarantee them. Whether fintech lending partners are caught is unclear.",
+   "keyPoints": [
+    "India's central bank issued final rules on 15 December for business correspondents, the outside agents who serve customers on a bank's behalf.",
+    "No agent may take on any of the bank's credit risk, including through a guarantee or credit enhancement. The rules apply from 1 April 2027.",
+    "Microfinance firms alone managed 532.87 billion rupees of loans as agents for banks and other financiers, 22% of their portfolio, says a 2025 industry report.",
+    "Press reports do not say how the ban fits with separate rules that let digital lending partners cover losses up to 5%."
+   ],
+   "body": [
+    "The Reserve Bank of India (RBI), the central bank and main financial regulator, issued final rules on Tuesday 15 December for business correspondents. These are people and companies outside a bank that serve customers in its name, often in villages with no branch.",
+    "The line that matters for lenders is short. Banks must make sure that no correspondent, whether a person, a company or a sub-agent, takes on or shares the bank's credit risk. That includes doing so through a guarantee, a credit enhancement or anything similar, Business Standard, an Indian business daily, reported on Tuesday evening. Credit enhancement means any support that absorbs losses before the lender does.",
+    "The rules take effect on 1 April 2027. Existing arrangements must be brought into line before then, according to Hello Banker, an Indian banking news site.",
+    "The rest is about how agents work. Banks will use two formats: fixed outlets open at least four hours a day, five days a week, and lighter touchpoints with fewer services. Individual agents must serve one bank only. Companies may serve several if they keep each bank's customer data apart. Fixed-outlet agents get fixed pay plus a variable part that must reflect customer satisfaction, not only volume.",
+    "We could not open the central bank's own text. This article relies on press reports of it, and on older industry documents for scale."
+   ],
+   "deeper": [
+    {
+     "title": "How loss-sharing by an agent works",
+     "body": [
+      "In a typical partnership, a local firm finds the borrower, collects the papers and chases repayments. The bank puts up the money and owns the loan. The risk for the bank is that the local firm is paid to bring in volume and loses nothing if the loans go bad.",
+      "A first-loss guarantee is the usual answer. The partner covers the first slice of defaults, so it has a reason to choose borrowers carefully. The drawback is that risk then sits with a firm that may be thinly capitalised and is not supervised like a bank.",
+      "For correspondents, the new rule removes that tool. A bank will have to align interests in other ways. Fees tied to collections are one option, as are clawbacks and tighter credit checks of its own. Those options are our reading; the reports do not list them."
+     ]
+    },
+    {
+     "title": "How much lending this could touch",
+     "body": [
+      "The best figure we found is for microfinance, meaning small loans to low-income households. Sa-Dhan, an industry association, counted 90 microfinance lenders acting as correspondents for banks and other financiers. Together they managed 532.87 billion rupees of such loans for 129.61 lakh borrowers, which is about 13 million people. That was 22% of those lenders' total portfolio, in its report for the year to March 2025. The year before, the figure was 544.16 billion rupees.",
+      "That is the size of the channel, not the size of the guarantees. The report's chapter on correspondents does not say how many of them cover losses. Some do not: Crisil, a rating agency, said in February that one small agent, Hindusthan Microfinance, gives no first-loss guarantee to two of its partners."
+     ]
+    },
+    {
+     "title": "The open question for fintech partners",
+     "body": [
+      "India has a separate rule for digital lending. Since June 2023, a technology partner may cover a lender's losses up to 5% of the loan portfolio. When that cap arrived, Crisil said many arrangements for unsecured personal and business loans carried more than 5%.",
+      "The August 2025 rules on co-lending, where two lenders fund the same loan, also allow the originating lender to guarantee up to 5%, according to Sa-Dhan's summary.",
+      "The new ban is written for correspondents. The reports we read do not mention either 5% rule. So a firm that is both a bank's correspondent and its digital lending partner has no clear answer yet."
+     ]
+    }
+   ],
+   "timeline": [
+    {
+     "date": "Jun 2023",
+     "event": "The central bank allows first-loss guarantees in digital lending, capped at 5% of the loan portfolio."
+    },
+    {
+     "date": "Aug 2025",
+     "event": "New co-lending directions let the originating lender guarantee up to 5% of outstanding loans."
+    },
+    {
+     "date": "Apr 2026",
+     "event": "The central bank proposes a new framework for correspondents and asks for comments by 5 May."
+    },
+    {
+     "date": "15 Dec 2026",
+     "event": "Final rules are issued, with the ban on correspondents sharing credit risk."
+    },
+    {
+     "date": "1 Apr 2027",
+     "event": "The rules take effect."
+    }
+   ],
+   "counter": "The effect may be smaller than it sounds. The ban covers correspondents engaged by banks, and at least one rated agent already works without guaranteeing some partners' loans. The reports carry no reaction from banks, agents or fintechs, and no estimate of how much guaranteed lending exists. Until the legal text has been worked through, a wide impact on digital lending is a possibility, not a finding.",
+   "watch": [
+    "Any clarification from the central bank on whether digital lending partners who also act as correspondents are covered.",
+    "What happens to loans already made under a guarantee when the rules start on 1 April 2027.",
+    "Statements from microfinance lenders and rating agencies on how much guaranteed lending will need new terms."
+   ],
+   "ask": [
+    "For any Indian originator: is it, or its sourcing partner, formally a business correspondent of a bank?",
+    "Which loans in the pool rely on a partner's guarantee, and does that guarantee survive after 1 April 2027?",
+    "If the guarantee went away, what loss rate would the remaining credit support have to absorb?"
+   ],
+   "soWhat": "If you look at Indian loan pools, treat a partner's guarantee as something to verify, not assume. Ask for the partner's legal status, the guarantee document and its expiry. In a data model, store loss support by provider and legal basis, so you can switch one type off and see the effect on cashflows.",
+   "sources": [
+    {
+     "title": "RBI overhauls business correspondent norms, prohibits credit risk-sharing",
+     "publisher": "Business Standard",
+     "url": "https://www.business-standard.com/finance/news/rbi-overhauls-business-correspondent-norms-prohibits-credit-risk-sharing-126121501443_1.html"
+    },
+    {
+     "title": "RBI issues new guidelines for business correspondents in banks",
+     "publisher": "Hello Banker",
+     "url": "https://hellobanker.in/rbi-issues-new-guidelines-for-business-correspondents-in-banks/"
+    },
+    {
+     "title": "RBI remodels business correspondent framework (April 2026)",
+     "publisher": "Outlook Money",
+     "url": "https://www.outlookmoney.com/banking/rbi-remodels-business-correspondent-framework-to-improve-last-mile-access"
+    },
+    {
+     "title": "Bharat Microfinance Report, year to March 2025",
+     "publisher": "Sa-Dhan",
+     "url": "https://www.sa-dhan.net/wp-content/uploads/2025/10/Bharat-Microfinance-Report_FY_2024-25_compressed.pdf"
+    },
+    {
+     "title": "Rating rationale: Hindusthan Microfinance (February 2026)",
+     "publisher": "Crisil",
+     "url": "https://www.crisil.com/mnt/winshare/Ratings/RatingList/RatingDocs/HindusthanMicrofinancePrivateLimited_February%2011_%202026_RR_388093.html"
+    },
+    {
+     "title": "FLDG norms may dampen business volume in some segments (June 2023)",
+     "publisher": "Business Standard",
+     "url": "https://www.business-standard.com/amp/finance/news/fldg-norms-may-dampen-biz-volume-in-segments-with-higher-5-limit-crisil-123061200863_1.html"
+    }
+   ],
+   "background": [
+    {
+     "name": "Reserve Bank of India",
+     "about": "India's central bank and the regulator of its banks and non-bank lenders. It decides who may lend, who may collect and who may carry the loss on a loan. Any investor in Indian consumer credit is exposed to its rule changes, which often reshape partnerships within months."
+    },
+    {
+     "name": "Business correspondent",
+     "about": "A person or company that serves customers for a bank outside its branches: opening accounts, handling cash, taking loan applications and following up repayments. The channel is large. Central bank data put correspondent outlets in villages at 1.31 million in the year to March 2025, down from 1.54 million a year earlier.",
+     "source": {
+      "publisher": "Outlook Money",
+      "url": "https://www.outlookmoney.com/banking/rbi-remodels-business-correspondent-framework-to-improve-last-mile-access"
+     }
+    },
+    {
+     "name": "First-loss guarantee",
+     "about": "A promise by a partner to cover the first slice of defaults on a pool of loans. It plays the same part as the junior layer in a securitisation: it protects the party above it and keeps the originator honest. In Indian digital lending it has been capped at 5% since June 2023.",
+     "source": {
+      "publisher": "Business Standard",
+      "url": "https://www.business-standard.com/amp/finance/news/fldg-norms-may-dampen-biz-volume-in-segments-with-higher-5-limit-crisil-123061200863_1.html"
+     }
+    },
+    {
+     "name": "Sa-Dhan",
+     "about": "An Indian association of microfinance and community finance institutions. Its yearly report is one of the few public sources on lending through correspondents. It counted 90 microfinance lenders working as agents for banks and other financiers. The figures are for March 2025, so they are more than a year old.",
+     "source": {
+      "publisher": "Sa-Dhan",
+      "url": "https://www.sa-dhan.net/wp-content/uploads/2025/10/Bharat-Microfinance-Report_FY_2024-25_compressed.pdf"
+     }
+    },
+    {
+     "name": "Crisil",
+     "about": "One of India's main credit rating agencies. Its ratings of small lenders and loan pools are widely used by banks and investors, and its rating notes often disclose who carries the loss in a partnership, which the lenders themselves rarely publish."
+    }
+   ]
   }
  ]
 }
