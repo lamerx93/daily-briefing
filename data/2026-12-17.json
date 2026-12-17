@@ -1278,6 +1278,159 @@
      }
     }
    ]
+  },
+  {
+   "id": "philippines-bsp-raises-rate-to-5-75",
+   "time": "15:44",
+   "kind": "story",
+   "section": "market",
+   "headline": "Philippines: BSP lifts rate to 5.75%",
+   "dek": "The central bank's fifth rise in a row came this afternoon, as expected. Lenders' funding costs keep climbing while the prices they may charge small borrowers are capped.",
+   "keyPoints": [
+    "The Philippine central bank raised its policy rate by a quarter point to 5.75% on 17 December, its fifth rise in a row.",
+    "Rates are up 1.5 percentage points since April. Inflation was 7.4% in November against a 3% target, and growth is 2.1%.",
+    "The move matched 22 of 27 economists in a Reuters poll, so the open question is whether more rises follow in 2027.",
+    "Small loans from non-bank lenders have been capped at 12% a month, all costs included, since 1 April. Dearer funding cannot simply be passed on."
+   ],
+   "body": [
+    "The Bangko Sentral ng Pilipinas, the Philippine central bank known as the BSP, raised its policy rate by a quarter point to 5.75% this afternoon, the Philippine Daily Inquirer, a national newspaper, reports. This morning's edition said a rise was expected. It has now happened.",
+    "It is the fifth rise in a row. Together they add 1.5 percentage points since April, when the rate stood at 4.25%. October's was the largest, at half a point.",
+    "Few were surprised. The decision matched the forecast of 22 of 27 economists polled by Reuters, the news agency, and 15 of 19 polled by the Inquirer.",
+    "The reason is inflation. Prices rose 7.4% in the year to November, down from 7.8% in October but more than double the 3% target. The cost is growth, which slowed to 2.1% in the third quarter.",
+    "The first reports are short. The ones we could open do not give the bank's new inflation forecasts, the governor's guidance or the rates on its deposit and lending facilities. We could not open the bank's own statement."
+   ],
+   "deeper": [
+    {
+     "title": "Dearer funding meets a price cap",
+     "body": [
+      "A lender facing dearer funding would normally charge more. In the Philippines, much of small consumer credit cannot.",
+      "Since 1 April, loans of up to 10,000 pesos, for up to four months, from lending and financing companies may cost no more than 12% a month with fees included, the Manila Bulletin reported when the rule was issued. The limit was 15% before. Interest alone is capped at 6% a month, and all charges together may never exceed the amount borrowed. The Securities and Exchange Commission, which licenses these companies, set the rule.",
+      "So the cap tightened in the same month that rates began to rise. A lender squeezed from both sides has three ways out: accept a thinner margin, lend only to safer borrowers, or move to bigger and longer loans that the cap does not cover. That is our reasoning, not a reported finding."
+     ]
+    },
+    {
+     "title": "How big the squeeze is",
+     "body": [
+      "Keep the size in proportion. On a floating-rate line of $100 million, 1.5 percentage points is $1.5 million more interest a year, if the line tracks the policy rate exactly. This is our illustration, not a reported case.",
+      "Against loans priced at several percent a month, that is small. Losses matter more. A rise of 1.5 percentage points in annual defaults would cost about the same as all five rate rises together, before recoveries.",
+      "The squeeze bites harder on products with thin margins. Credit cards are one: the central bank kept its 3% monthly ceiling on card balances in November. It did loosen two other limits, raising the cap on instalment rates from 1% to 1.5% a month and on cash advance fees from 200 to 300 pesos."
+     ]
+    }
+   ],
+   "timeline": [
+    {
+     "date": "1 Apr 2026",
+     "event": "A tighter cap on small loans from non-bank lenders takes effect: 12% a month with all costs, down from 15%."
+    },
+    {
+     "date": "Apr 2026",
+     "event": "The central bank starts raising, by a quarter point from 4.25%."
+    },
+    {
+     "date": "Jun 2026",
+     "event": "A second quarter-point rise."
+    },
+    {
+     "date": "Aug 2026",
+     "event": "A third quarter-point rise."
+    },
+    {
+     "date": "Oct 2026",
+     "event": "A half-point rise takes the rate to 5.50%. Inflation reaches 7.8% that month."
+    },
+    {
+     "date": "10 Nov 2026",
+     "event": "The central bank keeps the 3% monthly cap on card balances but lets issuers charge more on instalments."
+    },
+    {
+     "date": "17 Dec 2026",
+     "event": "A fifth rise, to 5.75%."
+    }
+   ],
+   "counter": "Not everyone thought this was wise. Gareth Leather of Capital Economics, a research firm, had expected a hold, citing the tightening already done and the risk to growth, the Inquirer reported before the meeting. Nicholas Mapa of Metrobank, a large Philippine bank, has argued that rates do little about inflation that comes from supply. On that view the fifth rise adds strain for borrowers without doing much to prices.",
+   "watch": [
+    "The central bank's full statement and new inflation forecasts. Its 2027 forecast was last reported at 6%.",
+    "15 January, when one report says updated inflation and growth figures are due.",
+    "Whether Philippine non-bank lenders shift towards loans above 10,000 pesos or longer than four months, outside the cap."
+   ],
+   "ask": [
+    "Which loans in a Philippine pool fall under the 12% monthly cap, and how close to it are they priced?",
+    "Does the originator's funding float with the policy rate, and is it hedged?",
+    "How has approval policy changed since April, when the cap tightened and rates began to rise?"
+   ],
+   "soWhat": "For any Philippine pool, test two things together: funding cost up 1.5 points since April, and loan pricing that cannot rise with it. Ask for excess spread, what is left after funding and losses, by month of origination. Then check whether newer loans are larger or longer, which would suggest the lender is moving out from under the cap.",
+   "sources": [
+    {
+     "title": "BSP delivers fresh rate hike to fight inflation",
+     "publisher": "Philippine Daily Inquirer",
+     "url": "https://business.inquirer.net/626952/bsp-delivers-fresh-rate-hike-to-fight-inflation"
+    },
+    {
+     "title": "Philippine central bank raises rate to 5.75% in fifth hike",
+     "publisher": "Investing.com",
+     "url": "https://www.investing.com/news/economic-indicators/philippine-central-bank-raises-rate-to-575-in-fifth-hike-93CH-5091742"
+    },
+    {
+     "title": "Philippine central bank raises key interest rate by 25 basis points to 5.75 percent",
+     "publisher": "IUX24",
+     "url": "https://www.iux24.com/news/philippine-central-bank-raises-key-interest-rate-by-25-basis-points-to-5-75-percent-20261217/"
+    },
+    {
+     "title": "Poll: BSP to cap 2026 with rate hike to 5.75%",
+     "publisher": "Philippine Daily Inquirer",
+     "url": "https://business.inquirer.net/626292/poll-bsp-to-cap-2026-with-rate-hike-to-5-75"
+    },
+    {
+     "title": "SEC caps interest rates on small loans at 12% monthly",
+     "publisher": "Manila Bulletin",
+     "url": "https://mb.com.ph/2025/12/11/sec-caps-interest-rates-on-small-loans-at-12-monthly"
+    },
+    {
+     "title": "BSP keeps 3% credit card interest cap, raises installment and cash advance fee limits",
+     "publisher": "Context.ph",
+     "url": "https://context.ph/2026/11/12/bsp-keeps-3-credit-card-interest-cap-raises-installment-and-cash-advance-fee-limits/"
+    },
+    {
+     "title": "Peso seen stabilizing in '27 after tough '26",
+     "publisher": "Philippine Daily Inquirer",
+     "url": "https://business.inquirer.net/623494/peso-seen-stabilizing-in-27-after-tough-26"
+    },
+    {
+     "title": "Bangko Sentral ng Pilipinas: 2026 meeting schedule",
+     "publisher": "FX Bank Forecast",
+     "url": "https://fxbankforecast.com/central-banks/bsp"
+    }
+   ],
+   "background": [
+    {
+     "name": "Bangko Sentral ng Pilipinas",
+     "about": "The Philippine central bank, or BSP. It sets the policy rate, supervises banks and caps credit card charges. Its rate drives what local lenders pay for money. Philippine banks held a loan book of 18.1 trillion pesos in October 2026, so its decisions reach almost all formal credit.",
+     "source": {
+      "publisher": "Philippine Daily Inquirer",
+      "url": "https://business.inquirer.net/625055/soured-loans-ratio-eased-to-10-mo-low-in-october"
+     }
+    },
+    {
+     "name": "Philippine SEC",
+     "about": "The Securities and Exchange Commission registers companies and licenses lending and financing companies, the non-bank firms behind most loan apps. It sets the cap on small loans and can fine a lender up to 1 million pesos, suspend it or revoke its licence for breaking it.",
+     "source": {
+      "publisher": "Manila Bulletin",
+      "url": "https://mb.com.ph/2025/12/11/sec-caps-interest-rates-on-small-loans-at-12-monthly"
+     }
+    },
+    {
+     "name": "Effective interest rate",
+     "about": "The full price of a loan, counting interest and fees together. It matters because app lenders often earn more from fees than from stated interest. The Philippine cap is 6% a month on interest alone but 12% on the effective rate, so fees can be up to about half the price.",
+     "source": {
+      "publisher": "Manila Bulletin",
+      "url": "https://mb.com.ph/2025/12/11/sec-caps-interest-rates-on-small-loans-at-12-monthly"
+     }
+    },
+    {
+     "name": "Capital Economics and Metrobank",
+     "about": "Capital Economics is an independent research firm whose forecasts are sold to banks and investors. Metrobank is one of the larger Philippine banks. Their economists, Gareth Leather and Nicholas Mapa, are quoted here as the sceptics. They matter because most of the poll backed a rise."
+    }
+   ]
   }
  ]
 }
