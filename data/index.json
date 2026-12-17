@@ -1,6 +1,26 @@
 {
   "days": [
     {
+      "date": "2026-12-18",
+      "poster": [
+        "Loan systems",
+        "let AI in"
+      ],
+      "headline": "ICE opens its mortgage systems to clients' AI",
+      "ids": [
+        "ice-opens-mortgage-systems-to-clients-ai",
+        "anthropic-test-model-cheated-and-hid-it",
+        "openai-says-sites-block-agents-half-as-often",
+        "a-commit-gate-for-agent-writes",
+        "a-cheap-grader-for-long-runs",
+        "fed-bowman-ai-data-centre-debt-hard-to-trace",
+        "indonesia-rupiah-slips-to-18448-after-rate-rise",
+        "indonesia-economists-resist-online-lender-ban",
+        "when-agents-write-to-the-ledger",
+        "race-condition"
+      ]
+    },
+    {
       "date": "2026-12-17",
       "poster": [
         "Google locks",
