@@ -1431,6 +1431,158 @@
      "about": "Capital Economics is an independent research firm whose forecasts are sold to banks and investors. Metrobank is one of the larger Philippine banks. Their economists, Gareth Leather and Nicholas Mapa, are quoted here as the sceptics. They matter because most of the poll backed a rise."
     }
    ]
+  },
+  {
+   "id": "asia-blackrock-credit-fund-no-new-deals",
+   "time": "21:45",
+   "kind": "story",
+   "section": "market",
+   "headline": "Asia: BlackRock credit fund made no new deals",
+   "dek": "Investors gave the fund extra time to lend up to $135 million more. The time ran out in November with nothing completed, Bloomberg reports.",
+   "keyPoints": [
+    "BlackRock's second Asia private credit fund completed no new deals in an extension that expired in November 2026, according to a Bloomberg report.",
+    "Investors had allowed it to lend up to $135 million more. At least one deal has preliminary approval and could still complete.",
+    "The fund aimed for $1 billion and closed at about $435 million. Fundraising for its successor is paused.",
+    "Others are still raising: Granite Asia passed a $500 million target for its Asian credit strategy, Reuters reported in August."
+   ],
+   "body": [
+    "A private credit fund run by BlackRock, the world's largest asset manager, completed no new deals in Asia during an extension its investors granted, Bloomberg reported, citing people familiar with the matter. Private credit means loans made by investment funds instead of banks.",
+    "The fund is Asia Pacific Private Credit Opportunities Fund II. Investors had agreed it could put up to $135 million more to work. That window closed in November 2026. At least one deal won preliminary approval and may still complete, because deals approved in time can close afterwards.",
+    "The fund is now expected to manage what it holds and return money. It had made 19 investments by the third quarter of 2025, and nine of those had been repaid.",
+    "It is one of several setbacks for BlackRock's Asian lending. It has paused fundraising for a third regional fund, ended a partnership with Mubadala, an Abu Dhabi state investor, that covered China and Indonesia, and is trying to recover money from a Chinese borrower that defaulted.",
+    "We could not open Bloomberg's own story. This account rests on summaries by Hedgeweek and Private Equity Wire, two trade news sites, and on Bloomberg's January report. BlackRock did not immediately respond to Bloomberg's request for comment."
+   ],
+   "deeper": [
+    {
+     "title": "How a fund's lending window works",
+     "body": [
+      "A private credit fund does not collect all its money on day one. Investors sign commitments, and the manager calls the cash when it finds a loan. It may do so only during a set investment period. After that, the fund mostly collects repayments and hands them back.",
+      "This fund's period first ended in October 2025. In November 2025 about 40% of its capital was still undrawn, according to PE Insights, a newsletter. The manager asked for another year, and investors agreed.",
+      "They also changed the 'key person' clause. That clause lets investors stop new lending if named managers leave. The request followed the departure of Celia Yan, who had run Asia Pacific private credit."
+     ]
+    },
+    {
+     "title": "The size of the miss",
+     "body": [
+      "The extension covered up to $135 million. Set against a fund of about $435 million, that is roughly 31%, by our arithmetic. It is a large share of one fund and a small sum for the region.",
+      "For scale, funds focused on Asia Pacific raised $2.7 billion in the first quarter of 2026, Reuters reported in August, citing the data firm Preqin. North American funds raised more than $10 billion. Asia has about a third of world output but only about 4% of the private credit market.",
+      "No reason for the empty year has been confirmed. Private Equity Wire says the fund struggled to find sound loans that met a mid-teens return target, but does not say where that comes from."
+     ]
+    },
+    {
+     "title": "The link to consumer lenders",
+     "body": [
+      "None of the reports says this fund was looking at consumer loans. The link is the source of money. Private credit funds have been an important lender to Asia's pay-later firms, and Bloomberg named BlackRock's private credit arm as a backer of Atome, a Singapore-based pay-later company, in August 2025.",
+      "Bloomberg put the cost of such funding in South-East Asia at 10% to 15% a year. The chief executive of BillEase, a Philippine pay-later firm, said his was close to 20%.",
+      "Banks are the alternative. Atome's latest Malaysian facility, covered here on 16 December, came from ten banks. A lender that can borrow from banks has less need of a fund that wants a mid-teens return."
+     ]
+    }
+   ],
+   "timeline": [
+    {
+     "date": "Oct 2025",
+     "event": "The fund's original investment period ends."
+    },
+    {
+     "date": "Nov 2025",
+     "event": "BlackRock asks investors for another year. About 40% of the capital is undrawn."
+    },
+    {
+     "date": "Jan 2026",
+     "event": "Bloomberg reports that investors have agreed, with new lending limited to $135 million."
+    },
+    {
+     "date": "Nov 2026",
+     "event": "The extended period expires with no new deal completed."
+    },
+    {
+     "date": "17 Dec 2026",
+     "event": "News of the empty extension reaches Asia's trade press."
+    }
+   ],
+   "counter": "One fund is not a market. Granite Asia, a Singapore-based investor, passed a $500 million target for its credit strategy, and Partners Group, a Swiss manager, won a $1 billion mandate from an Asian institution, Reuters reported in August. Brookland Group, which publishes commentary on Asian credit, reads this year's caution as discipline arriving, not demand leaving. Making no loans can also be better than making poor ones.",
+   "watch": [
+    "Whether the deal with preliminary approval completes. Its size and borrower have not been disclosed.",
+    "Whether BlackRock restarts fundraising for its third Asia Pacific fund or drops it.",
+    "First-quarter 2027 fundraising for Asia-focused credit funds, against $2.7 billion in the first quarter of 2026."
+   ],
+   "ask": [
+    "When does each of our funders' investment periods end, and can they still lend after that date?",
+    "Who are the named key persons at each fund, and what happens to undrawn money if they leave?",
+    "What return does each investor need, and can a well-priced senior tranche meet it?"
+   ],
+   "soWhat": "A fund's commitment is only as good as its calendar. For any private credit investor in a deal that buys new loans over time, check the date its investment period ends and its key person clause before relying on undrawn money. If you track funding sources in a system, hold both as dated fields with alerts.",
+   "sources": [
+    {
+     "title": "BlackRock Asia private credit fund completes no new deals",
+     "publisher": "Hedgeweek",
+     "url": "https://hedgeweek.com/news/blackrock-asia-private-credit-fund-fails-to-complete-deals-during-extended-investment-period"
+    },
+    {
+     "title": "BlackRock's Asian private credit fund fails to deploy capital during extension",
+     "publisher": "Private Equity Wire",
+     "url": "https://privateequitywire.com/news/blackrocks-asian-private-credit-fund-fails-to-deploy-capital-during-extension"
+    },
+    {
+     "title": "BlackRock gets nod to extend Asia credit fund by another year",
+     "publisher": "Bloomberg via Yahoo Finance",
+     "url": "https://sg.finance.yahoo.com/news/blackrock-gets-nod-extend-asia-231557259.html"
+    },
+    {
+     "title": "BlackRock looks to stretch investment window on Asia private credit vehicle (part paywalled)",
+     "publisher": "PE Insights",
+     "url": "https://peinsights.substack.com/p/blackrock-looks-to-stretch-investment"
+    },
+    {
+     "title": "Private credit roundup: institutional investors step up allocations to Asia",
+     "publisher": "Reuters via The Star",
+     "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/08/29/private-credit-roundup-institutional-investors-step-up-allocations-to-asia"
+    },
+    {
+     "title": "Private credit fuels a BNPL lending boom in Asia",
+     "publisher": "Bloomberg via The Star",
+     "url": "https://www.thestar.com.my/business/business-news/2025/08/08/private-credit-fuels-a-bnpl-lending-boom-in-asia"
+    },
+    {
+     "title": "Asia-Pacific credit markets: 2026 mid-year commentary",
+     "publisher": "Brookland Group",
+     "url": "https://www.brooklandgroupltd.com/en/insights/asia-credit-2026-midyear"
+    }
+   ],
+   "background": [
+    {
+     "name": "BlackRock",
+     "about": "The world's largest asset manager, based in New York. It expanded in private credit by merging with HPS Investment Partners, a large private lender. Its funds also lend to consumer finance firms in Asia. What it does is watched closely, but this fund, at about $435 million, is a very small part of the group.",
+     "source": {
+      "publisher": "Bloomberg via Yahoo Finance",
+      "url": "https://sg.finance.yahoo.com/news/blackrock-gets-nod-extend-asia-231557259.html"
+     }
+    },
+    {
+     "name": "Private credit in Asia",
+     "about": "Loans made by funds instead of banks. In consumer finance, such funds often lend to non-bank lenders against pools of their loans. Asia is still a small corner: about 4% of the global market. Preqin, a data firm, forecasts $142 billion in Asia Pacific funds by 2030, against $3.35 trillion in North America.",
+     "source": {
+      "publisher": "Reuters via The Star",
+      "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/08/29/private-credit-roundup-institutional-investors-step-up-allocations-to-asia"
+     }
+    },
+    {
+     "name": "Mubadala",
+     "about": "A state-owned investment company from Abu Dhabi, and one of the Gulf's big sovereign investors. Money like this often anchors private credit funds, so its partnerships are a signal to others. Its tie-up with BlackRock covered China and Indonesia. The reports do not say why it ended.",
+     "source": {
+      "publisher": "Hedgeweek",
+      "url": "https://hedgeweek.com/news/blackrock-asia-private-credit-fund-fails-to-complete-deals-during-extended-investment-period"
+     }
+    },
+    {
+     "name": "Granite Asia",
+     "about": "A Singapore-based investment firm that moved into credit with its Libra Hybrid strategy, launched in 2025. Its backers include the state investors of Singapore, Malaysia and Indonesia. It matters here as the counter-example: it beat a $500 million target, though it had completed only eight deals by August 2026.",
+     "source": {
+      "publisher": "Reuters via The Star",
+      "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/08/29/private-credit-roundup-institutional-investors-step-up-allocations-to-asia"
+     }
+    }
+   ]
   }
  ]
 }
