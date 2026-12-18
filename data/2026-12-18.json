@@ -919,6 +919,150 @@
      "about": "A benchmark published this month put AI agents on a database that other programs were changing at the same time. Every model tested lost a race against another writer on one task when no outside control was in place."
     }
    ]
+  },
+  {
+   "id": "singapore-banks-lose-44bn-on-ai-lending-fears",
+   "time": "15:41",
+   "kind": "story",
+   "section": "market",
+   "headline": "Singapore: banks shed $44bn on AI loan fears",
+   "dek": "DBS, OCBC and UOB have lost about $44 billion of market value since US chip curbs in mid-November, and the Straits Times Index is nearing a bear market.",
+   "keyPoints": [
+    "Singapore's three big banks have lost about $44 billion in market value since the US tightened AI chip export rules in mid-November, Bloomberg reports.",
+    "DBS is down about 23% since 1 October and OCBC almost 24%, putting DBS on course for its worst quarter since early 2020.",
+    "The Straits Times Index fell 1.41% to 4,687.85 on Thursday, its lowest close since early January and about 20% below its peak.",
+    "Morgan Stanley puts data-centre loans at under 2% of total loans at DBS and UOB, and about 3% at OCBC."
+   ],
+   "body": [
+    "Shares in Singapore's three largest banks, DBS, OCBC and UOB, have lost about $44 billion of market value since the United States tightened its rules on exporting advanced AI chips in mid-November. Bloomberg, the financial news service, reported the figure on Friday 18 December; we read it in the copy carried by Yahoo News Singapore. The report does not say whether the figure is in US or Singapore dollars.",
+    "The falls are steep for banks that had been among Asia's steadiest stocks. DBS is down about 23% since 1 October and is on course for its worst quarter since early 2020. OCBC has fallen almost 24% this quarter, which cuts its gain for the year to about 23%. Bloomberg did not give a figure for UOB.",
+    "On Thursday 17 December all three fell again: DBS by 2.04% to S$59.56, OCBC by 2.30% to S$24.18 and UOB by 2.21% to S$33.25, according to a market summary by Longbridge, a brokerage, carried on the KuCoin news feed. The Straits Times Index, Singapore's main share index, dropped 1.41% to 4,687.85. That was its lowest close since early January and its third fall in a row, leaving it about 20% below its record of 5,828.5.",
+    "The worry is AI lending. Bloomberg data show the three banks have led syndicated loans to data-centre companies in the region, and they also arranged large financings for firms whose clients include Chinese technology groups. The new US rules require a licence before certain advanced chips go to Singapore, Malaysia, Thailand and Indonesia, which makes the region less attractive as a data-centre hub. The banks did not answer Bloomberg's questions about their exposure.",
+    "Citi has turned cautious. It cut DBS from buy to neutral and lowered its price target from S$78 to S$63, the Longbridge summary says. Bloomberg reports that Citi analyst Yong Hong Tan expects a weak 2027, citing slower wealth-management income, cooling loan demand as interest rates rise, the data-centre setback and cyber-security risk."
+   ],
+   "deeper": [
+    {
+     "title": "How big the AI loans really are",
+     "body": [
+      "Small on paper. In a November report cited by Bloomberg, Morgan Stanley estimated data-centre loans at less than 2% of total loans at DBS and UOB and about 3% at OCBC. Morgan Stanley calls the chip curbs a manageable risk for Singapore and Hong Kong banks.",
+      "The bigger issue is what the loans signal. Dealogic counted $36.9 billion raised by Asia Pacific borrowers for data centres from 1 January to 2 December, 45% more than in 2025, Reuters reported. That pipeline also fed the banks' fee income, which Bloomberg Intelligence says the rules could slow. No bank has disclosed its own data-centre total."
+     ]
+    },
+    {
+     "title": "Why the slide is not only about AI",
+     "body": [
+      "Several pressures are stacking up. Citi says the banks' price-to-earnings multiples more than doubled between January 2024 and a peak in August 2026, so they had far to fall. The US Federal Reserve raised rates by a quarter point on 9 December, to a 4.00% to 4.25% range, according to the Longbridge note of 11 December.",
+      "Higher rates help lending margins, but deposit competition eats into them: that note says UOB cut its full-year net interest margin guidance to below 1.75%. Analysts it quotes also expect weaker wealth fees if markets stay nervous, and some profit-taking before year end."
+     ]
+    },
+    {
+     "title": "How it could reach consumer credit",
+     "body": [
+      "Through funding, not through borrowers. Singapore's banks are large lenders to finance companies, platforms and securitisation warehouses across Southeast Asia. A bank whose shares have fallen a fifth, and whose regulators and investors are asking about concentrated loans, tends to review limits and pricing across its credit book.",
+      "Nothing in the reports says any bank has cut lines to consumer lenders. But Citi's call for cooling loan demand into 2027, and rising local funding costs, point to tighter and dearer bank money for non-bank lenders next year. That is an inference from the reports, not a disclosed plan."
+     ]
+    }
+   ],
+   "timeline": [
+    {
+     "date": "Aug 2026",
+     "event": "Singapore bank valuations peak after a three-year re-rating, Citi says."
+    },
+    {
+     "date": "19 Nov 2026",
+     "event": "US licence rules for advanced chip exports to Singapore, Malaysia, Thailand, Indonesia and Brazil take effect."
+    },
+    {
+     "date": "4 Dec 2026",
+     "event": "Reuters reports banks slowing syndication of Asian data-centre loans, including UOB's part in a $3.1bn Indonesian deal."
+    },
+    {
+     "date": "9 Dec 2026",
+     "event": "The US Federal Reserve raises rates by a quarter point, to 4.00% to 4.25%."
+    },
+    {
+     "date": "17 Dec 2026",
+     "event": "The Straits Times Index closes at its lowest since early January as all three banks fall about 2%."
+    },
+    {
+     "date": "18 Dec 2026",
+     "event": "Bloomberg tallies about $44bn of lost bank market value since mid-November."
+    }
+   ],
+   "counter": "Morgan Stanley's analysts see the chip curbs as a manageable risk, since data-centre loans are only 2% to 3% of the banks' books. Phillip Securities expects year-end buying to support shares in the last week of 2026, and some analysts put part of the fall down to profit-taking after a long rally rather than any loss of credit quality.",
+   "watch": [
+    "US November PCE inflation data early next week, which will shape expectations for further Fed rate rises.",
+    "Whether any of the three banks discloses its data-centre exposure or adds provisions in fourth-quarter results.",
+    "The Monetary Authority of Singapore's January 2027 policy review; most economists expect it to hold.",
+    "Whether stalled Asian data-centre loan syndications restart or are sold at a discount."
+   ],
+   "ask": [
+    "Has our relationship bank changed limits, pricing or tenors for non-bank lenders since mid-November?",
+    "How concentrated is each of our funding banks in data-centre and AI infrastructure loans?",
+    "If bank funding costs rise in 2027, how much headroom do our transactions' excess spread and hedging costs leave?"
+   ],
+   "soWhat": "For anyone funding consumer loans through Singapore banks, the risk is indirect: tighter appetite and dearer money in 2027, not losses on today's lines. Ask your bank contacts whether credit committees have changed limits since mid-November, and watch fourth-quarter results for any data-centre disclosure.",
+   "sources": [
+    {
+     "title": "Singapore banks suffer $44 billion rout as AI lending fears grow",
+     "publisher": "Bloomberg, via Yahoo News Singapore",
+     "url": "https://sg.news.yahoo.com/singapore-banks-suffer-44-billion-rout-as-ai-lending-fears-grow-062903423.html"
+    },
+    {
+     "title": "STI hits January low as banks slide amid AI-bubble jitters",
+     "publisher": "Longbridge, via KuCoin News",
+     "url": "https://www.kucoin.com/news/flash/sti-hits-january-low-as-banks-slide-amid-ai-bubble-jitters"
+    },
+    {
+     "title": "Singapore banks' shares slide amid Fed rate hike and AI sector uncertainty",
+     "publisher": "Longbridge, via KuCoin News",
+     "url": "https://www.kucoin.com/news/flash/singapore-banks-shares-slide-amid-fed-rate-hike-and-ai-sector-uncertainty"
+    },
+    {
+     "title": "DBS, OCBC and UOB shares fall up to 22% from their highs as dividend yields reach 5%",
+     "publisher": "TheFinance.sg (Beansprout)",
+     "url": "https://thefinance.sg/2026/12/10/dbs-ocbc-and-uob-shares-fall-up-to-22-from-their-highs-as-dividend-yields-reach-5-the-ai-risks-to-watch/"
+    },
+    {
+     "title": "New US chip curbs prompt tighter bank scrutiny of Asia AI data centre financing",
+     "publisher": "Reuters, via WABX",
+     "url": "https://wabx.net/2026/12/04/new-us-chip-curbs-prompt-tighter-bank-scrutiny-of-asia-ai-data-centre-financing/"
+    }
+   ],
+   "background": [
+    {
+     "name": "DBS, OCBC and UOB",
+     "about": "Singapore's three largest banks and among Southeast Asia's biggest lenders. They lend directly and fund finance companies and platforms across the region, so their appetite for credit shapes funding conditions for consumer lenders. Each is listed in Singapore and a large part of the Straits Times Index."
+    },
+    {
+     "name": "Straits Times Index (STI)",
+     "about": "Singapore's main share index of 30 large listed companies, in which the three banks carry heavy weight. It closed at 4,687.85 on 17 December 2026, about 20% below its record of 5,828.5, near the usual definition of a bear market.",
+     "source": {
+      "publisher": "Longbridge, via KuCoin News",
+      "url": "https://www.kucoin.com/news/flash/sti-hits-january-low-as-banks-slide-amid-ai-bubble-jitters"
+     }
+    },
+    {
+     "name": "US chip export licence rules",
+     "about": "US rules in force from 19 November 2026 that require a licence before certain advanced AI chips go to Singapore, Malaysia, Thailand, Indonesia and Brazil. They aim to stop chips reaching China and have slowed lending to regional data centres.",
+     "source": {
+      "publisher": "Reuters, via WABX",
+      "url": "https://wabx.net/2026/12/04/new-us-chip-curbs-prompt-tighter-bank-scrutiny-of-asia-ai-data-centre-financing/"
+     }
+    },
+    {
+     "name": "Morgan Stanley",
+     "about": "A large US investment bank whose equity research on Asian banks is widely followed. Its November 2026 estimate puts data-centre loans at under 2% of total loans at DBS and UOB and about 3% at OCBC.",
+     "source": {
+      "publisher": "Bloomberg, via Yahoo News Singapore",
+      "url": "https://sg.news.yahoo.com/singapore-banks-suffer-44-billion-rout-as-ai-lending-fears-grow-062903423.html"
+     }
+    },
+    {
+     "name": "Longbridge",
+     "about": "An online brokerage and market-data provider whose daily market notes are republished on news feeds such as KuCoin's. It is a secondary source; the closing prices and Citi rating change here come from its notes, not from SGX or Citi directly."
+    }
+   ]
   }
  ]
 }
