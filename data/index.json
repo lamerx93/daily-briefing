@@ -1,6 +1,27 @@
 {
   "days": [
     {
+      "date": "2026-12-19",
+      "poster": [
+        "AI scores",
+        "can mislead"
+      ],
+      "headline": "Audit: popular AI benchmark scores mislead",
+      "ids": [
+        "audit-finds-popular-ai-benchmarks-mislead",
+        "agent-arena-rates-agents-on-real-users",
+        "mark-now-sweep-later",
+        "measure-what-anonymising-leaves",
+        "test-bank-agents-misjudge-when-to-ask",
+        "data-centre-debt-rides-on-who-pays",
+        "indonesia-rupiah-firms-to-18413",
+        "indonesia-lenders-chief-concedes-faults",
+        "vietnam-consumer-finance-bad-loans-reach-9-pct",
+        "how-to-read-an-agent-benchmark",
+        "false-negative"
+      ]
+    },
+    {
       "date": "2026-12-18",
       "poster": [
         "Loan systems",
