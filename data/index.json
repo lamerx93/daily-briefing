@@ -1,6 +1,27 @@
 {
   "days": [
     {
+      "date": "2026-12-20",
+      "poster": [
+        "Humans lose",
+        "the thread"
+      ],
+      "headline": "OpenAI: staff miss half of agents' big calls",
+      "ids": [
+        "openai-staff-miss-half-of-agents-big-calls",
+        "google-helium-undercuts-rivals-at-1-50",
+        "record-who-supports-each-fact",
+        "run-each-turn-as-the-asker",
+        "carmax-ai-takes-every-inbound-call",
+        "fitch-sees-no-ai-credit-calls-in-mortgages",
+        "indonesia-rupiah-seen-at-18350-to-18500",
+        "philippines-42-pct-expect-to-miss-a-payment",
+        "philippines-economists-split-on-a-6-pct-rate",
+        "what-an-agent-must-report-back",
+        "automation-bias"
+      ]
+    },
+    {
       "date": "2026-12-19",
       "poster": [
         "AI scores",
