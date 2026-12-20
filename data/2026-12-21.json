@@ -1,0 +1,1159 @@
+{
+ "date": "2026-12-21",
+ "line": {
+  "line": "HSBC, with 41 million customers, has shut outside AI agents out until identity and liability rules exist.",
+  "backup": "HSBC said on 16 December that external AI agents may not interact with its digital banking platforms, covering payments, transfers, personal data and delegated authority, until the risks can be safely managed. Its chief AI officer asked for international rules on identity, delegated authority, consent, security, accountability and liability. US banks have instead let agents in and made customers liable in their terms, which California and New York regulators are now examining."
+ },
+ "terms": [
+  {
+   "term": "Delegated authority",
+   "meaning": "Permission one party gives another to act for them, with stated limits. For an AI agent: which actions, up to what amount, until when."
+  },
+  {
+   "term": "Step-up authentication",
+   "meaning": "An extra identity check demanded just before a risky action, such as a code sent to the customer's phone before a payment."
+  },
+  {
+   "term": "Velocity limit",
+   "meaning": "A cap on how many actions, or how much money, an account or agent may move in a set period."
+  },
+  {
+   "term": "Compute multiplier",
+   "meaning": "Anthropic's term for a better method that gets more AI capability from the same chips."
+  },
+  {
+   "term": "Quantisation",
+   "meaning": "Compressing a model by storing its numbers at lower precision, so it fits on smaller hardware for a small loss of accuracy."
+  },
+  {
+   "term": "Code graph",
+   "meaning": "A stored map of software showing what each part calls and depends on, which an agent can query instead of reading files."
+  },
+  {
+   "term": "General-purpose bond",
+   "meaning": "A bond whose proceeds the issuer may use for anything. India proposes letting banks sell them from April 2027."
+  },
+  {
+   "term": "Nataru",
+   "meaning": "Indonesian shorthand for the Christmas and New Year holiday season, when spending and borrowing rise and markets thin."
+  }
+ ],
+ "articles": [
+  {
+   "id": "hsbc-shuts-outside-ai-agents-out-of-accounts",
+   "time": "07:00",
+   "kind": "story",
+   "section": "field",
+   "lead": true,
+   "poster": [
+    "HSBC bars",
+    "the bots"
+   ],
+   "headline": "HSBC shuts outside AI agents out of accounts",
+   "dek": "The bank says no third-party agent may touch its digital banking until rules on identity, consent and liability exist, a harder line than the US banks took.",
+   "keyPoints": [
+    "HSBC said on 16 December that external AI agents may not interact with its digital banking platforms until the risks can be safely managed.",
+    "The bar covers payments, deposits, transfers, personal information, security controls and delegated authority. HSBC serves 41 million customers.",
+    "US banks took another route: they let agents in and rewrote their terms so the customer carries the loss.",
+    "HSBC's chief AI officer asked for common international rules on identity, delegated authority, consent, security, accountability and liability.",
+    "How the block is enforced, which markets it covers and when it might lift are not disclosed."
+   ],
+   "body": [
+    "HSBC, the London-based bank, will not let outside AI agents work inside its customers' accounts. FStech, a UK financial technology trade publication, reported on 18 December that the bank made the statement on 16 December. The bar stays until the risks can be safely managed, and it covers payments, deposits, fund transfers, personal information, security controls and delegated authority. HSBC serves 41 million customers worldwide.",
+    "An AI agent here means an assistant that a customer asks to act for them: pay a bill, move money, check a balance. FStech names two that are marketed for shopping, email and travel bookings: Muse, from Meta, and dots, from OpenAI. HSBC also told customers not to give any such agent, or its developer, their password, login details or one-time passcodes.",
+    "The argument was set out by David Rice, HSBC's chief AI officer, in an opinion article in The Times, a London newspaper, which FStech summarises and we have not read. An agent could misread an instruction, be manipulated by a fraudster or go beyond what its owner allowed. He asked how customers would get their money back when that happens. He called for common international rules on six things: identity verification, delegated authority, consent, security, accountability and liability. He added that banking data must not become training material for AI models without permission.",
+    "HSBC says it wants to help write those standards so that customers can, in time, use the agent they prefer. It gave no date.",
+    "The contrast is with the large US banks. Reuters, the news agency, reported on 7 December that Wells Fargo, JPMorgan Chase, Citi and Bank of America have instead changed their customer terms. In broad outline, a customer who lets an agent in is responsible for what it does. HSBC has chosen to keep the door shut instead of arguing later about who pays.",
+    "FStech does not say how the block works, which countries or customer groups it covers, or whether approved partners will be treated differently."
+   ],
+   "deeper": [
+    {
+     "title": "Two ways to handle the same risk",
+     "body": [
+      "Banks have now shown two answers to a customer's agent, and they shift the risk in opposite directions.",
+      "The US answer is contractual. Reuters reported that Wells Fargo's terms make customers solely responsible for an agent's actions and say the bank will not investigate AI-related losses. JPMorgan makes customers certify they have not shared login details with an AI application the bank has not approved. Citi says customers using agents may not be reimbursed if the account is hacked, even when the agent was not involved. The agent gets in; the customer holds the loss.",
+      "The HSBC answer is technical and prior. Nothing gets in until there are rules. The bank carries the cost instead: customers who want an agent cannot have one, and may go elsewhere.",
+      "Neither answer settles the underlying question, which is whether an instruction from an agent is the customer's instruction. In the US, Regulation E in most cases caps a consumer's liability for an unauthorised transfer at $500, Reuters notes. Whether a transfer made by a misled agent counts as unauthorised has not been ruled on."
+     ]
+    },
+    {
+     "title": "What a standard would need to settle",
+     "body": [
+      "Mr Rice's six headings match what lawyers and regulators are already circling. Debevoise & Plimpton, a US law firm, published a client note on 16 December listing the controls it expects supervisors to look for.",
+      "They are: step-up authentication, meaning an extra identity check before a risky action; consent for each action, not one blanket permission; velocity limits, which cap how much or how often an agent can act in a period; the ability to suspend one agent; and approved read-only data connections in place of shared passwords.",
+      "The Asian Banker, a trade publication, drew a distinction on 9 December that runs through all of this: letting an agent reach an account is one permission, and authorising a particular transaction is another. It suggested banks may need a record, fit for audit, of exactly what authority a customer gave.",
+      "That record is the hard part. Today a login proves who the customer is. It says nothing about what they told their agent to do."
+     ]
+    },
+    {
+     "title": "How this reaches lending and servicing",
+     "body": [
+      "The reasoning is ours; none of the sources discusses lenders outside banking.",
+      "Any firm with a customer or investor portal faces the same choice. A borrower's assistant may log in to a servicer's site to change a payment date or dispute a fee. An investor's assistant may log in to pull monthly reports. In both cases the system sees a valid login and cannot tell a person from software.",
+      "The questions HSBC lists apply unchanged. Who is acting? What were they allowed to do? Who pays if a payment instruction or a changed bank detail turns out to be the agent's mistake? A firm that has not decided is, by default, in the US position without the contract terms to support it.",
+      "The practical minimum is to know whether agent traffic is arriving at all. U.S. Bancorp's chief executive said on 9 December that her bank can identify it, as this briefing reported on 11 December."
+     ]
+    }
+   ],
+   "timeline": [
+    {
+     "date": "Jun 2026",
+     "event": "Sarah Breeden of the Bank of England calls for safeguards on AI agents such as circuit breakers or kill switches, FStech reports."
+    },
+    {
+     "date": "Oct 2026",
+     "event": "JPMorgan Chase amends its digital services agreement: customers must certify they have not shared login details with an unapproved AI application, Reuters reports."
+    },
+    {
+     "date": "Nov 2026",
+     "event": "Wells Fargo makes customers solely responsible for an agent's actions. The UK's Financial Conduct Authority warns agents may not behave as expected."
+    },
+    {
+     "date": "3 Dec 2026",
+     "event": "New York's Department of Financial Services publishes a 26-question request for information on consumer-facing AI agents."
+    },
+    {
+     "date": "7 Dec 2026",
+     "event": "Reuters reports that California's consumer agency, led by Rohit Chopra, is tracking how banks amend their terms."
+    },
+    {
+     "date": "8 Dec 2026",
+     "event": "The Bank Policy Institute, for large US banks, publishes seven principles for agents reaching accounts. Two members of Congress write to regulators."
+    },
+    {
+     "date": "16 Dec 2026",
+     "event": "HSBC says external agents may not interact with its digital banking platforms until the risks can be safely managed."
+    }
+   ],
+   "counter": "A blanket bar has costs of its own. Debevoise warns that blocking agents may also interfere with accessibility tools that some customers rely on. Rohit Chopra, who leads California's consumer agency and once ran the US consumer finance regulator, argues from the other side that liability belongs with the bank or the AI provider, not the customer. And a headline in The Asian Banker says Nubank, a Latin American digital bank, permits agent access; we could not open that article.",
+   "watch": [
+    "Whether HSBC or UK regulators publish the standards Mr Rice asked for, and whether any timetable is attached.",
+    "Responses to the New York regulator's 26 questions, and any ruling on how Regulation E applies to agent-made transfers.",
+    "Whether other banks in Asia follow HSBC's bar or the US contract route in early 2027."
+   ],
+   "ask": [
+    "Can our portals tell a person from an AI agent using that person's login today?",
+    "If a customer's agent gives us a wrong payment instruction, what do our terms say about who bears the loss?",
+    "Do we want outside agents to use an approved connection, or to be kept out until one exists?"
+   ],
+   "soWhat": "Decide your position before an agent decides it for you. Find out whether agent traffic already reaches your portals. Then choose: an approved, logged connection with limits, or a stated bar. Put the choice in the terms of use. The worst position is the unexamined one, where any valid login is treated as the customer and nobody has said who pays.",
+   "sources": [
+    {
+     "title": "HSBC blocks AI agents from accessing customer bank accounts",
+     "publisher": "FStech",
+     "url": "https://www.fstech.co.uk/fst/HSBC_Blocks_AI_Agents_From_Accessing_Customer_Bank_Accounts.php"
+    },
+    {
+     "title": "US banks face pushback on efforts to shift liability for AI agents to consumers",
+     "publisher": "Reuters, via The Star",
+     "url": "https://www.thestar.com.my/tech/tech-news/2026/12/07/us-banks-face-pushback-on-efforts-to-shift-liability-for-ai-agents-to-consumers"
+    },
+    {
+     "title": "Consumer AI agents in financial services: emerging regulatory focus",
+     "publisher": "Debevoise & Plimpton",
+     "url": "https://www.debevoise.com/insights/publications/2026/12/consumer-ai-agents-in-financial-services-emerging"
+    },
+    {
+     "title": "US banks face scrutiny over who bears losses on AI-agent transactions",
+     "publisher": "The Asian Banker",
+     "url": "https://www.theasianbanker.com/updates-and-articles/us-banks-face-scrutiny-over-who-bears-losses-on-ai-agent-transactions"
+    },
+    {
+     "title": "Principles for AI agents accessing customers' bank accounts",
+     "publisher": "Bank Policy Institute",
+     "url": "https://bpi.com/principles-for-ai-agents-accessing-customers-bank-accounts/"
+    }
+   ],
+   "background": [
+    {
+     "name": "HSBC",
+     "about": "A London-based international bank with deep roots in Hong Kong and a large business across Asia. It serves 41 million customers worldwide, FStech reports. Its stance matters because it is the first bank of that size reported to bar outside agents outright.",
+     "source": {
+      "publisher": "FStech",
+      "url": "https://www.fstech.co.uk/fst/HSBC_Blocks_AI_Agents_From_Accessing_Customer_Bank_Accounts.php"
+     }
+    },
+    {
+     "name": "David Rice",
+     "about": "HSBC's chief AI officer, the executive responsible for how the bank uses artificial intelligence. He set out the bank's position in The Times. His list of six areas needing rules is the clearest statement so far of what a large bank wants before it lets agents in."
+    },
+    {
+     "name": "Muse and dots",
+     "about": "Consumer AI agents from Meta, the owner of Facebook and WhatsApp, and from OpenAI, the maker of ChatGPT. FStech says they are marketed for shopping, email and travel bookings. They are the kind of assistant a customer might ask to log in to a bank or a lender's portal."
+    },
+    {
+     "name": "Regulation E",
+     "about": "The US rule that protects consumers who use electronic payments. In most cases it caps a customer's liability for an unauthorised transfer at $500, Reuters says. Whether a transfer made by a customer's own agent is 'unauthorised' is the open legal question.",
+     "source": {
+      "publisher": "Reuters, via The Star",
+      "url": "https://www.thestar.com.my/tech/tech-news/2026/12/07/us-banks-face-pushback-on-efforts-to-shift-liability-for-ai-agents-to-consumers"
+     }
+    },
+    {
+     "name": "Debevoise & Plimpton",
+     "about": "A large New York law firm that advises banks and asset managers. Its note of 16 December is legal analysis, not news, and does not mention HSBC. It is useful as a guide to the controls supervisors are likely to expect."
+    },
+    {
+     "name": "Rohit Chopra",
+     "about": "Secretary of California's Business and Consumer Services Agency and a former director of the US Consumer Financial Protection Bureau. He told Reuters other states would look at the banks' terms too. His view carries weight because he wrote federal consumer finance rules."
+    }
+   ]
+  },
+  {
+   "id": "anthropic-next-model-refuses-ai-research",
+   "time": "07:00",
+   "kind": "story",
+   "section": "agents",
+   "headline": "Anthropic's next model will refuse AI research",
+   "dek": "The company will block requests to help design and train large language models, saying such work could speed up AI faster than anyone can control.",
+   "keyPoints": [
+    "Anthropic said on 18 December that its next Opus model will block research on training data, tokenizers, architectures, optimizers and scaling for language models.",
+    "Blocked requests switch visibly to an earlier Claude model. The blocks apply to every user by default.",
+    "Ordinary machine learning is not targeted. Anthropic's examples are financial models, recommendation systems and fraud prevention.",
+    "Anthropic says the blocks will not be perfect and will stop some legitimate work.",
+    "It also delayed its next major training run by at least six weeks. Its own internal models are exempt from the limits."
+   ],
+   "body": [
+    "Anthropic, the US company that makes the Claude AI models, said on Thursday 18 December that its next top-tier model will refuse to help with one field of work: research into building large language models themselves. The post is by Sam McCandlish, a co-founder who holds the title of responsible scaling officer.",
+    "Starting with the next model in its Opus line, requests for what Anthropic calls pretraining research will be blocked. The post lists five areas: training data, tokenizers, model architectures, optimizers and scaling, at any model size. When a request is blocked the user is told, and in Anthropic's own apps the work passes automatically to an earlier Claude model. The blocks apply to everyone by default, because Anthropic says it often cannot tell who is behind a request.",
+    "Much is left alone. Coding and machine learning on models that are not language models is not targeted; the post's examples are financial models, recommendation systems and fraud prevention. Most reinforcement learning, a way of training by trial and reward, will not be blocked on this model, though the post says later models may go further.",
+    "The stated reason is what Anthropic calls compute multipliers: improvements in method that let the same chips produce a stronger model. The post says a medium-sized one might halve the chips needed, that they compound, and that once shared they cannot be recalled. Anthropic fears a loop in which models find multipliers that produce more capable models faster than people can check them. It also says US developers are rarely more than six to twelve months ahead of the best Chinese models.",
+    "The post makes admissions. A safeguard launched in June 2026 quietly weakened some answers without telling users, which Anthropic now calls the wrong choice. The new blocks will sometimes stop legitimate or unrelated work. And the company expects the policy to be unpopular.",
+    "Anthropic also says it has delayed its next major training run by at least six weeks, mainly to work on security and alignment, meaning whether a model reliably does what is intended."
+   ],
+   "deeper": [
+    {
+     "title": "Blocks and training changes",
+     "body": [
+      "The post describes two separate mechanisms, and they behave differently.",
+      "A block acts on a request. Something reads what the user is asking for and, if it falls in a listed area, stops it and hands the work to an older model. The user sees this happen. Developers who reach Claude through its programming interface can opt in to the same fallback; the post does not say how, or name the older model.",
+      "A training change acts on the model. Anthropic limits how much each new model improves at inventing training methods, model designs and low-level chip code. This affects what the model knows, not how it behaves, so nothing is refused and nothing is shown. Anthropic first disclosed this approach with its Claude Fable 5.2 model in November 2026 and says it explained too little then.",
+      "The post gives two internal test figures for that model against a version without the changes: an honesty rating of 1,137 against 1,118, and a factual accuracy score of 86.7 against 87.3. It describes coding and ordinary machine learning scores as within noise, without numbers."
+     ]
+    },
+    {
+     "title": "What is not disclosed",
+     "body": [
+      "The post does not name the next model or say when it will be released. It gives no measure of how accurate the blocks are, saying only that work to improve them continues. It does not define the 'most' in 'most reinforcement learning work'.",
+      "For a firm using Claude for ordinary analysis, the practical question is false alarms. A request to tune a credit model or tidy a data pipeline is outside the listed areas. But the post itself warns that work related to training language models is the most likely to be caught by mistake. A team fine-tuning a small language model on its own documents sits close to that line, and the post does not say on which side.",
+      "Anthropic says its internal research models do not carry these limits. Its reasons are that it can guard, test and slow its own use, and that the limits have a commercial cost."
+     ]
+    }
+   ],
+   "counter": "Critics quoted by AI Weekly, a news digest, doubt the premise and the motive. Mark Riedl called the move silly. Dare Obasanjo observed that the safety case and Anthropic's commercial interest happen to point the same way. The exemption for Anthropic's own internal models sharpens that objection: outside researchers are restricted while the company's own are not. Anthropic's reply is that the steps are voluntary and that it supports a law binding every developer.",
+   "watch": [
+    "The release of the next Opus model, and the first reports of how often the blocks catch unrelated work.",
+    "Whether OpenAI, Google or others adopt similar limits, or use their absence as a selling point.",
+    "Whether US legislators take up Anthropic's call for waiting periods of perhaps 60 to 90 days before new models are used or released."
+   ],
+   "ask": [
+    "Which of our uses of an AI model sit near language-model training, such as fine-tuning on our own documents?",
+    "If a supplier's model refuses a task midway, does our system fall back, stop, or carry on with a worse answer?"
+   ],
+   "soWhat": "For most business use this changes nothing. Two points belong in requirements all the same. A model can now decline a category of work by policy, so a workflow needs a defined response to a refusal. And a refusal should be visible: Anthropic's own account of its June safeguard shows what goes wrong when a control degrades answers silently.",
+   "sources": [
+    {
+     "title": "Expanding our safeguards on AI research",
+     "publisher": "Anthropic",
+     "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+    },
+    {
+     "title": "Anthropic to block its next Opus model from LLM pretraining research",
+     "publisher": "AI Weekly",
+     "url": "https://aiweekly.co/alerts/anthropic-to-block-its-next-opus-model-from-llm-pretraining-research-falling"
+    }
+   ],
+   "background": [
+    {
+     "name": "Anthropic",
+     "about": "A US AI company and the maker of the Claude models, one of the three or four leading developers alongside OpenAI and Google. It is widely used by businesses for coding and analysis, so limits it places on its models reach many firms' daily work."
+    },
+    {
+     "name": "Opus",
+     "about": "The name Anthropic gives its most capable general model line. The post refers to 'the next Opus model' without a name or date. A related line, Fable, received the quieter training changes in November 2026."
+    },
+    {
+     "name": "Pretraining",
+     "about": "The first and most expensive stage of building a language model, in which it learns from a very large body of text. Better pretraining methods are the main source of jumps in capability, which is why Anthropic singles this research out."
+    },
+    {
+     "name": "Sam McCandlish",
+     "about": "A co-founder of Anthropic and its responsible scaling officer, the role that oversees the company's policy on when a model is safe enough to train and release. The post is in his name, which makes it a statement of company policy."
+    },
+    {
+     "name": "Compute multiplier",
+     "about": "Anthropic's term for an improvement in method that gets more capability out of the same computing power. The post says a medium one might halve the chips needed. The fear is that models start finding these for themselves.",
+     "source": {
+      "publisher": "Anthropic",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+     }
+    }
+   ]
+  },
+  {
+   "id": "meta-open-model-runs-on-one-graphics-card",
+   "time": "07:00",
+   "kind": "story",
+   "section": "agents",
+   "headline": "Meta's open model runs on one graphics card",
+   "dek": "Muse Glimmer 1.5 is free to use commercially and small enough for a single high-end card, though the scores so far are mostly Meta's own.",
+   "keyPoints": [
+    "Meta released Muse Glimmer 1.5 on 18 December: a 30-billion-parameter model under the Apache 2.0 licence, free for commercial use.",
+    "Compressed versions need about 22 GiB of memory, so one high-end graphics card can run it with a very long working memory.",
+    "Meta reports 74.1 on a software engineering test, against 63.0 for a rival open model from Alibaba's Qwen family.",
+    "Artificial Analysis, an independent tester, scores it 31 on its index, first among comparable open models, AI Weekly reports.",
+    "We read a secondary account, not Meta's own post. Training data and independent agent test results are not given."
+   ],
+   "body": [
+    "Meta, the owner of Facebook and WhatsApp, released an AI model on Friday 18 December that firms can download and run on their own hardware. It is called Muse Glimmer 1.5. Our account comes from TestingCatalog, a site that tracks AI product releases and says its article was drafted with AI and reviewed by an editor, and from AI Weekly, a news digest. We did not read Meta's own post.",
+    "The model has 30 billion parameters, the adjustable numbers that make up a model, which puts it in the small-to-middle range. It accepts text, images and video, and can hold up to 1 million tokens of material in view at once. The licence is Apache 2.0, a standard open-source licence that allows commercial use and modification without payment.",
+    "Size is the point. Meta published compressed versions that take about 22 GiB of memory, with an average loss of accuracy of 1.3% to 2.0% across 16 tests. TestingCatalog says a 24 GiB graphics card, of the kind sold to enthusiasts, can run it with half the full working memory, or all of it with some work shifted to the main processor. Reported speed on the newest such card is up to about 272 tokens a second.",
+    "On Meta's own figures the gain over the earlier version is large. On DeepSWE, a test of software engineering tasks, version 1.5 scores 74.1 at its highest reasoning setting, against 4.4 for version 1.0 and 63.0 for Qwen4-35B, an open model of similar size from Alibaba. Artificial Analysis, an independent testing firm, gives it 31 on its general index. AI Weekly reports that as first among comparable open models, where the median is 17."
+   ],
+   "deeper": [
+    {
+     "title": "Why a firm would run its own model",
+     "body": [
+      "A model that runs inside a firm's own walls answers a question that a hosted service cannot: where did the data go? Nothing leaves. Loan-level data, investor names and draft reports stay on hardware the firm controls, and there is no supplier contract to negotiate about retention or training.",
+      "The cost is capability and upkeep. On Artificial Analysis's index, 31 is first among small open models and well short of the leading hosted models. Someone must also run the hardware, apply updates and test each new version.",
+      "The usual pattern is a split. A local model handles high-volume, sensitive, narrow work: classifying documents, pulling fields from statements, first-pass checks. A hosted model handles the harder reasoning on data that is allowed out. Today's techniques story on TinkerBench describes how agents can now train such small models for one task.",
+      "What the sources do not give: what the model was trained on, how it performs on document or finance tasks, and any test of its agent behaviour by someone other than Meta."
+     ]
+    }
+   ],
+   "counter": "Almost every figure is Meta's own, relayed second-hand. TestingCatalog's account is inconsistent in places: it quotes the Artificial Analysis index as 31 on one version of the test and 34 on another, and describes the comparison group both as models under 50 billion parameters and under 40 billion. A jump from 4.4 to 74.1 on one test between versions invites the question of what changed in the test set-up.",
+   "watch": [
+    "Independent results for Muse Glimmer 1.5 on agent and document tasks from testers other than Meta, expected over the coming weeks.",
+    "Whether cloud providers in Singapore and the region offer it as a hosted option with local data residency."
+   ],
+   "soWhat": "If data residency or confidentiality is what holds back an AI use case, a model of this size is now a real option to test. Ask for a trial on your own documents with your own pass marks. Do not accept the published scores as evidence for your task.",
+   "sources": [
+    {
+     "title": "Meta releases Muse Glimmer 1.5 for local coding and AI agents",
+     "publisher": "TestingCatalog",
+     "url": "https://www.testingcatalog.com/meta-releases-muse-glimmer-1-5-for-local-coding-and-ai-agents/"
+    },
+    {
+     "title": "Daily AI Espresso, 20 December 2026",
+     "publisher": "AI Weekly",
+     "url": "https://aiweekly.co/ai-news-today/edition/2026-12-20"
+    }
+   ],
+   "background": [
+    {
+     "name": "Meta",
+     "about": "The US owner of Facebook, Instagram and WhatsApp, and one of the largest AI developers. Unlike OpenAI and Anthropic it releases some models for anyone to download, which makes it the main Western source of capable models a firm can run itself."
+    },
+    {
+     "name": "Open-weight model",
+     "about": "A model whose internal numbers are published, so anyone with the hardware can run it privately. It matters to regulated firms because data never leaves their systems. The trade-off is that the firm, not a supplier, is responsible for running and testing it."
+    },
+    {
+     "name": "Apache 2.0",
+     "about": "A widely used open-source licence. It permits commercial use, modification and redistribution without a fee, with few conditions. For a model, it means a firm's lawyers have little to negotiate before using it in a product."
+    },
+    {
+     "name": "Artificial Analysis",
+     "about": "An independent firm that tests AI models and publishes comparative scores, including a general Intelligence Index. Its figures are widely quoted because they do not come from the model makers. It scores Muse Glimmer 1.5 at 31.",
+     "source": {
+      "publisher": "TestingCatalog",
+      "url": "https://www.testingcatalog.com/meta-releases-muse-glimmer-1-5-for-local-coding-and-ai-agents/"
+     }
+    }
+   ]
+  },
+  {
+   "id": "a-code-map-instead-of-search",
+   "time": "07:00",
+   "kind": "story",
+   "section": "techniques",
+   "headline": "A code map instead of search",
+   "dek": "Google has open-sourced a tool that gives a coding agent an index of how a codebase fits together, so it stops spending half its effort looking for things.",
+   "keyPoints": [
+    "Google published SpannerCG on 19 December: an open-source tool that indexes a codebase as a graph of functions, calls and dependencies.",
+    "Google says coding agents spend 40% to 60% of their turns and token budget just searching for code.",
+    "With the graph, Google reports up to 50% fewer tokens and up to 65% fewer tool calls in its own tests.",
+    "Those are best cases. Median savings, the models used and any effect on the quality of the agent's changes are not given.",
+    "Source code stays with the customer. Only the map is stored, in the customer's own database."
+   ],
+   "body": [
+    "Google Cloud, the cloud computing arm of Google, published an open-source tool on 19 December aimed at a plain inefficiency in AI coding agents. They spend much of their time finding the code, not changing it.",
+    "An agent asked to fix something in a large system usually works the way a newcomer with no map would. It searches for a word, opens whole files, reads them, searches again. Google's engineers, Charlie Qian and Piyush Mathur, put the cost at 40% to 60% of an agent's conversation turns and token budget. Tokens are the units of text a model is billed on. Worse, everything the agent has opened stays in its working memory and is charged again on each later turn; the post gives the example of 50,000 tokens of loaded files re-billed every step.",
+    "The tool, SpannerCG, builds a code graph. It records each function and definition, which piece calls which, and how separate code repositories depend on one another, and stores that structure in Spanner, a Google database. The agent then asks precise questions. Who calls this function? What would break if it changed? It gets back the few relevant lines, not the files.",
+    "Google reports up to 50% fewer tokens and up to 65% fewer tool calls, from internal comparisons of the same agent with and without the graph on open-source code. It says results varied with the codebase, the programming language and the agent's settings.",
+    "The index is rebuilt automatically whenever a change is merged. The source code itself stays in the customer's environment; only the structural map is stored. Plug-ins are provided for three coding agents: Claude Code, Google's Antigravity and OpenAI's Codex."
+   ],
+   "deeper": [
+    {
+     "title": "The idea beyond code",
+     "body": [
+      "The technique is general: give an agent a structured index of the thing it works on, and let it query the index before it reads anything.",
+      "Code suits this because its structure is exact. A compiler knows for certain which function calls which. The same is true of much of a finance platform. A payment waterfall has a defined order of steps. A report field has a defined lineage back to source tables. A calculation depends on named inputs.",
+      "An agent asked why a figure in an investor report moved can read every stored procedure and configuration file to work it out. Or it can ask a lineage map which three calculations feed that figure, and read only those. The second is cheaper, and it is also checkable, because the map states the dependency instead of leaving the model to infer it.",
+      "This connection is ours. Google's post is about source code only."
+     ]
+    },
+    {
+     "title": "What the figures leave out",
+     "body": [
+      "'Up to' means the best result, not the usual one. The post gives no median, no count of repositories or tasks, no names of the models tested and no starting token counts.",
+      "It also says nothing about quality. Fewer tokens is only a gain if the agent's changes are as correct as before. AI Weekly, a news digest, made both points in its summary and suggested the best case may hold only on tidy open-source projects.",
+      "There is a running cost too. The graph lives in an enterprise edition of Spanner, which is a paid service; the post gives no price. A free local option for individual developers lasts 90 days."
+     ]
+    }
+   ],
+   "watch": [
+    "Independent measurements of token savings and of whether code changes stay as accurate, from teams outside Google.",
+    "Whether other agent tools add built-in code or data maps as a standard feature in early 2027."
+   ],
+   "ask": [
+    "What share of our coding agents' token spend goes on searching and re-reading, as opposed to making changes?",
+    "Do we have a machine-readable map of which calculations feed each reported figure?"
+   ],
+   "soWhat": "When an agent bill looks high, ask how much of it is search. In requirements for agents that work on the platform's code or data, ask for a maintained index of dependencies and lineage that the agent must consult first, and for savings to be measured on your own code with quality held constant.",
+   "sources": [
+    {
+     "title": "Cut AI coding agent token costs with code graphs on Spanner",
+     "publisher": "Google Cloud",
+     "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner"
+    },
+    {
+     "title": "Google open-sources Spanner code graph, says agents use 50% fewer tokens",
+     "publisher": "AI Weekly",
+     "url": "https://aiweekly.co/alerts/google-open-sources-spannercg-says-agents-use-50-fewer-tokens"
+    }
+   ],
+   "background": [
+    {
+     "name": "Google Cloud",
+     "about": "The division of Google that rents computing, storage and AI services to businesses, and one of the three largest cloud providers. Its engineering posts are primary sources, but the figures here are its own tests of its own tool."
+    },
+    {
+     "name": "Spanner",
+     "about": "Google's database service for very large, globally distributed systems, used by banks and payment firms among others. Here it simply stores the map of the code. Needing the paid enterprise edition is a cost to weigh against the token savings."
+    },
+    {
+     "name": "Code graph",
+     "about": "A stored map of software: each function, where it is defined, what it calls and what depends on it. It lets an agent look up an answer in one query that would otherwise take many searches and file reads."
+    },
+    {
+     "name": "Coding agent",
+     "about": "An AI system that reads, writes and runs software over many steps with little supervision. Claude Code, Codex and Antigravity are leading examples from Anthropic, OpenAI and Google. Their cost is driven by how much text they read, which is what this tool reduces."
+    }
+   ]
+  },
+  {
+   "id": "agents-that-train-small-models",
+   "time": "07:00",
+   "kind": "story",
+   "section": "techniques",
+   "headline": "Agents that train small models",
+   "dek": "A new benchmark has AI agents fine-tune a small model for one job. The best cut running costs about 25-fold, but one run in ten made the model worse.",
+   "keyPoints": [
+    "Thinking Machines Lab published TinkerBench on 18 December: 20 tasks in which an agent fine-tunes a small open model with a $250 budget.",
+    "The agent chooses the base model, prepares training data, writes its own tests, trains and submits. A hidden test set scores the result.",
+    "The top agent's models were about 25 times cheaper to run and about 25 points better out of 100, an independent tester found.",
+    "About 10% of runs by the top five agents produced a model worse than the untrained one.",
+    "Runs took between about 3 and 17 hours. Agents that spent more time on testing and data scored higher."
+   ],
+   "body": [
+    "Thinking Machines Lab, a US AI company, published a benchmark on 18 December for a job that until recently needed a specialist: taking a small general model and training it further to do one task well. In TinkerBench the specialist is an AI agent.",
+    "Each of the 20 tasks gives the agent a use case, raw data and $250 of credit on Tinker, the company's training service. The kinds of task are classification, extracting information, forecasting and customer support. The agent picks a small open model to start from, turns the raw data into training examples, builds its own test to track progress, trains, and hands in the result. That result is then run on a test set the agent never saw. The agent works without internet access.",
+    "The score rewards two things at once: how much better the trained model is, and how much cheaper it is to run than the models the agent could have used untrained.",
+    "Artificial Analysis, an independent testing firm, ran all 20 tasks, ten of which are kept private. OpenAI's GPT-6.3 Astra led with 30.5 out of 100, followed by Anthropic's Claude Fable 5.2 on 27.2 and Google's Gemini 4 Neon on 23.4. On average, the models Astra trained were about 25 times cheaper to run than the untrained starting model and scored about 25 points higher on a 100-point quality scale.",
+    "The failures are as instructive. Among the top five agents, about one run in ten ended with a model worse than the one it started from. Among agents built on open models, 40% of runs handed in a model that was cheaper but lower in quality. Spending more did not buy a better result: Astra spent about $63 less per task than Gemini 4 Neon and scored 7 points higher."
+   ],
+   "deeper": [
+    {
+     "title": "Where the agents went wrong",
+     "body": [
+      "Thinking Machines published transcripts from one task, in which a small vision model learns to redraw a picture as a line drawing in code.",
+      "The mistakes are the ones a human beginner makes. One agent's first trained model repeated itself until it ran out of room, and the scorer gives a cut-off reply zero. Another tested its model on one mix of pictures and trained on a different mix: it scored about 0.92 on its own data and 0.67 on the examples it had been given. A third blamed the scorer for a stall, when the scorer used an image size the agent had not trained on.",
+      "The pattern across runs is that the higher-scoring agents spent more of their time building test data and checking, and less of it training. The untrained small model was also verbose, producing 5,000 to 9,000 tokens per reply in one run; part of the cost saving is simply teaching it to stop.",
+      "Per-task scores and the spread between runs are not published. Results are averages of three runs."
+     ]
+    },
+    {
+     "title": "Why this matters for cost",
+     "body": [
+      "Most firms use one large hosted model for everything, including jobs that are narrow and repeated thousands of times: classifying an incoming document, pulling a clause from an agreement, labelling a payment file line.",
+      "A small model trained for one such job can match a large one on that job at a fraction of the price. Thinking Machines' own chart shows trained models scoring close to the best closed models at 10 to 218 times lower running cost. The barrier has been the skilled time needed to do the training. This benchmark measures how much of that an agent can now do for a few hundred dollars and a day's wait.",
+      "The caution is in the one-in-ten figure. An agent that hands in a worse model, with a report saying it finished, is exactly the case a hidden test set exists to catch. Without one, nobody would know."
+     ]
+    }
+   ],
+   "counter": "The benchmark is published by a company that sells the training service it runs on, and half of the tasks are private. The two published sets of scores do not match exactly: Thinking Machines gives the leader 31.4 and Artificial Analysis 30.5, with different reasoning settings. And a headline claim of about 1% of a large model's running cost sits beside a results table showing reductions of 10 to 29 times; the page does not reconcile them.",
+   "watch": [
+    "Whether the ten private tasks or per-task scores are published, which would show where agents fail most.",
+    "Whether cloud providers package agent-run fine-tuning as a product in early 2027, and at what price."
+   ],
+   "ask": [
+    "Which of our AI tasks are narrow and high-volume enough that a small trained model could replace a large one?",
+    "If an agent trained a model for us, who holds the test set it never saw?"
+   ],
+   "soWhat": "For any narrow, repeated task, ask suppliers whether a small trained model was considered and what it would cost per thousand items. If a model is trained for you, by a person or an agent, require a held-back test set that the trainer never sees, and acceptance on that set only.",
+   "sources": [
+    {
+     "title": "TinkerBench",
+     "publisher": "Thinking Machines Lab",
+     "url": "https://thinkingmachines.ai/news/tinkerbench/"
+    },
+    {
+     "title": "TinkerBench-AA",
+     "publisher": "Artificial Analysis",
+     "url": "https://artificialanalysis.ai/articles/tinkerbench-aa"
+    }
+   ],
+   "background": [
+    {
+     "name": "Thinking Machines Lab",
+     "about": "A US AI company that sells Tinker, a service for fine-tuning open models. It built TinkerBench with a partner, Proximal. It has a commercial interest in showing that fine-tuning is worth doing, so the independent run by Artificial Analysis matters."
+    },
+    {
+     "name": "Fine-tuning",
+     "about": "Training an existing model further on examples of one task, so it does that task better or more cheaply. For a lender it is the route to a small, cheap model for document sorting or data extraction, in place of paying a large model each time."
+    },
+    {
+     "name": "Artificial Analysis",
+     "about": "An independent firm that tests AI models and publishes comparative scores. It holds all 20 tasks, including the ten private ones, and its top score of 30.5 for GPT-6.3 Astra is slightly below the 31.4 the benchmark's authors report.",
+     "source": {
+      "publisher": "Artificial Analysis",
+      "url": "https://artificialanalysis.ai/articles/tinkerbench-aa"
+     }
+    },
+    {
+     "name": "Hidden test set",
+     "about": "Examples kept back from whoever builds a model and used only to score the finished result. It is the standard defence against a model, or an agent, that looks good on the data it has seen and fails on new cases."
+    }
+   ]
+  },
+  {
+   "id": "raiffeisen-cut-agent-costs-81-pct",
+   "time": "07:00",
+   "kind": "story",
+   "section": "field",
+   "headline": "Raiffeisen cut agent costs 81% with fixed steps",
+   "dek": "The Austrian bank planned to answer payment queries with AI agents alone, then rebuilt the design around ordinary automation and used agents only where needed.",
+   "keyPoints": [
+    "Raiffeisen Bank International built a system for about 6,000 payment email enquiries a month, according to its software supplier Appian.",
+    "The first design used AI agents for everything. After a cost and performance review it became a mix of agents and fixed automation.",
+    "Appian says the mix cut token use by 81% and average handling time from over 16 minutes to under 4.",
+    "The prototype took eight weeks to build.",
+    "All figures are the supplier's, from an awards announcement on 15 December. The bank is not quoted."
+   ],
+   "body": [
+    "Raiffeisen Bank International, an Austrian banking group, has rebuilt an AI project around a simple finding: agents were the expensive way to do most of the work. The account comes from Appian, a US software company whose product the bank used, in a press release of 15 December naming the bank a winner of one of its annual awards for Europe, the Middle East and Africa. The figures are Appian's. The bank is not quoted, and we found no statement from it.",
+    "The task is payment enquiries. The bank's team receives about 6,000 emails a month asking about payments: where one is, why one was returned, what a charge was for. A unit called the Smart Automation Center for Enablement built a working prototype in eight weeks.",
+    "The original plan, in the release's words, was an agent-only workforce. Each email would go to AI agents that read it, look things up and compose a reply. A review of cost and performance changed the design to three kinds of component. Fixed automation, meaning ordinary software rules that do the same thing every time, handles the predictable steps. Narrower AI features handle single jobs such as reading a message. Agents are kept for the steps that need judgement, and run inside set limits.",
+    "Appian reports that the mixed design used 81% fewer tokens, the units on which AI models are billed, and cut processing time by 80%. Average handling time per case fell from more than 16 minutes to under 4. The release says work is routed to whichever component does it most cheaply.",
+    "The release adds that the AI ran in a private set-up to help meet banking and European Union requirements. It gives no figures for accuracy, for how many cases still need a person, or for the cost in money."
+   ],
+   "deeper": [
+    {
+     "title": "Why the mix is cheaper",
+     "body": [
+      "An agent reasons its way through every case from scratch. For a payment enquiry, most of that reasoning is wasted, because most of the steps are the same every time: find the reference number, look up the payment, check its status, pick the matching reply.",
+      "Software rules do those steps for almost nothing, instantly, and identically on every run. A model is needed only where the input is messy or the answer is not in a table: working out what a rambling email is asking, or wording a reply to an unusual case.",
+      "So the saving comes from asking the model fewer and smaller questions. It is the same logic as today's code-map story, where an agent stops reading whole files once it can look things up.",
+      "There is a control benefit as well as a cost one. A fixed step can be tested once and trusted. An agent's step has to be checked every time. The fewer agent steps a process has, the less there is to supervise. That inference is ours; the release makes only the cost and speed claims."
+     ]
+    },
+    {
+     "title": "How to read a supplier's numbers",
+     "body": [
+      "The comparison is between two designs built on the same supplier's product, reported by that supplier in an awards notice. The 81% is measured against the agent-only prototype, not against the bank's earlier manual process and not against a rival product.",
+      "Handling time 'per case' is not defined. It may mean machine time or staff time. The release does not say how many of the 6,000 monthly enquiries the system now closes without a person.",
+      "None of that makes the finding wrong. The logic is plausible: an all-agent design is quick to demonstrate and costly to run. But it is one vendor's account of one process."
+     ]
+    }
+   ],
+   "watch": [
+    "Whether Raiffeisen itself publishes results, including accuracy and the share of enquiries closed without staff.",
+    "Whether other banks report the same shift from agent-only designs to mixed ones as 2027 budgets are set."
+   ],
+   "ask": [
+    "In each AI workflow we are proposing, which steps truly need a model, and which are a lookup or a rule?",
+    "What does one case cost in tokens today, and what would it cost if the fixed steps were ordinary software?"
+   ],
+   "soWhat": "Write this into requirements: use an agent only for steps that need judgement, and ordinary software for everything that can be a rule or a lookup. Ask every supplier for the cost per case of both designs. Payment queries, reconciliation breaks and investor questions all have the same shape as this example.",
+   "sources": [
+    {
+     "title": "Appian celebrates 2026 EMEA Innovation Award winners",
+     "publisher": "Appian, via PR Newswire and Finviz",
+     "url": "https://finviz.com/news/433783/appian-celebrates-2026-emea-innovation-award-winners"
+    }
+   ],
+   "background": [
+    {
+     "name": "Raiffeisen Bank International",
+     "about": "An Austrian banking group, usually shortened to RBI, with operations across central and eastern Europe. Not to be confused with the Reserve Bank of India. It is a large, conventionally regulated bank, which makes its design choice a useful reference."
+    },
+    {
+     "name": "Appian",
+     "about": "A US software company, listed on Nasdaq, that sells tools for automating business processes, now with AI agents added. It is the source of every figure in this story and has an interest in its customers' results looking good."
+    },
+    {
+     "name": "Deterministic automation",
+     "about": "Software that follows fixed rules and gives the same output for the same input every time. It is cheap, fast and easy to audit. The lesson of this story is that it should do every step it can, with AI reserved for the rest."
+    }
+   ]
+  },
+  {
+   "id": "ai-callers-reach-us-call-centres",
+   "time": "07:00",
+   "kind": "story",
+   "section": "field",
+   "headline": "AI callers reach US call centres in millions",
+   "dek": "A security firm has counted more than 2.6 million calls placed by consumers' AI assistants to US businesses since July, the BBC reports.",
+   "keyPoints": [
+    "Pindrop, a US call-security firm, has logged more than 2.6 million AI-made calls to the US businesses it monitors since July.",
+    "At one large US healthcare provider, bots make up 3% of calls from consumers and 20% of calls from other businesses.",
+    "Some call centres now send AI callers to low-priority queues or to their own AI agents.",
+    "Wells Fargo's terms treat anything a customer's AI agent does as done and authorised by the customer.",
+    "We read a summary by AI Weekly, not the BBC's article. How Pindrop identifies an AI caller is not explained."
+   ],
+   "body": [
+    "Call centres have spent years putting machines on their side of the line. The machines are now ringing in. The BBC reported on 20 December that Pindrop, a US firm that sells fraud and voice-security checks to call centres, has counted more than 2.6 million calls made by AI to the US businesses it monitors since July. Our account is from AI Weekly, a news digest that summarised the BBC's article. We did not read the original.",
+    "These are not scam calls in the usual sense. They are placed by AI assistants on behalf of ordinary customers. The report names two tools: OsmO, an add-on for ChatGPT that dials a number and speaks for the user, and Muse, an agent from Meta. A BBC reporter had OsmO ring a restaurant to ask about its menu. The person who answered said afterwards he could tell it was AI.",
+    "The load is uneven. At one large US healthcare provider, which is not named, bots account for 3% of calls from consumers and 20% of calls from other businesses. Nicholas Holland of Pindrop warned of phone lines filling with bots that are thorough and talkative, since a machine has no reason to keep a call short.",
+    "Businesses are improvising. Milos Fulton, chief operating officer of Reality Defender, a firm that detects AI-generated voices, said some operators move AI callers to low-priority queues, and others hand them to their own AI agents, so that two machines talk to each other.",
+    "Banks appear in the report. Wells Fargo, a large US bank, has terms that treat any instruction from a customer's AI agent as given and authorised by the customer. HSBC has told customers not to share login details with bots, the subject of today's lead. The Association of British Insurers called AI callers an emerging issue."
+   ],
+   "deeper": [
+    {
+     "title": "What it does to a servicing line",
+     "body": [
+      "A lender's or servicer's phone line exists to do a few regulated things: confirm who is calling, discuss an account, agree a payment arrangement, record a complaint. Each assumes a person.",
+      "An AI caller strains all of them. Identity checks based on what the caller knows are easy for an assistant that has the customer's details. Checks based on the voice fail by design. A promise to pay made by software raises the same question as today's lead: did the customer authorise it? And call-handling targets were set for human callers, not for a caller that will wait for ever and ask everything.",
+      "The reported responses, a slow queue or a machine-to-machine hand-off, are operational fixes. Neither decides whether what the AI caller says binds the customer. Wells Fargo's answer is contractual: it does.",
+      "This application to lending is ours. The BBC's examples, as summarised, are a restaurant, a healthcare provider, banks and insurers."
+     ]
+    }
+   ],
+   "counter": "The figure comes from a firm that sells detection of exactly this problem, covers only its own clients and is given without a method. Against the total volume of calls to US businesses, 2.6 million in five months is small. And a customer's assistant asking a routine question is, from the customer's side, a convenience that call centres have long denied them by keeping them on hold.",
+   "watch": [
+    "Whether US or UK regulators say how a call centre should treat an instruction given by a customer's AI assistant.",
+    "Whether telephone and contact-centre software suppliers add a standard way for an AI caller to declare itself in 2027."
+   ],
+   "ask": [
+    "Can our collections or servicing lines tell when the caller is an AI assistant, and what is the script if so?",
+    "Would we treat a payment promise made by a customer's AI assistant as binding?"
+   ],
+   "soWhat": "Ask whoever runs your servicing and collections calls, in-house or outsourced, whether they can detect AI callers and what they do with them. Then decide two things: what an AI caller may be told about an account, and whether anything it agrees to counts. Both belong in the call policy before volumes grow.",
+   "sources": [
+    {
+     "title": "Pindrop: 2.6m AI bot calls hit US call centres since July",
+     "publisher": "AI Weekly, summarising the BBC",
+     "url": "https://aiweekly.co/alerts/pindrop-26m-ai-bot-calls-hit-us-call-centres-since-july"
+    },
+    {
+     "title": "US banks face pushback on efforts to shift liability for AI agents to consumers",
+     "publisher": "Reuters, via The Star",
+     "url": "https://www.thestar.com.my/tech/tech-news/2026/12/07/us-banks-face-pushback-on-efforts-to-shift-liability-for-ai-agents-to-consumers"
+    }
+   ],
+   "background": [
+    {
+     "name": "Pindrop",
+     "about": "A US company that sells call centres tools to detect fraud and synthetic voices. Banks and insurers are typical clients. It is the source of the 2.6 million figure, which covers only the businesses it monitors, and it profits from concern about the problem.",
+     "source": {
+      "publisher": "AI Weekly, summarising the BBC",
+      "url": "https://aiweekly.co/alerts/pindrop-26m-ai-bot-calls-hit-us-call-centres-since-july"
+     }
+    },
+    {
+     "name": "OsmO",
+     "about": "An add-on for ChatGPT, OpenAI's chatbot, that places a phone call and speaks on the user's behalf. It is one of two tools the report names. Tools like it turn any consumer's assistant into something that can ring a lender's helpline."
+    },
+    {
+     "name": "Reality Defender",
+     "about": "A US firm that sells detection of AI-generated voice, image and video. Its chief operating officer described how call centres are handling AI callers. Like Pindrop, it sells into the problem it describes."
+    },
+    {
+     "name": "Wells Fargo",
+     "about": "One of the four largest US banks. Its customer terms, changed in November, treat an AI agent's instructions as the customer's own, Reuters has reported. It is the clearest example of a firm settling the liability question by contract.",
+     "source": {
+      "publisher": "Reuters, via The Star",
+      "url": "https://www.thestar.com.my/tech/tech-news/2026/12/07/us-banks-face-pushback-on-efforts-to-shift-liability-for-ai-agents-to-consumers"
+     }
+    }
+   ]
+  },
+  {
+   "id": "indonesia-rupiah-starts-a-thin-holiday-week",
+   "time": "07:00",
+   "kind": "story",
+   "section": "market",
+   "headline": "Indonesia: rupiah starts a thin holiday week",
+   "dek": "The currency opens near 18,400 to the dollar with fewer traders at their desks and companies buying dollars to settle year-end bills.",
+   "keyPoints": [
+    "The rupiah closed on Friday 18 December at 18,413 to the dollar, up 0.19% on the day, Kontan reports.",
+    "An economist quoted by Kontan expects 18,370 to 18,460 today and 18,350 to 18,500 for the week.",
+    "Year-end dollar demand from importers and companies with foreign debts is the main local pressure.",
+    "The ten-year government bond yield ended last week at 8.135%, Vibiznews reports.",
+    "Money supply figures are due on Wednesday. Trading volumes are expected to fall over Christmas and New Year."
+   ],
+   "body": [
+    "The rupiah begins the last full trading week before Christmas close to where it has sat since Bank Indonesia, the central bank, raised its policy rate to 6.25% on 16 December. Kontan, an Indonesian business daily, reports that the currency closed on Friday 18 December at 18,413 to the US dollar, a gain of 0.19% on the day. The central bank's daily reference rate, known as JISDOR, was 18,423.",
+    "Rahma Gafmi, a professor at Universitas Airlangga, an Indonesian university, told Kontan she expects a range of 18,370 to 18,460 today, turning around 18,400 to 18,420. For the week she gives 18,350 to 18,500, the same band this briefing reported yesterday.",
+    "Her reasons for caution are seasonal as much as global. Companies buy dollars before the year ends to pay for imports, send profits abroad and meet foreign-currency debts. At the same time fewer banks and funds are trading during the Christmas and New Year period, known in Indonesia as Nataru, so each order moves the price more. Abroad, she points to interest rates staying high in the United States and a rate rise by the European Central Bank to 2.75%.",
+    "Vibiznews, an Indonesian market commentary site, gives a slightly different weekly close of 18,405, five points weaker on the week. It puts the levels to watch at 18,445 and 18,500 on the weak side and 18,283 on the strong side. The yield on ten-year government bonds ended the week at 8.135%. The Jakarta share index was almost unchanged over the week at 5,191. Neither article links an official source for its figures."
+   ],
+   "deeper": [
+    {
+     "title": "Why thin markets matter for hedging",
+     "body": [
+      "A thin market is one with few buyers and sellers. Prices in it are less reliable, and the gap between the price to buy and the price to sell widens.",
+      "For anyone who collects rupiah and owes dollars, that has a practical consequence. A conversion or a hedge adjustment done in the last ten days of December can cost more than the same trade in mid-month, for no reason other than the calendar. A single large corporate order can also push the rate through a level that would normally hold.",
+      "The seasonal demand Ms Gafmi describes runs one way: more buyers of dollars than sellers. That leans against the support the rate rise gave the rupiah. The policy rate is now 6.25%, and the currency has barely moved since the rise.",
+      "Neither source gives trading volumes, so how thin the market is cannot be stated in figures."
+     ]
+    }
+   ],
+   "counter": "A quiet week can as easily be an uneventful one. Vibiznews, whose close differs from Kontan's by eight points, shows the rupiah essentially flat over a week that included a rate rise. With no central bank meeting and little local data before January, the range may simply hold.",
+   "watch": [
+    "Indonesia's money supply figures, due on Wednesday 23 December.",
+    "Whether the rupiah holds inside 18,350 to 18,500 through the last trading days of the year.",
+    "Bank Indonesia's first policy meeting of 2027, in January."
+   ],
+   "soWhat": "If a rupiah-to-dollar conversion or hedge roll falls between now and the first week of January, ask the dealing desk what spread to expect and whether the date can move. Timing matters more than direction this week.",
+   "sources": [
+    {
+     "title": "Simak proyeksi dan sentimen pergerakan rupiah untuk hari ini (21/12)",
+     "publisher": "Kontan",
+     "url": "https://investasi.kontan.co.id/news/simak-proyeksi-dan-sentimen-pergerakan-rupiah-untuk-hari-ini-2112"
+    },
+    {
+     "title": "BI Rate dinaikkan, volume pasar akan berkurang: domestic market outlook, 21-24 December 2026",
+     "publisher": "Vibiznews",
+     "url": "https://vibiznews.com/index.php/2026/12/20/bi-rate-dinaikkan-volume-pasar-akan-berkurang-domestic-market-outlook-21-24-december-2026/"
+    }
+   ],
+   "background": [
+    {
+     "name": "Bank Indonesia",
+     "about": "Indonesia's central bank. It sets the policy interest rate, raised to 6.25% on 16 December in the fifth increase of this cycle, and manages the rupiah. Its rate decisions drive what Indonesian lenders pay for funds and what foreign investors earn for holding rupiah.",
+     "source": {
+      "publisher": "Kontan",
+      "url": "https://investasi.kontan.co.id/news/simak-proyeksi-dan-sentimen-pergerakan-rupiah-untuk-hari-ini-2112"
+     }
+    },
+    {
+     "name": "JISDOR",
+     "about": "Bank Indonesia's daily reference exchange rate for the rupiah against the dollar, calculated from actual trades between banks. Contracts and hedges often settle against it, so it matters more to a deal document than the closing price quoted in the news."
+    },
+    {
+     "name": "Rahma Gafmi",
+     "about": "A professor at Universitas Airlangga, an Indonesian university, quoted by Kontan on the rupiah's outlook. Her ranges are one academic's view, not a market consensus."
+    },
+    {
+     "name": "Nataru",
+     "about": "Indonesian shorthand for Natal dan Tahun Baru, the Christmas and New Year holiday period. Consumer spending and borrowing rise, while trading in financial markets thins. Regulators and lenders treat it as a season with its own risks."
+    }
+   ]
+  },
+  {
+   "id": "indonesia-pay-later-growth-slows-to-25-7-pct",
+   "time": "07:00",
+   "kind": "story",
+   "section": "market",
+   "headline": "Indonesia: pay-later growth slows to 25.7%",
+   "dek": "Finance companies' pay-later lending is still growing fast but lost pace in October as bad loans edged up, and the regulator wants limits tied to ability to pay.",
+   "number": {
+    "value": "25.7%",
+    "caption": "Year-on-year growth in pay-later lending by Indonesian finance companies in October 2026, to Rp13.64 trillion. In September it was 31.35%. OJK figures, reported by Kontan.",
+    "source": {
+     "publisher": "Kontan",
+     "url": "https://keuangan.kontan.co.id/news/nataru-dongkrak-paylater-ojk-ingatkan-multifinance-jaga-risiko-kredit"
+    }
+   },
+   "keyPoints": [
+    "Pay-later lending by Indonesian finance companies reached Rp13.64 trillion in October, up 25.70% on a year earlier.",
+    "Growth was 31.35% in September, so the pace fell by more than five points in a month.",
+    "Bad loans on this lending rose to 3.23% in October from 3.12% in September.",
+    "OJK told lenders to set limits by ability to repay and to strengthen credit scoring before the holiday season.",
+    "Kredivo, a large pay-later provider, says it has tightened who it approves and monitors risk daily."
+   ],
+   "body": [
+    "Pay-later credit from Indonesia's finance companies is still expanding quickly, but October's figures show the first clear loss of pace alongside a rise in bad loans. Kontan, an Indonesian business daily, reported the numbers on Wednesday 16 December from written answers by OJK, the financial services authority. This briefing noted the bad-loan figure on 16 December; the growth figures and the industry response are new here.",
+    "Outstanding pay-later financing by finance companies, known locally as multifinance, stood at Rp13.64 trillion in October. That is 25.70% more than a year earlier. In September the total was Rp13.54 trillion and annual growth was 31.35%. The book grew by only about Rp0.1 trillion in the month.",
+    "Loan quality slipped at the same time. Non-performing financing, the share of loans in serious arrears, was 3.23% in October against 3.12% in September. That is still well below the 5.93% recorded for the separate online lending industry.",
+    "Agusman, the OJK executive who supervises finance companies, said the Christmas and New Year season could lift pay-later borrowing, mostly for consumption. He asked firms to set credit limits according to borrowers' ability to repay and to strengthen credit scoring and payment monitoring. He warned of over-indebtedness. OJK nevertheless expects pay-later to keep growing in 2027, helped by partnerships with digital platforms and by alternative credit scoring.",
+    "Kredivo, one of the largest providers, gave its side at a media event on 14 December. Indina Andamari, its chief marketing officer, said the company wants to grow over the holidays while managing risk. It has tightened its criteria, approves only lower-risk customers and checks risk daily. She said its bad-loan ratio is below 5% and that new users rose on the previous month, without giving figures."
+   ],
+   "deeper": [
+    {
+     "title": "Reading a slowdown and a rise together",
+     "body": [
+      "Slower growth and higher bad loans in the same month can mean two different things, and the figures given do not settle which.",
+      "One reading is healthy. Lenders tightened, as Kredivo says it did. Fewer new loans were made, so the book grew less. The bad-loan ratio rose partly because of arithmetic: when a book stops growing fast, older loans that have gone bad are no longer diluted by a flood of fresh ones.",
+      "The other reading is less comfortable. Borrowers are under strain, so more loans are going bad, and lenders are pulling back in response. The labour ministry counted 80,801 layoffs from January to November, and OJK has said layoffs can reduce some borrowers' ability to pay.",
+      "Telling them apart needs figures that are not in the report: bad loans by the month in which loans were made, and how many applications are being declined. A pool of pay-later loans made in a tightening phase should perform better than one made before it, which is why origination date matters more than the headline ratio."
+     ]
+    }
+   ],
+   "watch": [
+    "OJK's November figures for pay-later lending and bad loans, expected in January.",
+    "Whether holiday-season lending in December lifts growth again, and what the bad-loan ratio does two to three months later."
+   ],
+   "ask": [
+    "For pay-later pools we see, how do arrears compare between loans made before and after lenders tightened in the autumn?",
+    "What share of pay-later borrowers also hold an online loan from another lender?"
+   ],
+   "soWhat": "Do not read 3.23% as the risk in a pool. Ask for arrears by month of origination, and for approval rates over the same months. Loans written in the December holiday rush are the ones to follow most closely in the first quarter.",
+   "sources": [
+    {
+     "title": "Nataru dongkrak paylater, OJK ingatkan multifinance jaga risiko kredit",
+     "publisher": "Kontan",
+     "url": "https://keuangan.kontan.co.id/news/nataru-dongkrak-paylater-ojk-ingatkan-multifinance-jaga-risiko-kredit"
+    },
+    {
+     "title": "OJK minta fintech lending waspadai kemampuan bayar peminjam yang kena PHK",
+     "publisher": "Literasi Hukum",
+     "url": "https://literasihukum.com/berita/ojk-fintech-lending-kemampuan-bayar-peminjam-phk"
+    }
+   ],
+   "background": [
+    {
+     "name": "OJK",
+     "about": "Otoritas Jasa Keuangan, Indonesia's financial services authority. It licenses and supervises banks, finance companies and online lenders and publishes their monthly figures. Its guidance on credit limits and scoring sets the conditions under which consumer loans are made."
+    },
+    {
+     "name": "Multifinance",
+     "about": "The Indonesian term for licensed finance companies that are not banks. They fund vehicles, goods and, increasingly, pay-later credit. Their pay-later book of Rp13.64 trillion is small beside online lending's Rp106 trillion but is growing faster.",
+     "source": {
+      "publisher": "Kontan",
+      "url": "https://keuangan.kontan.co.id/news/nataru-dongkrak-paylater-ojk-ingatkan-multifinance-jaga-risiko-kredit"
+     }
+    },
+    {
+     "name": "Kredivo",
+     "about": "One of Indonesia's largest pay-later providers, offering credit at online and physical shops through an app. Its statements on tightening approval are the company's own and came without figures."
+    },
+    {
+     "name": "Non-performing financing",
+     "about": "The share of a finance company's loans that are in serious arrears, usually more than 90 days late. It is the finance-company equivalent of a bank's bad-loan ratio. At 3.23% for pay-later it is rising but below the 5% level regulators treat as a warning.",
+     "source": {
+      "publisher": "Kontan",
+      "url": "https://keuangan.kontan.co.id/news/nataru-dongkrak-paylater-ojk-ingatkan-multifinance-jaga-risiko-kredit"
+     }
+    }
+   ]
+  },
+  {
+   "id": "india-bank-bond-plan-lifts-non-bank-costs",
+   "time": "07:00",
+   "kind": "story",
+   "section": "market",
+   "headline": "India: bank bond plan lifts non-bank costs",
+   "dek": "A central bank proposal to let banks sell bonds for any purpose from April would put them in competition with non-bank lenders for the same investors.",
+   "keyPoints": [
+    "India's central bank proposed on 4 December that banks may issue general-purpose bonds from 1 April 2027.",
+    "Bank of Baroda economists estimate banks could raise about Rs 7.9 trillion, a quarter of their core capital.",
+    "They warn the extra supply could raise borrowing costs for non-bank lenders and companies.",
+    "One-year bonds of top-rated non-bank lenders yielded 8.68% on 4 December, against 8.50% for state-owned financial institutions.",
+    "One site reports spreads have already widened by 25 to 30 basis points. We could not confirm that elsewhere."
+   ],
+   "body": [
+    "The Reserve Bank of India, the central bank, wants to let banks borrow in the bond market much as companies do. Non-bank lenders, which depend on that market, may pay for it.",
+    "The governor, Sanjay Malhotra, announced the plan on 4 December alongside the month's interest rate decision. According to Current Affairs Pulse, an Indian study site that summarised the drafts, banks could issue general-purpose bonds from 1 April 2027. The bonds would be in rupees, unsecured, with a maturity of more than one year, and sold only to large institutions. Until now Indian banks could issue long-term bonds only for infrastructure and affordable housing. The minimum maturity of those would also fall from seven years to five.",
+    "The Deccan Chronicle, an Indian daily, reported on 10 December an estimate by Aditi Gupta and Dipanwita Mazumdar, economists at Bank of Baroda, a large state-owned bank. Banks could issue up to a quarter of their core capital. That capital totalled Rs 31.7 lakh crore in March 2026, giving room for about Rs 7.9 lakh crore, or Rs 7.9 trillion. They flagged the side effect: more bank bonds means more competition for the same investors, which could push up costs for non-bank lenders and companies.",
+    "The gap is already visible. On 4 December, one-year bonds of top-rated non-bank lenders yielded 8.68%, against 8.50% for state-owned financial institutions and 8.51% for companies.",
+    "Ajay Manglunia, head of fixed income at Capri Global Capital, an Indian finance company, told the paper that pricing will be set by supply and demand, and could be lower than feared if few banks issue.",
+    "A later report, from IUX24 on 18 December, says Akshay Naik, who runs debt capital markets for Citi in India, sees $7 billion to $9 billion of issuance in a full year and that non-bank lenders' spreads have widened by 25 to 30 basis points in anticipation. IUX24 describes its content as AI-powered, and we found the figures nowhere else. It says comments on the drafts close on 25 December."
+   ],
+   "deeper": [
+    {
+     "title": "Why non-bank lenders are exposed",
+     "body": [
+      "A non-bank lender cannot take deposits. It funds its loans by borrowing from banks and by selling bonds to insurers, pension funds and mutual funds.",
+      "Those investors have limits on how much they may hold of any one borrower and any one sector. Vidya Iyer, head of fixed income at ICICI Prudential Life Insurance, is quoted by IUX24 as saying high-quality bank bonds would be welcome for diversification, and that this may limit what is allocated to existing non-bank issuers. A fund that buys a bank's bond has less room, and less need, for a non-bank lender's.",
+      "The effect would fall hardest on the weaker names. A top-rated lender owned by a large group will still find buyers at a slightly higher price. A mid-sized consumer lender may find the price rises more, or that buyers want shorter terms.",
+      "That matters for securitisation in an indirect way. When bonds get dearer, selling loan pools becomes relatively more attractive as a source of funds. The sources do not make this point; it follows from how these lenders fund themselves."
+     ]
+    },
+    {
+     "title": "What is not yet settled",
+     "body": [
+      "The treatment that decides the economics is still open. Banks must normally hold reserves against money they raise. The Deccan Chronicle says the new bonds would be exempt from one such requirement and get a lower rate on another. Current Affairs Pulse says the reserve treatment will be set in the final rules. We could not read the central bank's draft to resolve this.",
+      "If the bonds escape reserve requirements, they are cheap money for banks and issuance will be heavy. If not, some reports cited by the Deccan Chronicle suggest banks would pay 8% or more, 50 to 90 basis points above what they pay on term deposits, and many would not bother.",
+      "The size estimate is a ceiling. An unnamed banking analyst told the paper that smaller banks short of cheap deposits would gain most, and that the largest state bank may not hurry."
+     ]
+    }
+   ],
+   "counter": "The harm to non-bank lenders is a forecast, and the only figure put on it comes from a single AI-generated report. Mr Manglunia's point stands against it: nobody knows the price until banks issue. Banks are also the largest lenders to non-bank lenders, so a bank that raises cheaper long-term money may pass some of it on.",
+   "watch": [
+    "The close of comments on the drafts, reported as 25 December, and the final rules before 1 April 2027.",
+    "Whether the final rules exempt the bonds from reserve requirements, which decides how much banks issue.",
+    "Yields on top-rated non-bank lenders' bonds against bank and state-owned issuers through the first quarter."
+   ],
+   "ask": [
+    "How much of an Indian originator's funding comes from bonds, and when does it next need to refinance?",
+    "Has the originator seen its bond pricing move since 4 December?"
+   ],
+   "soWhat": "When assessing an Indian non-bank originator, look at how it funds itself. One that relies on the bond market faces a new competitor for investors from April. That raises its cost and, for the stronger ones, its interest in selling loan pools.",
+   "sources": [
+    {
+     "title": "Banks could raise Rs 7.9 lakh crore via general purpose bonds, but NBFCs may pay more",
+     "publisher": "Deccan Chronicle",
+     "url": "https://www.deccanchronicle.com/business/economics/banks-could-raise-rs-79-lakh-crore-via-general-purpose-bonds-but-nbfcs-may-pay-more-2012684"
+    },
+    {
+     "title": "RBI proposes general-purpose bonds for banks; framework to start 1 April 2027",
+     "publisher": "Current Affairs Pulse",
+     "url": "https://currentaffairspulse.com/article/2026-12-04-rbi-draft-framework-general-purpose-bonds-banks"
+    },
+    {
+     "title": "India's NBFCs face higher debt costs under RBI plan",
+     "publisher": "IUX24",
+     "url": "https://www.iux24.com/news/indias-non-bank-lenders-face-rising-debt-costs-as-rbi-proposal-paves-way-for-billions-in-new-bank-bonds-20261218/"
+    }
+   ],
+   "background": [
+    {
+     "name": "Reserve Bank of India",
+     "about": "India's central bank and the regulator of both banks and non-bank lenders. It sets interest rates and writes the rules on how lenders may raise money. A change to bank funding rules reaches every lender that competes for the same investors."
+    },
+    {
+     "name": "NBFC",
+     "about": "A non-banking financial company: an Indian lender that makes loans but cannot take ordinary deposits. NBFCs provide much of India's consumer, vehicle and small-business credit and are the main originators of securitised loan pools there."
+    },
+    {
+     "name": "Bank of Baroda",
+     "about": "One of India's largest state-owned banks. Its economics team publishes widely quoted research. The Rs 7.9 lakh crore estimate is its calculation from a 25% cap on Rs 31.7 lakh crore of bank core capital.",
+     "source": {
+      "publisher": "Deccan Chronicle",
+      "url": "https://www.deccanchronicle.com/business/economics/banks-could-raise-rs-79-lakh-crore-via-general-purpose-bonds-but-nbfcs-may-pay-more-2012684"
+     }
+    },
+    {
+     "name": "Lakh crore",
+     "about": "Indian number terms. A lakh is 100,000 and a crore is 10 million, so one lakh crore is one trillion. Rs 7.9 lakh crore is Rs 7.9 trillion. Indian financial reporting uses these units almost exclusively."
+    },
+    {
+     "name": "IUX24",
+     "about": "A financial news site that describes its content as AI-powered and carries no named reporter. Its report is the only source we found for Citi's issuance forecast and the widening of spreads, so treat both as unconfirmed.",
+     "source": {
+      "publisher": "IUX24",
+      "url": "https://www.iux24.com/news/indias-non-bank-lenders-face-rising-debt-costs-as-rbi-proposal-paves-way-for-billions-in-new-bank-bonds-20261218/"
+     }
+    }
+   ]
+  },
+  {
+   "id": "india-mobikwik-adds-a-lender-plans-its-own",
+   "time": "07:00",
+   "kind": "story",
+   "section": "market",
+   "headline": "India: MobiKwik adds a lender, plans its own",
+   "dek": "The payments app will offer personal loans from HDB Financial Services and expects its own newly licensed lending arm to start within six months.",
+   "keyPoints": [
+    "MobiKwik, an Indian payments app, announced on 20 December that HDB Financial Services will lend to its users.",
+    "Loans are for salaried people aged 21 to 50 earning more than Rs 15,000 a month, for six to 18 months.",
+    "More than 75% of MobiKwik's loan disbursals come from outside India's biggest cities.",
+    "MobiKwik's own lending subsidiary received a central bank licence in November and plans to begin co-lending within three to six months.",
+    "Loan sizes, interest rates and the commercial terms between the two firms are not disclosed."
+   ],
+   "body": [
+    "MobiKwik, an Indian digital payments company, said on Sunday 20 December that it has added HDB Financial Services, a large non-bank lender, as a source of personal loans for its users. India Blooms, an Indian news service, reported the announcement. It links no press release, and we did not find one.",
+    "The product is a small personal loan arranged entirely in the app. It is open to salaried people aged 21 to 50 who earn more than Rs 15,000 a month, and runs for six to 18 months. Approval uses credit bureau records together with the companies' own risk models, and the money is paid out within minutes, the report says. HDB Financial Services makes the loan and carries it; MobiKwik finds the customer.",
+    "The fit is geographic. More than 75% of MobiKwik's loan disbursals already come from smaller cities and towns. HDB Financial Services has 1,701 branches in 1,156 cities and towns, and more than 80% of them are outside India's 20 largest cities. Bipin Preet Singh, MobiKwik's co-founder and chief executive, and Venkata Swamy, chief digital and marketing officer at HDB Financial Services, both presented the deal as a way to reach borrowers there.",
+    "HDB Financial Services becomes one of 12 lenders working with MobiKwik. The more significant line is about what comes next. MobiKwik Financial Services, a subsidiary, received registration from the Reserve Bank of India, the central bank, in November to operate as a non-bank lender. Over the next three to six months it plans to start lending through co-lending, in which it and a bank or another lender each fund part of the same loan. The report says the relationship with HDB Financial Services could extend to that."
+   ],
+   "deeper": [
+    {
+     "title": "From finding borrowers to funding them",
+     "body": [
+      "There are three positions a consumer app can take in lending, and MobiKwik is moving from the first towards the second.",
+      "In the first, the app only distributes. It shows a partner's loan to its users and earns a fee. It holds no loans and takes no credit risk. This is what the HDB Financial Services arrangement is.",
+      "In the second, co-lending, the app's own licensed lender funds a slice of each loan next to a bank or larger lender. It now has loans on its balance sheet and losses of its own, and needs capital and funding to match. The report calls MobiKwik's planned model asset-light, meaning its share would be the smaller one.",
+      "In the third, the app's lender funds whole loans and then needs wholesale money: bank lines, bonds or sales of loan pools.",
+      "Each step raises earnings per loan and exposure together. The report does not say what share MobiKwik's lender would fund, how much capital it has, or how losses are split with its partners today."
+     ]
+    }
+   ],
+   "watch": [
+    "The start of lending by MobiKwik Financial Services, which the company expects within three to six months.",
+    "Whether MobiKwik discloses loan volumes and loss rates by partner in its quarterly results."
+   ],
+   "ask": [
+    "When an app-based originator moves into co-lending, how are losses and collections split between the partners?",
+    "Do the originator's 12 lending partners share a view of the same borrower, or approve independently?"
+   ],
+   "soWhat": "An originator that works with 12 lenders and is about to become one itself is a pattern to recognise across the region. When such a firm appears as a seller of loans, establish which loans it funded itself, which it only sourced, and whose underwriting rules applied to each.",
+   "sources": [
+    {
+     "title": "Need a personal loan? MobiKwik partners with HDB Financial Services to expand credit access",
+     "publisher": "India Blooms",
+     "url": "https://indiablooms.com/finance/need-a-personal-loan-mobikwik-partners-with-hdb-financial-services-to-expand-credit-access/details"
+    }
+   ],
+   "background": [
+    {
+     "name": "MobiKwik",
+     "about": "An Indian digital payments company whose app offers a wallet, bill payments and credit products. It distributes loans from 12 partner lenders and obtained its own non-bank lending licence in November 2026.",
+     "source": {
+      "publisher": "India Blooms",
+      "url": "https://indiablooms.com/finance/need-a-personal-loan-mobikwik-partners-with-hdb-financial-services-to-expand-credit-access/details"
+     }
+    },
+    {
+     "name": "HDB Financial Services",
+     "about": "A large Indian non-bank lender offering consumer, vehicle and business loans through 1,701 branches in 1,156 cities and towns, most of them outside the largest cities. It is the lender of record in this arrangement.",
+     "source": {
+      "publisher": "India Blooms",
+      "url": "https://indiablooms.com/finance/need-a-personal-loan-mobikwik-partners-with-hdb-financial-services-to-expand-credit-access/details"
+     }
+    },
+    {
+     "name": "Co-lending",
+     "about": "An Indian arrangement in which two regulated lenders each fund an agreed share of the same loan and share its risk in proportion. It lets a small lender with customers work with a larger one with cheap money. Central bank rules govern how the shares and duties are split."
+    }
+   ]
+  },
+  {
+   "id": "when-an-outside-agent-knocks",
+   "time": "07:00",
+   "kind": "deepdive",
+   "headline": "When an outside agent knocks",
+   "dek": "Tenth in the series on running agents in production. Earlier lessons covered your own agents: what they may see, do and report. Today's lead is about someone else's. A customer, an investor or a counterparty sends their AI assistant to your portal, and your system has to decide what to do with it. HSBC's answer is to keep it out for now. This lesson sets out what would have to be in place to let it in.",
+   "steps": [
+    {
+     "title": "Choose the door",
+     "body": "An outside agent can reach you in two ways. It can log in as the person, with their password, and click through the screens built for people. Or it can use a connection you built for software, with its own credentials. The first is called screen scraping and you cannot see it happening: the system records an ordinary login. The second is visible and can be limited. So the first decision is which door exists. Take an investor portal that publishes monthly pool reports. If an investor's assistant logs in with the investor's password, your logs say the investor read the report at 3am, forty times. If it comes through an approved connection, the logs say an agent acting for that investor fetched it once. Without a door of your own, the choice is made for you, and it is the invisible one."
+    },
+    {
+     "title": "Know who is knocking",
+     "body": "An approved connection lets you ask two questions a login never answers. Which agent is this, and for whom is it acting? The agent should carry an identity of its own, issued when it was registered, separate from the person's. The banks' draft principles of 8 December ask for exactly this: every agent, user and action identifiable. Say a borrower's assistant contacts a servicer to ask for a payoff figure. With separate identities the servicer knows it is talking to a named assistant product, registered by this borrower on a known date. It can apply rules to that product, such as never reading out full account numbers to it. Without this, the servicer treats software as the borrower, and a fraudster's script that has the borrower's details looks the same as the borrower's own assistant."
+    },
+    {
+     "title": "Read the mandate",
+     "body": "Identity says who. A mandate says what they may do. When a person lets an agent act for them, that permission needs a recorded shape: which actions, on which accounts, up to what amount, until what date, and how to withdraw it. Lawyers call this delegated authority, and it is one of the six things HSBC says need common rules. Consider an originator whose assistant uploads the daily loan file to a funding platform. The mandate might read: may upload files and read validation results; may not change bank details or request a drawdown; expires in 90 days. When the assistant then tries to edit the settlement account, the system refuses, and the refusal rests on a record the originator agreed to. Without a mandate, every dispute becomes an argument about what the person meant to allow."
+    },
+    {
+     "title": "Match the check to the action",
+     "body": "Not every action deserves the same caution. Reading a published report is low risk. Changing a contact address is higher. Moving money or changing where money goes is the highest. The controls a US law firm listed this month follow that scale: read-only connections for information, an extra identity check before a sensitive step, the person's own consent for each payment, and limits on how much or how often an agent may act in a period. Suppose a borrower's assistant asks to move a due date, which the servicer allows once a year. The system lets the assistant ask, then sends the borrower a confirmation on their phone before anything changes. The assistant did the tedious part; the person made the decision. Without graded checks you must choose between blocking everything and trusting everything."
+    },
+    {
+     "title": "Keep the record, settle who pays",
+     "body": "When something goes wrong, two things decide the outcome: what the record shows and what the terms say. The record needs the agent's identity, the mandate in force, the instruction received and what the system did, kept where it cannot be altered. The terms need to say who bears the loss when an agent acts within its mandate but against the person's wishes, and when it acts outside it. US banks have written terms that put the loss on the customer. Regulators there are questioning whether that holds. Take a payment instruction that an investor's assistant sent to the wrong account. With a record, you can show the instruction, the mandate and the confirmation. Without one, you have a valid login and a customer who says they never asked for it."
+    },
+    {
+     "title": "Be able to stop one agent",
+     "body": "You need a way to suspend a single agent, or a whole agent product, without locking out the people behind it. Agents fail in batches. A fault in one assistant product can produce thousands of wrong requests in an hour, from customers who have done nothing unusual. Suppose a popular assistant starts submitting duplicate hardship requests to a servicer. The right response is to pause that product's connection, tell its users why, and leave their ordinary logins working. One caution from the lawyers: tools that help people with disabilities use websites can look like agents, and a crude block will catch them. Without a targeted stop, the only options are to let the fault run or to shut the portal."
+    }
+   ],
+   "pitfalls": [
+    {
+     "title": "Treating a login as the person",
+     "body": "A correct password proves someone knew the password. Systems built on that assumption cannot tell a customer from their assistant, or from a script holding stolen details."
+    },
+    {
+     "title": "One blanket permission",
+     "body": "A customer ticks a box allowing an agent to 'manage my account'. Months later it changes a bank detail. A mandate without scope, limit or expiry protects nobody when the dispute arrives."
+    },
+    {
+     "title": "Blocking without a path",
+     "body": "Keeping agents out is a fair first step. Left there, customers hand over passwords anyway, and the traffic arrives through the door you cannot see."
+    },
+    {
+     "title": "Terms nobody tested",
+     "body": "A clause making the customer liable for their agent may not survive a regulator or a court. Write the control first and the clause second."
+    },
+    {
+     "title": "Catching accessibility tools",
+     "body": "Screen readers and form-filling aids automate a browser too. A block aimed at agents that stops them creates a different complaint."
+    }
+   ],
+   "forRequirements": [
+    "The system provides a dedicated connection for third-party agents and detects and reports automated use of the ordinary user login.",
+    "Every third-party agent has its own registered identity, linked to the person it acts for; each request is logged with both.",
+    "A person's grant of authority to an agent is recorded with scope, limits, expiry and a way to withdraw it, and requests outside it are refused.",
+    "Actions are graded: read-only by default; changes to account details and any payment instruction require the person's own confirmation through a separate channel.",
+    "Limits apply per agent on the number and value of actions in a period, and an individual agent or agent product can be suspended without affecting the person's own access.",
+    "The terms of use state who bears loss from agent actions inside and outside the recorded authority, and are reviewed by legal before launch."
+   ],
+   "example": {
+    "rows": [
+     {
+      "actor": "Person",
+      "text": "An investor registers their AI assistant on the portal: may read reports, valid for 90 days."
+     },
+     {
+      "actor": "Harness",
+      "text": "Issues the assistant its own credential, linked to the investor, and stores the mandate."
+     },
+     {
+      "actor": "Tool",
+      "text": "The assistant fetches the November pool report through the agent connection. Logged under both identities."
+     },
+     {
+      "actor": "Tool",
+      "text": "The assistant then asks to update the investor's bank account for distributions."
+     },
+     {
+      "actor": "Harness",
+      "text": "Outside the mandate: read-only. Request refused and the investor is notified.",
+      "state": "held"
+     },
+     {
+      "actor": "Person",
+      "text": "The investor confirms they did not ask for it. Their assistant had misread an email."
+     },
+     {
+      "actor": "Harness",
+      "text": "Record kept: agent, mandate, request, refusal, notice. No change was made to the account.",
+      "state": "done"
+     }
+    ]
+   },
+   "quiz": {
+    "question": "A customer's AI assistant logs in to your portal with the customer's own password. What can your system reliably tell?",
+    "options": [
+     "That the customer authorised whatever the assistant does",
+     "That an assistant, not the customer, is acting",
+     "Only that someone or something presented the right password",
+     "Which assistant product is being used"
+    ],
+    "answer": 2,
+    "explanation": "A password login carries no information about who or what typed it, or what they were allowed to do. That is why screen scraping is invisible, and why an approved connection with a separate agent identity and a recorded mandate is needed before any of the other answers can be true."
+   },
+   "further": [
+    {
+     "title": "Principles for AI agents accessing customers' bank accounts",
+     "publisher": "Bank Policy Institute",
+     "url": "https://bpi.com/principles-for-ai-agents-accessing-customers-bank-accounts/",
+     "why": "The large US banks' seven conditions. The clearest short statement of what an institution wants before it lets an agent in."
+    },
+    {
+     "title": "Consumer AI agents in financial services: emerging regulatory focus",
+     "publisher": "Debevoise & Plimpton",
+     "url": "https://www.debevoise.com/insights/publications/2026/12/consumer-ai-agents-in-financial-services-emerging",
+     "why": "A law firm's list of the controls supervisors are starting to expect, with the laws that already apply."
+    },
+    {
+     "title": "HSBC blocks AI agents from accessing customer bank accounts",
+     "publisher": "FStech",
+     "url": "https://www.fstech.co.uk/fst/HSBC_Blocks_AI_Agents_From_Accessing_Customer_Bank_Accounts.php",
+     "why": "Today's lead: the six areas one large bank says need rules before it opens the door."
+    }
+   ]
+  },
+  {
+   "id": "screen-scraping",
+   "time": "07:00",
+   "kind": "plain",
+   "headline": "Screen scraping",
+   "jargon": "Credential-based access in which a third party authenticates as the end user and programmatically extracts data from, or drives, the human-facing interface in the absence of a dedicated API.",
+   "stair": "Software logs in as you and works the screens meant for a person, because nothing better exists.",
+   "simple": "You hand over your password. The program signs in, reads what you would read and clicks what you would click. To the website it looks exactly like you, which is the problem: the site cannot limit it, cannot tell it apart from a thief, and cannot say afterwards who did what.",
+   "analogy": "You give a courier the keys to your office and your staff pass so he can collect one file. He can now open every room, and the door log shows only your name. The alternative is a post room: a counter built for couriers, where each one signs in as himself, collects what he is entitled to and nothing else. Banks asking AI agents to stop scraping are asking them to use the post room.",
+   "background": [
+    {
+     "name": "Why it is in the news",
+     "about": "HSBC told customers on 16 December not to give AI agents their passwords or one-time codes, and US banks' draft principles say agents should not scrape customer screens. An agent using a customer's login is screen scraping under a new name."
+    }
+   ]
+  }
+ ]
+}

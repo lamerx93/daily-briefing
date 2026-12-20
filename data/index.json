@@ -1,6 +1,29 @@
 {
   "days": [
     {
+      "date": "2026-12-21",
+      "poster": [
+        "HSBC bars",
+        "the bots"
+      ],
+      "headline": "HSBC shuts outside AI agents out of accounts",
+      "ids": [
+        "hsbc-shuts-outside-ai-agents-out-of-accounts",
+        "anthropic-next-model-refuses-ai-research",
+        "meta-open-model-runs-on-one-graphics-card",
+        "a-code-map-instead-of-search",
+        "agents-that-train-small-models",
+        "raiffeisen-cut-agent-costs-81-pct",
+        "ai-callers-reach-us-call-centres",
+        "indonesia-rupiah-starts-a-thin-holiday-week",
+        "indonesia-pay-later-growth-slows-to-25-7-pct",
+        "india-bank-bond-plan-lifts-non-bank-costs",
+        "india-mobikwik-adds-a-lender-plans-its-own",
+        "when-an-outside-agent-knocks",
+        "screen-scraping"
+      ]
+    },
+    {
       "date": "2026-12-20",
       "poster": [
         "Humans lose",
