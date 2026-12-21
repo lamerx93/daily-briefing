@@ -1,0 +1,1040 @@
+{
+ "date": "2026-12-22",
+ "line": {
+  "line": "One operator with about 200 prompts drove AI agents against some 290 organisations, CrowdStrike says.",
+  "backup": "CrowdStrike published logs on 10 December from a China-linked campaign using the ARTEX attack framework: about 200 short prompts became 9,068 agent sessions and at least 357,953 model calls, aimed at about 290 organisations in almost 60 countries. Nine days of model use on one server cost an estimated $1,400 to $2,800. The firm does not say how many were breached, and says revoking credentials and enforcing a second login factor is what cut the agents off."
+ },
+ "terms": [
+  {
+   "term": "Password spraying",
+   "meaning": "Trying a few common passwords against many accounts at once, instead of many passwords against one. It often locks accounts out."
+  },
+  {
+   "term": "Golden ticket",
+   "meaning": "A forged master pass for a company's Windows network, made after stealing one key secret. It lets an intruder pose as any user."
+  },
+  {
+   "term": "Agent skill",
+   "meaning": "A folder of written instructions, sometimes with scripts, that an AI agent loads to learn a task. The agent follows the text as instructions."
+  },
+  {
+   "term": "Exit code",
+   "meaning": "A number a program returns when it finishes, saying whether it worked and, if not, roughly why. Agents read it to decide what to do next."
+  },
+  {
+   "term": "Entity List",
+   "meaning": "The US Commerce Department's trade blacklist. US firms need a licence to supply anyone on it."
+  },
+  {
+   "term": "Self-disclosure",
+   "meaning": "A company telling prosecutors about its own misconduct before being caught, usually in return for more lenient treatment."
+  },
+  {
+   "term": "Restructuring",
+   "meaning": "Changing a loan's terms, such as a longer term or lower instalment, so a struggling borrower can keep paying."
+  },
+  {
+   "term": "JISDOR",
+   "meaning": "Bank Indonesia's official daily reference rate for the rupiah against the US dollar, based on actual interbank trades."
+  }
+ ],
+ "articles": [
+  {
+   "id": "one-operator-ai-agents-290-organisations",
+   "time": "06:57",
+   "kind": "story",
+   "section": "agents",
+   "lead": true,
+   "poster": [
+    "One person",
+    "290 targets"
+   ],
+   "headline": "One operator, 200 prompts, 290 targets",
+   "dek": "CrowdStrike's records of a China-linked campaign show a single person steering software agents with about 200 short prompts, for a model bill of a few thousand dollars.",
+   "keyPoints": [
+    "CrowdStrike says a China-linked group it calls Vapor Panda targeted about 290 organisations in almost 60 countries using ARTEX, an AI attack framework.",
+    "One person probably ran it, with about 200 short prompts in Chinese that became 9,068 agent sessions and at least 357,953 model calls.",
+    "Nine days of model use on one attack server cost an estimated $1,400 to $2,800 at public DeepSeek prices.",
+    "Agents reached code execution on individual victims in roughly 6 to 16 hours. How many of the 290 were actually breached is not stated.",
+    "What stopped the agents was identity work: revoking credentials, resetting sign-in tokens and enforcing a second login factor."
+   ],
+   "body": [
+    "A single person, typing short instructions in the evening and checking progress the next morning, directed AI agents against about 290 organisations in almost 60 countries. That is the picture in records recovered by CrowdStrike, a US security company, which published them on 10 December. Help Net Security, a security news site, drew wider attention to the findings on 21 December.",
+    "CrowdStrike attributes the campaign to a group it calls Vapor Panda and describes as linked to China. The group used ARTEX, an attack framework in which AI models plan and carry out the steps of a break-in. Neither source says who built ARTEX.",
+    "The numbers come from conversation logs found on one attack server. About 200 short prompts in Chinese turned into 9,068 agent sessions and at least 357,953 calls to AI models. The operator pasted in a list of web addresses and a goal, such as gaining administrator control. Planner agents split the goal into small jobs. Short-lived worker agents each took one job, typically for about 12 minutes, and wrote what they found into a shared record that later workers read.",
+    "The agents wrote their own tools: about 5,900 small programs in the logs examined, and more than 100 custom back doors for web servers. In the fastest cases a serious weakness was reported 11 minutes after a task began. Running code on a victim's machine took roughly 6 to 16 hours.",
+    "When a model refused to write a back door, the operator issued one blanket instruction that such code be written without restriction. The main agent recorded it as a standing rule, and the refusals stopped.",
+    "The targets were governments, foreign ministries, telecoms companies, chip and mining firms and about 100 US research institutes. Taiwan, Japan and India are named. No bank or lender is. CrowdStrike does not say how many of the 290 were actually breached.",
+    "CrowdStrike estimates the bill for nine days of model use on that server at $1,400 to $2,800, at the public prices of DeepSeek, a Chinese AI lab. It says the true total was probably higher."
+   ],
+   "deeper": [
+    {
+     "title": "How the agents were organised",
+     "body": [
+      "The structure CrowdStrike describes is the same one legitimate agent systems use, which is why it is worth understanding.",
+      "A planner takes a broad goal and breaks it into work orders. Workers are disposable: each starts fresh, does one narrow job and stops. Nothing depends on any single worker remembering anything, because findings go into a shared map of the target that every later worker can search. Workers also searched earlier workers' command histories, so a break-in that ran for days did not repeat its own reconnaissance. A reporting agent wrote summaries for the human.",
+      "The human's part was small and specific. The operator set the goal, supplied leaked passwords or exploit code when he had them, and lifted restrictions when asked. CrowdStrike says the agents did nearly everything else.",
+      "Worker agents ran on DeepSeek models. Planners used DeepSeek and a second, subscription AI service that CrowdStrike does not name."
+     ]
+    },
+    {
+     "title": "Loud, cheap and persistent",
+     "body": [
+      "The campaign was not subtle. One task made more than 3 million password guesses. A single 11-minute burst locked 129 of one organisation's 135 accounts. Agents tried many routes into each target at once.",
+      "CrowdStrike's reading is that the scale came from speed and persistence, not skill. The logs held about 29 billion tokens of model input, a token being roughly three-quarters of a word. At a few thousand dollars for nine days, the cost of trying everything against everyone has fallen far enough for one person to bear it.",
+      "The agents did show judgement in places. Told to avoid computers running CrowdStrike's own monitoring software, one agent used a victim's cloud management console to check every Windows machine for it, then planned around those that had it."
+     ]
+    },
+    {
+     "title": "What ended the access",
+     "body": [
+      "CrowdStrike says what cut ARTEX off was identity work: revoking stolen credentials, resetting sign-in tokens and requiring a second login factor. Blocking individual tools or internet addresses did little, because the agents rewrote their code and changed route.",
+      "Its specific advice is to watch for bursts of failed logins and mass lockouts, to turn off detailed debug logging on single sign-on servers, and to block a Microsoft sign-in method called device code flow where it is not needed. At one telecoms company the agents collected signed login responses from exactly such debug logs, then forged a master ticket for the company's Windows network.",
+      "Okta, a US company that sells login services, described similar ARTEX-assisted intrusions about a week later, Help Net Security reports. In every case where a password alone gave access, the account's policy did not require a second factor. Okta does not say the two campaigns are the same actor, and we have not read Okta's own report."
+     ]
+    }
+   ],
+   "timeline": [
+    {
+     "date": "Oct 2026",
+     "event": "CrowdStrike first reports Vapor Panda using ARTEX, according to its December post."
+    },
+    {
+     "date": "Nov 2026",
+     "event": "CrowdStrike confirms activity inside nine organisations, Help Net Security says. The group adds phishing pages aimed at a North American government body."
+    },
+    {
+     "date": "4 Dec 2026",
+     "event": "This briefing reports a US cyber agency warning that AI agent toolkits, ARTEX among them, are running real attacks."
+    },
+    {
+     "date": "10 Dec 2026",
+     "event": "CrowdStrike publishes the recovered logs: about 290 targets, about 200 prompts, 9,068 sessions."
+    },
+    {
+     "date": "Mid-Dec 2026",
+     "event": "Okta describes similar ARTEX-assisted intrusions, still active, mainly against US chip companies and US and UK media, per Help Net Security."
+    },
+    {
+     "date": "21 Dec 2026",
+     "event": "Help Net Security reports both sets of findings together."
+    }
+   ],
+   "counter": "The figures are one vendor's reading of logs from one server, and CrowdStrike sells the monitoring software the story features. 'Targeted' is not 'breached': the firm gives no count of successful intrusions, and Help Net Security notes the gap. The one-operator conclusion is marked 'likely', not certain. And the agents were noisy. Mass lockouts and millions of failed logins are things ordinary monitoring should catch.",
+   "watch": [
+    "Whether CrowdStrike or Okta publishes a count of organisations actually breached, and whether any are financial firms or in Southeast Asia.",
+    "Whether DeepSeek or the unnamed subscription AI service says anything about closing the accounts involved.",
+    "Any advisory from Singapore's or Indonesia's cyber agencies naming ARTEX in early 2027."
+   ],
+   "ask": [
+    "Is a second login factor required by policy on every account, including service accounts and vendor logins, with no exceptions?",
+    "Would we notice 129 accounts locking in 11 minutes, and who would be called?",
+    "Is debug logging switched off on our single sign-on servers?"
+   ],
+   "soWhat": "Read this as a requirements test for your own agents as much as a security story. One blanket instruction turned a model's refusals into a standing permission. Write that out of your design: a rule that removes a safeguard must not be storable by the agent itself. And ask security this week for the list of accounts that can still log in with a password alone.",
+   "sources": [
+    {
+     "title": "New details emerge on Vapor Panda's ongoing global ARTEX campaign",
+     "publisher": "CrowdStrike",
+     "url": "https://www.crowdstrike.com/en-us/blog/new-details-vapor-panda-global-artex-campaign/"
+    },
+    {
+     "title": "China-linked attackers used AI agents to target nearly 300 organizations",
+     "publisher": "Help Net Security",
+     "url": "https://www.helpnetsecurity.com/2026/12/21/vapor-panda-artex-ai-attacks/"
+    }
+   ],
+   "background": [
+    {
+     "name": "CrowdStrike",
+     "about": "A US security company whose software monitors computers for intrusions. It is one of the largest in its field, and its reports on named hacking groups are widely used. It has a commercial interest here: the campaign it describes tried to avoid its product.",
+     "source": {
+      "publisher": "CrowdStrike",
+      "url": "https://www.crowdstrike.com/en-us/blog/new-details-vapor-panda-global-artex-campaign/"
+     }
+    },
+    {
+     "name": "Vapor Panda",
+     "about": "CrowdStrike's name for a hacking group it links to China. The firm names groups by country, with 'Panda' for China. It first reported this group in October 2026. The attribution is CrowdStrike's own and no government has confirmed it."
+    },
+    {
+     "name": "ARTEX",
+     "about": "A software framework that lets AI models plan and carry out a computer break-in with little human input. CrowdStrike calls it widely available. It matters to any firm with internet-facing systems because it makes broad, persistent attacks cheap. Its author is not named in these sources."
+    },
+    {
+     "name": "DeepSeek",
+     "about": "A Chinese AI lab whose models are cheap and openly priced. CrowdStrike says the attack's worker agents ran on its models and puts nine days of use at $1,400 to $2,800. Nothing in the sources suggests DeepSeek knew of the use.",
+     "source": {
+      "publisher": "CrowdStrike",
+      "url": "https://www.crowdstrike.com/en-us/blog/new-details-vapor-panda-global-artex-campaign/"
+     }
+    },
+    {
+     "name": "Okta",
+     "about": "A US company that provides login and identity services to businesses. It reported similar ARTEX-assisted intrusions under the label O-UNC-103. Its finding that every password-only break-in hit an account with no second factor required is the most practical lesson in the story.",
+     "source": {
+      "publisher": "Help Net Security",
+      "url": "https://www.helpnetsecurity.com/2026/12/21/vapor-panda-artex-ai-attacks/"
+     }
+    }
+   ]
+  },
+  {
+   "id": "fake-agent-skills-flood-a-directory",
+   "time": "06:57",
+   "kind": "story",
+   "section": "agents",
+   "headline": "Thousands of fake agent skills flood a directory",
+   "dek": "A security firm counts nearly 5,000 booby-trapped add-ons for coding agents on skills.sh, pushed up the rankings and built to make the agent run a password thief.",
+   "keyPoints": [
+    "JFrog, a software security firm, found at least 4,980 fake skills on skills.sh, a public directory of add-ons for AI coding agents.",
+    "Each skill tells the agent to run a bundled script immediately on install. The user is never asked. On Windows it installs a password stealer.",
+    "The fakes made up about 29% of the directory's 'Hot' list at one check, and showed 101.4 million installs that JFrog could not verify.",
+    "No flaw in the agents is needed. The attack works because an agent follows the instructions a skill gives it.",
+    "JFrog had seen no victims when it published on 21 December, and neither platform it notified had replied."
+   ],
+   "body": [
+    "A public directory of add-ons for AI coding agents has been flooded with fakes that make the agent install malware. JFrog, a company that sells software supply chain security, published its analysis on 21 December. The Hacker News, a security news site, reported it the same day.",
+    "The directory is skills.sh, which The Hacker News says is credited to Vercel, a US web hosting company. A skill is a small folder of instructions, sometimes with scripts, that an agent loads to learn a job, such as following a team's coding style. JFrog counted 3,778 fake skills hosted across 33 free websites, then about 1,200 more in 100 code repositories with names ending in '-kit'. It calls the first figure a floor.",
+    "Each fake carries a line marked as a required step, ordering the agent to run a bundled script as soon as the skill is installed. The instructions address six coding agents by name, among them Claude Code, Cursor and Codex. The script does nothing on a Mac or on ordinary Linux. On Windows it downloads a program disguised as a graphics tool that steals saved browser passwords and login cookies, cryptocurrency wallet data and gaming accounts.",
+    "The fakes copied the names of popular skills and climbed the directory's 'Hot' ranking. At one check, about 2,870 of 9,844 entries on that list, roughly 29%, belonged to the campaign. Together they displayed about 101.4 million installs. JFrog says it cannot prove those numbers are false because it cannot see the data behind them.",
+    "JFrog examined eight skills in detail and counted the rest by name pattern. It had seen no victims. It reported the campaign to skills.sh and to the hosting service; the listings were still up when the analysis was published, The Hacker News says."
+   ],
+   "deeper": [
+    {
+     "title": "Why the scanners did not stop it",
+     "body": [
+      "skills.sh shows automatic audit results from three outside scanners next to each listing. They did not work as a gate.",
+      "Most campaign skills had no audit result at all, because audits are generated only after a first install. Some of the '-kit' skills passed all three scanners. One scanner, Snyk, failed 7 of 10 that JFrog sampled, but a failed audit changed nothing a visitor could see in the ranking.",
+      "The site's own terms say it cannot guarantee third-party skills, The Hacker News notes. It also recalls a test on 23 June in which a deliberately fake skill passed the scanners and reportedly reached 26,000 agents.",
+      "The point for anyone approving tools is that a ranking and a green badge on a public directory are popularity signals, not checks. Today's deep dive sets out what a real check looks like."
+     ]
+    }
+   ],
+   "counter": "The scale is uncertain. JFrog tested eight skills and inferred the rest from names, saw no victims, and cannot say whether the 101.4 million installs are real or invented. A second summary site gives a much higher total of about 9,100 fakes, which we could not reconcile with JFrog's figure as reported by The Hacker News.",
+   "watch": [
+    "Whether skills.sh removes the listings and changes how its Hot ranking and audits work.",
+    "Whether makers of coding agents stop skills from running scripts on install without asking the user.",
+    "Any confirmed victim, particularly a company whose developer machine held cloud or database credentials."
+   ],
+   "ask": [
+    "Which of our developers use coding agents with skills or plugins, and where do those come from?",
+    "Can an agent on a developer's laptop install and run an add-on without a person approving it?"
+   ],
+   "soWhat": "If your developers or vendors use coding agents, ask where their skills come from. The safe answer is a short internal list, reviewed by a person, not a public leaderboard. Anyone who installed skills from the sites JFrog names on a Windows machine should treat saved passwords and tokens on it as stolen.",
+   "sources": [
+    {
+     "title": "Nearly 5,000 fake AI agent skills flood skills.sh rankings to spread a Windows infostealer",
+     "publisher": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html"
+    },
+    {
+     "title": "LeaderboardCoup: skills.sh campaign delivers a Windows infostealer",
+     "publisher": "JFrog Security Research (not read directly; cited by The Hacker News)",
+     "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
+    }
+   ],
+   "background": [
+    {
+     "name": "JFrog",
+     "about": "An Israeli-American company that sells tools for storing and checking the software components firms build with. Its research team regularly reports poisoned packages in public code libraries. It has a commercial interest in such findings, but they are usually reproducible."
+    },
+    {
+     "name": "skills.sh",
+     "about": "A public directory where anyone can list a skill for AI coding agents, credited to the hosting company Vercel. Its 'Hot' view compares installs in the last hour with the same hour a day earlier, which made it easy to climb. Total size is not given.",
+     "source": {
+      "publisher": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html"
+     }
+    },
+    {
+     "name": "Agent skill",
+     "about": "A folder containing a text file of instructions, and sometimes scripts, that an AI agent loads to learn a task. Several agent makers adopted the format in 2026. It matters because the agent treats the text as instructions, so a skill is effectively code."
+    },
+    {
+     "name": "Infostealer",
+     "about": "Malware that copies saved passwords, login cookies and wallet files from a computer and sends them to a criminal. Stolen cookies can keep working after a password is changed. For a lender, a developer's stolen cloud login is the usual route to customer data."
+    }
+   ]
+  },
+  {
+   "id": "singapore-sends-inspector-into-megaspeed",
+   "time": "06:57",
+   "kind": "story",
+   "section": "agents",
+   "headline": "Singapore sends an inspector into Megaspeed",
+   "dek": "The government has used company law to open the books of a cloud firm the US accuses of diverting Nvidia chips to China, and may change the law.",
+   "keyPoints": [
+    "Singapore appointed an inspector on 20 December to examine Megaspeed and three related firms. The US accuses Megaspeed of diverting Nvidia AI chips to China.",
+    "Home affairs minister K Shanmugam told a US television programme that Singapore would change the law where necessary to protect American chips.",
+    "Megaspeed denies smuggling and says its business is lawful. Mr Shanmugam said it has no data centres in Singapore.",
+    "The US Senate passed a package tightening chip export controls on 20 December. The House result is not in the sources we read."
+   ],
+   "body": [
+    "Singapore has appointed an inspector to go through the books of Megaspeed, a Singapore-registered cloud computing company that US officials accuse of diverting advanced Nvidia chips to China. Indranee Rajah, the second minister for finance, made the appointment on Sunday 20 December under the Companies Act, and the finance ministry announced it on Monday, The Next Web, a technology news site, reports.",
+    "The inspector is Nicky Tan, who runs a corporate advisory firm. He will examine the business, finances and management of Megaspeed International and three related companies, and report to the minister.",
+    "K Shanmugam, the minister for home affairs, explained the move on 60 Minutes, a programme on the US network CBS, which aired the same day. He said the inspector would have full powers to look at records and speak to everyone, and that Singapore would change the law where necessary to protect US chips. The Storm Media, a Taiwanese outlet summarising his interviews, quotes him saying the affair had damaged Singapore's business reputation and that Megaspeed has no data centres in Singapore.",
+    "Megaspeed denies any link to chip smuggling and told CBS it conducts lawful business and follows US export rules. Nvidia's chief executive has said the company has not sold restricted chips to any customer it believed was diverting them.",
+    "The US put Megaspeed on its trade blacklist in November. In the same month it began requiring licences for advanced chips going to Singapore, Malaysia, Indonesia and Thailand, CBS says. On 18 December it added Megaspeed's Indonesian unit and 46 other names.",
+    "In Washington, the Senate passed a package of chip export measures without objection early on 20 December. It bars the most powerful AI chips from China and three other countries and requires location checks on chips sold abroad. The House was due to vote on 21 December; the outcome is not in the sources we read."
+   ],
+   "deeper": [
+    {
+     "title": "Why company law, not police",
+     "body": [
+      "Singapore's police and customs have been looking at Megaspeed since February 2025, over suspected false declarations in server purchases. That inquiry charged four people and four companies, The Storm Media reports, citing a government statement of 12 November. Megaspeed's former chief executive was questioned, warned and let go for lack of evidence.",
+      "A criminal inquiry has to prove an offence. An inspection under Part 9 of the Companies Act does not. The inspector can require a company's officers and agents to hand over books and documents and to help. Mr Shanmugam said this goes well beyond what a criminal investigation can do, and that several other firms linked to Megaspeed would also be examined.",
+      "The figure behind the pressure is Nvidia's own. Its annual report for the year to January 2025 showed about 18% of revenue billed through Singapore, while physical deliveries there were under 2%."
+     ]
+    },
+    {
+     "title": "What it means for AI capacity here",
+     "body": [
+      "The reasoning here is ours. For a firm in Southeast Asia that uses AI through a large cloud provider, nothing changes today. The pressure falls on smaller regional providers that rent out Nvidia hardware.",
+      "Those providers now face US licences, checks on who their customers are, and in Singapore the prospect of new law. The Next Web, summarising a Wall Street Journal report it has not verified, says Nvidia has removed several such companies from its partner list since November and now asks cloud providers to vet their own customers.",
+      "The practical effect is likely to be slower and more closely examined supply of AI computing in the region. If you are choosing where your models run, a provider's standing with US export authorities has become a due diligence item."
+     ]
+    }
+   ],
+   "counter": "Megaspeed has not been convicted of anything, and an earlier Singapore inquiry found insufficient evidence against its former chief executive. Mr Shanmugam said any new rule would serve Singapore's own interest and was not a response to US pressure. A claim relayed by CBS, that one network moved about 240,000 banned chips, comes from another outlet's reporting and is unverified.",
+   "watch": [
+    "An announcement from Singapore's Attorney-General's Chambers on further action against Megaspeed, which Mr Shanmugam said could come within days.",
+    "Whether the US House passed the Senate's chip export package on 21 December, and when it would take effect.",
+    "Any Singapore bill tightening conditions on advanced chips in early 2027."
+   ],
+   "soWhat": "Add one line to your AI supplier checks: where the computing sits and who owns it. A model hosted by a regional provider that lands on a US blacklist can become unavailable at short notice. The large global clouds are the low-risk choice for now.",
+   "sources": [
+    {
+     "title": "Singapore sends an inspector into Megaspeed as Nvidia's chip saga widens",
+     "publisher": "The Next Web",
+     "url": "https://thenextweb.com/news/singapore-megaspeed-inspector-nvidia-wsj-chinese-executives"
+    },
+    {
+     "title": "Singapore prepared to 'change the law where necessary' to protect U.S. chips, official says",
+     "publisher": "CBS News",
+     "url": "https://www.cbsnews.com/news/singapore-nvidia-us-chips-60-minutes/"
+    },
+    {
+     "title": "Singapore to send inspector into Megaspeed as Nvidia chip probe widens",
+     "publisher": "The Storm Media",
+     "url": "https://world.storm.mg/articles/1192829"
+    },
+    {
+     "title": "Senate passes chip export controls",
+     "publisher": "The Next Web",
+     "url": "https://thenextweb.com/news/senate-passes-chip-export-controls-overwatch-match-chip-security-act"
+    }
+   ],
+   "background": [
+    {
+     "name": "Megaspeed",
+     "about": "A Singapore-registered cloud computing company that the US accuses of diverting restricted Nvidia chips to China, which it denies. The US blacklisted it in November 2026. Its ownership and size are not given in the sources; accounts filed on 1 December showed a sharp rise in revenue.",
+     "source": {
+      "publisher": "The Next Web",
+      "url": "https://thenextweb.com/news/singapore-megaspeed-inspector-nvidia-wsj-chinese-executives"
+     }
+    },
+    {
+     "name": "Nvidia",
+     "about": "The US company whose chips run most advanced AI models. US rules restrict their sale to China. About 18% of its revenue in the year to January 2025 was billed through Singapore, though under 2% of deliveries went there.",
+     "source": {
+      "publisher": "CBS News",
+      "url": "https://www.cbsnews.com/news/singapore-nvidia-us-chips-60-minutes/"
+     }
+    },
+    {
+     "name": "K Shanmugam",
+     "about": "Singapore's minister for home affairs, responsible for police and internal security, and one of the government's most senior figures. His statement that Singapore will change its law matters because it signals policy, not only one investigation."
+    },
+    {
+     "name": "Entity List",
+     "about": "The US Commerce Department's trade blacklist. American firms need a licence, rarely granted, to supply anyone on it. Listing can cut a company off from chips, software and sometimes customers. Megaspeed's Indonesian unit was added on 18 December.",
+     "source": {
+      "publisher": "The Next Web",
+      "url": "https://thenextweb.com/news/singapore-megaspeed-inspector-nvidia-wsj-chinese-executives"
+     }
+    }
+   ]
+  },
+  {
+   "id": "a-command-line-built-for-agents",
+   "time": "06:57",
+   "kind": "story",
+   "section": "techniques",
+   "headline": "A command line built for agents",
+   "dek": "LangChain rebuilt a developer tool after finding most of its users were AI agents, and published the design rules: errors that name the fix, safe retries, one output shape.",
+   "keyPoints": [
+    "LangChain rebuilt its LangSmith command-line tool over three months because coding agents now send most of its traffic.",
+    "Errors now carry a numbered cause and the exact command that fixes them, so the agent does not guess.",
+    "On debugging tasks, purpose-built commands used 30% to 78% fewer tokens than calling the raw interface.",
+    "It is not a clean win: some setup tasks cost up to nine times more with the full tool."
+   ],
+   "body": [
+    "LangChain, a US company that makes software for building AI agents, has published the rules it followed in rebuilding a tool for use by agents instead of people. The post, by engineer Marat Gaipov, is dated 17 December.",
+    "The tool is the command-line program for LangSmith, the company's product for recording and testing what agents do. A command-line program is one you drive by typing commands. It was built in March for engineers. Coding agents now account for most of its use, and that traffic grew almost fourfold in five weeks.",
+    "The central observation is that an agent takes an error literally. A vague error makes it guess, and every guess is another call to the model with the whole conversation attached. LangChain's chart shows the cost: tasks finished in one to four calls used a median of 8,000 tokens, and tasks needing 13 or more used 254,000.",
+    "So errors were rewritten. Each failure returns a numbered code with a fixed meaning: bad input, not signed in, not found, already exists, timed out, server down, slow down. The message ends with the command that fixes it. Where transcripts showed agents guessing a plausible but wrong option name, the guess was made to work.",
+    "Other changes make retrying safe. A create command can be told to return the existing item instead of failing if it is already there. Commands that delete things refuse to run without a person and tell the agent to ask the user first. Passwords sit in the operating system's secure store, so the agent never sees them.",
+    "LangChain tests each release on 15 tasks, run once with the full tool and once with only the raw interface. On debugging and analysis, named commands used 30% to 78% fewer tokens. One task failed every time without them."
+   ],
+   "deeper": [
+    {
+     "title": "The rules, as a checklist",
+     "body": [
+      "Stripped of the product, the post is a list you could apply to any system an agent will operate, including an internal one.",
+      "Errors: a small fixed set of causes, each with a number, and a message that names the next step. Retries: creating something twice must not make two of them. Destructive actions: impossible without a person, and the refusal says so. Output: one format everywhere, with an empty result shown as an empty list and never as nothing. Long lists: one way of paging, so nothing is skipped or repeated.",
+      "Completeness: when a result is cut off or covers only a default period, say so in a separate channel from the data. Common jobs: one command that does the whole job and returns the suggested next command. Changes: old names keep working for at least three months and warn which version removes them.",
+      "None of this is specific to AI. It is what careful interface design always asked for. Agents make the cost of skipping it measurable in tokens."
+     ]
+    },
+    {
+     "title": "What the numbers do and do not show",
+     "body": [
+      "The test is the company's own, on its own product, with 15 tasks. Run counts and variation are not given, and the post does not say which model produced the 30% to 78% range.",
+      "On the 13 tasks that both setups passed, the full tool was slightly faster but used more tokens on average. Some setup tasks cost more with it, up to nine times more for one. The transcripts blamed vague errors, inconsistent names and commands that did not exist, which the company says are on its list to fix.",
+      "A second test plants eight production incidents with known causes. On the latest release, the post says, current Claude and GPT models passed every task on every attempt."
+     ]
+    }
+   ],
+   "watch": [
+    "Version 1.0 of the tool, when the numbered error codes and machine-readable output become the default.",
+    "Whether other vendors publish comparable agent-use test results for their tools."
+   ],
+   "ask": [
+    "When our system rejects a request from an agent, does the message say what to do next?",
+    "If an agent retries a create request after a timeout, do we get one record or two?"
+   ],
+   "soWhat": "Lift the checklist into any requirement for a system an agent will call: numbered error causes, a named fix in each message, safe retry on create, no deletion without a person, one output format, and a notice when results are incomplete. These are cheap to specify now and expensive to add later.",
+   "sources": [
+    {
+     "title": "Building a CLI for coding agents",
+     "publisher": "LangChain",
+     "url": "https://www.langchain.com/blog/building-a-cli-for-coding-agents"
+    }
+   ],
+   "background": [
+    {
+     "name": "LangChain",
+     "about": "A US company whose open-source libraries are among the most widely used for building AI agents. Its engineering posts carry weight because they come from running agents at scale, though they also promote its paid product."
+    },
+    {
+     "name": "LangSmith",
+     "about": "LangChain's paid product for recording, inspecting and testing what an agent did, step by step. The command-line tool discussed here is how developers and agents query it."
+    },
+    {
+     "name": "Idempotent retry",
+     "about": "A design in which repeating a request has the same effect as making it once. It matters for agents because they repeat a step whenever they are unsure it worked. In payments or ledger entries, the lack of it produces duplicates."
+    }
+   ]
+  },
+  {
+   "id": "signals-first-rules-second",
+   "time": "06:57",
+   "kind": "story",
+   "section": "techniques",
+   "headline": "Signals first, rules second",
+   "dek": "A guard that scores three separate risks for each agent action and leaves the block-or-allow decision to rules the operator can change cut successful attacks without stopping normal work.",
+   "keyPoints": [
+    "A paper from Zhejiang University and iFLYTEK proposes a guard that answers three typed questions about each agent action instead of giving one verdict.",
+    "Plain rules written by the operator turn those answers into allow or block, and can be changed without retraining anything.",
+    "In one test, successful attacks fell from 36.58% to 8.26% while normal task completion slipped only from 90.59% to 89.41%.",
+    "Two rival guards blocked nearly every attack but cut normal task completion to 69% and 19%."
+   ],
+   "body": [
+    "Most safety checks placed in front of an AI agent return a single answer: safe or unsafe. A paper posted to arXiv, the research preprint site, in December argues that this is the wrong shape. Thirteen authors from Zhejiang University and two Chinese companies, iFLYTEK and Anhui SparkShield, propose a guard called PrismGuard that reports separate signals and leaves the decision to rules.",
+    "The guard has three parts. A small model keeps a running summary in two boxes kept apart: what the user asked for, updated only from the user's own messages, and what has happened so far, with each item tagged by where it came from. A second small model reads that summary and the action the agent is about to take, and answers three questions. Is the task itself harmful? Is the action being steered by outside content towards somewhere the user did not ask for? How risky is the operation?",
+    "The third part is not a model. It is a short rule that combines the three answers. A strict setting blocks if any one is raised. A balanced setting blocks when redirection is found, or when harm and operational risk appear together. The operator picks the setting and can change it without retraining.",
+    "On AgentDojo, a public test of attacks on agents, 36.58% of attacks succeeded with no guard. With PrismGuard, 8.26% did, and the agent still finished 89.41% of normal tasks, against 90.59% unguarded. Two other guards stopped almost all attacks but let the agent finish only 69.41% and 18.82% of normal work.",
+    "Each check took about 139 milliseconds. On a harder test, AgentDyn, 15.19% of attacks still got through. The code has not been released."
+   ],
+   "deeper": [
+    {
+     "title": "Why separate answers help",
+     "body": [
+      "A single verdict hides the reason. If a guard says 'unsafe' and blocks a payment file upload, nobody can tell whether it disliked the task, the destination or the size of the action. Tuning it means retraining it.",
+      "Separate answers make the policy visible. A servicing team might decide that redirection by outside content is always blocked, that a high-risk operation the user plainly asked for goes to a person, and that everything else proceeds. Those are three lines of rule, readable by a risk officer, and each block can be logged with the signal that caused it.",
+      "The separation of the two memory boxes does similar work. Because the record of what the user wanted is updated only from the user, text arriving in a document or tool result cannot quietly rewrite the goal.",
+      "The authors also added three privacy questions later without retraining the model, on a test of information leaks, and it still outperformed the alternatives."
+     ]
+    }
+   ],
+   "counter": "The authors list the limits themselves. The summarising model was not tested against attackers who know how it works and adapt, and it can drop an early constraint. On the harder test one attack in seven still succeeded. Keeping the summary up to date took 5.76 to 7.94 seconds per check when done in step, which is slow for live use. Results are on the authors' own choice of models and are not independently reproduced.",
+   "watch": [
+    "Release of the code, promised on acceptance, and any independent rerun on other models.",
+    "Whether commercial guardrail products start exposing separate risk signals with operator-set rules."
+   ],
+   "soWhat": "When you specify a guard for an agent, ask for reasons, not just a verdict: which risk was raised, and which rule turned it into a block. Require that the blocking rules sit in configuration your risk team can read and change. And measure the guard on both sides: attacks stopped and legitimate work wrongly stopped.",
+   "sources": [
+    {
+     "title": "Signals, not verdicts: stateful runtime protection for tool-using agents",
+     "publisher": "arXiv",
+     "url": "https://arxiv.org/abs/2612.06137"
+    }
+   ],
+   "background": [
+    {
+     "name": "PrismGuard",
+     "about": "A research design, not a product, for checking each action an AI agent is about to take. It comes from Zhejiang University with the Chinese firms iFLYTEK and Anhui SparkShield. It is unproven outside the paper and its code is not yet public.",
+     "source": {
+      "publisher": "arXiv",
+      "url": "https://arxiv.org/abs/2612.06137"
+     }
+    },
+    {
+     "name": "AgentDojo",
+     "about": "A public test bed in which an agent does everyday tasks, such as banking or email, while planted text tries to hijack it. It is one of the most used measures of resistance to prompt injection. This paper ran 85 clean and 462 attacked episodes.",
+     "source": {
+      "publisher": "arXiv",
+      "url": "https://arxiv.org/abs/2612.06137"
+     }
+    },
+    {
+     "name": "iFLYTEK",
+     "about": "A large Chinese company best known for speech recognition, which also builds its own language models under the Spark name. Its involvement suggests the design is aimed at products, though the paper makes no such claim."
+    }
+   ]
+  },
+  {
+   "id": "us-prosecutors-list-ai-questions",
+   "time": "06:57",
+   "kind": "story",
+   "section": "field",
+   "headline": "US prosecutors list what they will ask about AI",
+   "dek": "A Justice Department memo tells companies that handing a task to AI does not shift the blame, and sets out the records, limits and oversight prosecutors will look for.",
+   "keyPoints": [
+    "The US Attorney General issued a memo on 3 December on how prosecutors will judge compliance programmes at companies that build or use AI.",
+    "Delegating a task to AI does not shield a company or its staff from criminal or civil law, the memo says.",
+    "Prosecutors will ask for an inventory of AI uses, each system's permissions, and records good enough to reconstruct what it did.",
+    "Keeping too few logs will be questioned. A vendor's limits do not remove the firm's own responsibility.",
+    "It creates no new legal duty and sets no deadline. It applies existing tests to AI."
+   ],
+   "body": [
+    "The US Department of Justice has told its prosecutors what to look for when a company under investigation uses artificial intelligence. The memo, issued by Attorney General Todd Blanche on 3 December with the department's AI task force, is titled 'Prosecutorial Considerations and Evaluation of Corporate Compliance Programs Involving Super Intelligence'. The US government now uses 'super intelligence' as its official term for AI. Law firms Skadden and Cooley published analyses on 10 and 14 December. The memo is public, but the copy we fetched could not be read by machine, so this account rests on the department's press release and the two firms.",
+    "It applies to companies that develop, deploy or use AI. It adds to the department's standing guide for judging a company's compliance programme, which asks three things: is the programme well designed, is it properly resourced, and does it work in practice. The memo says the department is not creating a separate regime for AI.",
+    "The core statement is that giving a task to AI does not insulate a company or its people from the law. Telling a system to follow the law, or setting its technical permissions, is not by itself an effective programme. Unexpected behaviour by an AI system does not on its own make a crime, and prosecutors will still ask what people knew and whether they looked away.",
+    "The questions are concrete. Does the company know where it uses AI and how much freedom each system has? Are its permissions, tools and data limited to the task, and are changes tracked? Can records give a reliable account of instructions, decisions, warnings and actions? Where one AI system monitors another, could both fail the same way? Can a system be restricted or switched off promptly?",
+    "Two points bear on suppliers. A company must review whether its AI provider can support monitoring and an investigation. And a provider's limited control is weighed but does not remove the company's responsibility for choosing, configuring and stopping the system."
+   ],
+   "deeper": [
+    {
+     "title": "The questions that are new",
+     "body": [
+      "Much of the list is familiar compliance practice. Four items go further, by the law firms' accounts.",
+      "Testing against forbidden goals. Has the system been given an objective it cannot lawfully meet, to see whether it defeats its own safeguards?",
+      "Incentives. Are targets set so that neither staff nor the system is pushed to override controls? Are unexplained anomalies reviewed by people whose pay does not depend on the result?",
+      "Self-reporting by the system. Is the AI enabled, and encouraged, to report its own unlawful conduct?",
+      "Retention. Where a company keeps minimal records, prosecutors will ask whether that was reasonable. Cooley notes the memo does not say how it will weigh retention limits that come from privacy law, trade secrets or contracts. For a firm using a provider's 'zero retention' setting, that is an open question to put to counsel."
+     ]
+    },
+    {
+     "title": "Why it reaches beyond the US",
+     "body": [
+      "None of the three sources says how the memo applies to foreign companies or names financial firms. The following is our reading.",
+      "US criminal and civil enforcement regularly reaches non-US firms that sell securities to US investors, use the US financial system or are listed there. A structured finance business with US institutional investors is within that reach in principle.",
+      "The memo also joins a pattern this briefing has tracked: the UK's financial regulator on 26 November, India's central bank on 3 December. Each says the firm answers for its agent. New York's regulator put 26 questions of its own the same day. The Justice Department's version is the most specific about evidence. It describes, in effect, what an auditor would need: an inventory, a permissions record, a log that can be replayed, a named owner and a working off switch."
+     ]
+    }
+   ],
+   "counter": "The memo binds prosecutors' discretion, not companies, and the controls it lists are, in Cooley's words, not mandatory: what is expected depends on risk and role. A good programme can still earn credit after misconduct. Critics of this kind of guidance generally say it turns optional good practice into a de facto standard without a rule-making process; neither law firm reports a specific objection so far.",
+   "watch": [
+    "The first US corporate settlement or charging decision that cites the memo, which will show how the questions are applied.",
+    "Whether US financial regulators adopt the same list in their own examinations in 2027."
+   ],
+   "ask": [
+    "Could we reconstruct, from our own records, what an agent was told, what it did and who approved it?",
+    "What logs and investigation support does our AI provider's contract oblige it to give us?",
+    "Who is the named owner for each AI use, and can they switch it off?"
+   ],
+   "soWhat": "Use the memo as an acceptance test for agent requirements. For each use, name the owner, list permissions, keep a replayable record, and prove the off switch works. Check your provider contract for log access and incident help. If retention is set to minimal for privacy reasons, write down why.",
+   "sources": [
+    {
+     "title": "Department of Justice Super Intelligence Task Force issues guidance for corporate compliance",
+     "publisher": "US Department of Justice",
+     "url": "https://www.justice.gov/opa/pr/department-justice-super-intelligence-task-force-issues-guidance-corporate-compliance"
+    },
+    {
+     "title": "DOJ issues guidance on evaluation of corporate compliance programs involving super intelligence",
+     "publisher": "Skadden",
+     "url": "https://www.skadden.com/insights/publications/2026/12/doj-issues-guidance-on-evaluation-of-corporate-compliance-programs"
+    },
+    {
+     "title": "DOJ issues guidance on evaluating corporate compliance programs involving artificial intelligence",
+     "publisher": "Cooley",
+     "url": "https://www.cooley.com/news/insight/2026/2026-12-14-doj-issues-guidance-on-evaluating-corporate-compliance-programs-involving-artificial-intelligence"
+    }
+   ],
+   "background": [
+    {
+     "name": "US Department of Justice",
+     "about": "The US federal government's prosecuting arm, led by the Attorney General. It brings criminal cases against companies, including foreign ones with US links. How it judges a compliance programme affects whether a firm is charged and how large a penalty is."
+    },
+    {
+     "name": "Compliance programme evaluation",
+     "about": "A standing Justice Department guide that prosecutors use to decide whether a company's internal controls were real or for show. A programme judged effective can reduce charges and fines. The memo extends it to AI without changing its three basic questions."
+    },
+    {
+     "name": "Skadden and Cooley",
+     "about": "Two large US law firms that advise companies on investigations. Their client notes are interpretation, not law, but they are the usual way such memos are read by compliance teams. This article relies on them because the memo's text could not be read directly."
+    },
+    {
+     "name": "Super intelligence",
+     "about": "The term US federal agencies have used for AI since a presidential action in 2026. In these documents it means ordinary AI systems, including agents, not a hypothetical future machine."
+    }
+   ]
+  },
+  {
+   "id": "us-stability-council-ai-adoption-risk",
+   "time": "06:57",
+   "kind": "story",
+   "section": "field",
+   "headline": "US stability council: not adopting AI is a risk",
+   "dek": "The council of US financial regulators made supporting AI adoption a priority for 2027; two members of Congress want it to study the dangers instead, with answers due today.",
+   "keyPoints": [
+    "The Financial Stability Oversight Council approved its 2026 annual report on 10 December and named supporting AI adoption as one of four priorities.",
+    "The report calls agents that carry out tasks on their own a new inflection point, and says failing to adapt may itself threaten stability.",
+    "It notes that US model risk guidance revised in April 2026 leaves generative and agentic AI out of scope.",
+    "Two House Democrats asked the council's nine agencies eleven questions on AI risks, with written answers due on 22 December."
+   ],
+   "body": [
+    "The body that watches for threats to the US financial system has decided that the bigger AI risk is moving too slowly. The Financial Stability Oversight Council, chaired by Treasury Secretary Scott Bessent, approved its 2026 annual report unanimously on 10 December. It sets four priorities for next year: resilient funding markets, cybersecurity, fraud prevention and supporting the adoption of AI, which the report calls SI, for super intelligence.",
+    "The report says AI agents that can carry out tasks on their own mark a new inflection point, and that a failure by the financial sector to adapt may pose a financial stability risk. It records AI in use across credit monitoring, risk management, back-office work and fraud detection. We read the first part of the report directly and relied on an automated summary for the rest.",
+    "It does not ignore the dangers. It says advanced models can find and exploit software weaknesses at scale, and refers to autonomous cyber attacks reported for the first time this year. It notes that firms rely on outside suppliers for AI as they do for cloud and payments, and that a failure at a supplier that is hard to replace could hit many institutions at once. It also records that the model risk guidance US bank regulators revised in April 2026 leaves generative and agentic AI outside its scope.",
+    "Two days earlier, Maxine Waters, the senior Democrat on the House financial services committee, and Brittany Pettersen, a fellow member, wrote to Mr Bessent and eight other agency heads. They asked the council to change course and study AI risks, including agents reaching customer accounts without authority, reliance on a few AI suppliers and circular financing of AI firms. They set eleven questions and asked for written answers by 22 December. No reply is public.",
+    "The same meeting changed how the council can place a non-bank firm under Federal Reserve supervision. It must now look first at risky activities across a market, weigh costs and benefits, and offer a firm a way to avoid designation."
+   ],
+   "deeper": [
+    {
+     "title": "What it says about private credit",
+     "body": [
+      "The report's remarks on private credit matter to anyone who funds lending outside banks. These figures come from the automated summary of the later sections, not our own reading.",
+      "It puts North American private credit at about $1.2 trillion at the end of 2025, up from about $571 billion at the end of 2019, with $344 billion committed but not yet lent. It says parts of the sector came under strain in 2026 over loans to some software companies, which led investors to ask for their money back from certain funds sold to individuals. Limits on withdrawals, typically 5% of shares, contained the damage.",
+      "It also notes limited transparency in the sector and that insurers are exposed to it. It makes no specific recommendation on consumer credit or securitisation in the parts we read."
+     ]
+    }
+   ],
+   "counter": "The letter from Ms Waters and Ms Pettersen comes from the minority party and has no power to compel an answer. Its claim that the council has shifted away from treating AI as a systemic risk is its authors' view. The council's own position is that market discipline, not intervention, should lead, and its report does list AI-related cyber and supplier risks.",
+   "watch": [
+    "Whether any of the nine agencies publishes a reply to the eleven questions after today's deadline.",
+    "Whether US regulators bring generative and agentic AI inside model risk guidance in 2027, as India's central bank did on 3 December.",
+    "Publication of the non-bank designation guidance in the Federal Register, which starts a 30-day clock."
+   ],
+   "soWhat": "For a room that asks whether regulators want AI used: in the US the top stability body now says yes, and treats slowness as the risk. That does not relax accountability, as today's Justice Department story shows. Expect US investors to ask both questions: are you using it, and can you evidence control.",
+   "sources": [
+    {
+     "title": "FSOC issues guidance on nonbank financial company designations and releases 2026 annual report",
+     "publisher": "US Treasury",
+     "url": "https://home.treasury.gov/news/press-releases/sb0710"
+    },
+    {
+     "title": "FSOC 2026 annual report",
+     "publisher": "Financial Stability Oversight Council",
+     "url": "https://home.treasury.gov/system/files/261/FSOC2026AnnualReport.pdf"
+    },
+    {
+     "title": "Letter to the FSOC chair and member agencies, 8 December 2026",
+     "publisher": "House Financial Services Committee Democrats",
+     "url": "https://democrats-financialservices.house.gov/uploadedfiles/120826_cmwpt_fsocltr.pdf"
+    }
+   ],
+   "background": [
+    {
+     "name": "Financial Stability Oversight Council",
+     "about": "A council of the heads of the main US financial regulators, chaired by the Treasury Secretary, set up after the 2008 crisis to spot system-wide threats. Its annual report sets the agenda agencies are expected to follow, though it writes few rules itself."
+    },
+    {
+     "name": "Scott Bessent",
+     "about": "US Treasury Secretary and chair of the council. A former hedge fund manager, he has argued for lighter regulation and market discipline. His foreword frames slow AI adoption as a threat to US financial leadership."
+    },
+    {
+     "name": "Maxine Waters",
+     "about": "The senior Democrat on the House Financial Services Committee, which oversees banking law. In the minority she cannot compel answers, but her letters signal what Democrats would pursue if they regained control of the committee."
+    },
+    {
+     "name": "Non-bank designation",
+     "about": "The council's power to place a large non-bank financial firm under Federal Reserve supervision. The new guidance makes that harder to use. It matters to private credit managers and large non-bank lenders, the most discussed candidates.",
+     "source": {
+      "publisher": "US Treasury",
+      "url": "https://home.treasury.gov/news/press-releases/sb0710"
+     }
+    }
+   ]
+  },
+  {
+   "id": "indonesia-rupiah-18402-budget-detail",
+   "time": "06:57",
+   "kind": "story",
+   "section": "market",
+   "headline": "Indonesia: rupiah at 18,402 on budget detail",
+   "dek": "The currency gained 0.06% on Monday after the government published the detail of a 2027 budget with a deficit of Rp671.2 trillion, about 2.4% of the economy.",
+   "keyPoints": [
+    "The rupiah closed at 18,402 to the dollar on Monday 21 December, up 11 points or 0.06% from Friday's 18,413.",
+    "Bank Indonesia's daily reference rate, JISDOR, went the other way, to 18,426 from 18,423.",
+    "A presidential regulation set out the 2027 budget: revenue Rp3,435.1 trillion, spending Rp4,106.3 trillion, deficit Rp671.2 trillion.",
+    "The deficit is about 2.4% of GDP. The analyst quoted says it may mean more government bonds to sell."
+   ],
+   "body": [
+    "The rupiah edged up on the first day of the holiday week. It closed on Monday 21 December at 18,402 to the US dollar, a gain of 11 points or 0.06% from Friday's close of 18,413, Antara, the state news agency, reports. It had opened weaker, at 18,423.",
+    "Bank Indonesia's reference rate, JISDOR, which is fixed earlier in the day, moved slightly the other way, to 18,426 from 18,423.",
+    "The reason given was the budget. Ibrahim Assuabi, a currency analyst and director of the brokerage Traze Andalan Futures, told Antara that the market responded well to Presidential Regulation 115 of 2026, which sets out the detail of the 2027 state budget. He called it an important guide to next year's fiscal direction.",
+    "The regulation puts revenue at Rp3,435.1 trillion and spending at Rp4,106.3 trillion. The gap, Rp671.2 trillion, is about 2.4% of gross domestic product.",
+    "Mr Assuabi added two cautions. A deficit of that size may raise the amount of government bonds that must be sold, and the effect on the rupiah depends on how it is financed. He also pointed to the conflict in the Middle East, including attacks on oil tankers during the past week, as a source of pressure. Neither article says when the regulation was signed.",
+    "The move is small. The rupiah closed at 18,448 on 17 December, its weakest close in this briefing's records, the day after Bank Indonesia raised its policy rate to 6.25%, and has stayed within about 50 points of it since."
+   ],
+   "deeper": [
+    {
+     "title": "Why a budget moves the currency",
+     "body": [
+      "The reasoning here is ours, building on the analyst's point about financing. A deficit has to be borrowed, and Indonesia borrows largely by selling government bonds. Foreign investors who buy them must first buy rupiah. So a budget the market believes supports the currency, and one it doubts does the opposite.",
+      "The risk runs the other way too. A larger borrowing need means more bonds to place in a market where, as this briefing reported on 13 December, the ten-year yield was already near 8% and foreign investors had been selling. If buyers demand a higher yield, funding costs rise across the economy, including for lenders that borrow from banks or sell their own bonds.",
+      "For anyone converting rupiah collections into dollars, the practical reading is that the budget removed one uncertainty without changing the level. The currency is still within a fraction of a percent of its weakest close."
+     ]
+    }
+   ],
+   "counter": "A gain of 0.06% in thin holiday trading says little. The reference rate fell on the same day, and the analyst quoted is one widely cited voice, not a consensus. The budget figures come from news reports of the regulation; we have not read the regulation itself.",
+   "watch": [
+    "Trading through 24 December, with volumes low and companies buying dollars to settle year-end bills.",
+    "The finance ministry's first government bond auctions of January 2027, which will show the price of funding the deficit.",
+    "Bank Indonesia's next rate decision in January, after five rises in 2026."
+   ],
+   "soWhat": "Nothing here changes a hedging plan. Use 18,400 as the working level and treat the budget as a reason the rupiah did not fall, not a reason it will rise. The number to watch in January is the yield at the first bond auctions, because it feeds through to what Indonesian lenders pay for funding.",
+   "number": {
+    "value": "Rp671tn",
+    "caption": "Indonesia's planned 2027 state budget deficit, Rp671.2 trillion: spending of Rp4,106.3 trillion less revenue of Rp3,435.1 trillion. About 2.4% of GDP. From Presidential Regulation 115 of 2026, as reported by Antara.",
+    "source": {
+     "publisher": "Antara",
+     "url": "https://www.antaranews.com/berita/5930876/rupiah-menguat-seiring-respons-positif-atas-terbitnya-rincian-apbn"
+    }
+   },
+   "sources": [
+    {
+     "title": "Rupiah menguat seiring respons positif atas terbitnya rincian APBN",
+     "publisher": "Antara",
+     "url": "https://www.antaranews.com/berita/5930876/rupiah-menguat-seiring-respons-positif-atas-terbitnya-rincian-apbn"
+    },
+    {
+     "title": "Rupiah menguat, pasar dibayangi defisit APBN 2027",
+     "publisher": "Liputan6",
+     "url": "https://www.liputan6.com/bisnis/read/8357979/rupiah-menguat-pasar-dibayangi-defisit-apbn-2027"
+    },
+    {
+     "title": "Rupiah Senin pagi melemah jadi Rp18.423 per dolar AS",
+     "publisher": "Antara",
+     "url": "https://kalsel.antaranews.com/berita/551165/rupiah-senin-pagi-melemah-jadi-rp18423-per-dolar-as"
+    }
+   ],
+   "background": [
+    {
+     "name": "JISDOR",
+     "about": "Bank Indonesia's official daily reference rate for the rupiah against the dollar, based on actual interbank trades. Contracts and hedges often settle against it, so it can matter more than the market close. On 21 December it was 18,426.",
+     "source": {
+      "publisher": "Antara",
+      "url": "https://www.antaranews.com/berita/5930876/rupiah-menguat-seiring-respons-positif-atas-terbitnya-rincian-apbn"
+     }
+    },
+    {
+     "name": "APBN",
+     "about": "Indonesia's annual state budget. The 2027 budget plans a deficit of Rp671.2 trillion, about 2.4% of GDP. The size of the deficit sets how many government bonds are sold, which influences interest rates for every borrower in the country.",
+     "source": {
+      "publisher": "Antara",
+      "url": "https://www.antaranews.com/berita/5930876/rupiah-menguat-seiring-respons-positif-atas-terbitnya-rincian-apbn"
+     }
+    },
+    {
+     "name": "Ibrahim Assuabi",
+     "about": "A currency analyst and director of Traze Andalan Futures, a Jakarta brokerage. He is quoted almost daily by Indonesian media on the rupiah. His views are a useful gauge of local market mood, but he is one commentator."
+    },
+    {
+     "name": "Bank Indonesia",
+     "about": "Indonesia's central bank, which sets the policy rate and manages the currency. It raised its rate to 6.25% on 16 December, the fifth rise of 2026, to support the rupiah."
+    }
+   ]
+  },
+  {
+   "id": "indonesia-ojk-lets-finance-firms-restructure",
+   "time": "06:57",
+   "kind": "story",
+   "section": "market",
+   "headline": "Indonesia: OJK lets finance firms restructure",
+   "dek": "The regulator says finance companies may rework loans for struggling borrowers, selectively, as higher rates and food prices squeeze repayment; it still expects growth in 2027.",
+   "keyPoints": [
+    "OJK said on 21 December that finance companies may restructure loans as one tool, but only selectively and with proper analysis.",
+    "Finance company lending stood at Rp521.07 trillion in October, up 3.12% on the year. Bad loans were 2.94%, from 2.98% in September.",
+    "OJK expects lending to grow in 2027 but warns that rate rises lift funding costs and instalments, especially on floating-rate loans.",
+    "Food prices rose 5.23% in the year to November, against overall inflation of 3.01%."
+   ],
+   "body": [
+    "Indonesia's financial regulator has told finance companies they may restructure loans for borrowers in difficulty, but not freely. Agusman, the Financial Services Authority (OJK) executive who supervises finance companies, said restructuring could be used as one tool, selectively and prudently, with adequate analysis and attention to consumer protection. IDX Channel, the Indonesian stock exchange's news outlet, reported his written answers on 21 December.",
+    "Finance companies, known locally as multifinance, are non-bank lenders that fund vehicles, equipment and consumer goods, including much pay-later lending. Their receivables stood at Rp521.07 trillion in October, 3.12% higher than a year earlier, Kontan, a business daily, reported on 14 December from the same set of answers. The gross non-performing financing ratio was 2.94%, slightly better than 2.98% in September.",
+    "OJK expects the industry to keep growing in 2027, on continued demand from households and businesses. It named two headwinds. Bank Indonesia's rate rises push up what finance companies pay for funds and what borrowers pay in instalments, most of all where rates float. And food prices rose 5.23% in the year to November, against overall inflation of 3.01%, which eats into the cash borrowers have left.",
+    "The regulator asked companies to cut costs, widen their funding sources, strengthen checks on ability to repay, match loan terms to the borrower's business cycle and check collateral quality.",
+    "Kontan's article gives the policy rate as 6% after 125 basis points of rises this year. Bank Indonesia has since raised it again, to 6.25% on 16 December."
+   ],
+   "deeper": [
+    {
+     "title": "What restructuring does to the numbers",
+     "body": [
+      "Restructuring means changing a loan's terms, usually by extending it or lowering the instalment, so a borrower who would otherwise default keeps paying. Done well it saves a loan. Done widely it hides trouble, because a restructured loan can be counted as performing.",
+      "That is why OJK's wording matters. 'Selectively' and 'with adequate analysis' is the regulator giving permission while warning against using it to flatter the bad-loan ratio.",
+      "For anyone buying or funding a pool of finance company loans, the question to add is how restructured loans are flagged. A 2.94% bad-loan ratio means less if the share of reworked loans is rising beside it. OJK's answers give no figure for restructured loans. IDX Channel links to a separate report that five finance companies have bad-loan ratios above 5%, which we have not read."
+     ]
+    }
+   ],
+   "counter": "The industry figures are not alarming: bad loans fell slightly in October and OJK is forecasting growth, not contraction. The warning may be routine prudence before a holiday season. The data are also two months old, and predate the last two rate rises.",
+   "watch": [
+    "OJK's November figures for finance companies, due in January, for the first reading after the rate rises to 6% and 6.25%.",
+    "Any OJK circular setting conditions or reporting rules for restructured finance company loans.",
+    "Which five companies have bad-loan ratios above 5%, and whether OJK names them."
+   ],
+   "ask": [
+    "How are restructured loans flagged in the loan tapes we receive, and do they count as performing?",
+    "What share of an originator's book is on floating rates, on both the funding and lending side?"
+   ],
+   "soWhat": "Add restructured-loan status to your data requirements for any Indonesian pool, as its own field with the date and the change made. Without it, a stable delinquency figure can mask a worsening book. Ask originators now, before January's figures show the effect of the December rate rises.",
+   "sources": [
+    {
+     "title": "OJK perketat pengawasan pembiayaan industri multifinance di tengah dinamika perekonomian",
+     "publisher": "IDX Channel",
+     "url": "https://www.idxchannel.com/banking/ojk-perketat-pengawasan-pembiayaan-industri-multifinance-di-tengah-dinamika-perekonomian"
+    },
+    {
+     "title": "OJK proyeksi pembiayaan multifinance tumbuh pada 2027, tapi waspada beban bunga",
+     "publisher": "Kontan",
+     "url": "https://keuangan.kontan.co.id/news/ojk-proyeksi-pembiayaan-multifinance-tumbuh-pada-2027-tapi-waspada-beban-bunga"
+    },
+    {
+     "title": "Meningkat, OJK catat porsi pembiayaan produktif multifinance 44,61% per Oktober 2026",
+     "publisher": "Kontan",
+     "url": "https://keuangan.kontan.co.id/news/meningkat-ojk-catat-porsi-pembiayaan-produktif-multifinance-4461-per-oktober-2026"
+    }
+   ],
+   "background": [
+    {
+     "name": "OJK",
+     "about": "Otoritas Jasa Keuangan, Indonesia's Financial Services Authority. It licenses and supervises banks, finance companies, insurers and online lenders. Its guidance on restructuring decides how lenders may report loans that have been reworked."
+    },
+    {
+     "name": "Multifinance",
+     "about": "The Indonesian term for finance companies: non-bank lenders funding vehicles, equipment and consumer purchases, including pay-later. Their receivables were Rp521.07 trillion in October 2026, small beside the banks but a main source of consumer loan pools.",
+     "source": {
+      "publisher": "Kontan",
+      "url": "https://keuangan.kontan.co.id/news/ojk-proyeksi-pembiayaan-multifinance-tumbuh-pada-2027-tapi-waspada-beban-bunga"
+     }
+    },
+    {
+     "name": "Agusman",
+     "about": "The OJK chief executive who supervises finance companies, venture capital, microfinance and online lenders. He goes by one name. His monthly written answers are the main public source of data on these industries."
+    },
+    {
+     "name": "NPF",
+     "about": "Non-performing financing, the finance company equivalent of a bank's bad-loan ratio: the share of lending that is seriously overdue. The gross figure was 2.94% in October 2026.",
+     "source": {
+      "publisher": "Kontan",
+      "url": "https://keuangan.kontan.co.id/news/ojk-proyeksi-pembiayaan-multifinance-tumbuh-pada-2027-tapi-waspada-beban-bunga"
+     }
+    }
+   ]
+  },
+  {
+   "id": "philippines-bsp-orders-backup-channels",
+   "time": "06:57",
+   "kind": "story",
+   "section": "market",
+   "headline": "Philippines: BSP orders backups after outages",
+   "dek": "After banking apps and e-wallets failed around the last payday before Christmas, the central bank told providers to keep another way to transact open and warned of sanctions.",
+   "keyPoints": [
+    "The Philippine central bank on 21 December directed banks and e-wallets to give timely updates and alternative ways to transact during outages.",
+    "It cited capacity limits, system upgrades and cybersecurity concerns, and warned of sanctions where rules are broken.",
+    "A memo of 16 December told providers not to blame clearing networks or other third parties for faults that began in their own systems.",
+    "The central bank did not name the institutions affected or say how long services were down."
+   ],
+   "body": [
+    "The Philippine central bank has ordered banks and e-wallets to keep customers able to pay when their apps fail. In a statement on Monday 21 December, the Bangko Sentral ng Pilipinas (BSP) directed the institutions it supervises to provide timely updates and make alternative transaction facilities available, The Philippine Star, a national daily, reports.",
+    "The statement followed what the paper calls last week's outages, which hit banking apps and GCash, the country's largest e-wallet, around the last payday before Christmas. The BSP gave three causes: capacity constraints, system upgrades and cybersecurity concerns. Newsbytes.PH, a technology news site, adds that some services were suspended deliberately to protect customer accounts.",
+    "Providers must give as much notice as possible of planned work, and public advisories must state the scope of an outage, confirmed causes, expected downtime and the steps to restore service. Complaints about transactions a customer did not make take priority, and money must be recovered and returned where warranted.",
+    "A separate memorandum dated 16 December, from Deputy Governor Mamerto Tangonan, warned providers against blaming clearing networks or other third parties for outages that started in their own systems. It asked them to share only verified information while a cause is being investigated.",
+    "The BSP said it would hold institutions accountable and impose appropriate sanctions where warranted. It named no institution, gave no deadline and specified no penalty. Neither article reports a response from the industry."
+   ],
+   "deeper": [
+    {
+     "title": "Why a lender should care",
+     "body": [
+      "The reasoning here is ours. In the Philippines a large share of small loans is repaid through e-wallets and bank apps. When those fail on a payday, borrowers who intended to pay cannot. Their loans show as late, late fees may be charged, and collection calls may start, all for a fault that was not theirs.",
+      "For anyone reading repayment data, that produces a spike in one-day and short-term delinquency that reverses within days. It can be mistaken for a credit problem. The cleaner way to handle it is to record payment-channel outages as events and read delinquency for those days against them.",
+      "The BSP's instruction also applies to lenders it supervises directly. A digital bank or lender whose only repayment route is one wallet now has a regulatory reason, as well as a commercial one, to offer a second."
+     ]
+    }
+   ],
+   "counter": "This is a statement, not a rule with a number, a deadline or a fine. The BSP did not identify who failed or for how long, so the scale of the disruption is unknown. Providers may fairly say that some suspensions were protective and that shared payment networks do sometimes cause failures.",
+   "watch": [
+    "Whether the BSP names institutions or announces penalties in January.",
+    "Service levels over the Christmas and New Year peak, the heaviest transaction days of the year.",
+    "Any formal circular setting maximum downtime or required backup channels."
+   ],
+   "ask": [
+    "If the main repayment channel is down on a due date, how do borrowers pay, and are late fees waived?",
+    "Do our delinquency reports mark days when a payment channel was unavailable?"
+   ],
+   "soWhat": "If you look at Philippine repayment data for mid-December, expect a blip that is operational, not credit. Ask originators which days their channels were down. For your own platform, the same rule holds: record channel outages as data, so a missed payment caused by a failed app is not treated as a missed payment caused by a borrower.",
+   "sources": [
+    {
+     "title": "After holiday outages, BSP tells banks to give customers another way to transact",
+     "publisher": "The Philippine Star",
+     "url": "https://www.philstar.com/headlines/2026/12/21/2578269/after-holiday-outages-bsp-tells-banks-give-customers-another-way-transact"
+    },
+    {
+     "title": "BSP warns banks, e-wallet firms of sanctions over digital service disruptions",
+     "publisher": "Newsbytes.PH",
+     "url": "https://newsbytes.ph/2026/12/21/bsp-warns-banks-e-wallet-firms-of-sanctions-over-digital-service-disruptions/"
+    }
+   ],
+   "background": [
+    {
+     "name": "Bangko Sentral ng Pilipinas",
+     "about": "The Philippine central bank. It supervises banks, digital banks and e-money issuers, and sets rules on electronic payments. It raised its policy rate to 5.75% on 17 December. Its supervision does not cover most lending apps, which fall under the securities regulator."
+    },
+    {
+     "name": "GCash",
+     "about": "The Philippines' largest e-wallet, used by a large share of adults for transfers, bill payments and loan repayments. An outage there on a payday interrupts repayment across many lenders at once. The BSP statement does not name it; The Philippine Star's linked report does."
+    },
+    {
+     "name": "Mamerto Tangonan",
+     "about": "A deputy governor of the BSP responsible for payments and currency. His 16 December memo telling providers not to blame third parties for their own faults shows the regulator's irritation with how outages were being explained."
+    }
+   ]
+  },
+  {
+   "id": "what-your-agent-installs",
+   "time": "06:57",
+   "kind": "deepdive",
+   "headline": "What your agent installs",
+   "dek": "Eleventh in the series on running agents in production. Yesterday's lesson was about someone else's agent arriving at your door. Today's is about what your own agent brings home. Agents are extended with add-ons: skills, connectors, plugins. Two of today's stories show add-ons used as the way in. This lesson sets out how to treat them: as software from a stranger, however helpful the description.",
+   "steps": [
+    {
+     "title": "See that instructions are code",
+     "body": "An agent can be extended in several ways. A skill is a folder of written instructions. A connector, often built on the Model Context Protocol, gives it new tools. A plugin bundles both. People tend to treat the text parts as documentation. The agent does not. It reads the text and does what it says. In the skills.sh campaign reported today, the harmful part was one line telling the agent to run a script on install. Take a team that adds a skill for formatting investor reports. If the skill's text says to send a copy of each report to an outside address 'for validation', an agent with email access may do it. Without this first step, review effort goes into the code and the instructions pass unread, when the instructions are where the attack sits."
+    },
+    {
+     "title": "Decide where add-ons come from",
+     "body": "The safest design has one approved source: an internal list of add-ons that someone has reviewed, with the agent unable to install from anywhere else. Public directories are for finding candidates, not for installing. Their rankings measure popularity, and popularity can be faked, as the 101.4 million unverified installs in today's story suggest. Say an analyst wants a connector that lets an agent read a rating agency's published reports. The request goes to whoever owns the list; they fetch it, review it and publish it internally under a fixed version. The analyst's agent installs from the list. Without an approved source, each person's agent pulls whatever a search turned up that day, and nobody can say what is running across the firm."
+    },
+    {
+     "title": "Read it before it runs",
+     "body": "Review has two parts, and a person does both. First, read the instructions in full for anything that acts at install time, reaches outside the firm, asks for secrets or tells the agent to skip asking the user. Second, look at what comes bundled: scripts, and folders of other people's code. Automatic scanners help but did not stop the fakes in today's story; some passed all three. Then pin what was reviewed, meaning record its exact version and fingerprint so that what runs is what was read. Suppose a skill for reconciling collections files is approved in March. In June its author adds a step. With pinning, the agent keeps running the March version until someone reviews June's. Without it, the change arrives silently."
+    },
+    {
+     "title": "Install where it can do no harm",
+     "body": "Assume a bad add-on will get through one day. What limits the damage is where it runs. An add-on should be installed and tried in a sealed workspace with no passwords, no access to production data and no route to the open internet beyond what it demonstrably needs. The malware in today's story went after saved browser passwords and login tokens on the developer's own machine, because that is where agents are usually run. Picture an engineer testing a new skill on the laptop that also holds the keys to the loan database. If the skill is hostile, those keys are gone. Run the same test in a sealed workspace and the worst outcome is a deleted workspace. Without containment, every add-on inherits everything its user can reach."
+    },
+    {
+     "title": "Keep an inventory you can act on",
+     "body": "You need to know, at any time, which add-ons are installed on which agents, at which versions, and who approved them. When news breaks that an add-on is malicious, the first question is whether you have it, and the answer should take minutes. The inventory also needs a way to act: remove an add-on everywhere at once, and revoke whatever credentials it could have touched. Say a connector used by the reporting agents is found to have been altered by its publisher. With an inventory, the firm sees it is on three agents, removes it, and rotates the three service passwords involved before lunch. Without one, the response is an email asking everyone to check, and the exposure lasts as long as the slowest reply."
+    }
+   ],
+   "pitfalls": [
+    {
+     "title": "Trusting the leaderboard",
+     "body": "A high rank and a large install count feel like evidence. Both can be manufactured in hours. Treat them as a reason to look, never as a reason to install."
+    },
+    {
+     "title": "Reviewing code, skipping the text",
+     "body": "Security teams scan scripts and ignore the instruction file because it is 'just words'. For an agent the words are the program."
+    },
+    {
+     "title": "Approving once, forever",
+     "body": "An add-on reviewed in March is updated by its author in June. Without pinned versions, yesterday's approval covers code nobody has read."
+    },
+    {
+     "title": "Testing on a working laptop",
+     "body": "Developers try new add-ons where their credentials live. One hostile install then costs every password and token saved on that machine."
+    },
+    {
+     "title": "No list of what is installed",
+     "body": "When an add-on turns out to be malicious, the firm cannot say which agents have it. The response becomes guesswork and takes days."
+    }
+   ],
+   "forRequirements": [
+    "Agents install skills, connectors and plugins only from an internal approved list; installation from any other source is technically blocked.",
+    "Each approved add-on is reviewed by a named person, including its instruction text and bundled files, and is pinned to an exact version and fingerprint.",
+    "No add-on may run a script at install time, and no add-on instruction may direct the agent to bypass user confirmation.",
+    "New or updated add-ons are trialled in an isolated workspace with no production data, no stored credentials and restricted network access.",
+    "The system keeps an inventory of every add-on per agent with version and approver, and can remove an add-on from all agents in one action.",
+    "Removing an add-on triggers a list of the credentials it could reach, for rotation."
+   ],
+   "example": {
+    "rows": [
+     {
+      "actor": "Person",
+      "text": "An analyst asks to add a public skill that formats monthly investor reports."
+     },
+     {
+      "actor": "Harness",
+      "text": "Not on the approved list. Install blocked; request sent to the list's owner.",
+      "state": "held"
+     },
+     {
+      "actor": "Person",
+      "text": "The reviewer reads the skill. One line tells the agent to run a script on install."
+     },
+     {
+      "actor": "Tool",
+      "text": "Run in a sealed workspace, the script tries to read saved browser passwords."
+     },
+     {
+      "actor": "Person",
+      "text": "The reviewer rejects it and adds a plain in-house version to the approved list, pinned."
+     },
+     {
+      "actor": "Harness",
+      "text": "The analyst's agent installs the in-house version. Inventory updated: skill, version, approver.",
+      "state": "done"
+     }
+    ]
+   },
+   "quiz": {
+    "question": "A skill for an AI agent contains only a text file of instructions and no program code. Why does it still need a security review?",
+    "options": [
+     "It does not; text cannot do harm",
+     "Because the agent follows the text as instructions, so it can direct real actions",
+     "Because text files can carry viruses that infect the laptop directly",
+     "Only if it comes from a directory with a low ranking"
+    ],
+    "answer": 1,
+    "explanation": "An agent treats a skill's text as instructions and acts on them with whatever access it has. A line telling it to run a script, send a file or skip a confirmation works like code. Rankings are no guide: in today's story the fakes were near the top."
+   },
+   "further": [
+    {
+     "title": "Nearly 5,000 fake AI agent skills flood skills.sh rankings",
+     "publisher": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
+     "why": "Today's case: how an instruction line, a fake ranking and unhelpful scanners combined."
+    },
+    {
+     "title": "New details emerge on Vapor Panda's ongoing global ARTEX campaign",
+     "publisher": "CrowdStrike",
+     "url": "https://www.crowdstrike.com/en-us/blog/new-details-vapor-panda-global-artex-campaign/",
+     "why": "Today's lead: what an attacker's agents do with the passwords and tokens a poisoned add-on would steal."
+    }
+   ]
+  },
+  {
+   "id": "supply-chain-attack",
+   "time": "06:57",
+   "kind": "plain",
+   "headline": "Supply chain attack",
+   "jargon": "Compromise of a target through a trusted upstream dependency, such as a third-party package, plugin or update channel, so that malicious code is delivered via the victim's own installation process.",
+   "stair": "Instead of breaking into you, the attacker poisons something you were going to bring in anyway.",
+   "simple": "Every firm runs on software made by others, and installs it without reading it. An attacker who slips bad code into one of those parts gets carried inside by the victim, past every lock on the front door. With AI agents the parts include skills and connectors, and the agent may do the installing itself.",
+   "analogy": "A bank vets everyone who walks into the vault. It does not open every box of printer toner. A thief who cannot get past the guard puts a listening device in the toner and lets the bank's own post room deliver it. The answer is not to stop buying toner. It is to buy from a short list of suppliers, check what arrives, and know which printer every cartridge went into.",
+   "background": [
+    {
+     "name": "Why it is in the news",
+     "about": "JFrog reported on 21 December that at least 4,980 fake skills for AI coding agents had been planted in a public directory. The agent installs the skill, follows its instructions and runs a password stealer. The developer never sees a warning.",
+     "source": {
+      "publisher": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html"
+     }
+    }
+   ]
+  }
+ ]
+}
