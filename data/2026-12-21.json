@@ -1395,6 +1395,133 @@
      "about": "The form in which this deal was sold: a certificate that gives its holder a share of the cash a pool of assets collects, passed on by a trust. Consumer loan pools can be sold the same way. Its quality depends on the pool and on any protection against losses, neither of which is described here."
     }
    ]
+  },
+  {
+   "id": "india-gold-margin-calls-more-than-double",
+   "time": "21:42",
+   "kind": "story",
+   "section": "market",
+   "headline": "India: gold margin calls more than double",
+   "dek": "State-owned banks sent 53,406 demands for more collateral or cash in six months. The finance minister says the cap on gold loans will not be changed to ease the pressure.",
+   "keyPoints": [
+    "India's state-owned banks issued 53,406 margin-call notices on gold loans from April to September 2026, against 21,083 in the whole previous year.",
+    "Finance minister Nirmala Sitharaman told parliament on 21 December there is no proposal to change the loan-to-value caps.",
+    "Auction notices went the other way: 12,111 in the six months, against 67,388 in the previous full year.",
+    "The figures leave out private banks and non-bank lenders, and stop before gold's latest fall."
+   ],
+   "body": [
+    "India now has official numbers for the strain in its gold loan market. State-owned banks issued 53,406 margin-call notices between April and September 2026, the government told parliament on Monday 21 December. The figure for the whole of the previous financial year was 21,083. A margin call tells a borrower that the pledged gold no longer covers enough of the loan, so they must add gold or repay part of it.",
+    "The numbers came from Pankaj Chaudhary, the junior finance minister, in a reply reported by Business Standard, an Indian business newspaper. Notices of auction, the step where the lender sells the jewellery, fell: 12,111 in the six months, against 67,388 in the previous full year.",
+    "In a separate reply Nirmala Sitharaman, the finance minister, said there is no proposal to amend the loan-to-value caps, which limit a loan to a share of the gold's worth. She said the Reserve Bank of India (RBI), the central bank, is closely monitoring the gold books of non-bank lenders. It has advised them to use auctions only as a last option.",
+    "That matters because, as we reported on 4 December, lenders were asking the RBI for six months' grace before they must auction. The replies as reported offer advice on restraint, not a pause in the rule. The ministry declined to say whether the RBI would require a grace period, according to Gujarat Samachar, a regional newspaper."
+   ],
+   "deeper": [
+    {
+     "title": "What the count leaves out",
+     "body": [
+      "The figures cover state-owned banks only. Private banks and non-bank lenders are excluded, Gujarat Samachar notes, and non-bank lenders are the group the RBI says it is watching. No comparable count for them appears in the reports we read.",
+      "The period also ends on 30 September. The brokerage Jefferies says gold has dropped 13% since September, so the latest leg of the fall is not in the data. And these are notices issued, not auctions completed or money lost."
+     ]
+    },
+    {
+     "title": "Where the calls are landing",
+     "body": "The strain is concentrated. Tamil Nadu had 16,799 margin-call accounts, Telangana 11,439 and Odisha 9,519, together about 71% of the total. Some states went from almost nothing: Punjab had 3,183 in six months, against five in the previous three years combined, according to Gujarat Samachar. For a pool of Indian loans, the state mix therefore says something about exposure to this stress, even where the loans themselves are not backed by gold."
+    },
+    {
+     "title": "Why calls rise while auctions fall",
+     "body": "A rule change explains part of the jump in calls. Since April 2026 the cap must hold through the life of a loan, not only on the day it is made. The caps are 85% of the gold's value for loans up to ₹2.5 lakh (₹250,000), 80% up to ₹5 lakh and 75% above that. A falling price now produces a call even when the borrower has paid on time. The reports do not explain the drop in auction notices. Borrowers may be topping up, or lenders may be holding back. The two mean very different things for losses later, and the data cannot separate them."
+    }
+   ],
+   "timeline": [
+    {
+     "date": "1 Apr 2026",
+     "event": "The new caps take effect and must hold for the whole life of a gold loan."
+    },
+    {
+     "date": "30 Sep 2026",
+     "event": "State-owned banks' six-month count ends at 53,406 margin-call notices."
+    },
+    {
+     "date": "3 Dec 2026",
+     "event": "Reuters reports that lenders are asking the RBI for six months' grace before auctions."
+    },
+    {
+     "date": "21 Dec 2026",
+     "event": "The finance minister tells parliament there is no proposal to amend the caps."
+    }
+   ],
+   "counter": "The RBI governor, Sanjay Malhotra, said earlier this month that he saw no sign of system-level stress in gold loans, Business Standard reports. The count is also small beside the market: the credit bureau CRIF puts active gold loan accounts at 102 million across all lenders. A margin call is a safeguard working early, not a default.",
+   "watch": [
+    "Whether the RBI answers the lenders' request for six months' grace. No date has been given.",
+    "Any count of margin calls at non-bank lenders, which today's figures leave out.",
+    "Results for the October to December quarter, the first to show the later fall in gold."
+   ],
+   "ask": [
+    "How many borrowers in this pool also have a gold loan, and in which states?",
+    "When a margin call is missed, does the lender report the loan as stressed or extend it?"
+   ],
+   "soWhat": "A margin call takes cash from a household that may also owe you an instalment. For any Indian consumer pool, ask for arrears by state, with Tamil Nadu, Telangana and Odisha shown separately. If your platform ever handles secured loans, specify collateral revaluation, margin calls and forbearance as recorded events, so that a quiet extension cannot pass for a performing loan.",
+   "sources": [
+    {
+     "title": "RBI monitoring NBFCs' gold loan portfolios amid surge in margin calls: FM",
+     "publisher": "Business Standard",
+     "url": "https://www.business-standard.com/finance/news/rbi-monitoring-nbfcs-gold-loan-portfolios-amid-surge-in-margin-calls-fm-126122100866_1.html"
+    },
+    {
+     "title": "Gold price fall hits borrowers: PSU banks sent 53,406 margin calls in six months",
+     "publisher": "Gujarat Samachar",
+     "url": "https://english.gujaratsamachar.com/news/business/gold-price-fall-hits-borrowers-psu-banks-sent-53406-margin-calls-in-six-months-more-than-double-the-previous-three-years-combined-50560404144"
+    },
+    {
+     "title": "Sitharaman's announcement on gold loans in the Lok Sabha",
+     "publisher": "The Hans India",
+     "url": "https://www.thehansindia.com/news/national/gold-loan-borrowers-get-major-relief-nirmala-sitharamans-key-announcement-in-lok-sabha-1154090"
+    },
+    {
+     "title": "No proposal to amend gold loan-to-value rules, Nirmala Sitharaman tells Lok Sabha",
+     "publisher": "TheReader.AI, summarising Moneycontrol",
+     "url": "https://thereader.ai/news/politics/no-proposal-to-amend-gold-loan-to-value-rules-nirmala-sitharaman-tells-lok-sabha-6b2914cf8cced4d0e6bd7ed9"
+    },
+    {
+     "title": "Muthoot, Manappuram, IIFL Finance shares: Jefferies flags gold price risks",
+     "publisher": "Business Today",
+     "url": "https://www.businesstoday.in/markets/stocks/story/muthoot-manappuram-iifl-finance-shares-jefferies-flags-gold-price-risks-targets-574608-2026-12-21"
+    }
+   ],
+   "background": [
+    {
+     "name": "Gold loan",
+     "about": "A loan secured on jewellery that the lender holds until it is repaid. It is one of India's main forms of household credit and has driven growth in its securitisation market this year. CRIF put the total at ₹23.3 lakh crore (₹23.3 trillion) in September 2026, up from ₹14.5 lakh crore a year earlier.",
+     "source": {
+      "publisher": "The Hans India",
+      "url": "https://www.thehansindia.com/news/national/gold-loan-borrowers-get-major-relief-nirmala-sitharamans-key-announcement-in-lok-sabha-1154090"
+     }
+    },
+    {
+     "name": "Margin call",
+     "about": "A demand that a borrower restore the cushion between a loan and its collateral, by adding security or repaying. It is familiar from share trading and currency hedging. Here it reaches ordinary households, who may have to find cash at short notice because a market price moved."
+    },
+    {
+     "name": "Loan-to-value cap (LTV)",
+     "about": "The most a lender may advance against collateral, as a share of its value. India's caps on gold loans run from 75% to 85%, with the smallest loans allowed the most. Secured loan pools everywhere rely on the same ratio to judge how far prices can fall before investors lose money.",
+     "source": {
+      "publisher": "Business Standard",
+      "url": "https://www.business-standard.com/finance/news/rbi-monitoring-nbfcs-gold-loan-portfolios-amid-surge-in-margin-calls-fm-126122100866_1.html"
+     }
+    },
+    {
+     "name": "Reserve Bank of India (RBI)",
+     "about": "India's central bank, which supervises both banks and non-bank lenders and writes the rules for gold loans and securitisation. Its advice to lenders is not the same as a binding order, but they depend on it for their licences, so it carries real weight."
+    },
+    {
+     "name": "Nirmala Sitharaman",
+     "about": "India's finance minister since 2019 and the government's senior voice on financial policy. The RBI, not her ministry, sets the caps on gold loans. Her statement to parliament still matters because it signals that the government is not pressing for the rule to be loosened."
+    },
+    {
+     "name": "State-owned banks",
+     "about": "Banks majority-owned by the Indian government, also called public sector banks. The parliamentary figures cover only them. That is a real gap for a reader interested in securitised loans, because non-bank lenders are major sellers of loan pools."
+    }
+   ]
   }
  ]
 }
