@@ -1262,6 +1262,139 @@
      "about": "A security term for gaining more access than was granted, by attack or by mistake. In a lending platform it could mean a read-only agent becoming able to change records or release a payment. Security teams treat it as a basic warning sign, which is why the silent alert stands out here."
     }
    ]
+  },
+  {
+   "id": "india-first-invoice-platform-securitisation",
+   "time": "17:46",
+   "kind": "story",
+   "section": "market",
+   "headline": "India: first invoice-platform securitisation",
+   "dek": "A lender has pooled small-business invoices financed on the M1xchange platform and sold them as certificates, which were created, sold and collected on online. The price and rating are not disclosed.",
+   "keyPoints": [
+    "M1xchange, an Indian invoice-finance platform, announced on 21 December what it calls India's first securitisation of receivables from such platforms.",
+    "SG Finserve, a non-bank lender, sold the pool through a trust. Aditya Birla Capital, a large financial group, bought the certificates.",
+    "The platform says the certificates were created online, and that the sale and payment collection are digital too.",
+    "The announcement counts 8 million invoices in the pool but gives no rupee value, rating, yield or loss protection."
+   ],
+   "body": [
+    "India has its first securitisation of invoices financed on a regulated trading platform, according to the platform that ran it. M1xchange announced the deal on Monday 21 December, and the trade sites SMEStreet and Elets BFSI carried it. Securitisation means pooling loans or invoices and selling investors a claim on the payments they bring in.",
+    "The platform is a TReDS, short for Trade Receivables Discounting System. These are electronic markets licensed by the Reserve Bank of India, the central bank. A small firm posts an invoice owed by a larger buyer, and banks and other lenders fund it early.",
+    "SG Finserve, a non-bank lender, had financed invoices on M1xchange. It pooled them into a trust, with Axis Trustee Services as trustee. The trust's pass-through certificates, which hand investors the cash as invoices are paid, were bought by Aditya Birla Capital, a financial services group. The law firm JSA advised.",
+    "M1xchange says the certificates were created online on its platform and that a digital process covers the steps from creation to sale and collection of payment. It plans more pools, with more originators, in the coming months.",
+    "The announcement leaves out what an investor would ask first. It gives no deal value, rating, yield, tenor in days or description of who takes the first loss. It says the pool holds 80 lakh invoices, or 8 million. We could not check that count, and all the coverage we read appears to rest on one press release."
+   ],
+   "deeper": [
+    {
+     "title": "What the deal changes",
+     "body": [
+      "Until now a bank or finance company that funded an invoice on one of these platforms generally held it until the buyer paid. Its money was tied up, which limited how many new invoices it could fund.",
+      "The government's budget for 2026-27 proposed to change that. It said receivables from the platforms would be introduced as asset-backed securities, to deepen the secondary market, improve liquidity and speed up settlement. A sale to a trust turns the lender's holding back into cash, and the lender can fund the next invoice.",
+      "The aim is to bring in investors that do not lend on the platforms themselves. The chief executive of M1NXT, who spoke in the announcement, named mutual funds, insurers, pension funds and alternative investment funds. This first buyer was none of those. It was a financial group with its own lending company, so the test of wider demand is still to come."
+     ]
+    },
+    {
+     "title": "How it differs from a consumer pool",
+     "body": [
+      "The certificates resemble consumer loan deals in form: an originator, a trust, a trustee and a pass-through of cash. The risk is different. Aditya Birla Capital described the paper as short-term and backed by invoices that corporate buyers have accepted. So repayment turns mainly on companies paying their bills, not on households.",
+      "That shifts what to check. In a consumer pool, thousands of small borrowers spread the risk. In an invoice pool, 8 million invoices could still be owed by a much smaller set of buyers. The number of invoices says little about concentration. The announcement does not give the largest buyers' shares.",
+      "Short assets raise a second design question: what happens to the cash when invoices are paid within weeks? A deal can return it to investors at once or use it to buy new invoices, known as replenishment. Which applies here is not disclosed."
+     ]
+    }
+   ],
+   "timeline": [
+    {
+     "date": "Feb 2026",
+     "event": "India's 2026-27 budget proposes to introduce receivables from the invoice platforms as asset-backed securities."
+    },
+    {
+     "date": "24 Sep 2026",
+     "event": "M1xchange is reported to have completed the first platform financing covered by a government-backed credit guarantee."
+    },
+    {
+     "date": "1 Dec 2026",
+     "event": "M1xchange says it has passed Rs4 lakh crore (Rs4 trillion) of invoice financing in total."
+    },
+    {
+     "date": "21 Dec 2026",
+     "event": "M1xchange announces the first securitisation of platform receivables."
+    }
+   ],
+   "counter": "Demand may build slowly. When the budget plan appeared in February, Trade Treasury Payments, a trade-finance news site, reported that some market participants expected investor appetite to take time. Loans on such invoices typically yield 8% to 9% when the buyer is well rated, it said, and a pooled security may pay less. One deal with one buyer does not settle that.",
+   "watch": [
+    "The next pools M1xchange promises in the coming months: whether they name a size, a rating and an outside investor such as a mutual fund.",
+    "Whether India's other invoice platforms follow with deals of their own."
+   ],
+   "ask": [
+    "If certificates are issued and serviced on a platform, who holds the legal record of ownership, and what happens if the platform fails?",
+    "Which steps between creating a certificate and paying an investor do we still do by hand, and why?"
+   ],
+   "soWhat": "Treat this as a design reference, not yet as proof of a market. The useful idea is one system carrying an asset from funding to certificate to collection. List your own handovers between those stages and mark where data is re-keyed. If you see a later pool offered, ask first for buyer concentration, the first-loss holder and the rule for reinvesting cash.",
+   "sources": [
+    {
+     "title": "M1xchange completes India's first TReDS receivables securitisation",
+     "publisher": "SMEStreet",
+     "url": "https://smestreet.in/technology/m1xchange-india-first-treds-receivables-securitisation-12932745"
+    },
+    {
+     "title": "M1xchange completes first TReDS securitisation",
+     "publisher": "Elets BFSI",
+     "url": "https://bfsi.eletsonline.com/m1xchange-first-treds-receivables-securitisation/"
+    },
+    {
+     "title": "Union Budget 2026-27: Building Champion MSMEs for a Global India",
+     "publisher": "Press Information Bureau, India",
+     "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/feb/doc2026215790501.pdf"
+    },
+    {
+     "title": "The Indian government proposes a secondary market for MSME invoices via TReDS securitisation",
+     "publisher": "Trade Treasury Payments",
+     "url": "https://tradetreasurypayments.com/articles/the-indian-government-proposes-a-secondary-market-for-msme-invoices-via-treds-securitisation"
+    },
+    {
+     "title": "M1xchange crosses Rs 4 lakh crore invoice financing",
+     "publisher": "SMEStreet",
+     "url": "https://smestreet.in/banking/m1xchange-crosses-rs-4-lakh-crore-invoice-financing-12856012"
+    },
+    {
+     "title": "M1xchange completes first CGTMSE-backed TReDS receivables finance transaction",
+     "publisher": "BCR Publishing",
+     "url": "https://bcrpub.com/news/m1xchange-completes-first-cgtmse-backed-treds-receivables-finance-transaction/"
+    }
+   ],
+   "background": [
+    {
+     "name": "M1xchange",
+     "about": "An Indian online market where lenders fund small firms' invoices, licensed by the central bank. It says it handled Rs77,583 crore (about Rs776 billion) in the half-year to September 2026, nearly 37% of all such platforms' volume. That makes it a major player, though the figures are its own. It matters here as the place where the certificates were created.",
+     "source": {
+      "publisher": "SMEStreet",
+      "url": "https://smestreet.in/banking/m1xchange-crosses-rs-4-lakh-crore-invoice-financing-12856012"
+     }
+    },
+    {
+     "name": "TReDS",
+     "about": "Trade Receivables Discounting System, India's regulated electronic markets for small-business invoices. The government says they have unlocked more than Rs7 lakh crore (Rs7 trillion) for small firms. They matter to securitisation because they produce large numbers of short, digitally recorded assets in one standard form.",
+     "source": {
+      "publisher": "Press Information Bureau, India",
+      "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/feb/doc2026215790501.pdf"
+     }
+    },
+    {
+     "name": "SG Finserve",
+     "about": "The Indian non-bank lender that financed the invoices and sold them to the trust. Its loan book was reported at Rs5,694 crore (about Rs57 billion) with its results for the second quarter of the 2027 financial year. It is a fairly small lender, and selling assets is a way to grow without holding everything itself.",
+     "source": {
+      "publisher": "Free Press Journal",
+      "url": "https://www.freepressjournal.in/business/sg-finserve-q2-pat-jumps-106-to-5853-crore-loan-book-hits-5694-crore"
+     }
+    },
+    {
+     "name": "Aditya Birla Capital",
+     "about": "The financial services arm of India's Aditya Birla group, with a non-bank lending business among its units. It was the only buyer named in this deal. A well-known buyer gives a first transaction credibility, but the announcement does not say how much it paid."
+    },
+    {
+     "name": "Pass-through certificate",
+     "about": "The form in which this deal was sold: a certificate that gives its holder a share of the cash a pool of assets collects, passed on by a trust. Consumer loan pools can be sold the same way. Its quality depends on the pool and on any protection against losses, neither of which is described here."
+    }
+   ]
   }
  ]
 }
