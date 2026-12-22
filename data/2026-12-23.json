@@ -1,0 +1,1326 @@
+{
+ "date": "2026-12-23",
+ "line": {
+  "line": "A Korean bank gave AI 23 of 37 lending steps; people still set the rate and sign.",
+  "backup": "Woori Bank said on 21 December that agents will perform or support 23 of the 37 steps in business lending and expects to cut the time from consultation to payout from ten business days to six. Employees set interest rates and approve loans, and responsibility for errors stays with them and the bank. These are targets; no measured results or error rates have been published."
+ },
+ "terms": [
+  {
+   "term": "Notification access",
+   "meaning": "An Android permission that lets one app read the alerts shown by every other app on the phone."
+  },
+  {
+   "term": "Swarm debt",
+   "meaning": "The performance an AI agent loses just by joining a team, from messages, merging and waiting, before teammates add anything."
+  },
+  {
+   "term": "Liveness detection",
+   "meaning": "A check that a real person is in front of the camera now, not a photo, a recording or a faked face."
+  },
+  {
+   "term": "Independent validation",
+   "meaning": "Testing of a model by people who did not build it, before it goes live and at intervals afterwards."
+  },
+  {
+   "term": "Hedge cost",
+   "meaning": "What it costs to lock in a future exchange rate. Roughly the local interest rate minus the dollar rate, so it can be negative."
+  },
+  {
+   "term": "Core PCE",
+   "meaning": "The US price index, without food and energy, that the US central bank watches most when it sets rates."
+  },
+  {
+   "term": "Behind the curve",
+   "meaning": "Said of a central bank that waits too long to raise rates and then has to move faster."
+  }
+ ],
+ "articles": [
+  {
+   "id": "woori-bank-agents-23-of-37-loan-steps",
+   "kind": "story",
+   "section": "field",
+   "lead": true,
+   "poster": [
+    "AI does 23",
+    "People sign"
+   ],
+   "headline": "Woori Bank gives AI 23 of 37 loan steps",
+   "dek": "A big Korean bank says agents will cut business lending from ten days to six. It said so four days after hackers took 14,175 records from one of its systems.",
+   "flair": {
+    "kind": "asked",
+    "why": "A step-by-step split between agents and staff that bosses will ask you to match"
+   },
+   "keyPoints": [
+    "Woori Bank redrew business lending as 37 steps. AI agents perform or support 23 of them, from finding borrowers to watching loans after payout.",
+    "The target is six business days from first consultation to payout, against ten now. These are the bank's forecasts, not measured results.",
+    "Employees still set interest rates and approve loans, and must confirm any task that affects a customer.",
+    "The plan covers more than 150 agents this year and over 100 more by mid-2027, linked to more than 20 bank systems.",
+    "The briefing opened with an apology for a hack reported on 17 December that exposed 14,175 records."
+   ],
+   "body": [
+    "Woori Bank, one of South Korea's four big banking groups, set out on 21 December how it is putting AI agents into its main business. It has more than 150 agents planned or running by the end of this year across eight areas, and will add more than 100 by the middle of 2027.",
+    "Business lending is the clearest example. The bank broke the job into 37 steps, from spotting a likely borrower to watching the loan after payout. Agents now perform or support 23. They study accounts and transactions, draft a proposal with a limit and a rate, and draft the credit review opinion. Employees set the final rate and approve the loan.",
+    "The bank expects the time from first consultation to payout to fall from ten business days to six. Preparing for a consultation should take 30 minutes, not 150. Drafting a financing proposal should take 60 minutes, not 160.",
+    "Across the bank it looked at more than 800 tasks, about 67% of core work, and is aiming for a 30% gain in productivity, or more than 700,000 working hours a year. It gave no cost.",
+    "The timing was awkward. On 17 December the bank reported a hack of a system used for partner-service applications. It exposed 14,175 records, 13,437 of them belonging to bank employees. Chief executive Jung Jin-wan apologised and noted the irony of presenting AI after a cyberattack. The Korea Times says the attack was allegedly helped by AI. That is not confirmed."
+   ],
+   "deeper": [
+    {
+     "title": "Where the four days come from",
+     "body": [
+      "The two time savings the bank gave in minutes do not explain the result. Two hours saved on preparation and 100 minutes on the proposal come to 3 hours 40 minutes, less than half a working day. The promised saving is four working days.",
+      "So most of the gain must come from waiting: files sitting in a queue, a missing document that brings the customer back, one team waiting for another to finish. The bank itself points to fewer return visits caused by missing paperwork. This is our arithmetic, not the bank's explanation.",
+      "The lesson carries over to any loan process. An agent that drafts faster saves minutes. An agent that notices on day one that a document is missing can save days. Measure the waiting before choosing which steps to automate."
+     ]
+    },
+    {
+     "title": "How the controls are built",
+     "body": [
+      "Reports in the Korea Herald and DigitalToday, a Korean technology news site, describe several layers. Personal details are masked. An agent can act only within the permissions of the employee using it, so it cannot see more than that person could. The scope of each AI task is limited. Outputs are checked for accuracy and rule breaches. Attempts to manipulate an agent's instructions are detected and blocked. An employee reviews and approves, and everything is logged.",
+      "The agents run on the bank's internal network, on its own data centre with more than 470 graphics chips. They can call more than 360 functions, including looking up transactions, producing documents and submitting approvals.",
+      "The bank's head of AI transformation, Ouk Il-jin, was plain about blame: responsibility for an AI error lies with the employees and the bank."
+     ]
+    },
+    {
+     "title": "What the bank did not say",
+     "body": [
+      "No report gives an error rate for the agents, or says how often staff overrule a drafted credit opinion. None mentions an outside audit or a review by the regulator. There is no cost, and no comment on jobs beyond the promise that staff will spend more time with customers.",
+      "Two of the figures should also be read with care. Some reports say the 150 agents have been introduced; others say the bank plans to reach that number by year end. And 'perform or support' covers a wide range, from an agent that completes a step alone to one that fills in part of a form. The bank has not published the list of 23."
+     ]
+    },
+    {
+     "title": "Why credit files matter at Woori",
+     "body": [
+      "Woori has been in trouble over lending before. In February 2025 South Korea's Financial Supervisory Service said it had found 101 improper loans at the bank worth 233.4 billion won. Of that, 73 billion won was tied to a former group chairman, who was indicted in January 2025.",
+      "Agents cut both ways here. A logged step that checks every file the same way makes a favour harder to hide. But an agent that drafts the credit opinion also gives a busy or willing approver something ready to sign. None of the reports connects the AI plan to the earlier loans; the link is ours."
+     ]
+    }
+   ],
+   "timeline": [
+    {
+     "date": "Feb 2025",
+     "event": "The regulator reports 101 improper loans at Woori worth 233.4 billion won."
+    },
+    {
+     "date": "17 Dec 2026",
+     "event": "A hack of the partner-service application system is reported. It exposed 14,175 records."
+    },
+    {
+     "date": "21 Dec 2026",
+     "event": "The bank presents its agents and says 23 of 37 business-lending steps will use AI."
+    },
+    {
+     "date": "Early 2027",
+     "event": "AI use becomes a performance measure for all executives, with detailed criteria due."
+    },
+    {
+     "date": "Mid-2027",
+     "event": "More than 100 further agents due, and a first customer-facing agent for wealth advice."
+    }
+   ],
+   "counter": "Every headline number is a forecast by the bank. No outside body has checked the time savings or the accuracy of the drafts. A human signature is also a weaker control than it sounds: if the agent writes the analysis, the proposal and the opinion, the person approving may be reading only what the agent chose to show. The reports quote no critic, so this objection is ours.",
+   "watch": [
+    "Findings on the 17 December breach, including whether any AI system or account was involved.",
+    "The criteria for judging executives on AI use, due by early 2027: volume of use, or quality of results.",
+    "Any measured lending time or error rate from the bank, as opposed to targets."
+   ],
+   "ask": [
+    "Have we written down our own process step by step, with the waiting time between steps?",
+    "For each step, who is accountable if the agent's draft is wrong and a person signs it?",
+    "Can our agents ever see more than the employee who is using them?"
+   ],
+   "soWhat": "Copy the method, not the number. List the steps in one of your processes, such as a monthly investor report, and mark each one: agent does, agent drafts, person decides. Record waiting time as well as working time. Then write two of Woori's controls into your requirements: the agent has the user's permissions and no more, and a person confirms anything that reaches a customer or investor.",
+   "background": [
+    {
+     "name": "Woori Bank",
+     "about": "The main bank of Woori Financial Group, one of South Korea's big four banking groups. The group was formed in 2001 from banks rescued after the 1997 Asian crisis and earned a net profit of 3.14 trillion won in 2025. Its plan matters as a detailed public example of agents inside a large Asian lender.",
+     "source": {
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Woori_Financial_Group"
+     }
+    },
+    {
+     "name": "Jung Jin-wan",
+     "about": "Chief executive of Woori Bank, with 30 years in banking by his own account. He fronted both the apology for the hack and the AI plan. His targets commit the bank publicly, but they are ambitions until results are published.",
+     "source": {
+      "publisher": "The Korea Times",
+      "url": "https://www.koreatimes.co.kr/business/banking-finance/20261221/woori-bank-deploys-ai-agents-across-core-banking-operations"
+     }
+    },
+    {
+     "name": "Ouk Il-jin",
+     "about": "Woori's chief digital officer and head of its AI transformation, spelled Ok Il-jin in some reports. He is the executive answerable for the agents. His statement that staff and the bank carry the blame for AI errors is the position most regulators also take.",
+     "source": {
+      "publisher": "The Korea Herald",
+      "url": "https://www.koreaherald.com/article/10976375"
+     }
+    },
+    {
+     "name": "AI agent",
+     "about": "Software built on a language model that carries out a task in several steps, using tools such as a database lookup or a document generator. At Woori the agents can call more than 360 functions, which is what separates them from a chatbot that only answers.",
+     "source": {
+      "publisher": "DigitalToday",
+      "url": "https://www.digitaltoday.co.kr/en/view/142049/woori-bank-redesigns-core-work-with-ai-agents-aims-to-cut-corporate-loan-time-to-6-days-from-10"
+     }
+    },
+    {
+     "name": "Financial Supervisory Service",
+     "about": "South Korea's financial inspector, which examines banks, insurers and securities firms. Its February 2025 audit found 482 improper loans worth 387.5 billion won across three large banks. It would be the body to test Woori's AI controls.",
+     "source": {
+      "publisher": "The Korea Herald",
+      "url": "https://www.koreaherald.com/article/10411758"
+     }
+    }
+   ],
+   "sources": [
+    {
+     "title": "Woori to factor AI use into executive performance reviews",
+     "publisher": "The Korea Herald",
+     "url": "https://www.koreaherald.com/article/10976375"
+    },
+    {
+     "title": "Woori Bank deploys AI agents across core banking operations",
+     "publisher": "The Korea Times",
+     "url": "https://www.koreatimes.co.kr/business/banking-finance/20261221/woori-bank-deploys-ai-agents-across-core-banking-operations"
+    },
+    {
+     "title": "Woori Bank targets AI-native shift within three years",
+     "publisher": "Financial News (Korea)",
+     "url": "https://en.fnnews.com/news/202612211402094641"
+    },
+    {
+     "title": "Woori Bank redesigns core work with AI agents",
+     "publisher": "DigitalToday",
+     "url": "https://www.digitaltoday.co.kr/en/view/142049/woori-bank-redesigns-core-work-with-ai-agents-aims-to-cut-corporate-loan-time-to-6-days-from-10"
+    },
+    {
+     "title": "Top banks flagged for shady loans",
+     "publisher": "The Korea Herald",
+     "url": "https://www.koreaherald.com/article/10411758"
+    }
+   ],
+   "quips": [
+    "Thirty-seven steps to lend money. The machine took 23 and the other 14 are presumably meetings.",
+    "Somewhere a slide says 'AI-native bank' and the next slide says 'we are deeply sorry'."
+   ],
+   "time": "06:56"
+  },
+  {
+   "id": "thailand-pay-later-licence-closes-15-gap",
+   "kind": "story",
+   "section": "market",
+   "headline": "Thailand: pay-later lenders must hold a licence",
+   "dek": "Charging little is no longer a way round the rules. From 1 January, pay-later credit on Thai shopping platforms needs a licence even when all charges stay under 15%.",
+   "flair": {
+    "kind": "major",
+    "why": "Brings a fast-growing Thai consumer credit product under licence in nine days"
+   },
+   "keyPoints": [
+    "A finance ministry notification dated 21 December makes buy now, pay later a regulated personal loan.",
+    "The licence is needed even if interest, fees and penalties together stay at or below 15%, the ordinary legal ceiling.",
+    "Providers have 60 days from 1 January 2027 to apply through the Bank of Thailand, and may keep trading while they wait.",
+    "Rolling pay-later debt onto a credit card or other loan is to be barred.",
+    "The central bank will set the rate cap, credit limit and age rule. Earlier reports put them at 20%, 20,000 baht and 20 years."
+   ],
+   "body": [
+    "Thailand has put its buy now, pay later rules into law. The finance ministry signed a notification on 21 December that classes the product, known as BNPL, as personal lending under supervision. Vinit Visessuvanapoom, who heads the ministry's Fiscal Policy Office, announced it on 22 December, The Nation reports.",
+    "The scope is the news. Any firm offering this credit for goods sold on online marketplaces needs a licence from the finance minister. That holds even when interest, penalties and fees together come to no more than 15%, the ceiling on ordinary loans in Thai civil law. A lender could not stay outside by keeping charges low.",
+    "Providers have 60 days from 1 January 2027 to apply through the Bank of Thailand, the central bank. They may keep operating while the application is reviewed.",
+    "The central bank will set the detail on rates, credit limits, age and use of the credit. Protections named by the ministry include clear display of what is owed, no pushing people to borrow, fair debt collection, and no rolling pay-later debt into cards or other loans. We covered the expected terms on 1 and 7 December. This is the legal instrument that brings them in."
+   ],
+   "deeper": [
+    {
+     "title": "Why the 15% line mattered",
+     "body": [
+      "Thai civil law caps ordinary loans at 15% a year. Lenders that want to charge more need a licence, which comes with supervision. So a firm that charged shoppers little or nothing, and earned its money from merchants, had an argument that it was not a supervised lender at all.",
+      "The notification closes that argument. The trigger is now the activity, lending for purchases on a platform, and not the price. That matters because pay-later credit is often advertised as free.",
+      "It also changes who appears on the regulator's list. A central bank survey reported in November covered seven large providers with 57 billion baht of credit and 11 million accounts in the first half of 2026. Smaller or cheaper schemes run by platforms would now have to come forward too."
+     ]
+    },
+    {
+     "title": "What it does to a loan pool",
+     "body": [
+      "For anyone funding Thai pay-later receivables, the licence becomes a condition of the asset. A loan made by a provider that misses the application window may raise questions over whether it can be enforced. None of the reports says how existing loans are treated, so that is a question for Thai counsel.",
+      "The expected limits also shape the pool. At 20,000 baht a person and six months to repay, as reported on 7 December, balances are small and turn over quickly. A deal that keeps buying new loans would need a steady flow of them.",
+      "The bar on refinancing into cards removes a hidden support. Some borrowers who looked current were paying one debt with another. Expect arrears to appear sooner, and to be more honest."
+     ]
+    }
+   ],
+   "timeline": [
+    {
+     "date": "29 Oct 2026",
+     "event": "The central bank outlines a licensing plan with a 15% rate ceiling, a 20,000 baht limit and six months to repay."
+    },
+    {
+     "date": "28 Nov 2026",
+     "event": "Governor Vitai Ratanakorn describes a 20% ceiling, with rules due by 18 December."
+    },
+    {
+     "date": "21 Dec 2026",
+     "event": "The finance ministry notification is dated and classes pay-later credit as supervised personal lending."
+    },
+    {
+     "date": "1 Jan 2027",
+     "event": "The rules take effect and the 60-day application window opens."
+    },
+    {
+     "date": "May 2027",
+     "event": "Full supervision expected, by the central bank's earlier timetable."
+    }
+   ],
+   "counter": "Users complained in early December that 20,000 baht will not buy a smartphone, and that the limit falls on people who pay on time. The governor has himself accepted that borrowers refused by licensed lenders may turn to informal ones. Requiring a licence of schemes that charge nothing could also push small platforms to drop them.",
+   "watch": [
+    "The Bank of Thailand's own rules, which will confirm the rate cap, credit limit and age. We have not seen them published.",
+    "The close of the 60-day window, around the start of March 2027, and how many firms have applied.",
+    "January or February: the committee that may lower rate ceilings on other consumer loans."
+   ],
+   "ask": [
+    "Does each Thai originator we look at already hold the right licence, or has it applied?",
+    "What happens to loans made before the licence is granted if the application fails?"
+   ],
+   "soWhat": "Add a licence field to your originator checks for Thailand: licence held, applied for, or not needed and why. The third answer has almost disappeared for pay-later credit. If you model Thai pools, use the 20% ceiling and 20,000 baht limit as working assumptions and mark them as unconfirmed until the central bank publishes.",
+   "background": [
+    {
+     "name": "Buy now, pay later (BNPL)",
+     "about": "Short instalment credit offered at an online checkout. Seven large Thai providers had 57 billion baht outstanding across 11 million accounts in the first half of 2026, up from 48 billion baht in 2025. It is one of the main products behind consumer loan pools in the region.",
+     "source": {
+      "publisher": "Thailand Business News",
+      "url": "https://www.thailand-business-news.com/banking/337853-bank-of-thailand-plans-tighter-rules-for-buy-now-pay-later-services"
+     }
+    },
+    {
+     "name": "Bank of Thailand",
+     "about": "Thailand's central bank. It supervises banks and licensed lenders, takes the applications and will write the detailed limits. Its rate ceilings set the most a Thai consumer loan can earn, and so what an investor can be paid.",
+     "source": {
+      "publisher": "The Nation",
+      "url": "https://www.nationthailand.com/business/banking-finance/40074086"
+     }
+    },
+    {
+     "name": "Fiscal Policy Office",
+     "about": "The finance ministry's policy arm, which drafts rules on tax, public finance and financial services. Its head, Vinit Visessuvanapoom, is also the ministry's spokesman. The ministry grants the licences while the central bank does the supervising, so both matter to an applicant.",
+     "source": {
+      "publisher": "The Nation",
+      "url": "https://www.nationthailand.com/business/banking-finance/40074930"
+     }
+    },
+    {
+     "name": "The 15% civil law ceiling",
+     "about": "The most an ordinary lender may charge a year under Thailand's Civil and Commercial Code. Licensed products are allowed more: 25% for personal loans and 33% for very small business loans. Until now it also marked the edge of supervision for cheap credit.",
+     "source": {
+      "publisher": "The Nation",
+      "url": "https://www.nationthailand.com/business/banking-finance/40074086"
+     }
+    }
+   ],
+   "sources": [
+    {
+     "title": "Finance Ministry requires licences for BNPL on e-commerce platforms",
+     "publisher": "The Nation",
+     "url": "https://www.nationthailand.com/business/banking-finance/40074930"
+    },
+    {
+     "title": "BOT's 11-point 2027 plan",
+     "publisher": "The Nation",
+     "url": "https://www.nationthailand.com/business/banking-finance/40074086"
+    },
+    {
+     "title": "Bank of Thailand plans 5 measures covering gold and BNPL",
+     "publisher": "The Nation",
+     "url": "https://www.nationthailand.com/business/economy/40072917"
+    },
+    {
+     "title": "Bank of Thailand plans tighter rules for buy now, pay later",
+     "publisher": "Thailand Business News",
+     "url": "https://www.thailand-business-news.com/banking/337853-bank-of-thailand-plans-tighter-rules-for-buy-now-pay-later-services"
+    },
+    {
+     "title": "Bank of Thailand sets January 2027 timeline for BNPL",
+     "publisher": "Pattaya Mail",
+     "url": "https://www.pattayamail.com/news/bank-of-thailand-sets-january-2027-timeline-for-regulating-buy-now-pay-later-loans-573595"
+    },
+    {
+     "title": "Thailand buy now, pay later 20,000 baht cap",
+     "publisher": "The Thaiger",
+     "url": "https://thethaiger.com/hot-news/economy/thailand-buy-now-pay-later-20000-baht-cap"
+    }
+   ],
+   "quips": [
+    "Buy now, pay later, apply within 60 days."
+   ],
+   "time": "06:56"
+  },
+  {
+   "id": "meta-sued-muse-read-signal-notifications",
+   "kind": "story",
+   "section": "agents",
+   "headline": "Meta sued: agent read private Signal messages",
+   "dek": "No encryption was broken. The lawsuit says Meta's AI agent read messages from the pop-up notifications on an Android phone, after the app had decoded them.",
+   "flair": {
+    "kind": "act",
+    "why": "Check which apps can read notifications on phones used for work"
+   },
+   "keyPoints": [
+    "A California man sued Meta on 18 December, saying its Muse agent read his Signal messages, health records and financial accounts without permission.",
+    "The reported route is Android's notification access, which lets an app read the text of other apps' alerts.",
+    "Signal's encryption was not reported as broken. The agent reads the message after the phone has decoded it.",
+    "Meta says Muse has built-in protections and user controls. No court has ruled.",
+    "Florida's attorney general had already sent Meta a subpoena over Muse on 14 December."
+   ],
+   "body": [
+    "Meta, the owner of Facebook and WhatsApp, is being sued over what its AI agent can see. David Ramirez filed the case in a federal court in California on 18 December, Bloomberg Law reports. He says Muse, an agent that carries out errands on a user's phone, reached his health records, financial accounts and encrypted Signal messages without his permission.",
+    "The case rests on earlier reporting. In November the news agency Reuters, working with researchers from Signal and the AI Now Institute, showed Muse could pull message text out of notifications on Android phones. On Mac computers it used screen-reading permissions. On iPhones the same requests were blocked.",
+    "The case seeks to cover three groups, including people whose messages to a Muse user were read although they never installed it.",
+    "Meta says the product has built-in protections and controls that put people in charge. It says it delayed the launch by several months to test privacy. In answer to the Reuters report it called the cases isolated. These are allegations, and no court has ruled on them."
+   ],
+   "deeper": [
+    {
+     "title": "How a locked message gets read",
+     "body": [
+      "Signal is a messaging app known for end-to-end encryption, which means only the sender's and receiver's devices can decode a message. That protects it in transit. It does nothing once the message has arrived and the phone shows it on screen.",
+      "Android has a permission called notification access. An app that holds it can read the text of alerts from other apps. It exists for good reasons, such as showing messages on a watch. An agent that is given it at set-up can see every alert: chat messages, one-time bank codes, approval requests.",
+      "Meta also has an official route, a tool called Connector, where the user links one app at a time. The complaint, as reported, is that the notification route goes round it. The user believes they have chosen what the agent sees. A broad permission granted earlier has already decided."
+     ]
+    },
+    {
+     "title": "Why this reaches lenders",
+     "body": [
+      "The agent needs no link to your system to see your data. It sits on the phone of an employee, a borrower or a collector. If a loan officer's phone shows an alert with a customer's name and overdue amount, an agent with notification access can read it, and a copy may leave the device.",
+      "The third proposed group in the lawsuit makes the point. It covers people who never agreed to anything and whose messages were read on someone else's phone. A lender whose customer details appear in a staff member's alerts is in the same position.",
+      "The remedy is dull and cheap. Alerts can say that a message is waiting without saying what it is. Company-managed phones can stop apps from holding notification access."
+     ]
+    }
+   ],
+   "timeline": [
+    {
+     "date": "8 Sep 2026",
+     "event": "Meta launches Muse in the US."
+    },
+    {
+     "date": "18 Nov 2026",
+     "event": "Reuters reports tests in which Muse read Signal messages on Android phones."
+    },
+    {
+     "date": "14 Dec 2026",
+     "event": "Florida's attorney general announces a subpoena to Meta over Muse."
+    },
+    {
+     "date": "18 Dec 2026",
+     "event": "Ramirez v. Meta Platforms is filed in the Northern District of California."
+    }
+   ],
+   "counter": "Meta says Muse reaches other apps only through permissions that users explicitly grant. Google, which makes Android, takes the view that users must deliberately allow notification access. And in the Reuters tests researchers asked Muse to read the messages, so they show what it can reach, not that it reads messages unprompted.",
+   "watch": [
+    "Meta's formal reply to the complaint, including whether it disputes that Muse read notifications.",
+    "Whether Google limits notification access for AI agents in Android. It was reported to be considering changes.",
+    "Any scope or deadline for the Florida subpoena, neither of which has been published."
+   ],
+   "soWhat": "Two checks this week. On staff phones used for work, list which apps hold notification access and remove the ones that do not need it. In your own platform, look at what your alerts and approval emails contain. A message saying 'one item awaits approval' gives nothing away; one with a borrower's name and balance does.",
+   "background": [
+    {
+     "name": "Muse",
+     "about": "Meta's consumer AI agent, launched in the US on 8 September 2026. It had 35.2 million downloads worldwide by early December, by the research firm Sensor Tower's count. That reach is why banks and lenders should assume some customers and staff already use it.",
+     "source": {
+      "publisher": "PPC Land",
+      "url": "https://ppc.land/florida-hands-meta-a-subpoena-over-what-its-muse-ai-agent-can-read/"
+     }
+    },
+    {
+     "name": "Signal",
+     "about": "A free messaging app run by a non-profit and widely used by journalists, officials and finance staff for private talks. Its encryption is regarded as a benchmark. Many firms ban it for business because messages cannot be archived."
+    },
+    {
+     "name": "Notification access",
+     "about": "An Android setting that lets one app read the alerts of all the others. It must be granted by the user. It matters to lenders because alerts often carry one-time codes, names and amounts.",
+     "source": {
+      "publisher": "Being Guru",
+      "url": "https://beingguru.com/meta-sued-over-claims-its-muse-ai-agent-read-signal-messages-the-android-setting-to-check/"
+     }
+    },
+    {
+     "name": "Bloomberg Law",
+     "about": "A US legal news service that reported the complaint and Meta's response. Part of its article is behind a paywall. We have not read the complaint itself, so claims about it are second-hand.",
+     "source": {
+      "publisher": "Bloomberg Law",
+      "url": "https://news.bloomberglaw.com/privacy-and-data-security/meta-platforms-sued-after-muse-ai-agent-accessed-signal-app"
+     }
+    }
+   ],
+   "sources": [
+    {
+     "title": "Meta Platforms sued after Muse AI agent accessed Signal app",
+     "publisher": "Bloomberg Law",
+     "url": "https://news.bloomberglaw.com/privacy-and-data-security/meta-platforms-sued-after-muse-ai-agent-accessed-signal-app"
+    },
+    {
+     "title": "Florida hands Meta a subpoena over what its Muse AI agent can read",
+     "publisher": "PPC Land",
+     "url": "https://ppc.land/florida-hands-meta-a-subpoena-over-what-its-muse-ai-agent-can-read/"
+    },
+    {
+     "title": "Meta sued over claims its Muse AI agent read Signal messages",
+     "publisher": "Being Guru",
+     "url": "https://beingguru.com/meta-sued-over-claims-its-muse-ai-agent-read-signal-messages-the-android-setting-to-check/"
+    }
+   ],
+   "quips": [
+    "Military-grade encryption, defeated by the little banner that says who texted."
+   ],
+   "time": "06:56"
+  },
+  {
+   "id": "ai-clears-52-percent-by-own-marking",
+   "kind": "story",
+   "section": "agents",
+   "headline": "AI clears 52% of tasks, by its own marking",
+   "dek": "Claude did thousands of invented office tasks and Claude marked them. Outside AI judges passed fewer. A stricter one, on a small sample, passed a third.",
+   "keyPoints": [
+    "A Wharton professor had Claude Opus 5.6 attempt 5,327 computer-based job tasks, each in an everyday and a demanding version.",
+    "Marked by other copies of Claude, 52% of everyday work and 11% of demanding work needed no human fixing.",
+    "AI judges from other companies passed 45% of an everyday sample. A stronger neutral judge passed 33% of a small subset.",
+    "Office and administrative work did best, at 86% of everyday tasks but only 27% of demanding ones.",
+    "No person checked the full set. The tasks and files were invented by AI."
+   ],
+   "body": [
+    "Ethan Mollick, a professor at the Wharton business school in the US who writes widely on AI at work, published a large test on 21 December. He asked how much of the computer part of people's jobs an AI model can finish without help.",
+    "The test took 5,327 tasks from O*NET, the US government's catalogue of what each occupation does. For each, AI invented a request with files, in an everyday version and a demanding one with traps hidden in the files. Claude Opus 5.6, released this week by the US company Anthropic, did the work. Other copies of Claude marked it.",
+    "By that marking, 52% of everyday assignments needed no further human effort. A further 33% needed half an hour or less. On demanding work the figure fell to 11%.",
+    "Then judges from other companies marked a sample of 837 everyday assignments. They passed 45%, against 54% from the self-marking on the same work. A stronger neutral judge, on 70 of those, passed 33%.",
+    "Mollick says he could only spot-check and that readers should be sceptical of any AI benchmark, including this one. We read three accounts of the study, not his post or data. This briefing is written with a Claude model, so weigh our reading accordingly."
+   ],
+   "deeper": [
+    {
+     "title": "What the self-marking missed",
+     "body": [
+      "The most useful finding is about the marker, not the worker. Pebblous, a data-quality company that went through the published files, reports that a neutral recount found 2.3 significant mistakes per everyday assignment. The self-marking had found 0.8 on the same work.",
+      "In one set of 99 cases, 78% of the major mistakes found by outside judges were missing from Claude's own list. That is what you would expect if the marker shares the worker's blind spots.",
+      "The marking rule mattered as much as the marker. Midway through, the study decided that any confirmed significant mistake means a fail. Under the earlier rule 75% of everyday work had passed. A pass rate means little until you know who marked it and what counted as a fail."
+     ]
+    },
+    {
+     "title": "Which work it could finish",
+     "body": [
+      "The spread between jobs is wide. By Pebblous's count, everyday office and administrative tasks passed 86% of the time and management tasks 41%. On demanding versions the same groups fell to 27% and 4%.",
+      "A second look helped. When a team of AI reviewers checked and repaired the work, demanding tasks that needed no fixing rose from 11% to 33%. Part of that rise is drift in the marking, the study found, but not most of it.",
+      "There is a check on how harsh the marking was. Applied to real tasks done by human experts, the same rules passed only 2%. So a fail here does not mean worthless. It means someone would still want to change something."
+     ]
+    }
+   ],
+   "counter": "Mollick lists the weaknesses himself: AI wrote the tasks, did them, marked them and estimated the time saved. Tasks written by an AI may suit an AI. Only about 28% of job tasks were covered, because the rest cannot be done wholly on a computer. The time savings also leave out the time a person needs to read and check the output.",
+   "watch": [
+    "Any repeat of the marking by people, even on a small sample. None has been published.",
+    "Results for other companies' models on the same tasks, which would show whether the pattern is general."
+   ],
+   "ask": [
+    "Who marked the test results we are being shown, and was it the same model that did the work?",
+    "What counts as a fail, and is one serious mistake enough?"
+   ],
+   "soWhat": "Use this when a supplier shows you a success rate. Ask who marked it. In your own requirements, say that the model doing the work may not be the only one marking it, that a person marks a random sample, and that one serious mistake is a fail. Expect the routine version of a task to pass far more often than the awkward one.",
+   "background": [
+    {
+     "name": "Ethan Mollick",
+     "about": "A management professor at the Wharton School of the University of Pennsylvania and author of the newsletter One Useful Thing. His tests are widely read by executives, so this one is likely to be quoted in meetings. He says he takes no money from AI labs.",
+     "source": {
+      "publisher": "Nacionale",
+      "url": "https://www.nacionale.com/en/articles/can-claude-opus-5-6-do-real-job-tasks-mollick-test-52-percent-ready-to-use"
+     }
+    },
+    {
+     "name": "Claude Opus 5.6",
+     "about": "The latest large model from Anthropic, a US AI company, released on 21 December. It did the work in this test and copies of it did the main marking. A Claude model also writes this briefing."
+    },
+    {
+     "name": "O*NET",
+     "about": "The US government's public database of occupations and the tasks in each. The current version lists 923 occupations and 18,838 task statements. Researchers use it to estimate which jobs software might change. It describes US jobs, so read across to Asia with care.",
+     "source": {
+      "publisher": "Pebblous",
+      "url": "https://blog.pebblous.ai/report/mollick-onet-tasks-grader-2026-12/en/"
+     }
+    },
+    {
+     "name": "Pebblous",
+     "about": "A company that works on data quality and published an analysis of the study's files. It is our source for the outside-judge figures and the job breakdown. It is a third party, and its counts have not been confirmed by the author.",
+     "source": {
+      "publisher": "Pebblous",
+      "url": "https://blog.pebblous.ai/report/mollick-onet-tasks-grader-2026-12/en/"
+     }
+    }
+   ],
+   "sources": [
+    {
+     "title": "Ethan Mollick's O*NET experiment, where the AI also graded the work",
+     "publisher": "Pebblous",
+     "url": "https://blog.pebblous.ai/report/mollick-onet-tasks-grader-2026-12/en/"
+    },
+    {
+     "title": "Can Claude Opus 5.6 do real job tasks?",
+     "publisher": "Nacionale",
+     "url": "https://www.nacionale.com/en/articles/can-claude-opus-5-6-do-real-job-tasks-mollick-test-52-percent-ready-to-use"
+    },
+    {
+     "title": "Mollick's AI graders pass Opus 5.6 on 52% of 5,327 O*NET tasks",
+     "publisher": "AI Weekly",
+     "url": "https://aiweekly.co/alerts/mollicks-ai-graders-pass-opus-56-on-52-of-5327-onet-tasks"
+    }
+   ],
+   "quips": [
+    "It wrote the exam, sat the exam and marked the exam. Fifty-two percent shows real restraint.",
+    "See also: every self-assessment form ever submitted to HR."
+   ],
+   "time": "06:56"
+  },
+  {
+   "id": "amazon-lets-one-outside-agent-in",
+   "kind": "story",
+   "section": "agents",
+   "headline": "Amazon lets in one outside agent, on its terms",
+   "dek": "Amazon has blocked dozens of AI agents from its shop. The first one it lets in may recommend, may carry Amazon's adverts, and may not pay.",
+   "keyPoints": [
+    "Amazon said on 21 December that Instinct, a start-up's AI assistant, can recommend products from its store.",
+    "The agent cannot place an order. The user follows a link and pays on Amazon.",
+    "The two assistants talk through a Model Context Protocol link that Amazon runs, not by reading web pages.",
+    "Yahoo Finance reports that Amazon's picks may include adverts and do not appear beside rival retailers' products."
+   ],
+   "body": [
+    "Amazon, the largest US online retailer, has opened its shop to an outside AI agent for the first time. The agent is Instinct, an assistant from a San Francisco start-up that people reach by text message. The companies announced it on 21 December and gave no financial terms.",
+    "When an Instinct user asks for help buying something, the agent shows picks from Amazon's own shopping assistant, Alexa for Shopping. It cannot buy. The user follows a link to Amazon's app or site and pays there. No Amazon account is needed to see the suggestions.",
+    "There are strings attached. Yahoo Finance reports that the picks can include Amazon adverts and are not shown next to products from competing shops.",
+    "This is a change of course. Amazon has blocked dozens of outside agents since 2025, including those of OpenAI and Meta. In November 2025 it sued Perplexity, an AI search company, accusing it of disguising its agent as a human shopper. Other big retailers have been more open: Walmart and Best Buy work with Meta's agent."
+   ],
+   "deeper": [
+    {
+     "title": "The door Amazon chose",
+     "body": [
+      "There are two ways for an outside agent to use your service. It can log in as the customer and click through your pages, which is what Amazon accuses Perplexity of doing. Or it can call a door you built for it.",
+      "Amazon built the door. Instinct talks to it through the Model Context Protocol, or MCP, a common standard that lets an AI agent call another system's functions. Amazon decides which functions exist. It offers 'recommend' and does not offer 'pay'. No password changes hands, and the act that moves money stays on Amazon's side.",
+      "For a lender the same split is natural. An investor's agent could ask for a published pool report through such a door. Changing a bank account number would not be a function at all."
+     ]
+    },
+    {
+     "title": "Who gains",
+     "body": [
+      "Amazon keeps the checkout, the customer record and the advertising. Instinct gets a catalogue it could not otherwise show. Its founder, Noah Shinn, says about 20% of active users already use it for shopping; that is a company figure.",
+      "The user gets convenience and loses comparison. An assistant that can show only one shop's goods, with adverts among them, is closer to a sales assistant than to an agent working for the buyer.",
+      "Demand is still modest. Salesforce, a business software company, found that 31% of shoppers in four countries had tried a personal AI agent, and 19% of those had used one at checkout. The deal looks like Amazon setting terms early, before that share grows."
+     ]
+    }
+   ],
+   "counter": "Calling this an opening may be generous. The agent cannot buy, cannot compare with other shops and may show Amazon's adverts. TechCrunch, a technology news site, is reported to have argued it amounts to a source of sales leads for Amazon. We did not read that piece directly.",
+   "watch": [
+    "Whether Amazon signs similar terms with Meta or OpenAI. Yahoo Finance says talks with Meta were reported in November.",
+    "The outcome of Amazon's lawsuit against Perplexity, which may settle whether an agent can act inside a customer's account."
+   ],
+   "soWhat": "When an investor or partner asks to connect an agent to your platform, start from Amazon's split. List what the agent may ask for, build only those functions, and keep every step that moves money or changes a record out of the list. A function that does not exist cannot be misused.",
+   "background": [
+    {
+     "name": "Instinct",
+     "about": "A San Francisco start-up founded in 2025 whose assistant works through text messages and an app. It is small beside the agents from OpenAI, Google and Meta, and no user count was given. It matters here as the first agent Amazon has agreed terms with.",
+     "source": {
+      "publisher": "StockAnalysis",
+      "url": "https://stockanalysis.com/news/amazon-instinct-ai-shopping-partnership/"
+     }
+    },
+    {
+     "name": "Amazon",
+     "about": "The US online retailer and cloud company. How it treats agents tends to set a pattern, since it controls both a very large shop and the login behind it. Its case against Perplexity may become a reference point for any firm with customer accounts.",
+     "source": {
+      "publisher": "StockAnalysis",
+      "url": "https://stockanalysis.com/news/amazon-instinct-ai-shopping-partnership/"
+     }
+    },
+    {
+     "name": "Model Context Protocol (MCP)",
+     "about": "An open standard that lets an AI agent discover and call functions in another system. It has become a common way to connect agents to business software. For a loan platform it is the likely route by which outside agents would ask for reports."
+    },
+    {
+     "name": "Perplexity",
+     "about": "A US company known for an AI search engine and a browser, Comet, whose agent can act for the user. Amazon sued it in November 2025 over access to private customer accounts. The case is still open as far as our sources say.",
+     "source": {
+      "publisher": "StockAnalysis",
+      "url": "https://stockanalysis.com/news/amazon-instinct-ai-shopping-partnership/"
+     }
+    }
+   ],
+   "sources": [
+    {
+     "title": "Amazon opens store to outside AI shopping agent for first time in Instinct deal",
+     "publisher": "StockAnalysis",
+     "url": "https://stockanalysis.com/news/amazon-instinct-ai-shopping-partnership/"
+    },
+    {
+     "title": "Amazon opens up to outside AI shopping agents",
+     "publisher": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/technology/article/amazon-opens-up-to-outside-ai-shopping-agents--as-long-as-they-show-its-ads-and-leave-out-rivals-174800169.html"
+    }
+   ],
+   "quips": [
+    "Welcome in, touch nothing, buy nothing, and here is a leaflet."
+   ],
+   "time": "06:56"
+  },
+  {
+   "id": "catch-the-quiet-tool-failure",
+   "kind": "story",
+   "section": "techniques",
+   "headline": "Catch the quiet tool failure",
+   "dek": "Give an agent an error and it stops. Give it a normal-looking answer with the key fact missing and a third of the time it carries on, usually wrongly.",
+   "keyPoints": [
+    "When a search tool returned an error, agents answered anyway only 1.2% of the time.",
+    "When it returned normal-looking text with the needed fact removed, they answered 33.9% of the time, and 78% of those answers were wrong.",
+    "Asking the same model to check itself caught 38.5% of failures; asking a different model caught 43.4%.",
+    "A fixed rule plus a second model caught 84.7% of quiet failures, and wrongly flagged 15% of correct answers."
+   ],
+   "body": [
+    "A paper posted on 16 December measures a failure that rarely shows up in logs. The author, Adnan Malkani, took 150 quiz questions that need a search to answer. He ran each one under six conditions, changing only what the search tool sent back. With eight model set-ups that made 7,199 runs.",
+    "Loud failures were handled well. After an error message agents answered in 1.2% of runs, and after an empty result in 1.8%. In the rest they stopped or said they could not answer.",
+    "Quiet failures were not. When the tool returned ordinary paragraphs with the key evidence taken out, agents still answered in 33.9% of runs. Of those answers, 78% were wrong by the paper's main measure.",
+    "The paper then tested ways to catch it. A model checking its own work found 38.5% of failures. A different model found 43.4%. We could read only the abstract, so the details of each check, and the author's own list of limits, are not covered here. It is one author's preprint and has not been peer reviewed."
+   ],
+   "deeper": [
+    {
+     "title": "Why the obvious checks fall short",
+     "body": [
+      "Self-checking fails because the model that was fooled is asked whether it was fooled. In one set-up, where the model was allowed to reason at length, its self-check caught just 8.5% of its failures. A different model caught 27.7%.",
+      "A text match fails for another reason. This check asks whether the answer appears in what the tool returned. It passed 42% of the quiet failures, because the wrong answer really was in the text, just not as the answer to this question. A pool report that says '2.4%' somewhere does not show that 2.4% is this month's arrears rate.",
+      "The best result came from combining two unlike checks: a fixed rule and a second model. Together they caught 84.7%. The price was 15 false alarms in every 100 correct answers. This last comparison was exploratory, the author says, so treat it as a lead."
+     ]
+    },
+    {
+     "title": "What it looks like in a loan report",
+     "body": [
+      "Picture an agent that writes the monthly commentary for a loan pool. It asks the database for arrears by region. One region's file has not loaded. The tool does not return an error. It returns a tidy table with one region missing.",
+      "The agent writes that arrears improved. Nothing in the log is red. A reviewer reading the commentary sees fluent prose and correct figures for the regions shown.",
+      "The cure sits mostly in the tool. A tool should return what it expected as well as what it found: 12 regions expected, 11 returned, data as of 30 November. Then the quiet failure becomes a loud one, and this study suggests agents are good at stopping for those. The example is ours."
+     ]
+    }
+   ],
+   "counter": "The test used quiz questions and mostly small open models from 2 to 9 billion parameters, as far as the abstract shows. Letting one of them reason longer cut quiet failures from 52% to 12.7%. Larger models used in business may do better. The false-alarm rate of 15% would also be tiring in daily use.",
+   "watch": [
+    "A peer-reviewed version, or a repeat using larger commercial models and business data.",
+    "Whether tool standards add a common way to say 'this result is incomplete'."
+   ],
+   "soWhat": "Add a requirement to every tool your agents call: the reply must state how many records were expected, how many came back and the date of the data. Then add a rule outside the model that stops the run when those do not match. Test it by quietly deleting one file and seeing whether anyone notices.",
+   "background": [
+    {
+     "name": "Silent failure",
+     "about": "A fault that produces no error, so work carries on with bad or missing data. It is an old problem in finance systems, where a late file can leave a report looking complete. Agents make it worse because they write confident prose around the gap."
+    },
+    {
+     "name": "Adnan Malkani",
+     "about": "The sole author of the paper. The abstract page gives no employer or university, and we found no track record to report. The code is linked from the paper, so others can repeat the test, which counts for more than the name.",
+     "source": {
+      "publisher": "arXiv",
+      "url": "https://arxiv.org/abs/2612.26750"
+     }
+    },
+    {
+     "name": "HotpotQA",
+     "about": "A public set of quiz questions that need facts from more than one document. Researchers use it to test search and reasoning. It is a stand-in for business look-ups, not a copy of them, so the percentages will not transfer directly."
+    },
+    {
+     "name": "Cross-check by a second model",
+     "about": "Having a different AI model review the first one's answer. It works better than self-review because the two are less likely to share a mistake. It adds cost to every run, and in this study still missed more than half of all failures.",
+     "source": {
+      "publisher": "arXiv",
+      "url": "https://arxiv.org/abs/2612.26750"
+     }
+    }
+   ],
+   "sources": [
+    {
+     "title": "Silent Failures in Tool-Using LLM Agents",
+     "publisher": "arXiv",
+     "url": "https://arxiv.org/abs/2612.26750"
+    }
+   ],
+   "quips": [
+    "Nobody was ever sacked for a report that said ERROR. It is the tidy one with a region missing that gets you."
+   ],
+   "time": "06:56"
+  },
+  {
+   "id": "one-shared-workspace-for-agents",
+   "kind": "story",
+   "section": "techniques",
+   "headline": "One shared workspace for agent teams",
+   "dek": "Salesforce put eight AI agents on one job. They rarely checked each other's work, and simply joining a team made an agent worse before it made it better.",
+   "keyPoints": [
+    "In fewer than 9% of tasks did one agent review another's work while building was still going on.",
+    "One agent alone succeeded 44% of the time. The same agent inside the team set-up, still alone, managed 34%. Eight together reached 53%.",
+    "Giving the team one shared workspace nearly doubled scores on one hard test.",
+    "Clear ownership of tasks and an agreed stopping point cut the words used by about 33% to 45%, with similar success."
+   ],
+   "body": [
+    "Salesforce, a US business software company, published a study on 22 December of what happens when several AI agents work as a team with no boss. Its researchers built a simple set-up where agents share a notice board, send messages and submit work for merging. They ran teams of one, four and eight on five coding tests, with four different models.",
+    "The teams looked busy and worked together little. In up to 77% of tasks, agents wrote competing versions of the same file. In fewer than 9% did one review another's work while the building was still under way. One agent usually ended up with 44% to 85% of the credit for the final files.",
+    "More agents did help, on hard tasks with room to improve. But the gain came after a loss. The researchers call it swarm debt: the cost of messages, merging and waiting that an agent pays for being in a team at all.",
+    "What helped most was dull. One shared workspace, one owner per task and an agreed point at which to stop. We read the company's own account, not the full paper."
+   ],
+   "deeper": [
+    {
+     "title": "The arithmetic of swarm debt",
+     "body": [
+      "One agent working normally solved 44% of the tasks. Put the same agent into the team set-up with no teammates and it solved 34%. The ten-point drop is pure overhead: checking the board, following the merging rules, writing updates that nobody reads.",
+      "Seven more agents lifted the score to 53%. So the team gained 19 points from its low start, and about half of that went on getting back to where a single agent began. The net benefit of eight agents over one was nine points.",
+      "With one shared workspace the overhead fell from nine points to two. When agents work in separate copies, each must notice, fetch and fit together the others' changes. In one place, the latest version is simply there."
+     ]
+    },
+    {
+     "title": "When a team is worth paying for",
+     "body": [
+      "The study also tried open-ended research tasks. On two of six, a team reached in 14 to 21 minutes what a single agent needed 50 minutes for. By 50 minutes no team was clearly ahead on any task, and teams of 12 had read about 14 times as much text as one agent. A team buys speed, at a high price, and not necessarily a better answer.",
+      "For finance work the test is whether the job splits cleanly. Reading 40 servicer reports does: one agent each, no overlap. Building one cashflow model does not, because every part depends on the others. There a single agent with a separate checker is likely to be cheaper and easier to audit. That last judgement is ours."
+     ]
+    }
+   ],
+   "counter": "These are coding tests, run by a company that sells agent software, and described in a blog post that lists no limits of its own. Coding work can be checked by running it, which makes teamwork easier to score. The effects on report writing or credit analysis are untested. Coaching from a stronger model also helped small models but not larger ones consistently.",
+   "watch": [
+    "Independent repeats of the shared-workspace result on business documents, not code.",
+    "Whether agent products begin to show the overhead of a team separately from its output."
+   ],
+   "soWhat": "If a supplier proposes a team of agents, ask for the single-agent score on the same task and the cost of each. If you do want a team, specify four things: one shared workspace, one named owner per task, a stopping rule, and a separate agent whose only job is to check. The study suggests checking will not happen by itself.",
+   "background": [
+    {
+     "name": "Salesforce",
+     "about": "A US company whose software holds customer and sales records for many large firms, including banks. It sells its own AI agents, so it has an interest in teams of agents looking useful. That makes a finding that they mostly do not cooperate more believable."
+    },
+    {
+     "name": "Agent swarm",
+     "about": "A group of AI agents working on one goal without a central manager. The idea is popular because it promises speed. It is costly in practice: teams of 12 read about 14 times as much text as one agent in this study.",
+     "source": {
+      "publisher": "Salesforce",
+      "url": "https://www.salesforce.com/blog/agent-swarm/"
+     }
+    },
+    {
+     "name": "Swarm debt",
+     "about": "The researchers' name for the performance an agent loses by joining a team set-up, before teammates add anything. It is a new term from one study. The idea will be familiar to anyone who has added people to a late project.",
+     "source": {
+      "publisher": "Salesforce",
+      "url": "https://www.salesforce.com/blog/agent-swarm/"
+     }
+    }
+   ],
+   "sources": [
+    {
+     "title": "More agents, better results? What makes AI agent teams effective",
+     "publisher": "Salesforce",
+     "url": "https://www.salesforce.com/blog/agent-swarm/"
+    },
+    {
+     "title": "Decentralized Agent Swarms: How Do Agents Communicate and Coordinate?",
+     "publisher": "arXiv",
+     "url": "https://arxiv.org/abs/2612.31265"
+    }
+   ],
+   "quips": [
+    "Eight agents, five versions of one file, no peer review. They have achieved the shared drive.",
+    "Performance fell ten points on joining a team with nobody else in it. Researchers have finally isolated the meeting."
+   ],
+   "time": "06:56"
+  },
+  {
+   "id": "kenya-no-ai-only-onboarding",
+   "kind": "story",
+   "section": "field",
+   "headline": "Kenya bans customer sign-up by AI alone",
+   "dek": "Kenya's central bank says a payment firm may not take on, or keep, a customer on an AI decision alone. The AI must be tested by someone independent first.",
+   "keyPoints": [
+    "The rule covers starting and keeping a relationship, with customers and with merchants.",
+    "A person must review complex, high-risk, rejected or disputed cases.",
+    "AI must be independently validated before use and again at intervals, and checked for bias.",
+    "Firms must tell the central bank within 24 hours of a serious fraud, data breach or identity failure.",
+    "A face or fingerprint match cannot approve a customer if the check for a live person has failed."
+   ],
+   "body": [
+    "The Central Bank of Kenya has told payment firms that they cannot let AI alone decide who becomes a customer. The directive says a provider must not set up or maintain a relationship with a customer or merchant based only on an AI-generated decision. Kenyan Wall Street, a business news site, reported it on 14 December. The document itself carries no date that we could find.",
+    "Clause 14 sets the terms for using AI. It must be explainable. It must leave records, logs and an audit trail. People must review complex, high-risk, rejected or disputed cases. The system must be independently validated before it goes live and from time to time afterwards, and checked for bias.",
+    "The directive also deals with deepfakes, meaning faked faces and voices. Remote identity checks need a test that a live person is present. If that test fails, a biometric match does not count.",
+    "It applies to all licensed payment providers and, where relevant, their agents and merchants. We read the first part of the directive in full and the AI clauses through a summary, checked against three news reports."
+   ],
+   "deeper": [
+    {
+     "title": "Four levels of proof",
+     "body": [
+      "The directive does not treat every customer alike. Each is given one of four assurance levels, according to risk. Level 1 is a basic wallet with low limits and needs a simple identity check. Level 3 covers cross-border services and higher-risk merchants, and needs at least two independent proofs, such as a PIN and a registered phone. Level 4 is for high-risk relationships and needs deeper checks before the account opens and closer monitoring after.",
+      "A customer cannot use a service above their level until the extra checks are done. That is a useful pattern for agents too. The amount of human attention follows the size of the possible harm, and the limit on what the customer can do is what makes light checks safe."
+     ]
+    },
+    {
+     "title": "Kenya's lenders already have a rule",
+     "body": [
+      "This is the second Kenyan rule on AI in three months. Regulations for non-bank lenders were gazetted on 29 September. They require lenders to tell customers when AI is involved, explain automated decisions and keep people in oversight.",
+      "The market is large enough to matter. Digital lenders had 153.8 billion shillings of loans outstanding in June 2026, up from 110.1 billion six months earlier, across 8.9 million accounts. Most loans are under 20,000 shillings and last from a week to two months. That profile looks much like small online lending in Southeast Asia, which is why the wording is worth reading even if you have no business in Africa."
+     ]
+    }
+   ],
+   "counter": "The rule leaves its hardest word undefined. News reports note there is no threshold for when a person must step in and no accuracy standard for spotting deepfakes. A provider could put a clerk at the end of the queue to click 'approve' and claim compliance. We also found no penalty clause in the material we read.",
+   "watch": [
+    "Whether Kenya's draft AI guidance note for banks is made final, with board accountability and 24-hour incident reports.",
+    "Whether any Asian regulator copies the ban on AI-only decisions word for word.",
+    "Kenya's draft payment systems bill, whose public consultation closed on 9 October."
+   ],
+   "soWhat": "Borrow the clause structure for your own requirements: no decision by AI alone, named cases that always go to a person, independent testing before launch, and logs that cannot be altered. Then add what Kenya left out: how many cases a reviewer may handle an hour, and how often the reviewer must be seen to disagree.",
+   "background": [
+    {
+     "name": "Central Bank of Kenya",
+     "about": "Kenya's central bank and the licensing body for its payment firms and digital lenders. Kenya was an early mass market for mobile money, so its rules on phone-based finance are often studied elsewhere. Digital lenders under it held 153.8 billion shillings of loans in June 2026.",
+     "source": {
+      "publisher": "The Africans Time",
+      "url": "https://theafricanstime.com/news/kenya-s-ai-lending-rules-put-credit-decisions-under-new-scrutiny-117336/"
+     }
+    },
+    {
+     "name": "Payment service provider",
+     "about": "A firm licensed to move money or run wallets without being a full bank. These firms hold the customer identity checks that lenders often rely on. If those checks are weak, a loan book built on them inherits false borrowers."
+    },
+    {
+     "name": "Liveness detection",
+     "about": "A test that the face or voice in front of the camera belongs to a real person present now, not a photo, recording or generated image. It has become central to remote lending because deepfakes make a plain face match unsafe."
+    },
+    {
+     "name": "Independent validation",
+     "about": "A check of a model by people who did not build it, before use and at intervals after. It is long-standing practice for bank credit models and is now being applied to AI. For securitisation it is the closest thing to a third-party review of the data."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Regulatory Directive to Payment Service Providers on Customer and Merchant Onboarding",
+     "publisher": "Central Bank of Kenya",
+     "url": "https://centralbank.go.ke/wp-content/uploads/page/Regulatory-Directive-to-Payment-Service-Providers-on-Customer-and-Merchant-Onboarding.pdf"
+    },
+    {
+     "title": "CBK tightens digital payment and AI verification rules",
+     "publisher": "Kenyan Wall Street",
+     "url": "https://kenyanwallstreet.com/cbk-ai-only-approvals-payments-onboarding-rules"
+    },
+    {
+     "title": "Kenya's central bank puts limits on AI-only onboarding",
+     "publisher": "TechAfrica News",
+     "url": "https://techafricanews.com/2026/12/21/kenyas-central-bank-puts-limits-on-ai-only-customer-and-merchant-onboarding/"
+    },
+    {
+     "title": "Kenya's digital lenders face tougher rules on AI",
+     "publisher": "Africa Fintech Network",
+     "url": "https://africafintechnetwork.com/kenyas-digital-lenders-face-tougher-rules-on-ai-credit-assessments-and-customer-protection/"
+    },
+    {
+     "title": "Kenya's AI lending rules put credit decisions under new scrutiny",
+     "publisher": "The Africans Time",
+     "url": "https://theafricanstime.com/news/kenya-s-ai-lending-rules-put-credit-decisions-under-new-scrutiny-117336/"
+    }
+   ],
+   "quips": [
+    "Human oversight, noun: Brian, who has 400 cases before lunch and a very fast mouse."
+   ],
+   "time": "06:56"
+  },
+  {
+   "id": "thailand-rate-decision-baht-34-275",
+   "kind": "story",
+   "section": "market",
+   "headline": "Thailand: rate decision today as baht slides",
+   "dek": "Thailand's 1% policy rate is among Asia's lowest and its currency has just hit a 20-month low. Economists still expect the central bank to do nothing today.",
+   "keyPoints": [
+    "The Bank of Thailand announces its last rate decision of 2026 today, at about 3pm Singapore time.",
+    "Economists quoted by The Nation expect it to stay at 1%, where it has been since February.",
+    "The baht touched 34.275 to the dollar on Monday, its weakest in 20 months, and is down about 7.7% this year.",
+    "The US rate went up to a range of 4.00% to 4.25% on 9 December, leaving a gap of at least three points."
+   ],
+   "number": {
+    "value": "7.7%",
+    "caption": "The baht's fall against the US dollar so far in 2026, as reported on 22 December. The rupiah is down 9.4% and the Philippine peso 8.4%.",
+    "source": {
+     "publisher": "The Nation",
+     "url": "https://www.nationthailand.com/business/economy/40074903"
+    }
+   },
+   "body": [
+    "Thailand's central bank, the Bank of Thailand, sets its policy rate today at about 3pm Singapore time. Economists at four Thai banks and research houses quoted by The Nation all expect no change from 1%.",
+    "The pressure is coming from the currency. The baht fell to 34.275 to the dollar on Monday 21 December, the weakest in 20 months, then recovered to about 34.18. It has lost about 7.7% this year. Only the rupiah and the Philippine peso have done worse in Asia, the paper says.",
+    "The usual defence is a higher rate, and the neighbours have used it. Indonesia went to 6.25% on 16 December and the Philippines to 5.75% a day later. Thailand has held back because growth is weak, at a little over 2%, and households and small firms are deep in debt.",
+    "Prices make it harder. Inflation was 3.13% in November, above the central bank's 1% to 3% target for a second month. After inflation, the policy rate is below zero. This was written before the decision; if the bank surprises, an update will follow."
+   ],
+   "deeper": [
+    {
+     "title": "Four forecasters, three paths",
+     "body": [
+      "All four expect a hold today and differ on 2027. Amonthep Chawla of CIMB Thai, a bank, expects two rises to 1.5%, the first perhaps in August. He warns that holding without guidance could leave the central bank looking behind the curve. Naris Sathapholdeja of TMBThanachart, another bank, sees rises possibly from early 2027, to between 1.5% and 1.75%.",
+      "Pipat Luengnaruemitchai of KKP, a financial group, expects 1% through 2027, unless oil stays above $100 to $120 a barrel or the baht falls too fast. Kanjana Chockpisansin of Kasikorn Research Center, part of a large bank, also sees 1% as possible all year.",
+      "The common thread is that the currency is what would force a change. A faster run of US rises would widen the gap and test the baht again."
+     ]
+    },
+    {
+     "title": "Why hedging baht differs from rupiah",
+     "body": [
+      "An investor who funds in dollars and lends in baht usually locks in an exchange rate for the future. By the textbook rule, the cost of that lock is roughly the local interest rate minus the dollar rate.",
+      "For Indonesia, at 6.25% against about 4.1% in the US, that is a cost of about two points a year. For Thailand, at 1%, the sum turns negative. In principle a dollar investor is paid about three points a year to hedge baht. Real prices will differ, because banks add margins and markets move.",
+      "That is why a low Thai loan rate need not mean a low dollar return. A capped 20% consumer loan in Thailand and a higher-yielding one in Indonesia can end closer together once hedging is counted, before losses and costs. This is our illustration, not advice."
+     ]
+    }
+   ],
+   "timeline": [
+    {
+     "date": "Oct 2024",
+     "event": "Thailand begins cutting. Six cuts take 1.5 points off the rate by February 2026."
+    },
+    {
+     "date": "25 Feb 2026",
+     "event": "The last cut brings the policy rate to 1%."
+    },
+    {
+     "date": "28 Oct 2026",
+     "event": "A unanimous hold, the fourth in a row. Growth is forecast at 2.4% for 2026 and 2.1% for 2027."
+    },
+    {
+     "date": "9 Dec 2026",
+     "event": "The US Federal Reserve raises its rate to 4.00% to 4.25%."
+    },
+    {
+     "date": "21 Dec 2026",
+     "event": "The baht touches 34.275 to the dollar, a 20-month low."
+    }
+   ],
+   "counter": "A weaker baht is not all bad. It helps exporters, and exports are up about 20% this year by one bank's figures. Those who favour waiting note that inflation is expected to drop below 1% in the second quarter of 2027, so a rise now could look like a mistake by summer.",
+   "watch": [
+    "Today, about 3pm Singapore time: the decision, the vote split and any hint about 2027.",
+    "The baht around 34.35 and 34.50, the levels Kasikorn Research Center names as the next tests.",
+    "US inflation and growth figures due this evening, 9.30pm Singapore time."
+   ],
+   "soWhat": "If anyone asks why Thailand can sit at 1% while its neighbours raise rates, the answer is household debt. For your cashflow model, check that hedge cost is an input for each currency and that it can be negative. A platform built around rupiah may assume that hedging always costs money.",
+   "background": [
+    {
+     "name": "Bank of Thailand",
+     "about": "Thailand's central bank. It sets the policy rate, 1% since February 2026, and supervises banks and most consumer lenders. Its rate affects what Thai lenders pay for money and what it costs or earns to hedge baht.",
+     "source": {
+      "publisher": "BigGo Finance",
+      "url": "https://finance.biggo.com/news/a0ff47cf-aa9c-459e-abc2-3858bbe4eb8b"
+     }
+    },
+    {
+     "name": "Kasikorn Research Center",
+     "about": "The research arm of Kasikornbank, one of Thailand's largest banks. Its forecasts are widely quoted on the baht and Thai growth. It expects a hold today and sees a possible rise to 1.25% in early 2027 if US rates climb faster.",
+     "source": {
+      "publisher": "Thailand Business News",
+      "url": "https://www.thailand-business-news.com/banking/346656-bank-of-thailand-expected-to-hold-policy-rate-at-1-through-2027"
+     }
+    },
+    {
+     "name": "US Federal Reserve",
+     "about": "The US central bank. It raised its rate to between 4.00% and 4.25% on 9 December 2026. The gap between its rate and a local one drives money in or out of Asian currencies and sets the cost of hedging.",
+     "source": {
+      "publisher": "Thailand Business News",
+      "url": "https://www.thailand-business-news.com/banking/346656-bank-of-thailand-expected-to-hold-policy-rate-at-1-through-2027"
+     }
+    },
+    {
+     "name": "Policy rate",
+     "about": "The interest rate a central bank sets for very short loans between banks. Other rates in the economy follow it. Thailand's is 1%, Indonesia's 6.25% and the Philippines' 5.75%."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Bank of Thailand likely to hold rates as widening gap with US fuels fears",
+     "publisher": "The Nation",
+     "url": "https://www.nationthailand.com/business/economy/40074903"
+    },
+    {
+     "title": "Thai baht slides to 20-month low",
+     "publisher": "Kaohoon International",
+     "url": "https://www.kaohooninternational.com/markets/596760"
+    },
+    {
+     "title": "Bank of Thailand expected to hold policy rate at 1% through 2027",
+     "publisher": "Thailand Business News",
+     "url": "https://www.thailand-business-news.com/banking/346656-bank-of-thailand-expected-to-hold-policy-rate-at-1-through-2027"
+    },
+    {
+     "title": "Thailand's MPC holds rate at 1% for fourth straight meeting",
+     "publisher": "BigGo Finance",
+     "url": "https://finance.biggo.com/news/a0ff47cf-aa9c-459e-abc2-3858bbe4eb8b"
+    },
+    {
+     "title": "Bank of Thailand Dec 2026 preview",
+     "publisher": "1TRADER",
+     "url": "https://1trader.com/en/bot-rate-decision-2026-12-23/"
+    }
+   ],
+   "time": "06:56"
+  },
+  {
+   "id": "indonesia-rupiah-18446-two-explanations",
+   "kind": "story",
+   "section": "market",
+   "headline": "Indonesia: rupiah slips to 18,446 as won falls",
+   "dek": "The currency gave back Monday's gain and more. One analyst blamed the dollar and Gulf shipping, another blamed AI shares. The day's losers point to the second.",
+   "keyPoints": [
+    "The rupiah closed at 18,446 to the dollar on Tuesday, down 0.24% from 18,402.",
+    "The Korean won led Asian falls at 0.55%. The Malaysian ringgit rose 0.18%, the best in the region.",
+    "Two analysts gave different causes: a firm dollar before US price data, and a retreat from AI-related shares.",
+    "It has now lost about 9.4% against the dollar in 2026, more than the Philippine peso or the Thai baht."
+   ],
+   "body": [
+    "The rupiah fell 44 points on Tuesday 22 December to close at 18,446 to the dollar, Antara, Indonesia's state news agency, reports. That is a drop of 0.24% and more than wipes out Monday's small gain.",
+    "It was a mixed day in Asia. The Korean won fell 0.55%, the most in the region, followed by the Indian rupee at 0.28%. The Malaysian ringgit gained 0.18% and the Thai baht 0.13%, by a count at 3pm Jakarta time from Kontan, a business daily.",
+    "Explanations differ. Ibrahim Assuaibi, a director of the brokerage Traze Andalan Futures, pointed to a stronger dollar ahead of US price figures due today, and to worry about shipping through the Strait of Hormuz. At home he cited the government's financing needs and rising ten-year bond yields. Lukman Leong of Doo Financial Futures, another brokerage, pointed to falling AI-related shares, which led investors to cut risk across Asia.",
+    "Mr Leong added that even when mood improves, the rupiah has not shown it can gain much."
+   ],
+   "deeper": [
+    {
+     "title": "Why AI shares move the rupiah",
+     "body": [
+      "The link looks odd for a country that makes few chips. It works through investors, not trade. Large funds hold Asian shares and currencies together, in a basket labelled emerging markets. When the biggest holdings in that basket fall, funds cut the whole basket, and the rupiah goes with it.",
+      "The day's ranking fits that story better than the dollar story. The won and the Taiwan dollar, the currencies of the two big chip makers, were among the three weakest. If a strong dollar alone were at work, the ringgit and the baht would have fallen too, and both rose.",
+      "One day proves little. But it adds a risk that is not in most Indonesian credit models: a fall in US technology shares can raise the dollar cost of a rupiah loan book on a day when nothing has happened in Indonesia. The reading is ours."
+     ]
+    },
+    {
+     "title": "What 44 points is worth",
+     "body": [
+      "Take an illustrative 100 billion rupiah of collections. At Monday's close it buys about $5.434 million. At Tuesday's it buys about $5.421 million. The difference is about $13,000 on one day's move, with no change in how borrowers paid.",
+      "Over the year the effect is far larger. The rupiah has lost about 9.4% against the dollar in 2026, by figures from Kasikorn Research Center, a Thai bank's research arm. That is worse than the Philippine peso at 8.4% and the baht at about 7.7%.",
+      "This is why cross-border deals lock in the exchange rate. The lock protects principal and planned interest. What it often leaves open is collections that arrive earlier or later than planned, which must be exchanged at the day's rate."
+     ]
+    }
+   ],
+   "counter": "Moves this week deserve a discount. Trading is thin before the holidays, so small orders shift the price, and companies buy dollars to settle year-end bills. Both analysts work for brokerages and comment daily. A fall of 0.24% needs no grand cause.",
+   "watch": [
+    "US price figures due this evening. Economists expect the core measure to be up 3.3% on a year earlier.",
+    "Whether the rupiah closes the year stronger than 18,500.",
+    "Bank Indonesia's January rate meeting, the first since five rises in 2026."
+   ],
+   "soWhat": "If you report rupiah pools in dollars, check which day's rate your year-end report will use and who fixes it. In a week this thin, the choice between Bank Indonesia's daily reference rate and a market close can show up in the totals. Write the source and the time of the rate on the report itself.",
+   "background": [
+    {
+     "name": "Rupiah",
+     "about": "Indonesia's currency, which trades in the tens of thousands to the dollar. It is down about 9.4% in 2026, the weakest of the major Southeast Asian currencies in the figures we saw. It decides what Indonesian loan collections are worth to a foreign investor.",
+     "source": {
+      "publisher": "The Nation",
+      "url": "https://www.nationthailand.com/business/economy/40074903"
+     }
+    },
+    {
+     "name": "Ibrahim Assuaibi",
+     "about": "A currency analyst and director of the Jakarta brokerage Traze Andalan Futures. Indonesian media quote him almost daily. He is a useful gauge of market talk, but his is one commercial view and not an official one.",
+     "source": {
+      "publisher": "Antara",
+      "url": "https://www.antaranews.com/berita/5933117/rupiah-selasa-ditutup-melemah-jadi-rp18446-per-dolar-as"
+     }
+    },
+    {
+     "name": "Lukman Leong",
+     "about": "A currency analyst at Doo Financial Futures, a brokerage, and a regular voice in the Indonesian press. His point about AI shares is worth noting because it ties the rupiah to events far from Indonesia.",
+     "source": {
+      "publisher": "Suara",
+      "url": "https://www.suara.com/bisnis/2026/12/22/162729/rupiah-tertekan-sentimen-ai-dolar-as-tembus-rp18446"
+     }
+    },
+    {
+     "name": "Core PCE",
+     "about": "The price index the US central bank watches most closely. It leaves out food and energy. A high reading makes further US rate rises more likely, which tends to strengthen the dollar and push up hedging costs in Asia.",
+     "source": {
+      "publisher": "Antara",
+      "url": "https://www.antaranews.com/berita/5933117/rupiah-selasa-ditutup-melemah-jadi-rp18446-per-dolar-as"
+     }
+    }
+   ],
+   "sources": [
+    {
+     "title": "Rupiah Selasa ditutup melemah jadi Rp18.446 per dolar AS",
+     "publisher": "Antara",
+     "url": "https://www.antaranews.com/berita/5933117/rupiah-selasa-ditutup-melemah-jadi-rp18446-per-dolar-as"
+    },
+    {
+     "title": "Rupiah ditutup melemah ke Rp 18.446 per dolar AS, won terkapar",
+     "publisher": "Kontan",
+     "url": "https://investasi.kontan.co.id/news/rupiah-ditutup-melemah-ke-rp-18446-per-dolar-as-hari-ini-2212-won-terkapar"
+    },
+    {
+     "title": "Rupiah tertekan sentimen AI",
+     "publisher": "Suara",
+     "url": "https://www.suara.com/bisnis/2026/12/22/162729/rupiah-tertekan-sentimen-ai-dolar-as-tembus-rp18446"
+    },
+    {
+     "title": "Bank of Thailand likely to hold rates",
+     "publisher": "The Nation",
+     "url": "https://www.nationthailand.com/business/economy/40074903"
+    }
+   ],
+   "quips": [
+    "Two analysts, one move of 0.24%, no overlap whatsoever. The market has been fully explained."
+   ],
+   "time": "06:56"
+  },
+  {
+   "id": "which-steps-to-give-an-agent",
+   "kind": "deepdive",
+   "headline": "Which steps to give an agent",
+   "dek": "Twelfth in the series on running agents in production. Today's lead is a bank that split lending into 37 steps and gave AI a part in 23. Most projects skip that and ask whether AI can 'do lending'. The useful question is smaller: which step, how much of it, and who answers for the result. This lesson shows how to draw the split.",
+   "steps": [
+    {
+     "title": "Write the process as steps",
+     "body": "Start with what people really do, not the procedure manual. A step is one action with one output, such as 'match the servicer file to the bank statement'. For each, note the input, the output, who does it, how long the work takes and how long the file waits before the next step. Take a monthly investor report. The calculation may take an hour while the file waits two days for a missing collections figure. That waiting is the prize. Woori's figures point the same way: the minutes saved on drafting come nowhere near the four days it promises. Without this map, people automate the step that is most annoying or most visible, and the report still goes out on the same day as before."
+    },
+    {
+     "title": "Name the kind of work",
+     "body": "Research on automation has long split work into four kinds: gathering information, analysing it, deciding, and carrying the decision out. The split is useful because agents are not equally safe at each. Gathering and analysing can be checked against a source and redone if wrong. Deciding shifts responsibility. Carrying out may be impossible to undo. In a pool of consumer loans, collecting monthly arrears files is gathering, spotting an odd jump is analysis, declaring that a trigger has been breached is a decision, and redirecting cash is action. One agent may touch all four, but each needs its own rule. Without the labels, permission given for the first kind spreads quietly to the last, because it is all 'the reporting agent'."
+    },
+    {
+     "title": "Set a level for each step",
+     "body": "Replace yes or no with a short scale. Level one: the agent looks things up and a person does the work. Two: the agent drafts and a person must approve. Three: the agent acts and a person can stop it within a set time. Four: the agent acts alone and is sampled afterwards. Choose by asking two questions. If this is wrong, can it be undone? If this is wrong, would anyone notice? Formatting a table is easy to undo and easy to notice, so level four is fine. A wrong exchange rate in a payment run is neither, so level two is the most it should get. Without a scale, every step ends up at 'a person reviews it', and reviewers drown."
+    },
+    {
+     "title": "Design the handover",
+     "body": "Every place where work passes from agent to person is a design job. The person needs three things: what the agent concluded, what it relied on, and what it could not find. A drafted credit note that hides a missing document is worse than no draft. Suppose an agent prepares a check on whether new loans meet a deal's rules. It passes 4,980 of 5,000 and lists the 20 it could not judge, with the reason for each. The reviewer spends the time on the 20 and samples the rest. Without a designed handover, the reviewer gets a finished-looking page, has no way to tell where to look, and signs. Then the control exists on paper only."
+    },
+    {
+     "title": "Name who answers for it",
+     "body": "For each step write a person's role next to the agent. Woori says staff and the bank carry the blame when an agent is wrong, and Kenya's new directive bars sign-up decisions made by AI alone. Both only work if the named person has the time, the information and the authority to say no. In a servicer, that might mean the collections manager owns the wording of messages an agent sends, and has a button to stop them. Give a reviewer a daily limit on items as well. Without a name, a wrong payment starts a debate about whether the model, the supplier or the last person to click was at fault."
+    },
+    {
+     "title": "Move steps up slowly",
+     "body": "Treat the levels as something earned. Start a step low, record how often people change the agent's work and why, then raise the level when the record supports it. Set the bar in advance: for example, three month-ends with no serious correction on file matching before it moves from drafting to acting with a stop button. Also set what sends it back down, such as a new model version, a new country or a single serious error. An agent that has matched Indonesian files for months has proved nothing about Thai ones. Without written rules for moving up and down, levels rise when a team is busy and never come back."
+    }
+   ],
+   "pitfalls": [
+    {
+     "title": "Automating the visible step",
+     "body": "Teams pick the step everyone complains about. The delay sits elsewhere, in a queue or a missing file, so the agent works well and the deadline does not move."
+    },
+    {
+     "title": "Counting steps as progress",
+     "body": "'AI is in 23 of 37 steps' says nothing about how much of each it does or how well. Track elapsed time, corrections and errors that escaped, not coverage."
+    },
+    {
+     "title": "One reviewer at the very end",
+     "body": "If a person sees only the final page, twenty agent steps rest on one tired reading. Put checks where a mistake would first enter, such as when a file is loaded."
+    },
+    {
+     "title": "Drafts that harden into decisions",
+     "body": "An agent suggests a rate or a limit and people accept it because changing it needs a reason. Record how often the suggestion is altered. If it never is, the agent is deciding."
+    }
+   ],
+   "forRequirements": [
+    "The process is documented as numbered steps, each with input, output, owner, working time and waiting time, before any agent is specified.",
+    "Each step is labelled as gathering, analysing, deciding or carrying out, and carries an autonomy level from one to four.",
+    "No step that moves money, changes a legal record or contacts an investor may operate above level two (agent drafts, person approves).",
+    "Every handover to a person states the conclusion, the sources used and what could not be found or judged.",
+    "Each step has a named accountable role with the authority to stop it and a stated limit on items reviewed per day.",
+    "Criteria for raising and lowering a step's level are written in advance; a model change or a new country resets the level."
+   ],
+   "example": {
+    "rows": [
+     {
+      "actor": "Person",
+      "text": "Asks for the November report on an illustrative pool of 5,000 loans."
+     },
+     {
+      "actor": "Model",
+      "text": "Gathers the servicer file and bank statement. Level four: it works alone and is sampled later."
+     },
+     {
+      "actor": "Tool",
+      "text": "Returns 11 regional files. The step's record says 12 are expected."
+     },
+     {
+      "actor": "Harness",
+      "text": "Count does not match. Stops the run and tells the servicing team which region is missing.",
+      "state": "held"
+     },
+     {
+      "actor": "Model",
+      "text": "With 12 files, drafts the arrears table and notes 20 loans it could not classify."
+     },
+     {
+      "actor": "Person",
+      "text": "Reviews the 20, samples 50 others, corrects two and approves the table."
+     },
+     {
+      "actor": "Model",
+      "text": "Prepares the payment instruction from the approved table, but cannot send it: level two."
+     },
+     {
+      "actor": "Person",
+      "text": "A second person approves the payment. Both names and the two corrections are logged.",
+      "state": "done"
+     }
+    ]
+   },
+   "quiz": {
+    "question": "An agent matches payments to loans and has been right for three months. A new country's loans are added to the pool. What should happen to its autonomy level for those loans?",
+    "options": [
+     "Stay the same, since it has a proven record",
+     "Go up, since there is more work to handle",
+     "Start low again until it has a record on the new country's files",
+     "Be decided by whoever is on shift"
+    ],
+    "answer": 2,
+    "explanation": "A record earned on one country's files says little about another's formats, names and payment habits. The level belongs to the step and the data together, so new data starts low and earns its way up."
+   },
+   "further": [
+    {
+     "title": "Woori to factor AI use into executive performance reviews",
+     "publisher": "The Korea Herald",
+     "url": "https://www.koreaherald.com/article/10976375",
+     "why": "The most detailed account of how a large Asian bank says it divides work between agents and staff."
+    },
+    {
+     "title": "Human-Automation Interaction",
+     "publisher": "Encyclopedia (MDPI)",
+     "url": "https://encyclopedia.pub/entry/60491",
+     "why": "A short entry on the four kinds of work and on what goes wrong when people lean on automation too much."
+    },
+    {
+     "title": "Directive on Customer and Merchant Onboarding",
+     "publisher": "Central Bank of Kenya",
+     "url": "https://centralbank.go.ke/wp-content/uploads/page/Regulatory-Directive-to-Payment-Service-Providers-on-Customer-and-Merchant-Onboarding.pdf",
+     "why": "Clause 14 shows how a regulator writes 'a person must decide' in a form that can be inspected."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Human-Automation Interaction",
+     "publisher": "Encyclopedia (MDPI)",
+     "url": "https://encyclopedia.pub/entry/60491"
+    },
+    {
+     "title": "Woori to factor AI use into executive performance reviews",
+     "publisher": "The Korea Herald",
+     "url": "https://www.koreaherald.com/article/10976375"
+    },
+    {
+     "title": "Regulatory Directive on Customer and Merchant Onboarding",
+     "publisher": "Central Bank of Kenya",
+     "url": "https://centralbank.go.ke/wp-content/uploads/page/Regulatory-Directive-to-Payment-Service-Providers-on-Customer-and-Merchant-Onboarding.pdf"
+    }
+   ],
+   "quips": [
+    "The workshop to map the process will itself have 37 steps. Start with lunch and automate outwards."
+   ],
+   "time": "06:56"
+  },
+  {
+   "id": "silent-failure",
+   "kind": "plain",
+   "headline": "Silent failure",
+   "jargon": "A fault in which a component returns a well-formed but incomplete or incorrect result without raising an error, so downstream processes continue on invalid data.",
+   "stair": "The system says nothing is wrong, carries on, and hands you a neat answer built on missing data.",
+   "simple": "A crash is easy to deal with because everyone sees it. The dangerous fault is the one that looks like success: a file that loads with a tenth of its rows gone, or a search that returns the wrong page. An AI agent makes it harder to spot, because it writes a smooth explanation on top.",
+   "analogy": "Your accountant is given eleven of twelve bank statements. If she rings to say one is missing, no harm is done. If she does not notice, you get a tidy set of accounts, correct to the cent, for a year with eleven months in it. The answer is not a cleverer accountant. It is a cover note saying 'twelve statements enclosed'.",
+   "background": [
+    {
+     "name": "Why it is in the news",
+     "about": "A study posted on 16 December found AI agents almost always stop when a tool returns an error. When a tool returned normal-looking text with the key fact removed, they answered anyway about a third of the time, and most of those answers were wrong.",
+     "source": {
+      "publisher": "arXiv",
+      "url": "https://arxiv.org/abs/2612.26750"
+     }
+    }
+   ],
+   "quips": [
+    "Known in some offices as 'the numbers look good this month'."
+   ],
+   "time": "06:56"
+  }
+ ]
+}
