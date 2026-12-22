@@ -1305,6 +1305,155 @@
      "about": "The unit AI suppliers bill by: a chunk of text, often part of a word. Tokens read and tokens written have separate prices, and text reused from a recent request is cheaper still. A firm's bill depends on all three, so the price per token alone says little about the cost of a job."
     }
    ]
+  },
+  {
+   "id": "us-congress-passes-ai-chip-export-package",
+   "time": "15:47",
+   "kind": "story",
+   "section": "agents",
+   "headline": "US chip curbs pass 331 to 0, await Trump",
+   "dek": "Not one member of the House voted against tighter AI chip exports. Chips sold abroad would have to carry a way to show where they are.",
+   "flair": {
+    "kind": "asked",
+    "why": "A unanimous vote on where AI chips may go, days after Singapore's Megaspeed inquiry."
+   },
+   "keyPoints": [
+    "The US House passed the AI chip export package 331 to 0 on Monday 21 December. The Senate had passed it without objection on Sunday.",
+    "Advanced chips sold abroad would need location checks or another way to detect that they have been diverted.",
+    "Reports differ on whether top chips for China are banned outright or refused by default, with room for a waiver.",
+    "The White House has not said whether President Trump will sign. Both votes were above the two-thirds needed to override a veto."
+   ],
+   "body": [
+    "The US House of Representatives passed a package of AI chip export controls by 331 votes to 0 on Monday 21 December, sending it to President Donald Trump. Clash Report, a news site, counts 166 Republicans and 165 Democrats in favour, with 101 members not voting. The Senate had approved it without objection early on Sunday. This morning's edition reported the Senate vote and left the House result open.",
+    "The package joins three bills. The AI OVERWATCH Act covers licences for powerful AI chips going to China and other countries of concern, and gives Congress a say over them. The Chip Security Act deals with chips that are sold legally and then moved on. The MATCH Act presses allied countries whose firms make chipmaking equipment to copy US limits on China.",
+    "The White House has not said whether Mr Trump will sign. He told the US network ABC that the administration was studying the controls, according to Clash Report. It also cites Semafor, a news site, as saying the administration had backed some proposals but opposed MATCH and AI OVERWATCH.",
+    "China's foreign ministry said the US was abusing export controls and promised resolute measures, without giving details. European Union leaders said they regretted the MATCH Act.",
+    "We have not read the final text of the law, which is reported to run to 98 pages. This account rests on news reports, and they disagree on one important point, set out below."
+   ],
+   "deeper": [
+    {
+     "title": "What each of the three bills does",
+     "body": [
+      "**AI OVERWATCH** is about permission to sell. For less powerful chips, the Commerce Department, which issues US export licences, would have to give Congress 15 days' notice before approving a sale, Political.org reports.",
+      "**Chip Security** is about what happens after the sale. Exported chips would need location verification, or another tool such as inventory monitoring, to show they had not been diverted. When a House committee approved an earlier version in March, it also made chipmakers report credible signs of diversion.",
+      "**MATCH** is about allies. Commerce would have 60 days to list the equipment and facilities covered. If allied governments do not follow, it must impose US controls within 150 days, according to the Daily Caller, a US news site."
+     ]
+    },
+    {
+     "title": "A ban, or a refusal with a way out?",
+     "body": [
+      "Reports conflict on the strictest part. Political.org says the package bans sales to China of Blackwell, a family of advanced chips from Nvidia, the leading AI chip maker. Clash Report, citing the congressional news service Roll Call, says the final wording sets a presumption of denial that Commerce can waive.",
+      "The difference matters. A ban leaves officials no choice. A presumption of denial means the answer starts as no, but a government that wants to sell can still find a way. Until the text has been read closely by export lawyers, treat any flat statement that these chips are banned with care."
+     ]
+    },
+    {
+     "title": "What is still unknown for Asia",
+     "body": [
+      "None of the reports we read sets out rules for Singapore, Malaysia or Indonesia. None gives a date for location checks to start, or says who would pay for them.",
+      "Cloud computing is a further gap. A January draft of AI OVERWATCH would have spared large US cloud providers some licensing when they put chips in data centres abroad, provided they kept ownership and control, according to Lawfare, a US legal analysis site. We could not confirm that this survived.",
+      "Our reading is that this exemption is the clause to look for. If it is in the law, large US clouds in the region would have an easier path to new chips than smaller local providers."
+     ]
+    }
+   ],
+   "timeline": [
+    {
+     "date": "21 Jan 2026",
+     "event": "A House committee approves an early version of AI OVERWATCH by 42 votes to 2."
+    },
+    {
+     "date": "26 Mar 2026",
+     "event": "The same committee approves the Chip Security Act."
+    },
+    {
+     "date": "Nov 2026",
+     "event": "The US blacklists Megaspeed, a Singapore cloud firm it accuses of diverting Nvidia chips to China."
+    },
+    {
+     "date": "20 Dec 2026",
+     "event": "The Senate passes the combined package without objection."
+    },
+    {
+     "date": "21 Dec 2026",
+     "event": "The House passes it 331 to 0."
+    }
+   ],
+   "counter": "Allies object to being conscripted. European Commission president Ursula von der Leyen says the MATCH Act would apply US controls beyond US borders, and Dutch prime minister Rob Jetten called it unnecessary; the Netherlands is home to the equipment maker ASML. Analysts also warn that China could answer with limits on rare earths, since the trade truce lapses on 10 January.",
+   "watch": [
+    "Whether Mr Trump signs or vetoes the package, and whether he objects to any part of it.",
+    "10 January 2027, when the US-China trade truce lapses.",
+    "The final text on overseas data centres, and Commerce's timetable for location checks."
+   ],
+   "ask": [
+    "To your AI hosting provider: who owns the chips our models run on, and in which country are they?",
+    "If new chips need location checks, does that change your delivery dates or prices in this region?"
+   ],
+   "soWhat": "Nothing changes today for a firm that rents AI through a large cloud. If someone asks, the accurate line is: passed by both chambers, not yet signed, start dates not reported. Before signing for dedicated chips from a regional provider, ask it to say in writing how it would meet location checks.",
+   "sources": [
+    {
+     "title": "U.S. House Passes AI Chip Export Bills 331-0, Sends Them to Trump",
+     "publisher": "Clash Report",
+     "url": "https://clashreport.com/world/articles/u-s-house-unanimously-passes-ai-chip-export-bills-sending-package-to-trump-9z09lmtilq7"
+    },
+    {
+     "title": "Congress Unanimously Passes Sweeping AI Chip Export Curbs",
+     "publisher": "Political.org",
+     "url": "https://political.org/2026/12/21/congress-unanimously-passes-sweeping-ai-chip-export-curbs-rattling-the-ai-trade-and-sending-the-bill-to-trump/"
+    },
+    {
+     "title": "House Sends AI Chip Export-Control Package To Trump's Desk",
+     "publisher": "Daily Caller",
+     "url": "https://dailycaller.com/2026/12/21/house-passes-ai-export-controls-package/"
+    },
+    {
+     "title": "US Congress passes legislation aimed at strict AI chip export control, Europe raises objections",
+     "publisher": "Public TV English",
+     "url": "https://english.publictv.in/us-congress-passes-legislation-aimed-at-strict-ai-chip-export-control-europe-raises-objections/"
+    },
+    {
+     "title": "Congress enters the chip wars (2 March 2026)",
+     "publisher": "Lawfare",
+     "url": "https://www.lawfaremedia.org/article/congress-enters-the-chip-wars"
+    },
+    {
+     "title": "House committee passes Chip Security Act (26 March 2026)",
+     "publisher": "House Select Committee on the CCP",
+     "url": "https://chinaselectcommittee.house.gov/media/press-releases/house-committee-passes-chip-security-act"
+    }
+   ],
+   "background": [
+    {
+     "name": "AI chip export package",
+     "about": "Three US bills passed as one: AI OVERWATCH, MATCH and Chip Security. It matters to any firm buying AI in Asia because it would shape which data centres can get advanced chips. It has passed both chambers but is not yet law.",
+     "source": {
+      "publisher": "Clash Report",
+      "url": "https://clashreport.com/world/articles/u-s-house-unanimously-passes-ai-chip-export-bills-sending-package-to-trump-9z09lmtilq7"
+     }
+    },
+    {
+     "name": "US House of Representatives",
+     "about": "The lower chamber of the US Congress. A bill needs its approval and the Senate's before it reaches the president. If he vetoes it, two-thirds of each chamber can overrule him, which is why the size of this vote matters."
+    },
+    {
+     "name": "US Commerce Department",
+     "about": "The US ministry that issues export licences and keeps the trade blacklist. It would write and enforce the detailed rules under this package, so its timetable will decide when data centres in Asia feel the effect."
+    },
+    {
+     "name": "Nvidia",
+     "about": "The US company whose chips run most advanced AI models, including many that banks and lenders rent through cloud providers. Blackwell is one of its advanced chip families. Reports read for this story carried no company comment on the vote.",
+     "source": {
+      "publisher": "Public TV English",
+      "url": "https://english.publictv.in/us-congress-passes-legislation-aimed-at-strict-ai-chip-export-control-europe-raises-objections/"
+     }
+    },
+    {
+     "name": "Megaspeed",
+     "about": "A Singapore-registered cloud company that the US accuses of diverting Nvidia chips to China, which it denies. The US blacklisted it in November, and Singapore appointed an inspector on 20 December. US politicians cited the affair in pressing for tighter export rules.",
+     "source": {
+      "publisher": "Clash Report",
+      "url": "https://clashreport.com/world/articles/u-s-house-unanimously-passes-ai-chip-export-bills-sending-package-to-trump-9z09lmtilq7"
+     }
+    }
+   ]
   }
  ]
 }
