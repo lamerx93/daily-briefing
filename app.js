@@ -229,6 +229,7 @@
     share: "M12 15V3.5M7.5 7.5 12 3l4.5 4.5M5 12v8.5h14V12",
     back: "M20 12H4.5M11 5l-7 7 7 7",
     chevron: "M6 9l6 6 6-6",
+    ask: "M11 4l1.9 5.1L18 11l-5.1 1.9L11 18l-1.9-5.1L4 11l5.1-1.9zM18.5 15.5v5M16 18h5",
     pin: "M9 3.5h6l-1 6 3.5 3.5h-11L10 9.5zM12 13v8"
   };
   function icon(name) {
@@ -289,11 +290,48 @@
     });
   }, { threshold: 0.6 }) : null;
 
+  /* ---------- asking Claude ---------- */
+
+  // Opens a new chat in the Claude app with the question written and ready to send. Everything
+  // Claude needs travels in the question, because it cannot read this app's pages.
+  const ASKS = [
+    ["More detail", "Give me more detail on this story. Read the sources below first, then search for anything newer. Tell me what the summary leaves out, how it works, what is disputed, and what to watch."],
+    ["Explain it simply", "Explain this to me in plain language, as if I had to repeat it to someone non-technical in two minutes. Start with one sentence, then an everyday comparison, then the one thing people get wrong."],
+    ["What it means for my work", "What does this mean for my work? Read the sources below first. Be specific about what I should do, ask or put in a requirement, and say plainly if it does not matter much."]
+  ];
+  function askText(date, a, ask) {
+    const facts = a.kind === "deepdive" ? (a.steps || []).map((s) => s.title)
+      : a.kind === "plain" ? [a.simple] : lines(a.keyPoints).length ? lines(a.keyPoints) : bodyOf(a).slice(0, 2);
+    const src = (a.sources || []).filter((s) => safeUrl(s.url)).slice(0, 5);
+    return [
+      ask,
+      "",
+      "From my daily briefing, " + longDate(date) + " " + date.slice(0, 4) + ": " + a.headline,
+      a.kind === "plain" ? a.stair || "" : a.dek || "",
+      ...facts.filter(Boolean).map((f) => "- " + f),
+      ...(src.length ? ["", "Sources:", ...src.map((s) => "- " + (s.publisher || s.title || "Source") + ": " + safeUrl(s.url))] : [])
+    ].join("\n").replace(/\*\*/g, "").slice(0, 6000);
+  }
+  function askLink(date, a, ask, attrs, ...kids) {
+    const text = askText(date, a, ask);
+    // encodeURIComponent, never "+" for a space: the app shows the plus signs.
+    const link = el("a", { href: "https://claude.ai/new?q=" + encodeURIComponent(text), target: "_blank", rel: "noopener", ...attrs }, kids);
+    link.addEventListener("click", () => {
+      // A spare copy, in case the chat opens empty.
+      try { navigator.clipboard.writeText(text).then(() => flash("Question copied too"), () => {}); } catch (e) { /* no clipboard here */ }
+    });
+    return link;
+  }
+  function askRow(date, a) {
+    return el("section", { class: "asks", "aria-label": "Ask Claude" },
+      el("p", null, icon("ask"), el("b", { text: "Ask Claude" })),
+      el("div", { class: "chips" }, ASKS.map(([name, ask]) => askLink(date, a, ask, { class: "chip" }, name))));
+  }
+
   /* ---------- a post ---------- */
 
   function actions(date, a, big) {
     const key = date + "/" + a.id;
-    const parts = threadLength(a);
     const read = el("button", { type: "button", class: "act act-read" }, icon("check"), el("span"));
     read.addEventListener("click", () => {
       store.set(date, a.id, !store.has(date, a.id));
@@ -313,9 +351,10 @@
       } catch (e) { /* closed without sharing */ }
     });
     return el("div", { class: "acts" },
-      big ? null : el("a", { class: "act act-thread", href: "#/" + key, "aria-label": parts + " parts in this thread" }, icon("thread"), el("span", { text: parts })),
-      read, keep, send,
-      big ? null : el("span", { class: "len", text: minutes(a) + " min" }));
+      big ? null : el("a", { class: "act act-thread", href: "#/" + key, "aria-label": "Open the thread, " + minutes(a) + " minute read" }, icon("thread"), el("span", { text: minutes(a) + " min" })),
+      read,
+      big ? null : askLink(date, a, ASKS[0][1], { class: "act act-ask", "aria-label": "Ask Claude for more detail" }, icon("ask")),
+      keep, send);
   }
 
   function byline(kind, name, detail, when) {
@@ -760,14 +799,6 @@
     return out;
   }
   let drawing = "";   // the day of the article being drawn
-  function threadLength(a) {
-    const n = (v) => (Array.isArray(v) ? v.length : v ? 1 : 0);
-    const some = (v) => (n(v) ? 1 : 0);
-    if (a.kind === "story") return some(a.soWhat) + some(a.body) + n(a.deeper) + some(a.counter) + some(a.timeline) + some(a.ask) + some(a.watch) + (a.number && n(a.number.rows) ? 1 : 0) + some(a.background);
-    if (a.kind === "deepdive") return n(a.steps) + some(a.example) + some(a.forRequirements) + some(a.pitfalls) + some(a.quiz) + some(a.further) + some(a.background);
-    return some(a.simple) + some(a.analogy) + some(a.jargon) + some(a.background);
-  }
-
   function slip(num) {
     return el("div", null,
       num.unit ? el("p", { class: "src", text: num.unit }) : null,
@@ -810,8 +841,10 @@
         a.number && a.number.value ? numberCard(a.number) : null,
         points.length ? el("ul", { class: "points" }, points.map((p) => el("li", null, rich(p)))) : null,
         el("p", { class: "stamp", text: (a.time ? a.time + ", " : "") + longDate(date) + ", " + minutes(a) + " min read" }),
-        actions(date, a, true)),
+        actions(date, a, true),
+        askRow(date, a)),
       el("div", { class: "replies" }, threadParts(a).map(reply)),
+      askRow(date, a),
       src.length ? el("section", { class: "sources" }, el("h2", { text: "Sources" }), src.map((s) =>
         el("a", { class: "linkcard", href: safeUrl(s.url), target: "_blank", rel: "noopener" }, el("span", { text: s.publisher || "" }), el("b", { text: s.title || s.url })))) : null,
       el("section", { class: "nextup", id: "end" },

@@ -41,6 +41,8 @@ reader can stop after (see "Depth" below).
   `body`, two paragraphs before "Show more"), each `deeper` part, "The other side", "How we got
   here", questions, "What to watch" and the background. Every part folds, and must make sense
   read alone. Reaching the end marks the article read and offers the next ones.
+- "Ask Claude" on a post or thread opens a new Claude chat with a question ready to send, carrying
+  the headline, `dek`, `keyPoints` and up to five `sources`. Good source links make good answers.
 - The bar at the foot has Home, Search, Saved and Editions. "Editions" lists every day; a day
   shows all its posts and that day's `terms`.
 - `data/YYYY-MM-DD.json` holds one day: `{ "date", "line", "terms", "articles": [...] }`.
