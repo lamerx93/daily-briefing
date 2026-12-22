@@ -818,7 +818,8 @@
       if (back) trail.pop();
       else if (!same) trail.push(next.key);
       route = next;
-      app.className = "v-" + next.view;
+      const swiped = settle();
+      app.className = "v-" + next.view + (swiped ? " arrive" : "");
       app.replaceChildren(...nodes.flat(Infinity).filter(Boolean));
       chrome();
       sync();
@@ -1563,6 +1564,74 @@
   window.addEventListener("scroll", () => {
     if (window.scrollY > 40) scrolled = true;
     if (!ticking) { ticking = true; requestAnimationFrame(onScroll); }
+  }, { passive: true });
+
+  /* ---------- swipe right to go back ---------- */
+
+  // Works from anywhere on the page, everywhere but Home. The page follows the finger; letting go
+  // past a third of the way, or with a flick, goes back. The phone's own edge swipe, where it has
+  // one, cancels these touches, so the two never both fire.
+  const arrow = document.getElementById("swipe");
+  arrow.append(icon("back"));
+  let swipe = null;
+  let leaving = 0;
+  function slide(px) {
+    app.style.transform = px ? "translateX(" + px + "px)" : "";
+    arrow.style.setProperty("--go", Math.min(1, px / (window.innerWidth * 0.33)));
+  }
+  // Put the page back where it belongs. True when a swipe had carried it off.
+  function settle() {
+    const was = !!leaving;
+    clearTimeout(leaving);
+    leaving = 0;
+    app.classList.remove("sliding");
+    slide(0);
+    return was;
+  }
+  window.addEventListener("touchstart", (e) => {
+    swipe = null;
+    if (!route || route.view === "feed" || leaving || e.touches.length !== 1) return;
+    if (e.target.closest && e.target.closest("input, textarea, .dock")) return;
+    if (String(window.getSelection() || "")) return;
+    const t = e.touches[0];
+    swipe = { hash: location.hash, x: t.clientX, y: t.clientY, on: false, px: 0, lastX: t.clientX, lastT: e.timeStamp, speed: 0 };
+  }, { passive: true });
+  window.addEventListener("touchmove", (e) => {
+    if (!swipe) return;
+    if (e.touches.length !== 1) { swipe = null; settle(); return; }
+    const t = e.touches[0];
+    const dx = t.clientX - swipe.x;
+    const dy = Math.abs(t.clientY - swipe.y);
+    if (!swipe.on) {
+      if (Math.abs(dx) < 10 && dy < 10) return;
+      if (dx < 10 || dx < dy * 1.5) { swipe = null; return; }   // scrolling, or going the other way
+      swipe.on = true;
+      app.classList.remove("sliding", "arrive");
+    }
+    const dt = e.timeStamp - swipe.lastT;
+    if (dt > 0) swipe.speed = (t.clientX - swipe.lastX) / dt;
+    swipe.lastX = t.clientX;
+    swipe.lastT = e.timeStamp;
+    swipe.px = Math.max(0, dx - 10);
+    slide(swipe.px);
+  }, { passive: true });
+  window.addEventListener("touchend", (e) => {
+    const s = swipe;
+    swipe = null;
+    if (!s || !s.on) return;
+    if (location.hash !== s.hash) { settle(); return; }   // the phone already went back
+    const held = e.timeStamp - s.lastT > 120;   // paused before letting go, so not a flick
+    const far = s.px > window.innerWidth * 0.33 && s.speed > -0.2;
+    app.classList.add("sliding");
+    if (!far && !(s.px > 36 && s.speed > 0.4 && !held)) { slide(0); return; }
+    slide(window.innerWidth);
+    // If the earlier page never comes, this one is put back.
+    leaving = setTimeout(() => { settle(); }, 1500);
+    setTimeout(() => { if (location.hash === s.hash) goBack(); }, 140);
+  }, { passive: true });
+  window.addEventListener("touchcancel", () => {
+    if (swipe && swipe.on) { app.classList.add("sliding"); slide(0); }
+    swipe = null;
   }, { passive: true });
 
   /* ---------- pull down for more ---------- */

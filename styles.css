@@ -54,8 +54,9 @@
 
 * { box-sizing: border-box; }
 [hidden] { display: none !important; }
-html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; background: var(--bg); }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; background: var(--bg); overflow-x: clip; }
 body {
+  overflow-x: clip;
   margin: 0 auto;
   max-width: 620px;
   min-height: 100svh;
@@ -284,6 +285,13 @@ p.feed-end { padding: 24px var(--m); text-align: center; color: var(--muted); }
 .pull.busy .ring { --share: 0.3 !important; animation: spin 700ms linear infinite; }
 @keyframes spin { from { transform: rotate(-90deg); } to { transform: rotate(270deg); } }
 
+/* Swipe right to go back. Sideways moves belong to the app; scrolling stays with the phone. */
+main:not(.v-feed) { touch-action: pan-y pinch-zoom; }
+main.sliding { transition: transform 180ms cubic-bezier(0.2, 0.8, 0.2, 1); }
+main.arrive { animation: arrive 180ms ease-out; }
+@keyframes arrive { from { opacity: 0; transform: translateX(-28px); } }
+.swipe { --go: 0; position: fixed; z-index: 15; left: 14px; top: 50%; display: grid; place-items: center; width: 44px; height: 44px; border-radius: 50%; background: var(--accent); color: var(--accent-ink); opacity: var(--go); transform: translateY(-50%) scale(calc(0.5 + var(--go) * 0.5)); pointer-events: none; }
+
 .topreply { margin-top: 10px; padding-left: 12px; border-left: 2px solid var(--line); font-size: 15px; color: var(--muted); display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden; }
 .topreply b { color: var(--ink); }
 .term { font-weight: 700; }
@@ -407,4 +415,4 @@ p.feed-end { padding: 24px var(--m); text-align: center; color: var(--muted); }
 .code { width: 100%; padding: 10px; border: 1px solid var(--line); border-radius: 12px; background: var(--soft); color: var(--ink); font-size: 16px; }
 .legal { font-size: 14px; color: var(--muted); }
 
-@media (prefers-reduced-motion: reduce) { * { transition: none !important; scroll-behavior: auto !important; } .pop, .cheer, .pull.busy .ring { animation: none; } .cheer { transform: translateX(-50%); } .cheer i { display: none; } }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; scroll-behavior: auto !important; } .pop, .cheer, .pull.busy .ring, main.arrive { animation: none; } .cheer { transform: translateX(-50%); } .cheer i { display: none; } }
