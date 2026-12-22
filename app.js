@@ -5,6 +5,7 @@
        #/                    the timeline: unread posts, newest edition first, without end
        #/search              search, and the terms of the last few days
        #/saved               posts kept for later
+       #/you                 today's goal, the rating, the streak and milestones
        #/history             what has been read, latest first
        #/editions            every edition, newest first
        #/2026-11-24          one day, every post
@@ -163,13 +164,24 @@
   }
   const streak = {
     mark() { keepIn("briefing.days.v1", isoOf(new Date()), 400); },
+    // One missed day in any seven is a rest day: it does not count, and it does not break the run.
     count() {
       const set = new Set(keptList("briefing.days.v1"));
       const d = new Date();
       d.setHours(12, 0, 0, 0);
       if (!set.has(isoOf(d))) d.setDate(d.getDate() - 1);
       let n = 0;
-      while (set.has(isoOf(d))) { n += 1; d.setDate(d.getDate() - 1); }
+      let sinceRest = 7;
+      for (;;) {
+        if (set.has(isoOf(d))) { n += 1; sinceRest += 1; }
+        else {
+          const before = new Date(d);
+          before.setDate(before.getDate() - 1);
+          if (sinceRest < 6 || !set.has(isoOf(before))) break;
+          sinceRest = 0;
+        }
+        d.setDate(d.getDate() - 1);
+      }
       return n;
     }
   };
@@ -177,14 +189,6 @@
     has(date, id) { return keptList("briefing.quiz.v1").includes(date + "/" + id); },
     add(date, id) { keepIn("briefing.quiz.v1", date + "/" + id, 400); }
   };
-  // "6 of 14 read, 3 days running"
-  function tally() {
-    const today = index && (index.days || [])[0];
-    if (!today) return "";
-    const total = today.ids.length;
-    const run = streak.count();
-    return (total - unreadCount(today.date, today.ids)) + " of " + total + " read" + (run > 1 ? ", " + run + " days running" : "");
-  }
   function unreadCount(date, ids) {
     const set = store.all();
     return (ids || []).filter((id) => !set.has(date + "/" + id)).length;
@@ -245,6 +249,10 @@
     search: "M10.5 4a6.5 6.5 0 1 0 0 13 6.5 6.5 0 0 0 0-13zM15.4 15.4 21 21",
     saved: "M6 3.5h12V21l-6-4.6L6 21z",
     history: "M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM12 7.5V12l3.2 2",
+    you: "M12 12.5a4.5 4.5 0 1 0 0-9 4.5 4.5 0 0 0 0 9zM3.5 21c.8-4 4.3-6 8.5-6s7.7 2 8.5 6",
+    up: "M12 4l8 9h-4.5v7h-7v-7H4z",
+    down: "M12 20l-8-9h4.5V4h7v7H20z",
+    flame: "M12 3c.5 3.5 5.5 5.5 5.5 11a5.5 5.5 0 0 1-11 0c0-2 1-3.5 2.2-4.5.3 1.5 1 2.3 1.8 2.5C10 9 10.5 5.5 12 3z",
     editions: "M4 5.5h16V20H4zM4 10h16M8 3v4M16 3v4",
     thread: "M4 4.5h16v11.5h-8L7 20.5V16H4z",
     check: "M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM8 12.2l2.8 2.8L16.2 9.5",
@@ -312,6 +320,215 @@
     });
   }, { threshold: 0.6 }) : null;
 
+  /* ---------- points, the daily goal and the rating (this device only) ---------- */
+
+  // Points come only from reading and answering, once each: never from opening the app or scrolling.
+  const PAY = { thread: 10, facts: 3, right: 15, tried: 5, word: 2 };
+  const RATINGS = [["CCC", 0], ["B", 50], ["BB", 200], ["BBB", 450], ["A", 900], ["AA", 1800], ["AAA", 3500]];
+  const BADGES = [
+    ["week", "7 days running", 7, () => streak.count()],
+    ["threads25", "25 threads finished", 25, (p) => p.threads],
+    ["right10", "10 questions right", 10, (p) => p.right],
+    ["words30", "30 words learned", 30, (p) => p.words],
+    ["month", "30 days running", 30, () => streak.count()],
+    ["threads100", "100 threads finished", 100, (p) => p.threads]
+  ];
+  const play = {
+    get() {
+      let p = null;
+      try { p = JSON.parse(localStorage.getItem("briefing.play.v1") || "null"); } catch (e) { /* start again */ }
+      if (p && typeof p === "object" && p.got) return p;
+      // The first time, everything already read is paid for, but not towards today.
+      p = { total: 0, threads: 0, right: 0, words: 0, goal: 50, days: {}, got: {}, badges: {} };
+      store.all().forEach((key) => { p.got["thread:" + key] = 1; p.total += PAY.thread; p.threads += 1; });
+      this.put(p);
+      return p;
+    },
+    put(p) { try { localStorage.setItem("briefing.play.v1", JSON.stringify(p)); } catch (e) { /* private mode */ } },
+    has(what, key) { return !!this.get().got[what + ":" + key]; },
+    today(p) { return (p || this.get()).days[isoOf(new Date())] || 0; },
+    rating(total) {
+      let at = 0;
+      RATINGS.forEach((r, i) => { if (total >= r[1]) at = i; });
+      const next = RATINGS[at + 1] || null;
+      return { name: RATINGS[at][0], next: next && next[0], left: next ? next[1] - total : 0, share: next ? (total - RATINGS[at][1]) / (next[1] - RATINGS[at][1]) : 1 };
+    }
+  };
+
+  // Pay for one thing, once, and show it at once. `from` is what was tapped, if anything was.
+  function award(what, key, pts, from) {
+    const p = play.get();
+    if (p.got[what + ":" + key]) return 0;
+    const iso = isoOf(new Date());
+    const was = p.days[iso] || 0;
+    const rated = play.rating(p.total).name;
+    p.got[what + ":" + key] = 1;
+    p.total += pts;
+    p.days[iso] = was + pts;
+    if (what === "thread") p.threads += 1;
+    if (what === "word") p.words += 1;
+    if (what === "quiz" && pts === PAY.right) p.right += 1;
+    streak.mark();
+    const won = BADGES.filter(([id, , need, count]) => !p.badges[id] && count(p) >= need);
+    won.forEach(([id]) => { p.badges[id] = Date.now(); });
+    play.put(p);
+    pop("+" + pts, from);
+    const now = play.rating(p.total).name;
+    if (now !== rated) cheer("Upgraded to " + now, now === "BBB" ? "You're investment grade." : now === "AAA" ? "Top of the stack." : play.rating(p.total).left + " points to the next one.");
+    else if (was < p.goal && p.days[iso] >= p.goal) cheer("Today's goal is done", streak.count() > 1 ? streak.count() + " days running. Anything more is a bonus." : "Anything more is a bonus.");
+    else if (won.length) cheer(won[0][1], "New milestone.");
+    meter();
+    return pts;
+  }
+
+  function pop(text, from) {
+    const r = from && from.getBoundingClientRect ? from.getBoundingClientRect() : null;
+    const node = el("span", { class: "pop", "aria-hidden": "true", text });
+    node.style.left = (r ? Math.min(window.innerWidth - 60, r.left + 8) : window.innerWidth / 2 - 20) + "px";
+    node.style.top = (r ? r.top - 6 : window.innerHeight * 0.6) + "px";
+    document.body.append(node);
+    setTimeout(() => node.remove(), 1100);
+  }
+  let cheerTimer = 0;
+  function cheer(title, text) {
+    document.querySelectorAll(".cheer").forEach((n) => n.remove());
+    const node = el("div", { class: "cheer", role: "status" }, el("b", { text: title }), el("span", { text }));
+    for (let i = 0; i < 18; i += 1) {
+      const bit = el("i", { "aria-hidden": "true" });
+      bit.style.setProperty("--x", Math.round(Math.cos(i * 0.349) * (90 + (i % 4) * 28)) + "px");
+      bit.style.setProperty("--y", Math.round(Math.sin(i * 0.349) * (70 + (i % 3) * 30)) + "px");
+      bit.style.setProperty("--r", i * 47 + "deg");
+      node.append(bit);
+    }
+    node.addEventListener("click", () => node.remove());
+    document.body.append(node);
+    clearTimeout(cheerTimer);
+    cheerTimer = setTimeout(() => node.remove(), 3200);
+  }
+
+  function ring(share, cls) {
+    const ns = "http://www.w3.org/2000/svg";
+    const svg = document.createElementNS(ns, "svg");
+    svg.setAttribute("viewBox", "0 0 36 36");
+    svg.setAttribute("class", "ring " + (cls || ""));
+    svg.setAttribute("aria-hidden", "true");
+    ["track", "fill"].forEach((name) => {
+      const c = document.createElementNS(ns, "circle");
+      c.setAttribute("cx", 18); c.setAttribute("cy", 18); c.setAttribute("r", 15);
+      c.setAttribute("class", name);
+      svg.append(c);
+    });
+    svg.style.setProperty("--share", Math.min(1, share));
+    return svg;
+  }
+  // The streak and today's ring at the top of the timeline.
+  function meter() {
+    const box = bar.querySelector(".meter");
+    if (!box) return;
+    const p = play.get();
+    const run = streak.count();
+    const got = play.today(p);
+    box.setAttribute("aria-label", got + " of " + p.goal + " points today" + (run > 1 ? ", " + run + " days running" : "") + ". Your progress");
+    let r = box.querySelector(".ring");
+    if (!r) { r = ring(0); box.append(el("span", { class: "run" }), r, el("span", { class: "pts" })); }
+    box.querySelector(".run").replaceChildren(...(run > 1 ? [icon("flame"), String(run)] : []));
+    box.querySelector(".pts").textContent = got + "/" + p.goal;
+    r.style.setProperty("--share", Math.min(1, got / p.goal));
+    r.classList.toggle("is-full", got >= p.goal);
+  }
+
+  /* ---------- votes, which tune the order of the timeline ---------- */
+
+  // What a vote is about: the section, the country a market headline opens with, and the names in the story.
+  function traits(a) {
+    const out = [];
+    if (a.kind === "story") out.push(SECTION_NAME[a.section] || "");
+    else out.push(KIND_NAME[a.kind] || "");
+    const land = a.section === "market" && String(a.headline).match(/^([A-Z][A-Za-z ]{2,18}):/);
+    if (land) out.push(land[1]);
+    (a.background || []).slice(0, 4).forEach((b) => { if (b && b.name) out.push(b.name); });
+    return [...new Set(out.filter(Boolean))];
+  }
+  const votes = {
+    all() {
+      try {
+        const v = JSON.parse(localStorage.getItem("briefing.votes.v1") || "{}");
+        return v && typeof v === "object" ? v : {};
+      } catch (e) {
+        return {};
+      }
+    },
+    of(key) { const v = this.all()[key]; return v ? v.v : 0; },
+    set(key, a, v) {
+      const all = this.all();
+      if (v) all[key] = { v, t: traits(a) }; else delete all[key];
+      try { localStorage.setItem("briefing.votes.v1", JSON.stringify(Object.fromEntries(Object.entries(all).slice(-600)))); } catch (e) { /* private mode */ }
+    },
+    clear() { try { localStorage.removeItem("briefing.votes.v1"); } catch (e) { /* private mode */ } },
+    tastes() {
+      const w = {};
+      Object.values(this.all()).forEach((x) => (x.t || []).forEach((t) => { w[t] = (w[t] || 0) + x.v; }));
+      return w;
+    }
+  };
+  // Places a post moves up (or down, when negative). Never more than four, so nothing is buried.
+  function pull(a, tastes) {
+    const sum = traits(a).reduce((n, t) => n + Math.max(-2, Math.min(2, tastes[t] || 0)), 0);
+    return Math.max(-4, Math.min(4, sum));
+  }
+  function reasonFor(a, tastes) {
+    const best = traits(a).map((t) => [t, tastes[t] || 0]).sort((x, y) => y[1] - x[1])[0];
+    return best && best[1] >= 2 ? "Because you upvote " + best[0] : null;
+  }
+
+  /* ---------- words, which come back until they stick ---------- */
+
+  const words = {
+    all() {
+      try {
+        const v = JSON.parse(localStorage.getItem("briefing.words.v1") || "{}");
+        return v && typeof v === "object" ? v : {};
+      } catch (e) {
+        return {};
+      }
+    },
+    // Known words return after two weeks, then a month and longer. New ones return in three days.
+    mark(t, knew) {
+      const all = this.all();
+      const k = t.term.toLowerCase();
+      const n = knew ? ((all[k] && all[k].n) || 0) + 1 : 0;
+      all[k] = { term: t.term, meaning: t.meaning, n, due: Date.now() + (knew ? 14 * n : 3) * 86400000 };
+      try { localStorage.setItem("briefing.words.v1", JSON.stringify(all)); } catch (e) { /* private mode */ }
+    },
+    due() { return Object.values(this.all()).filter((w) => w.due < Date.now()).sort((a, b) => a.due - b.due); }
+  };
+  function wordPost(t, back) {
+    const k = t.term.toLowerCase();
+    const rounds = (words.all()[k] || {}).n || 0;
+    const answer = el("div", { class: "answer", hidden: true });
+    const show = el("button", { type: "button", class: "btn", text: "Show the answer" });
+    show.addEventListener("click", () => {
+      show.remove();
+      const done = (knew) => (e) => {
+        words.mark(t, knew);
+        award("word", k + (back ? "/" + rounds + "/" + isoOf(new Date()) : ""), PAY.word, e.currentTarget);
+        pair.replaceChildren(el("p", { class: "foot", text: knew ? "Good. You'll see it again in a couple of weeks." : "It will come back in three days." }));
+      };
+      const yes = el("button", { type: "button", class: "btn", text: "Knew it" });
+      const no = el("button", { type: "button", class: "btn", text: "New to me" });
+      yes.addEventListener("click", done(true));
+      no.addEventListener("click", done(false));
+      const pair = el("div", { class: "duo" }, yes, no);
+      answer.append(el("p", null, rich(t.meaning)), pair);
+      answer.hidden = false;
+    });
+    return el("article", { class: "post plainpost", "data-key": "word/" + k },
+      avatar("plain"),
+      el("div", { class: "col" },
+        byline("plain", back ? "Do you still know this?" : "Do you know this?", "Word check", ""),
+        el("p", { class: "say loud term", text: t.term }), show, answer));
+  }
+
   /* ---------- asking Claude ---------- */
 
   // Opens a new chat in the Claude app with the question written and ready to send. Everything
@@ -354,29 +571,45 @@
 
   function actions(date, a, big) {
     const key = date + "/" + a.id;
-    const read = el("button", { type: "button", class: "act act-read" }, icon("check"), el("span"));
-    read.addEventListener("click", () => {
+    const button = (cls, name, fn, label) => {
+      const b = el("button", { type: "button", class: "act " + cls, "aria-label": label || null }, icon(name));
+      b.addEventListener("click", fn);
+      return b;
+    };
+    const vote = (v) => (e) => {
+      const now = votes.of(key) === v ? 0 : v;
+      votes.set(key, a, now);
+      sync();
+      const node = e.currentTarget.closest(".post");
+      if (now === 1) flash("More like this");
+      if (now === -1 && node && route.view === "feed") {
+        const undo = el("button", { type: "button", class: "more", text: "Undo" });
+        const gone = el("p", { class: "daybreak" }, el("i", { text: "You'll see less like this" }), undo);
+        undo.addEventListener("click", () => { votes.set(key, a, 0); gone.replaceWith(node); sync(); });
+        node.replaceWith(gone);
+      }
+    };
+    const read = button("act-read", "check", () => {
       store.set(date, a.id, !store.has(date, a.id));
       sync();
     });
-    const keep = el("button", { type: "button", class: "act act-save" }, icon("saved"));
-    keep.addEventListener("click", () => {
+    if (big) read.append(el("span"));
+    const keep = button("act-save", "saved", () => {
       flash(saved.toggle(key) ? "Saved for later" : "Removed from saved");
       sync();
     });
-    const send = el("button", { type: "button", class: "act act-share", "aria-label": "Share" }, icon("share"));
-    send.addEventListener("click", async () => {
+    const send = big ? button("act-share", "share", async () => {
       const url = location.origin + location.pathname + "#/" + key;
       try {
         if (navigator.share) await navigator.share({ title: a.headline, url });
         else { await navigator.clipboard.writeText(url); flash("Link copied"); }
       } catch (e) { /* closed without sharing */ }
-    });
+    }, "Share") : null;
     return el("div", { class: "acts" },
+      el("span", { class: "votes" }, button("act-up", "up", vote(1), "Upvote: more like this"), button("act-down", "down", vote(-1), "Downvote: less like this")),
       big ? null : el("a", { class: "act act-thread", href: "#/" + key, "aria-label": "Open the thread, " + minutes(a) + " minute read" }, icon("thread"), el("span", { text: minutes(a) + " min" })),
-      read,
       big ? null : askLink(date, a, ASKS[0][1], { class: "act act-ask", "aria-label": "Ask Claude for more detail" }, icon("ask")),
-      keep, send);
+      keep, read, send);
   }
 
   function byline(kind, name, detail, when) {
@@ -412,6 +645,7 @@
       list = el("ul", { class: "points", hidden: true }, points.map((p) => el("li", null, rich(p))));
       more = el("button", { type: "button", class: "more", text: "Show more", "aria-expanded": "false" });
       more.addEventListener("click", () => {
+        if (list.hidden) award("facts", key, PAY.facts, more);   // before the button moves
         list.hidden = !list.hidden;
         more.setAttribute("aria-expanded", String(!list.hidden));
         more.textContent = list.hidden ? "Show more" : "Show less";
@@ -426,6 +660,7 @@
         o.bare ? null : el("p", { class: "say" }, rich(a.kind === "plain" ? a.stair || a.simple : teaser(a))),
         list, more,
         o.short ? null : mediaOf(a),
+        o.reply ? el("p", { class: "topreply" }, el("b", { text: "The other side " }), rich(a.counter)) : null,
         actions(date, a)));
   }
 
@@ -443,6 +678,8 @@
         if (i !== quiz.answer) b.dataset.state = "wrong";
         explain.replaceChildren(el("b", { text: i === quiz.answer ? "Correct. " : "Not this one. " }), rich(quiz.explanation));
         answered.add(date, a.id);
+        const right = i === quiz.answer;
+        award("quiz", date + "/" + a.id, right ? PAY.right : PAY.tried, b);
       });
       return b;
     });
@@ -477,23 +714,28 @@
       if (r) {
         r.setAttribute("aria-pressed", String(isRead));
         r.setAttribute("aria-label", isRead ? "Read. Mark as unread" : "Mark as read");
-        r.lastElementChild.textContent = isRead ? "Read" : "Mark read";
+        const label = r.querySelector("span");
+        if (label) label.textContent = isRead ? "Read" : "Mark read";
       }
+      const mine = votes.of(key);
+      [[".act-up", 1], [".act-down", -1]].forEach(([sel, v]) => {
+        const b = node.querySelector(sel);
+        if (b) b.setAttribute("aria-pressed", String(mine === v));
+      });
       const s = node.querySelector(".act-save");
       if (s) {
         s.setAttribute("aria-pressed", String(isSaved));
         s.setAttribute("aria-label", isSaved ? "Saved. Remove" : "Save for later");
       }
     });
-    const count = bar.querySelector(".tally");
-    if (count) count.textContent = tally();
+    meter();
   }
 
   /* ---------- routing ---------- */
 
   function parseRoute() {
     const h = location.hash.replace(/^#\/?/, "");
-    if (h === "editions" || h === "search" || h === "saved" || h === "history") return { view: h, key: "/" + h };
+    if (h === "editions" || h === "search" || h === "saved" || h === "history" || h === "you") return { view: h, key: "/" + h };
     const m = h.match(/^(\d{4}-\d{2}-\d{2})(?:\/([a-z0-9-]+))?$/);
     if (!m) return { view: "feed", key: "/" };
     return m[2] ? { view: "article", date: m[1], id: m[2], key: "/" + m[1] + "/" + m[2] } : { view: "day", date: m[1], key: "/" + m[1] };
@@ -537,6 +779,7 @@
       } else if (next.view === "editions") nodes = editions();
       else if (next.view === "search") nodes = await searchView();
       else if (next.view === "saved") nodes = await savedView();
+      else if (next.view === "you") nodes = youView();
       else if (next.view === "history") nodes = await historyView();
       else {
         const day = await loadDay(next.date);
@@ -591,10 +834,10 @@
 
   function chrome() {
     const v = route.view;
-    bar.className = v === "feed" ? "has-tabs" : "";
+    bar.className = v === "feed" || v === "you" || v === "history" ? "has-tabs" : "";
     if (v === "feed") {
       bar.replaceChildren(
-        el("div", { class: "top" }, el("h1", { text: "Briefing" }), el("a", { class: "tally", href: "#/history" })),
+        el("div", { class: "top" }, el("h1", { text: "Briefing" }), el("a", { class: "meter", href: "#/you" })),
         el("div", { class: "tabs", role: "tablist", "aria-label": "Topics" }, TABS.map(([id, name]) => {
           const b = el("button", { type: "button", role: "tab", "aria-selected": String(id === tab) }, el("span", { text: name }));
           b.addEventListener("click", () => pick(id));
@@ -603,17 +846,22 @@
       const on = bar.querySelector('[aria-selected="true"]');
       const strip = bar.querySelector(".tabs");
       if (on) strip.scrollLeft = on.offsetLeft - (strip.clientWidth - on.offsetWidth) / 2;
+    } else if (v === "you" || v === "history") {
+      bar.replaceChildren(
+        el("div", { class: "top" }, el("h1", { class: "ttl", text: "You" })),
+        el("nav", { class: "tabs", "aria-label": "You" }, [["you", "Progress"], ["history", "Read history"]].map(([id, name]) =>
+          el("a", { href: "#/" + id, "aria-selected": String(id === v) }, el("span", { text: name })))));
     } else {
-      const title = { editions: "Editions", search: "Search", saved: "Saved", history: "Read history", day: route.date ? longDate(route.date) : "", article: "Thread" }[v];
+      const title = { editions: "Editions", search: "Search", saved: "Saved", day: route.date ? longDate(route.date) : "", article: "Thread" }[v];
       const b = el("button", { type: "button", class: "back", "aria-label": "Back" }, icon("back"));
       b.addEventListener("click", goBack);
-      const root = v === "editions" || v === "search" || v === "saved" || v === "history";
+      const root = v === "editions" || v === "search" || v === "saved";
       bar.replaceChildren(el("div", { class: "top" }, root ? null : b, el(v === "article" ? "p" : "h1", { class: "ttl", text: title })));
       if (v === "article") bar.append(el("i", { class: "prog" }));
     }
     const a = v === "article" && (days[route.date].articles || []).find((x) => x.id === route.id);
     document.title = a ? a.headline : v === "feed" ? "Daily Briefing" : "Briefing, " + bar.querySelector(".ttl").textContent;
-    const spot = v === "day" ? "editions" : v === "article" ? "" : v;
+    const spot = v === "day" ? "editions" : v === "article" ? "" : v === "history" ? "you" : v;
     dock.querySelectorAll("a").forEach((l) => {
       if (l.dataset.view === spot) l.setAttribute("aria-current", "page"); else l.removeAttribute("aria-current");
     });
@@ -625,10 +873,20 @@
       if (!route || route.view !== l.dataset.view) return;
       e.preventDefault();
       if (window.scrollY > 10) window.scrollTo({ top: 0, behavior: "smooth" });
-      else if (route.view === "feed") rebuild();
+      else if (route.view === "feed") refresh();
     });
   });
 
+  let mix = 0;   // how far posts may be shuffled the next time the timeline is built
+  function idsNow() { return new Set(((index && index.days) || []).slice(0, 3).flatMap((d) => d.ids.map((id) => d.date + "/" + id))); }
+  // Pulling down: anything new, and otherwise the same posts in a fresh order.
+  async function refresh() {
+    const had = idsNow();
+    mix = 5;
+    await rebuild();
+    const n = [...idsNow()].filter((k) => !had.has(k)).length;
+    flash(n ? n + (n === 1 ? " new post" : " new posts") : offline ? "You're offline" : "Nothing new yet, so here's a fresh mix");
+  }
   async function rebuild() {
     fresh.hidden = true;
     feedKept = null;
@@ -652,7 +910,8 @@
   // The order a day is read in. Anything published after the morning set comes first, then the
   // lead, then the four sections taken in turn so no two neighbours look alike. The lesson, its
   // question, the line for the room and the plain term are dealt in between.
-  function sequence(day) {
+  // `tuned` applies the votes, and a shuffle when one was asked for.
+  function sequence(day, tuned) {
     const arts = day.articles || [];
     const stories = arts.filter((a) => a.kind === "story");
     const first = stories.reduce((t, a) => (a.time < t ? a.time : t), "99:99");
@@ -663,10 +922,16 @@
     const rest = [...SECTIONS.slice(at), ...SECTIONS.slice(0, at)].map(([id]) => stories.filter((a) => a.section === id && !a.lead && !late.includes(a)));
     const turn = [];
     for (let i = 0; rest.some((r) => r[i]); i += 1) rest.forEach((r) => { if (r[i]) turn.push(r[i]); });
+    if (tuned) {
+      const tastes = votes.tastes();
+      const place = new Map(turn.map((a, i) => [a, i - pull(a, tastes) + Math.random() * mix]));
+      turn.sort((x, y) => place.get(x) - place.get(y));
+      turn.forEach((a) => { reasons.set(a, reasonFor(a, tastes)); });
+    }
     const items = [
       ...late.map((a) => ({ type: "article", a, why: "New since the morning" })),
       ...stories.filter((a) => a.lead).map((a) => ({ type: "article", a, why: "Top story" })),
-      ...turn.map((a) => ({ type: "article", a }))];
+      ...turn.map((a) => ({ type: "article", a, why: tuned ? reasons.get(a) : null }))];
     const dive = arts.find((a) => a.kind === "deepdive");
     const plain = arts.find((a) => a.kind === "plain");
     const put = (at, item) => items.splice(Math.min(at, items.length), 0, item);
@@ -676,6 +941,7 @@
     if (dive && dive.quiz && Array.isArray(dive.quiz.options)) put(3, { type: "quiz", a: dive });
     return items;
   }
+  const reasons = new Map();
   function inTab(it) {
     if (tab === "all") return true;
     if (tab === "lessons") return it.type === "quiz" || (it.type === "article" && it.a.kind !== "story");
@@ -684,7 +950,8 @@
   function draw(day, it) {
     if (it.type === "quiz") return quizPost(day.date, it.a);
     if (it.type === "line") return linePost(day);
-    return post(day.date, it.a, { why: it.why });
+    if (it.type === "word") return wordPost(it.t, it.back);
+    return post(day.date, it.a, { why: it.why, reply: it.reply });
   }
 
   // One day's posts: only what is still unread, with anything already seen moved to the end.
@@ -692,12 +959,26 @@
     const date = day.date;
     const read = store.all();
     const seen = new Set(keptList("briefing.seen.v1"));
-    const open = sequence(day).filter((it) => inTab(it) && (
-      it.type === "article" ? !read.has(date + "/" + it.a.id)
+    const voted = votes.all();
+    const down = (id) => voted[date + "/" + id] && voted[date + "/" + id].v < 0;
+    const open = sequence(day, true).filter((it) => inTab(it) && (
+      it.type === "article" ? !read.has(date + "/" + it.a.id) && !down(it.a.id)
         : it.type === "quiz" ? !answered.has(date, it.a.id) : true));
     if (!open.some((it) => it.type !== "line")) return [];
     const keyOf = (it) => date + "/" + (it.type === "line" ? "line/line" : it.a.id + (it.type === "quiz" ? "/quiz" : ""));
+    // Every third post that has an objection carries it, the way a good reply rides along.
+    open.filter((it) => it.type === "article" && it.a.kind === "story" && it.a.counter && !it.a.lead && !(it.a.number && it.a.number.value))
+      .forEach((it, i) => { it.reply = i % 3 === 1; });
     const unseen = open.filter((it) => !seen.has(keyOf(it)));
+    if (tab === "all") {
+      // Up to two word checks, dealt in at a different place each time. Words that are due come first.
+      const known = words.all();
+      const due = heading ? [] : words.due().map((t) => ({ type: "word", t, back: true }));
+      const news = (day.terms || []).filter((t) => t && t.term && !known[t.term.toLowerCase()]).map((t) => ({ type: "word", t }));
+      news.sort(() => Math.random() - 0.5);
+      const deck = [...due, ...news].slice(0, unseen.length > 5 ? 2 : unseen.length ? 1 : 0);
+      deck.forEach((w, i) => { unseen.splice(Math.min(unseen.length, 2 + i * 6 + Math.floor(Math.random() * 3)), 0, w); });
+    }
     const rest = open.filter((it) => seen.has(keyOf(it)));
     return [
       heading ? el("a", { class: "daybreak", href: "#/" + date }, el("b", { text: longDate(date) }), el("span", { text: "See the whole day" })) : null,
@@ -725,7 +1006,7 @@
       const d = list[feedDays];
       const day = await loadDay(d.date).catch(() => null);
       const nodes = day ? dayPosts(day, feedDays > 0) : [];
-      if (feedDays === 0 && !unreadCount(d.date, d.ids)) {
+      if (feedDays === 0 && day && tab === "all" && !nodes.length) {
         out.push(el("div", { class: "done" }, empty("You're up to date", "Everything from today is read. Earlier posts follow.")));
       }
       out.push(...nodes);
@@ -733,6 +1014,7 @@
       feedDays += 1;
     }
     out.push(feedEnd());
+    mix = 0;
     return out;
   }
 
@@ -765,7 +1047,8 @@
   // The unread articles that follow this one: later in its own day, then earlier in it, then older days.
   function nextUnread(date, id, want) {
     const read = store.all();
-    const from = (day) => sequence(day).filter((it) => it.type === "article" && !(day.date === date && it.a.id === id) && !read.has(day.date + "/" + it.a.id)).map((it) => ({ date: day.date, a: it.a }));
+    const voted = votes.all();
+    const from = (day) => sequence(day).filter((it) => it.type === "article" && !((voted[day.date + "/" + it.a.id] || {}).v < 0) && !(day.date === date && it.a.id === id) && !read.has(day.date + "/" + it.a.id)).map((it) => ({ date: day.date, a: it.a }));
     const out = [];
     if (days[date]) {
       const order = sequence(days[date]).filter((it) => it.type === "article").map((it) => it.a.id);
@@ -871,6 +1154,7 @@
       src.length ? el("section", { class: "sources" }, el("h2", { text: "Sources" }), src.map((s) =>
         el("a", { class: "linkcard", href: safeUrl(s.url), target: "_blank", rel: "noopener" }, el("span", { text: s.publisher || "" }), el("b", { text: s.title || s.url })))) : null,
       el("section", { class: "nextup", id: "end" },
+        el("div", { class: "won", role: "status", hidden: true }),
         el("h2", { text: next.length ? "Next for you" : "All caught up" }),
         next.map((x) => post(x.date, x.a, { short: true })))
     ];
@@ -940,6 +1224,67 @@
     }));
     const posts = found.filter(Boolean);
     return posts.length ? posts : [empty("Nothing saved yet", "Tap the bookmark on any post to keep it here.")];
+  }
+
+  /* ---------- progress ---------- */
+
+  function youView() {
+    const p = play.get();
+    const got = play.today(p);
+    const rate = play.rating(p.total);
+    const run = streak.count();
+    const count = (n, one, many) => n + " " + (n === 1 ? one : many);
+
+    const goals = el("div", { class: "goals", role: "group", "aria-label": "Daily goal" }, [[20, "Light"], [50, "Steady"], [100, "Keen"]].map(([n, name]) => {
+      const b = el("button", { type: "button", class: "chip", "aria-pressed": String(p.goal === n) }, name + ", " + n);
+      b.addEventListener("click", () => { const q = play.get(); q.goal = n; play.put(q); show(); });
+      return b;
+    }));
+
+    // Five weeks, Monday first, deeper colour for more points.
+    const cells = [];
+    const d = new Date();
+    d.setHours(12, 0, 0, 0);
+    const today = isoOf(d);
+    d.setDate(d.getDate() - ((d.getDay() + 6) % 7) - 28);
+    const read = new Set(keptList("briefing.days.v1"));
+    for (let i = 0; i < 35; i += 1) {
+      const iso = isoOf(d);
+      const pts = p.days[iso] || 0;
+      const level = iso > today ? "future" : pts >= p.goal ? 3 : pts >= p.goal / 2 ? 2 : pts || read.has(iso) ? 1 : 0;
+      cells.push(el("i", { "data-level": String(level), "data-today": iso === today ? "" : null, title: shortDate(iso) + (pts ? ", " + pts + " points" : "") }));
+      d.setDate(d.getDate() + 1);
+    }
+
+    const tastes = Object.entries(votes.tastes()).filter(([, n]) => n).sort((a, b) => b[1] - a[1]);
+    const likes = tastes.filter(([, n]) => n > 0).slice(0, 5).map(([t]) => t);
+    const fewer = tastes.filter(([, n]) => n < 0).slice(-5).reverse().map(([t]) => t);
+    const reset = el("button", { type: "button", class: "btn", text: "Start again" });
+    reset.addEventListener("click", () => { votes.clear(); feedKept = null; flash("Votes cleared"); show(); });
+
+    return [
+      el("section", { class: "today" }, ring(got / p.goal, "big" + (got >= p.goal ? " is-full" : "")),
+        el("div", null, el("h2", { text: got >= p.goal ? "Goal done" : (p.goal - got) + " points to go" }), el("p", { text: got + " of " + p.goal + " points today" })), goals),
+      el("section", { class: "rating" }, el("p", { class: "grade", text: rate.name }),
+        el("div", null, el("h2", { text: "Your rating" }), el("p", { text: rate.next ? rate.left + " points to " + rate.next : "The top rating" }),
+          el("div", { class: "track" }, (() => { const f = el("i"); f.style.width = Math.round(rate.share * 100) + "%"; return f; })()),
+          el("p", { text: count(p.total, "point", "points") + " in all" }))),
+      el("section", { class: "block" }, el("h2", { text: run > 1 ? run + " days running" : "Your last five weeks" }),
+        el("div", { class: "cal", role: "img", "aria-label": "Days read in the last five weeks" }, cells),
+        el("p", { class: "legal", text: "One day off a week doesn't break a run." })),
+      el("section", { class: "block" }, el("h2", { text: "Milestones" }),
+        el("ul", { class: "marks" }, BADGES.map(([id, name, need, n]) => {
+          const at = p.badges[id] ? need : Math.min(need, n(p));
+          const f = el("i");
+          f.style.width = Math.round((at / need) * 100) + "%";
+          return el("li", { "data-done": p.badges[id] ? "" : null }, el("p", null, el("b", { text: name }), el("span", { text: p.badges[id] ? shortDate(isoOf(new Date(p.badges[id]))) : at + " of " + need })), el("div", { class: "track" }, f));
+        }))),
+      el("section", { class: "block" }, el("h2", { text: "What your votes have taught it" }),
+        likes.length || fewer.length ? [likes.length ? el("p", null, el("b", { text: "More: " }), likes.join(", ")) : null, fewer.length ? el("p", null, el("b", { text: "Less: " }), fewer.join(", ")) : null, reset]
+          : el("p", { text: "Nothing yet. Vote posts up or down and the timeline reorders itself around them." })),
+      el("section", { class: "block" }, el("h2", { text: "How points work" }),
+        el("ul", { class: "points" }, ["Finish a thread: " + PAY.thread, "Open the key facts with Show more: " + PAY.facts, "Get a question right: " + PAY.right + ", or " + PAY.tried + " for trying", "Check a word: " + PAY.word].map((t) => el("li", { text: t }))))
+    ];
   }
 
   /* ---------- what has been read ---------- */
@@ -1177,16 +1522,61 @@
     const prog = bar.querySelector(".prog");
     const span = Math.max(1, top + window.scrollY - window.innerHeight);
     if (prog) prog.style.transform = "scaleX(" + Math.min(1, Math.max(0, window.scrollY / span)).toFixed(3) + ")";
-    // Reaching the end marks the article read.
-    if (scrolled && top < window.innerHeight * 0.85 && !store.has(route.date, route.id)) {
-      store.set(route.date, route.id, true);
-      sync();
+    // Reaching the end marks the article read and pays for it.
+    const key = route.date + "/" + route.id;
+    if (scrolled && top < window.innerHeight * 0.85 && finished !== key) {
+      finished = key;
+      if (!store.has(route.date, route.id)) { store.set(route.date, route.id, true); sync(); }
+      const got = award("thread", key, PAY.thread);
+      const box = app.querySelector(".won");
+      if (got && box) {
+        const p = play.get();
+        const now = play.today(p);
+        const r = ring((now - got) / p.goal, "big");
+        box.replaceChildren(r, el("p", null, el("b", { text: "Thread finished, +" + got }), el("span", { text: now >= p.goal ? now + " points today. Goal done." : now + " of " + p.goal + " points today" })));
+        box.hidden = false;
+        requestAnimationFrame(() => requestAnimationFrame(() => r.style.setProperty("--share", Math.min(1, now / p.goal))));
+      }
     }
   }
+  let finished = "";
   window.addEventListener("scroll", () => {
     if (window.scrollY > 40) scrolled = true;
     if (!ticking) { ticking = true; requestAnimationFrame(onScroll); }
   }, { passive: true });
+
+  /* ---------- pull down for more ---------- */
+
+  const puller = document.getElementById("pull");
+  puller.append(ring(0));
+  let pullFrom = null;
+  let pulled = 0;
+  function showPull(px) {
+    pulled = px;
+    puller.style.setProperty("--pull", px + "px");
+    puller.firstElementChild.style.setProperty("--share", Math.min(1, px / 64));
+    puller.classList.toggle("on", px > 6);
+  }
+  window.addEventListener("touchstart", (e) => {
+    pullFrom = route && route.view === "feed" && window.scrollY <= 0 && e.touches.length === 1 && !puller.classList.contains("busy") ? e.touches[0].clientY : null;
+  }, { passive: true });
+  window.addEventListener("touchmove", (e) => {
+    if (pullFrom === null) return;
+    if (window.scrollY > 0) { pullFrom = null; showPull(0); return; }
+    showPull(Math.max(0, Math.min(80, (e.touches[0].clientY - pullFrom) * 0.5)));
+  }, { passive: true });
+  async function letGo() {
+    if (pullFrom === null) return;
+    pullFrom = null;
+    if (pulled < 64) { showPull(0); return; }
+    puller.classList.add("busy");
+    showPull(64);
+    try { await Promise.all([refresh(), new Promise((r) => setTimeout(r, 450))]); } catch (e) { /* offline: what was here stays */ }
+    puller.classList.remove("busy");
+    showPull(0);
+  }
+  window.addEventListener("touchend", letGo, { passive: true });
+  window.addEventListener("touchcancel", () => { pullFrom = null; showPull(0); }, { passive: true });
 
   /* ---------- keeping up with new articles ---------- */
 
@@ -1194,11 +1584,14 @@
   async function checkForNew() {
     try {
       const before = JSON.stringify(index);
+      const had = idsNow();
       await loadIndex(true);
       if (JSON.stringify(index) === before) return;
       corpus = null;
       (index.days || []).slice(0, 2).forEach((d) => { delete days[d.date]; });
       if (!route) return;
+      const n = [...idsNow()].filter((k) => !had.has(k)).length;
+      fresh.textContent = n > 0 ? n + (n === 1 ? " new post" : " new posts") : "New posts";
       if (route.view === "feed" && window.scrollY < 200) rebuild();
       else if (route.view === "editions") show();
       else fresh.hidden = false;

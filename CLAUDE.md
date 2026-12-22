@@ -43,9 +43,13 @@ reader can stop after (see "Depth" below).
   read alone. Reaching the end marks the article read and offers the next ones.
 - "Ask Claude" on a post or thread opens a new Claude chat with a question ready to send, carrying
   the headline, `dek`, `keyPoints` and up to five `sources`. Good source links make good answers.
-- The bar at the foot has Home, Search, Saved, History (what has been read, by the day
-  it was read) and Editions. "Editions" lists every day; a day
-  shows all its posts and that day's `terms`.
+- The bar at the foot has Home, Search, Saved, Editions and You. "Editions" lists every day; a day shows all
+  its posts and that day's `terms`. "You" holds the daily goal, streak, rating and read history.
+- Reading earns points, once per item: finishing a thread, opening the `keyPoints`, answering the
+  `quiz`, and checking a word. Word checks are dealt into the timeline from the day's `terms`, so
+  each `meaning` must answer "do you know this?" on its own. Some posts show the opening lines of
+  `counter`, so start it with the objection itself. Votes reorder the timeline on the phone only,
+  using the section, the country that opens a market headline, and the names in `background`.
 - `data/YYYY-MM-DD.json` holds one day: `{ "date", "line", "terms", "articles": [...] }`.
   Dates and times are Asia/Singapore.
 - `data/index.json` is generated. Never edit it by hand: run `python3 scripts/build_index.py`.
