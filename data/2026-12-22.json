@@ -1035,6 +1035,140 @@
      }
     }
    ]
+  },
+  {
+   "id": "anthropic-opus-5-6-sonnet-5-6",
+   "time": "11:49",
+   "kind": "story",
+   "section": "agents",
+   "headline": "Anthropic ships Opus 5.6 and Sonnet 5.6",
+   "dek": "Two new Claude models cost the same as the old ones and score higher on most tests, but fall behind on some, and blocked requests go to an older model.",
+   "keyPoints": [
+    "Anthropic released Claude Opus 5.6 and the cheaper Claude Sonnet 5.6 on 21 December, at the same price per token as the 5.5 models.",
+    "In an outside tester's audit of 540 pages of company documents, Sonnet 5.6 found 94% of planted errors, against 65% for Sonnet 5.5.",
+    "Some scores fell. On ProgramBench, a programming test, Opus 5.6 scored 78.6%, against 91.2% for Opus 5.5.",
+    "On AutomationBench, a test of business workflows, Opus 5.6 scored 63%. Google's Gemini 4 Neon scored 71%.",
+    "Blocked requests move to an older model automatically in Anthropic's apps. Developers building on the models must switch that on."
+   ],
+   "body": [
+    "Anthropic, the US company behind the Claude AI models, released two new ones on Monday 21 December. Claude Opus 5.6 is the stronger. Claude Sonnet 5.6 costs half as much per token, the small chunks of text by which AI use is billed.",
+    "Prices have not moved from the 5.5 versions. Opus 5.6 costs $4 per million tokens read and $20 per million written. Sonnet 5.6 costs $2 and $10. Sonnet 5.6 also becomes the standard model on Anthropic's free plan.",
+    "Anthropic's own table puts Opus 5.6 ahead of OpenAI's GPT-6.3 Astra and two Google Gemini models on most of the tests it lists. One exception matters for office work. On AutomationBench, which tests business workflows, Opus 5.6 scored 63% and Google's Gemini 4 Neon 71%.",
+    "This is also the release Anthropic trailed on 18 December, when it said its next Opus would refuse research into building large language models. That block is now live on Opus 5.6. Anthropic estimates it will affect fewer than 0.1% of sessions. Separate filters cover biology, cybersecurity and cryptography, the science of codes and secure messages. Anthropic says they are set cautiously and will stop some legitimate work."
+   ],
+   "deeper": [
+    {
+     "title": "What it means for document work",
+     "body": [
+      "The most relevant result is a document audit. Anthropic says an external tester gave Sonnet 5.6 540 pages of company documents with errors planted in them. It found 94%, against 65% for the previous Sonnet. The tester is not named, and Anthropic's post does not say how many false alarms came with those finds.",
+      "In Anthropic's own slide-editing test, Sonnet 5.6 made all 1,048 edits correctly, where Sonnet 5.5 missed 44.",
+      "Checking a loan tape or an investor report against its source files is a similar kind of job. But 94% on planted errors still means about one in 17 was missed, and real errors are less tidy than planted ones. That supports using the model as a second checker. It does not support removing the first."
+     ]
+    },
+    {
+     "title": "Where the new models got worse",
+     "body": [
+      "LLM Stats, a site that tracks AI models, lists the scores that fell. On ProgramBench, Opus 5.6 dropped to 78.6% from 91.2%. The site says Anthropic puts this down to the model running out of context, the working space it has for one task. On PhysicianBench, a medical test, Opus 5.6 fell 11 points to 57.8%.",
+      "Sulat, a technology news site, reports a fall on GDPval-AA, a test of professional work tasks: 1,766 for Opus 5.6 against 1,866 for Opus 5.5.",
+      "The lesson is practical. A newer model with a better average can be worse at your particular job. Only a test set built from your own work will show it."
+     ]
+    },
+    {
+     "title": "What could break in a live system",
+     "body": [
+      "The model can no longer be told to skip its reasoning step. Thinking is always on, and LLM Stats says requests that turn it off return an error. It also says Sonnet 5.6 now defaults to medium effort, where Sonnet 5.5 defaulted to high, so the same request may behave differently.",
+      "Sulat lists further changes, including 30-day data retention for Opus 5.6 unless a customer qualifies for zero retention. We could not open Anthropic's migration guide to confirm that list, so check it there before planning around it.",
+      "Price per token is also not the same as cost per job. Anthropic says Sonnet 5.6 costs about 10% more at default settings in Claude Code, its coding tool, because it draws in more tools as it works."
+     ]
+    }
+   ],
+   "timeline": [
+    {
+     "date": "Jun 2026",
+     "event": "Anthropic launches a safeguard that quietly weakens some answers. It later calls this the wrong choice."
+    },
+    {
+     "date": "18 Dec 2026",
+     "event": "Anthropic says its next Opus model will visibly block research into building large language models."
+    },
+    {
+     "date": "21 Dec 2026",
+     "event": "Opus 5.6 and Sonnet 5.6 are released, with the block live on Opus 5.6."
+    }
+   ],
+   "counter": "Most of these scores are Anthropic's own or were chosen by it, and the customer praise in its post was selected for a launch. OfficeChai, a technology news site, says the research block has drawn criticism from Elon Musk, Nvidia and Tim Sweeney, among others. One interest to declare: this briefing is written with Claude, so weigh the independent figures more heavily.",
+   "watch": [
+    "Independent test results over the coming weeks, especially on long document tasks and on false alarms.",
+    "How often the filters stop ordinary finance work. Anthropic's estimates by session are its own.",
+    "3 January 2027: Anthropic's temporary increase in usage limits for eligible paid plans ends."
+   ],
+   "ask": [
+    "Which exact model version does our supplier run, and will it tell us before changing it?",
+    "When a model blocks a request in our workflow, does the work stop, or pass to an older model, and is that logged?",
+    "Do we have our own test set to run before accepting a new model?"
+   ],
+   "soWhat": "Treat a model upgrade as a change to be tested, even at the same price. Put three lines in your requirements: the model version is fixed and recorded, a new version must pass your own test set first, and any switch to a fallback model is logged with the output. If you use Claude, rerun your document checks on both versions before moving.",
+   "sources": [
+    {
+     "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+     "publisher": "Anthropic",
+     "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+    },
+    {
+     "title": "Claude Opus 5.6 and Sonnet 5.6: Anthropic holds prices and reports a few regressions",
+     "publisher": "LLM Stats",
+     "url": "https://llm-stats.com/blog/research/claude-opus-5-6-sonnet-5-6-launch"
+    },
+    {
+     "title": "Claude Opus 5.6 and Sonnet 5.6: prices, scores, limits",
+     "publisher": "Sulat",
+     "url": "https://news.sulat.com/2026/12/22/claude-opus-sonnet-5-6/"
+    },
+    {
+     "title": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6",
+     "publisher": "OfficeChai",
+     "url": "https://officechai.com/ai/claude-opus-5-6-benchmarks-sonnet-5-6-benchmarks/"
+    },
+    {
+     "title": "Expanding our safeguards on AI research",
+     "publisher": "Anthropic",
+     "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+    }
+   ],
+   "background": [
+    {
+     "name": "Anthropic",
+     "about": "A US AI company and the maker of the Claude models, one of the leading developers alongside OpenAI and Google. Businesses use its models for coding, analysis and document work, so a change in how they behave reaches many firms' daily systems."
+    },
+    {
+     "name": "Opus and Sonnet",
+     "about": "Two of Anthropic's model lines. Opus is the stronger and dearer; Sonnet costs half as much per token. The choice matters for high-volume work such as reading loan files, where the cheaper model may be good enough. Both 5.6 versions can take in about a million tokens at once.",
+     "source": {
+      "publisher": "LLM Stats",
+      "url": "https://llm-stats.com/blog/research/claude-opus-5-6-sonnet-5-6-launch"
+     }
+    },
+    {
+     "name": "GPT-6.3 Astra and Gemini 4 Neon",
+     "about": "The rival models from OpenAI and Google in Anthropic's comparison table. They matter as the main alternatives for a firm choosing a supplier. Neon beat Opus 5.6 on business workflows, 71% to 63%, which shows that the best model depends on the job.",
+     "source": {
+      "publisher": "Anthropic",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+     }
+    },
+    {
+     "name": "AutomationBench",
+     "about": "A test of how well AI models carry out business workflows. It is closer to back-office operations than the coding tests that dominate model launches. Opus 5.6 scored 63%, up from 27% for Opus 5.5, so even the better models still fail many of the tasks.",
+     "source": {
+      "publisher": "LLM Stats",
+      "url": "https://llm-stats.com/blog/research/claude-opus-5-6-sonnet-5-6-launch"
+     }
+    },
+    {
+     "name": "Fallback model",
+     "about": "An older or simpler model that takes over when the first one refuses or fails. It matters in any controlled process, because the answer then comes from a different system than the one you tested. Anthropic tells the user when this happens in its apps; developers have to enable it."
+    }
+   ]
   }
  ]
 }
