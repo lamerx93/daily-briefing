@@ -1776,6 +1776,157 @@
    "quips": [
     "Pay the fine, then explain why you should not have been fined. Anyone who has filed an expense claim knows the feeling."
    ]
+  },
+  {
+   "id": "indonesia-central-bank-2027-debt-swap",
+   "time": "21:42",
+   "kind": "story",
+   "section": "market",
+   "headline": "Indonesia: central bank to swap debt again",
+   "dek": "Bank Indonesia will again take new government bonds in place of maturing ones in 2027. No amount was given, with the government's borrowing cost near its highest since 2020.",
+   "keyPoints": [
+    "Bank Indonesia and the finance ministry agreed on Tuesday 22 December to swap government bonds directly with each other in 2027.",
+    "The central bank will also keep buying government bonds from investors. Both routes are to use tradeable bonds at market prices.",
+    "No 2027 amount was disclosed. The 2026 swap was set at Rp173.4 trillion.",
+    "The rupiah closed at 18,446 to the dollar on Tuesday, down 0.24%. The ten-year government yield was about 8.13% that afternoon."
+   ],
+   "body": [
+    "Indonesia's central bank and finance ministry agreed on Tuesday 22 December to repeat a debt swap in 2027. Bank Indonesia, the central bank, will hand government bonds it holds back to the government and receive other government bonds in return. The two sides call it a bilateral debt switch.",
+    "The agreement came out of their yearly meeting on fiscal and monetary policy in Jakarta, Antara, the state news agency, reports. It names two ways the central bank will add government bonds in 2027: buying them from investors in the market, and the direct swap. Both will use tradeable bonds, priced at the going market rate.",
+    "The statement gives no amount, no list of bonds and no timetable, in any of the reports we read. The two sides said the work would be adjusted to economic and market conditions at home and abroad. Swaps were also done in 2021, 2022, 2025 and 2026.",
+    "The timing matters because government borrowing has become expensive. The ten-year government bond yield was 8.127% on Tuesday afternoon, still near its highest since April 2020, according to FXStreet, a currency news site. It was 6.04% on 2 January, the business daily Bisnis reported in February.",
+    "The rupiah weakened the same day. It closed at 18,446 to the US dollar, 44 points or 0.24% down from Monday's 18,402, Antara reports. The analyst it quoted blamed a firmer dollar, the Middle East conflict and worry about the government's financing needs. He did not mention the swap."
+   ],
+   "deeper": [
+    {
+     "title": "How the swap works",
+     "body": [
+      "During the pandemic the central bank bought bonds straight from the government to help pay for the response. Those bonds are now falling due in large blocks.",
+      "Without a swap, the government must repay the central bank in cash, and it would normally raise that cash by selling more bonds at auction. With a swap, the central bank takes new bonds instead of cash. The debt stays, but its due date moves.",
+      "The finance ministry's own case for it is supply. Suminto, its director general for financing, said in February that the 2026 swap would reduce the bonds offered at auction. Fewer bonds for sale should mean less upward pressure on yields."
+     ]
+    },
+    {
+     "title": "The numbers behind it",
+     "body": [
+      "An audit of the government's 2021 accounts, cited by Bisnis, put the pandemic bonds sold directly to the central bank at Rp612.56 trillion. It showed Rp154.5 trillion of them falling due in 2027, the same as in 2026, then Rp152.06 trillion in 2028 and Rp51.5 trillion in 2029.",
+      "That gives a rough idea of scale, not a forecast. The 2026 swap, at Rp173.4 trillion, was somewhat larger than that year's block. A 2027 swap of Rp154.5 trillion would equal about 23% of the Rp671.2 trillion budget deficit planned for the year. That calculation is ours, and swapped debt is a rollover, not part of the deficit."
+     ]
+    },
+    {
+     "title": "How it reaches a consumer lender",
+     "body": [
+      "This part is our reasoning. The government yield is the base for other rupiah borrowing. Banks and bond buyers compare a finance company's debt with it and ask for more.",
+      "If the swap keeps some bonds out of the auctions, it takes a little pressure off that base. It does not lower the policy rate, now 6.25%, which drives bank lending costs more directly.",
+      "The currency could pull the other way. If foreign investors see the central bank as propping up the budget, they may want a higher return to hold rupiah. For a deal that collects rupiah and pays dollars, that would show up in hedging costs."
+     ]
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2020 to 2022",
+     "event": "Bank Indonesia buys government bonds directly to help fund the pandemic response."
+    },
+    {
+     "date": "20 Feb 2026",
+     "event": "The two sides agree a Rp173.4 trillion swap for 2026."
+    },
+    {
+     "date": "16 Dec 2026",
+     "event": "Bank Indonesia raises its policy rate to 6.25%."
+    },
+    {
+     "date": "22 Dec 2026",
+     "event": "They agree to swap again in 2027, without giving an amount."
+    }
+   ],
+   "counter": "A swap can calm yields and still cost confidence. David Sumual, chief economist of the Indonesian bank BCA, called it a double-edged sword in February, about the 2026 deal. If investors read it as the government leaning on the central bank, he said, they may demand a higher return. The official answer is that bonds change hands at market prices, under rules that require the two to coordinate.",
+   "watch": [
+    "The 2027 swap amount, and whether it is above the Rp154.5 trillion of pandemic bonds falling due.",
+    "The first government bond auctions of January, for the size on offer and the yield.",
+    "Bank Indonesia's January rate decision. HSBC, the global bank, says more rises are needed to support the rupiah."
+   ],
+   "ask": [
+    "To a hedging bank: has the swap announcement changed your view of rupiah hedging costs for 2027?",
+    "To an Indonesian originator: how much of your funding is priced off government yields, and how much off the policy rate?"
+   ],
+   "soWhat": "Keep three separate inputs in any Indonesian funding model: the policy rate, the ten-year yield and the hedging cost. This deal could push the second down and the third up. Do not book any benefit until the amount is published.",
+   "sources": [
+    {
+     "title": "BI and finance ministry agree to repeat debt switch in 2027 (in Indonesian)",
+     "publisher": "Antara",
+     "url": "https://www.antaranews.com/berita/5932484/bi-dan-kemenkeu-sepakat-kembali-laksanakan-debt-switch-sbn-pada-2027"
+    },
+    {
+     "title": "Finance ministry: 2026 debt switch cuts bond supply, steadies yields (in Indonesian)",
+     "publisher": "Bisnis",
+     "url": "https://ekonomi.bisnis.com/read/20260223/10/1954979/kemenkeu-debt-switch-2026-tekan-penawaran-sbn-yield-lebih-stabil"
+    },
+    {
+     "title": "Economist sets out risks of repeated debt switches (in Indonesian)",
+     "publisher": "Bisnis",
+     "url": "https://ekonomi.bisnis.com/read/20260224/10/1955279/ekonom-ungkap-risiko-jika-pemerintah-terus-libatkan-bi-lakukan-debt-switch"
+    },
+    {
+     "title": "Rupiah closes weaker on Tuesday at Rp18,446 (in Indonesian)",
+     "publisher": "Antara",
+     "url": "https://antaranews.com/berita/5933117/rupiah-selasa-ditutup-melemah-jadi-rp18446-per-dolar-as"
+    },
+    {
+     "title": "USD/IDR: HSBC says Bank Indonesia needs to raise rates again (in Indonesian)",
+     "publisher": "FXStreet",
+     "url": "https://www.fxstreet-id.com/news/usd-idr-rupiah-melemah-ke-rp18425-hsbc-nilai-bi-perlu-kembali-naikkan-suku-bunga-202612220854"
+    },
+    {
+     "title": "BI continues debt switch this year worth Rp173.4 trillion",
+     "publisher": "VOI",
+     "url": "https://voi.id/en/amp/559928"
+    },
+    {
+     "title": "Indonesia central bank to buy more government debt in 2025 in deal over maturing Covid bonds",
+     "publisher": "Reuters via Investing.com",
+     "url": "https://investing.com/news/economy-news/indonesia-cenbank-to-buy-more-govt-debt-in-2025-in-deal-over-maturing-covid-bonds-3778794"
+    },
+    {
+     "title": "What Indonesia's fiscal-monetary synergy must still prove (opinion)",
+     "publisher": "Eurasia Review",
+     "url": "https://www.eurasiareview.com/19112026-closing-the-1998-chapter-what-indonesias-fiscal-monetary-synergy-must-still-prove-oped/"
+    }
+   ],
+   "background": [
+    {
+     "name": "Bank Indonesia",
+     "about": "Indonesia's central bank. It sets the policy rate, now 6.25%, and manages the rupiah, so it shapes both what local lenders pay for money and what hedging costs. It is also a very large owner of government debt: about 25% of tradeable domestic government bonds in 2025, up from about 17% in 2021, according to an opinion article by one of its junior analysts.",
+     "source": {
+      "publisher": "Eurasia Review",
+      "url": "https://www.eurasiareview.com/19112026-closing-the-1998-chapter-what-indonesias-fiscal-monetary-synergy-must-still-prove-oped/"
+     }
+    },
+    {
+     "name": "Bilateral debt switch",
+     "about": "A direct exchange of government bonds between Indonesia's finance ministry and its central bank. Maturing bonds go back and other bonds replace them, so no cash has to be raised at auction. It matters to lenders because it affects how many bonds the market must absorb. The 2026 swap was set at Rp173.4 trillion.",
+     "source": {
+      "publisher": "VOI",
+      "url": "https://voi.id/en/amp/559928"
+     }
+    },
+    {
+     "name": "Ten-year government bond yield",
+     "about": "The yearly return investors demand to lend rupiah to the government for ten years, and the usual yardstick for pricing other long rupiah debt. It was 8.127% on the afternoon of 22 December. A finance company normally pays more than this, so a rise lifts its funding cost too.",
+     "source": {
+      "publisher": "FXStreet",
+      "url": "https://www.fxstreet-id.com/news/usd-idr-rupiah-melemah-ke-rp18425-hsbc-nilai-bi-perlu-kembali-naikkan-suku-bunga-202612220854"
+     }
+    },
+    {
+     "name": "David Sumual",
+     "about": "Chief economist of Bank Central Asia, known as BCA, a large Indonesian commercial bank. Banks are major holders of government bonds, so his reading of how investors will react is informed, though it is one view and dates from February 2026."
+    }
+   ],
+   "quips": [
+    "The amount will be announced later. Try that on your next purchase request.",
+    "The government owes the central bank money and will pay with a fresh promise to pay. Do not attempt this with your landlord."
+   ]
   }
  ]
 }
