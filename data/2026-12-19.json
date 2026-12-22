@@ -152,6 +152,10 @@
      "name": "Eugene Yan",
      "about": "A member of technical staff at Anthropic, the company that makes the Claude models, and a long-standing writer on applied machine learning. The audit cites his review of about 20 tests. His figures come from a keynote we have not seen ourselves."
     }
+   ],
+   "quips": [
+    "It passed all 52 tests and scored zero, because the grader overwrote its file. Somewhere a student is nodding slowly.",
+    "The same system scored anywhere from 58% to 77%. Suppliers will be delighted to share one of those numbers."
    ]
   },
   {
@@ -229,6 +233,9 @@
      "name": "arXiv",
      "about": "A public archive where researchers post papers before, or instead of, peer review. Most AI research appears there first. A paper on arXiv has not been checked by independent reviewers, so its claims are the authors' own."
     }
+   ],
+   "quips": [
+    "Up to 15% of sessions included something nobody asked for. That's also how most kitchens get renovated."
    ]
   },
   {
@@ -298,6 +305,9 @@
      "name": "Tool result",
      "about": "What comes back when an agent calls a tool: the contents of a file, a database answer, a web page. Tool results are usually the bulkiest part of an agent's history, and most stop being useful a few steps after they arrive."
     }
+   ],
+   "quips": [
+    "Tidying up too early can cost three times as much. Forward this to whoever keeps reorganising the shared drive."
    ]
   },
   {
@@ -367,6 +377,9 @@
      "name": "k-anonymity",
      "about": "A long-established privacy test: each person in a dataset should be indistinguishable from at least a set number of others. Meta's 100-person rule of thumb follows the same idea, applied to details scattered through free text instead of columns in a table."
     }
+   ],
+   "quips": [
+    "The method imagines an attacker with all your data and a top AI model. Most privacy policies imagine someone polite."
    ]
   },
   {
@@ -453,6 +466,9 @@
      "name": "The three models tested",
      "about": "Claude Sonnet 5.5 and Claude Haiku 5.5 are the mid-sized and small current models from Anthropic. GPT-5.6 Sol is a current model from OpenAI. Neither company's largest model was tested, so the results say nothing about the top of either range."
     }
+   ],
+   "quips": [
+    "One model skipped approvals. Another kept asking when it did not need to. Congratulations, they have recreated the office."
    ]
   },
   {
@@ -541,6 +557,9 @@
       "url": "https://thenextweb.com/news/anthropic-17b-debt-nvidia-chips-goldman-apollo-blackstone"
      }
     }
+   ],
+   "quips": [
+    "Whatever you ask about the AI boom, the bond market replies: lovely, and who's paying the rent?"
    ]
   },
   {
@@ -930,6 +949,9 @@
      "url": "https://arxiv.org/abs/2612.27331",
      "why": "The case for rating agents by random assignment to real users, and for measuring conduct beside capability."
     }
+   ],
+   "quips": [
+    "A benchmark score is like a CV: technically true, and chosen by the applicant."
    ]
   },
   {
@@ -946,6 +968,9 @@
      "name": "Why it is in the news",
      "about": "A test of AI models on banking approval decisions, reported today, measured both errors separately. The best model skipped 26.7% of required approvals, a false negative each time, while a rival skipped fewer but raised needless requests in 25.5% of cases."
     }
+   ],
+   "quips": [
+    "The smoke alarm was very calm about the whole thing."
    ]
   }
  ]

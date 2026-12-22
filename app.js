@@ -571,6 +571,16 @@
       el("div", { class: "chips" }, ASKS.map(([name, ask]) => askLink(date, a, ask, { class: "chip" }, name))));
   }
 
+  /* ---------- the back row ---------- */
+
+  // The jokes. Always in their own voice and their own box, so nobody mistakes one for a fact.
+  // The first rides under the post; any others wait inside the thread.
+  function quipsOf(a) { return good(a.quips).filter((q) => typeof q === "string" && q.trim()); }
+  function quipNode(text, cls) {
+    return el("div", { class: "quip " + (cls || "") }, el("img", { src: "pictures/av-back.webp", width: 28, height: 28, alt: "", loading: "lazy", decoding: "async" }),
+      el("p", null, el("b", { text: "Back row " }), rich(text)));
+  }
+
   /* ---------- flair ---------- */
 
   function flairOf(a) { return a.flair && FLAIRS[a.flair.kind] ? a.flair.kind : ""; }
@@ -678,6 +688,7 @@
         o.bare ? null : el("p", { class: "say" }, rich(a.kind === "plain" ? a.stair || a.simple : teaser(a))),
         list, more,
         o.short ? null : mediaOf(a),
+        !o.short && quipsOf(a).length ? quipNode(quipsOf(a)[0]) : null,
         o.reply ? el("p", { class: "topreply" }, el("b", { text: "The other side " }), rich(a.counter)) : null,
         actions(date, a)));
   }
@@ -987,7 +998,7 @@
     if (!open.some((it) => it.type !== "line")) return [];
     const keyOf = (it) => date + "/" + (it.type === "line" ? "line/line" : it.a.id + (it.type === "quiz" ? "/quiz" : ""));
     // Every third post that has an objection carries it, the way a good reply rides along.
-    open.filter((it) => it.type === "article" && it.a.kind === "story" && it.a.counter && !it.a.lead && !(it.a.number && it.a.number.value))
+    open.filter((it) => it.type === "article" && it.a.kind === "story" && it.a.counter && !quipsOf(it.a).length && !it.a.lead && !(it.a.number && it.a.number.value))
       .forEach((it, i) => { it.reply = i % 3 === 1; });
     const unseen = open.filter((it) => !seen.has(keyOf(it)));
     if (tab === "all") {
@@ -1151,6 +1162,14 @@
     return el("section", { class: "reply" + (part.tone ? " is-" + part.tone : "") }, el("h2", null, head), body);
   }
 
+  // In a thread the first joke follows the opening parts, and the next comes near the end.
+  function withQuips(parts, quips) {
+    const out = [...parts];
+    if (quips[1]) out.splice(Math.max(3, out.length - 1), 0, quipNode(quips[1], "in-thread"));
+    if (quips[0]) out.splice(Math.min(2, out.length), 0, quipNode(quips[0], "in-thread"));
+    return out;
+  }
+
   function article(day, a) {
     const date = day.date;
     drawing = date;
@@ -1170,7 +1189,7 @@
         el("p", { class: "stamp", text: (a.time ? a.time + ", " : "") + longDate(date) + ", " + minutes(a) + " min read" }),
         actions(date, a, true),
         askRow(date, a)),
-      el("div", { class: "replies" }, threadParts(a).map(reply)),
+      el("div", { class: "replies" }, withQuips(threadParts(a).map(reply), quipsOf(a))),
       askRow(date, a),
       src.length ? el("section", { class: "sources" }, el("h2", { text: "Sources" }), src.map((s) =>
         el("a", { class: "linkcard", href: safeUrl(s.url), target: "_blank", rel: "noopener" }, el("span", { text: s.publisher || "" }), el("b", { text: s.title || s.url })))) : null,

@@ -292,6 +292,14 @@ main.arrive { animation: arrive 180ms ease-out; }
 @keyframes arrive { from { opacity: 0; transform: translateX(-28px); } }
 .swipe { --go: 0; position: fixed; z-index: 15; left: 14px; top: 50%; display: grid; place-items: center; width: 44px; height: 44px; border-radius: 50%; background: var(--accent); color: var(--accent-ink); opacity: var(--go); transform: translateY(-50%) scale(calc(0.5 + var(--go) * 0.5)); pointer-events: none; }
 
+.quip { display: grid; grid-template-columns: 28px minmax(0, 1fr); gap: 8px; align-items: start; margin-top: 10px; font-size: 15px; line-height: 1.38; }
+.quip img { display: block; width: 28px; height: 28px; border-radius: 50%; }
+.quip p { justify-self: start; padding: 8px 12px; border-radius: 4px 16px 16px 16px; background: var(--soft); }
+.quip b { display: block; font-size: 13px; color: var(--muted); }
+.post[data-flair="major"] .quip p { background: var(--bg); }
+.quip.in-thread { position: relative; margin: 0; padding: 4px var(--m) 14px 38px; font-size: 16px; }
+.quip.in-thread::before { content: ""; position: absolute; left: 20px; top: 0; bottom: 0; width: 2px; background: var(--line); }
+
 .topreply { margin-top: 10px; padding-left: 12px; border-left: 2px solid var(--line); font-size: 15px; color: var(--muted); display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden; }
 .topreply b { color: var(--ink); }
 .term { font-weight: 700; }

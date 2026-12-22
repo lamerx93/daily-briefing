@@ -165,6 +165,9 @@
      "name": "36Kr and Jiqizhixin",
      "about": "36Kr is a large Chinese technology news publisher with an English edition. Jiqizhixin is a Chinese outlet covering AI research. Their article is the most detailed account we could read, and several figures in this story appear only there. We could not check them against OpenAI's own text."
     }
+   ],
+   "quips": [
+    "Researchers scored 51% on what their agent decided last week. In fairness, quiz anyone on last week's meeting."
    ]
   },
   {
@@ -259,6 +262,9 @@
      "name": "Planted instructions",
      "about": "Also called prompt injection. Text hidden in a document, email or web page that tells an AI agent to do something its user did not ask for. It is the main security weakness of agents that read outside material, such as borrower documents."
     }
+   ],
+   "quips": [
+    "Helium: light, cheap, and the voice goes a bit high when you ask who ran the tests."
    ]
   },
   {
@@ -336,6 +342,9 @@
      "name": "Vulcan Research, AIFT",
      "about": "The research group in Singapore where three of the four authors work, as given on the paper. We found no independent description of its size or record, so treat it as a small research team. The fourth author is at Standard Chartered, a large international bank."
     }
+   ],
+   "quips": [
+    "Told to forget something, one tool still remembered it in 15 of 20 cases. It would make an excellent aunt."
    ]
   },
   {
@@ -410,6 +419,9 @@
      "name": "Slack",
      "about": "A workplace chat tool in which teams talk in shared channels and threads. Many firms now put AI agents into such channels, which is what creates the question of whose access the agent uses when several people share one conversation."
     }
+   ],
+   "quips": [
+    "Same question, same thread, different answers depending on who asks. Middle management has worked this way for years."
    ]
   },
   {
@@ -603,6 +615,9 @@
       "url": "https://www.garp.org/risk-intelligence/technology/new-lenders-faster-loans-261218"
      }
     }
+   ],
+   "quips": [
+    "Fitch has yet to see AI make the credit call. Credit committees everywhere exhale and return to their PDFs."
    ]
   },
   {
@@ -852,6 +867,9 @@
      "name": "Eli Remolona Jr",
      "about": "Governor of the Philippine central bank and chair of the board that sets its interest rate. His description of policy as only mildly restrictive is read by Nomura as a sign that he sees room to raise rates again."
     }
+   ],
+   "quips": [
+    "Three forecasters, two opinions. By the standards of economics this is a landslide."
    ]
   },
   {
@@ -978,6 +996,9 @@
      "url": "https://www.langchain.com/blog/how-we-rebuilt-langsmith-chat-into-a-persistent-agent",
      "why": "A working example of an agent reviewing records of its own runs to find what its reports missed."
     }
+   ],
+   "quips": [
+    "'All done!' is not a report. Ask any parent."
    ]
   },
   {
@@ -994,6 +1015,9 @@
      "name": "Why it is in the news",
      "about": "OpenAI's study, reported today, found researchers objected to only about 6% of the decisions their agent made, yet could correctly identify barely half of the most important ones when quizzed. A low objection rate can reflect trust that was never tested."
     }
+   ],
+   "quips": [
+    "See also: following the satnav into a lake."
    ]
   }
  ]

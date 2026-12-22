@@ -2,7 +2,7 @@
    Shell files: served from the saved copy at once, refreshed in the background.
    Edition data: fetched fresh when online, served from the saved copy when not. */
 
-const VERSION = "v15";
+const VERSION = "v16";
 const SHELL = "briefing-shell-" + VERSION;
 const DATA = "briefing-data";
 
@@ -29,6 +29,7 @@ const SHELL_FILES = [
   "pictures/av-plain.webp",
   "pictures/av-quiz.webp",
   "pictures/av-line.webp",
+  "pictures/av-back.webp",
   "icons/icon-192.png",
   "icons/apple-touch-icon.png"
 ];

@@ -144,6 +144,20 @@ def check_flair(a, where):
     need(0 < words(text(f, "why", f"{where} flair")) <= 14, f"{where}: flair.why is 14 words at most: the reason it matters, not the headline again")
 
 
+QUIPS_FROM = "2026-12-23"  # morning sets from this day on carry jokes
+QUIPS_MIN = 5
+
+
+def check_quips(a, where):
+    q = a.get("quips")
+    if q is None:
+        return
+    ok = isinstance(q, list) and 1 <= len(q) <= 2 and all(isinstance(x, str) and x.strip() for x in q)
+    need(ok, f"{where}: 'quips' is a list of 1 or 2 jokes")
+    for n, x in enumerate(q if ok else [], 1):
+        need(words(x) <= 30, f"{where}: quip {n} is {words(x)} words; 30 at most, and shorter is funnier")
+
+
 def check_story(a, where, date=""):
     check_flair(a, where)
     need(a.get("section") in SECTIONS, f"{where}: 'section' must be one of {', '.join(SECTIONS)}")
@@ -256,6 +270,7 @@ def main():
         need(isinstance(a.get("id"), str) and re.match(r"^[a-z0-9]+(-[a-z0-9]+)*$", a.get("id", "")) and len(a["id"]) <= 48,
              f"{where}: id is lowercase words joined by hyphens, 48 characters at most")
         need(isinstance(a.get("time"), str) and re.match(r"^([01]\d|2[0-3]):[0-5]\d$", a.get("time", "")), f"{where}: 'time' is HH:MM, Singapore time")
+        check_quips(a, where)
         kind = a.get("kind")
         if kind == "story":
             check_story(a, where, date)
@@ -297,6 +312,9 @@ def main():
         need(any(a.get("kind") == "plain" for a in arts), "morning set: the plain-language term is missing")
         need(line is not None, "morning set: the line for the room is missing")
         need(terms is not None, "morning set: the terms are missing")
+        if date >= QUIPS_FROM:
+            n = sum(1 for a in arts if a.get("quips"))
+            need(n >= QUIPS_MIN, f"morning set: {n} articles carry a joke in 'quips'; {QUIPS_MIN} at least")
 
     try:
         index = json.loads((ROOT / "data" / "index.json").read_text(encoding="utf-8"))

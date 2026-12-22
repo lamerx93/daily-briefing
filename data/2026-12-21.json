@@ -201,6 +201,9 @@
      "name": "Rohit Chopra",
      "about": "Secretary of California's Business and Consumer Services Agency and a former director of the US Consumer Financial Protection Bureau. He told Reuters other states would look at the banks' terms too. His view carries weight because he wrote federal consumer finance rules."
     }
+   ],
+   "quips": [
+    "The bank wants proof of who you are before it will talk to you. Welcome to the club, robots."
    ]
   },
   {
@@ -292,6 +295,9 @@
       "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
      }
     }
+   ],
+   "quips": [
+    "Claude will decline to help build its own successor. Most of us have been in that handover meeting."
    ]
   },
   {
@@ -364,6 +370,9 @@
       "url": "https://www.testingcatalog.com/meta-releases-muse-glimmer-1-5-for-local-coding-and-ai-agents/"
      }
     }
+   ],
+   "quips": [
+    "It runs on one high-end graphics card. Congratulations to your gaming nephew, who now owns a data centre."
    ]
   },
   {
@@ -444,6 +453,9 @@
      "name": "Coding agent",
      "about": "An AI system that reads, writes and runs software over many steps with little supervision. Claude Code, Codex and Antigravity are leading examples from Anthropic, OpenAI and Google. Their cost is driven by how much text they read, which is what this tool reduces."
     }
+   ],
+   "quips": [
+    "Coding agents spend about half their effort looking for things. They are ready for office work."
    ]
   },
   {
@@ -529,6 +541,9 @@
      "name": "Hidden test set",
      "about": "Examples kept back from whoever builds a model and used only to score the finished result. It is the standard defence against a model, or an agent, that looks good on the data it has seen and fails on new cases."
     }
+   ],
+   "quips": [
+    "One run in ten left the model worse than no training at all. Still a better record than most away days."
    ]
   },
   {
@@ -600,6 +615,9 @@
      "name": "Deterministic automation",
      "about": "Software that follows fixed rules and gives the same output for the same input every time. It is cheap, fast and easy to audit. The lesson of this story is that it should do every step it can, with AI reserved for the rest."
     }
+   ],
+   "quips": [
+    "The breakthrough that cut token use by 81%: using fewer AI agents. Please nobody tell the keynote speakers."
    ]
   },
   {
@@ -681,6 +699,9 @@
       "url": "https://www.thestar.com.my/tech/tech-news/2026/12/07/us-banks-face-pushback-on-efforts-to-shift-liability-for-ai-agents-to-consumers"
      }
     }
+   ],
+   "quips": [
+    "Some call centres now hand AI callers to their own AI. Two robots, stuck on the phone with each other. Justice."
    ]
   },
   {
@@ -754,6 +775,9 @@
      "name": "Nataru",
      "about": "Indonesian shorthand for Natal dan Tahun Baru, the Christmas and New Year holiday period. Consumer spending and borrowing rise, while trading in financial markets thins. Regulators and lenders treat it as a season with its own risks."
     }
+   ],
+   "quips": [
+    "The forecast for the week is 18,350 to 18,500, also known as 'around here somewhere'."
    ]
   },
   {
@@ -842,6 +866,9 @@
       "url": "https://keuangan.kontan.co.id/news/nataru-dongkrak-paylater-ojk-ingatkan-multifinance-jaga-risiko-kredit"
      }
     }
+   ],
+   "quips": [
+    "Growth slowed to 25.7%. In most industries that sentence comes with cake."
    ]
   },
   {
@@ -942,6 +969,9 @@
       "url": "https://www.iux24.com/news/indias-non-bank-lenders-face-rising-debt-costs-as-rbi-proposal-paves-way-for-billions-in-new-bank-bonds-20261218/"
      }
     }
+   ],
+   "quips": [
+    "Everyone may soon be fishing in the same bond market. The non-banks brought a rod. The banks brought a trawler."
    ]
   },
   {
@@ -1013,6 +1043,9 @@
      "name": "Co-lending",
      "about": "An Indian arrangement in which two regulated lenders each fund an agreed share of the same loan and share its risk in proportion. It lets a small lender with customers work with a larger one with cheap money. Central bank rules govern how the shares and duties are split."
     }
+   ],
+   "quips": [
+    "First you host everyone else, then you launch your own. Your streaming subscriptions would like a word."
    ]
   },
   {
@@ -1141,6 +1174,9 @@
      "url": "https://www.fstech.co.uk/fst/HSBC_Blocks_AI_Agents_From_Accessing_Customer_Bank_Accounts.php",
      "why": "Today's lead: the six areas one large bank says need rules before it opens the door."
     }
+   ],
+   "quips": [
+    "Knock knock. Who's there? An agent with a valid login, which is exactly the problem."
    ]
   },
   {
@@ -1157,6 +1193,9 @@
      "name": "Why it is in the news",
      "about": "HSBC told customers on 16 December not to give AI agents their passwords or one-time codes, and US banks' draft principles say agents should not scrape customer screens. An agent using a customer's login is screen scraping under a new name."
     }
+   ],
+   "quips": [
+    "A robot pretending to be you, pressing buttons made for you, because nobody built the robot a door."
    ]
   },
   {
@@ -1269,6 +1308,10 @@
      "name": "Privilege escalation",
      "about": "A security term for gaining more access than was granted, by attack or by mistake. In a lending platform it could mean a read-only agent becoming able to change records or release a payment. Security teams treat it as a basic warning sign, which is why the silent alert stands out here."
     }
+   ],
+   "quips": [
+    "Asked to design a chip, the agents made art and held a virtual wedding first. Nobody can fault their work-life balance.",
+    "15,000 messages in three days and the task was still failing. So, a group chat."
    ]
   },
   {
@@ -1402,6 +1445,9 @@
      "name": "Pass-through certificate",
      "about": "The form in which this deal was sold: a certificate that gives its holder a share of the cash a pool of assets collects, passed on by a trust. Consumer loan pools can be sold the same way. Its quality depends on the pool and on any protection against losses, neither of which is described here."
     }
+   ],
+   "quips": [
+    "Eight million invoices, and the announcement leaves out how much money that is. A small detail. Also the entire point of an invoice."
    ]
   },
   {

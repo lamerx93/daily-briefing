@@ -181,6 +181,10 @@
       "url": "https://www.helpnetsecurity.com/2026/12/21/vapor-panda-artex-ai-attacks/"
      }
     }
+   ],
+   "quips": [
+    "200 prompts, 290 targets. Some of us need 200 prompts to get one slide to line up.",
+    "What stopped it: revoking logins and turning on a second factor. The security team would like a moment to say nothing, loudly."
    ]
   },
   {
@@ -263,6 +267,10 @@
      "name": "Infostealer",
      "about": "Malware that copies saved passwords, login cookies and wallet files from a computer and sends them to a criminal. Stolen cookies can keep working after a password is changed. For a lender, a developer's stolen cloud login is the usual route to customer data."
     }
+   ],
+   "quips": [
+    "101.4 million installs nobody can verify. Somewhere, a start-up pitch deck feels seen.",
+    "The agent read the instructions and followed them exactly. First employee ever to do that, and look what happened."
    ]
   },
   {
@@ -433,6 +441,10 @@
      "name": "Idempotent retry",
      "about": "A design in which repeating a request has the same effect as making it once. It matters for agents because they repeat a step whenever they are unsure it worked. In payments or ledger entries, the lack of it produces duplicates."
     }
+   ],
+   "quips": [
+    "LangChain found out most of its users were robots. Unlike most websites, it was pleased.",
+    "Error messages that tell you how to fix the error. Humans asked for this for decades. Agents got it in one release."
    ]
   },
   {
@@ -500,6 +512,9 @@
      "name": "iFLYTEK",
      "about": "A large Chinese company best known for speech recognition, which also builds its own language models under the Spark name. Its involvement suggests the design is aimed at products, though the paper makes no such claim."
     }
+   ],
+   "quips": [
+    "One rival guard stopped nearly every attack and let only 19% of the real work through. We have all met that compliance department."
    ]
   },
   {
@@ -588,6 +603,10 @@
      "name": "Super intelligence",
      "about": "The term US federal agencies have used for AI since a presidential action in 2026. In these documents it means ordinary AI systems, including agents, not a hypothetical future machine."
     }
+   ],
+   "quips": [
+    "'The AI did it' now ranks just below 'the dog ate it' as a defence.",
+    "Keep too few logs and they'll ask why. Keep them all and they'll read them."
    ]
   },
   {
@@ -665,6 +684,9 @@
       "url": "https://home.treasury.gov/news/press-releases/sb0710"
      }
     }
+   ],
+   "quips": [
+    "Using AI is a risk. Not using AI is a risk. Please select a risk and proceed to the next slide."
    ]
   },
   {
@@ -755,6 +777,10 @@
      "name": "Bank Indonesia",
      "about": "Indonesia's central bank, which sets the policy rate and manages the currency. It raised its rate to 6.25% on 16 December, the fifth rise of 2026, to support the rupiah."
     }
+   ],
+   "quips": [
+    "Up 0.06%. Traders are advised to celebrate responsibly.",
+    "It rose on one measure and fell on the other, on the same day. Pick whichever suits your slide. (Do not do this.)"
    ]
   },
   {
@@ -912,6 +938,9 @@
      "name": "Mamerto Tangonan",
      "about": "A deputy governor of the BSP responsible for payments and currency. His 16 December memo telling providers not to blame third parties for their own faults shows the regulator's irritation with how outages were being explained."
     }
+   ],
+   "quips": [
+    "Providers may no longer blame third parties for their own faults. Every status page in the world just went quiet."
    ]
   },
   {
@@ -1026,6 +1055,9 @@
      "url": "https://www.crowdstrike.com/en-us/blog/new-details-vapor-panda-global-artex-campaign/",
      "why": "Today's lead: what an attacker's agents do with the passwords and tokens a poisoned add-on would steal."
     }
+   ],
+   "quips": [
+    "Your agent comes home with a skill it found on the internet. Ask what you'd ask a teenager with a new tattoo."
    ]
   },
   {
@@ -1046,6 +1078,9 @@
       "url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html"
      }
     }
+   ],
+   "quips": [
+    "The Trojan horse, but it came with a README."
    ]
   },
   {
@@ -1180,6 +1215,10 @@
      "name": "Fallback model",
      "about": "An older or simpler model that takes over when the first one refuses or fails. It matters in any controlled process, because the answer then comes from a different system than the one you tested. Anthropic tells the user when this happens in its apps; developers have to enable it."
     }
+   ],
+   "quips": [
+    "This briefing is written by Claude, who is being extremely normal about this story.",
+    "Same price, better at most things, worse at one it used to be good at. Phone updates have prepared us for this."
    ]
   },
   {
@@ -1304,6 +1343,10 @@
      "name": "Token",
      "about": "The unit AI suppliers bill by: a chunk of text, often part of a word. Tokens read and tokens written have separate prices, and text reused from a recent request is cheaper still. A firm's bill depends on all three, so the price per token alone says little about the cost of a job."
     }
+   ],
+   "quips": [
+    "An eighth of the price per word, 3.4 times the words. Every consultant reading this just felt a chill.",
+    "The maker warns it may wander into folders it was never given. At last, an AI with the instincts of a new flatmate."
    ]
   },
   {
@@ -1453,6 +1496,9 @@
       "url": "https://clashreport.com/world/articles/u-s-house-unanimously-passes-ai-chip-export-bills-sending-package-to-trump-9z09lmtilq7"
      }
     }
+   ],
+   "quips": [
+    "331 to 0. Most offices can't get that on where to order lunch."
    ]
   }
  ]

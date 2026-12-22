@@ -143,6 +143,7 @@ most, never changed once published), `time` ("HH:MM") and `kind`.
   "Never assume the reader knows a name" below). Deep dives and plain terms may carry one too.
 - `flair` (optional): `{ "kind", "why" }`, a coloured tag for the few stories that matter most.
   See "Flair" below.
+- `quips` (optional, on any kind of article): 1 or 2 jokes. See "Jokes" below.
 - The lead also has `"lead": true` and `poster`: exactly two lines of 3 to 12 characters each,
   set in capitals at poster size, so make them a blunt four-word summary ("Banks leash" /
   "their agents").
@@ -212,6 +213,37 @@ A daily currency move, a product launch with only the maker's own scores, and an
 company whose model writes this briefing get no flair unless independent evidence earns it.
 An update may flair its own new story, but never adds or changes flair on an older one.
 In a notification for a story with flair, start the body with the tag: "Act on this: Asia market".
+
+## Jokes
+
+The facts stay straight and the jokes get their own voice. `quips` holds 1 or 2 lines of 30 words
+at most, shown as a comment from "Back row", the heckler at the back of the room. The first shows
+under the post in the timeline, the second only inside the thread, as a reward for opening it.
+Every other field stays factual: no jokes, irony or exaggeration in a headline, `dek`, `keyPoints`
+or body. A morning set carries jokes on at least five articles, usually about two thirds of them.
+
+What works is what earns the top comment on Reddit or X:
+
+- It is about this story. Find the oddest true detail in it and say what everyone is thinking.
+  If the joke would fit any other story, cut it.
+- It is short and dry. Set up in one sentence, land in the next, put the funny word last, stop.
+- Good sources: meetings, compliance, consultants, slide decks, shared drives, pitch decks,
+  passwords, and machines behaving like colleagues. Jokes about the AI writing this are welcome.
+- Vary the shape. No more than one of a kind a day: a comparison, a mock definition, a fake
+  instruction, an understatement, a "see also".
+- No explained jokes, puns on names, exclamation marks, hashtags, emoji or borrowed memes, and
+  never a line copied from a real post.
+
+What is off limits:
+
+- A joke never states something false that a reader could take as fact, and never misreports a
+  figure. Exaggerate only where it is obvious.
+- Nothing at the expense of people having a hard time: borrowers in arrears, lost jobs, victims
+  of an attack or a disaster, anyone ill. A story whose point is their hardship carries no quips.
+- No mocking a named person, a country, a religion or any group of people, and nothing that takes
+  a side in politics. Laugh at the situation, the jargon or the machine.
+- Companies may be teased for what the story shows they did, never accused of something new.
+- If nothing funny comes, leave it out. A flat joke is worse than none.
 
 ## Depth
 
