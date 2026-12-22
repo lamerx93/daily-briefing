@@ -27,8 +27,10 @@
   ];
   const SECTION_NAME = Object.fromEntries(SECTIONS);
   const KIND_NAME = { deepdive: "Deep dive", plain: "Say it simply" };
+  // The tags for the few stories that matter most. Each day's file says which, and why.
+  const FLAIRS = { major: ["Big deal", "bolt"], act: ["Act on this", "flag"], asked: ["You'll be asked", "thread"] };
   const TABS = [
-    ["all", "For you"], ["agents", "AI"], ["market", "Asia"], ["techniques", "Requirements"], ["field", "Our field"], ["lessons", "Lessons"]
+    ["all", "For you"], ["flair", "Must read"], ["agents", "AI"], ["market", "Asia"], ["techniques", "Requirements"], ["field", "Our field"], ["lessons", "Lessons"]
   ];
 
   /* ---------- small helpers ---------- */
@@ -250,6 +252,8 @@
     saved: "M6 3.5h12V21l-6-4.6L6 21z",
     history: "M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM12 7.5V12l3.2 2",
     you: "M12 12.5a4.5 4.5 0 1 0 0-9 4.5 4.5 0 0 0 0 9zM3.5 21c.8-4 4.3-6 8.5-6s7.7 2 8.5 6",
+    bolt: "M13 2.5 5 13.5h6l-1 8 8-11h-6z",
+    flag: "M6 21V4M6 4.5h12l-2.5 4 2.5 4H6",
     up: "M12 4l8 9h-4.5v7h-7v-7H4z",
     down: "M12 20l-8-9h4.5V4h7v7H20z",
     flame: "M12 3c.5 3.5 5.5 5.5 5.5 11a5.5 5.5 0 0 1-11 0c0-2 1-3.5 2.2-4.5.3 1.5 1 2.3 1.8 2.5C10 9 10.5 5.5 12 3z",
@@ -567,6 +571,19 @@
       el("div", { class: "chips" }, ASKS.map(([name, ask]) => askLink(date, a, ask, { class: "chip" }, name))));
   }
 
+  /* ---------- flair ---------- */
+
+  function flairOf(a) { return a.flair && FLAIRS[a.flair.kind] ? a.flair.kind : ""; }
+  // The tag, which opens the list of every tagged story, and the reason it was given.
+  function flairLine(a, bare) {
+    const kind = flairOf(a);
+    if (!kind) return null;
+    const [name, sign] = FLAIRS[kind];
+    const tag = el("button", { type: "button", class: "flair", "data-flair": kind }, icon(sign), name);
+    tag.addEventListener("click", () => { if (route.view === "feed") pick("flair"); else { tab = "flair"; feedKept = null; scrolls["/"] = 0; go("/"); } });
+    return el("div", { class: "flairline", "data-flair": kind }, tag, a.flair.why && !bare ? el("p", { text: a.flair.why }) : null);
+  }
+
   /* ---------- a post ---------- */
 
   function actions(date, a, big) {
@@ -651,11 +668,12 @@
         more.textContent = list.hidden ? "Show more" : "Show less";
       });
     }
-    return el("article", { class: "post", "data-key": key },
+    return el("article", { class: "post", "data-key": key, "data-flair": o.bare ? null : flairOf(a) || null },
       o.why ? el("p", { class: "why" }, icon("pin"), o.why) : null,
       avatar(kindOf(a)),
       el("div", { class: "col" },
         byline(kindOf(a), whereOf(a), publisher(a), o.when || ago(date, a.time)),
+        flairLine(a, o.bare),
         el("h2", null, el("a", { class: "open", href: "#/" + key, text: a.headline })),
         o.bare ? null : el("p", { class: "say" }, rich(a.kind === "plain" ? a.stair || a.simple : teaser(a))),
         list, more,
@@ -924,7 +942,7 @@
     for (let i = 0; rest.some((r) => r[i]); i += 1) rest.forEach((r) => { if (r[i]) turn.push(r[i]); });
     if (tuned) {
       const tastes = votes.tastes();
-      const place = new Map(turn.map((a, i) => [a, i - pull(a, tastes) + Math.random() * mix]));
+      const place = new Map(turn.map((a, i) => [a, i - pull(a, tastes) - (flairOf(a) ? 3 : 0) + Math.random() * mix]));
       turn.sort((x, y) => place.get(x) - place.get(y));
       turn.forEach((a) => { reasons.set(a, reasonFor(a, tastes)); });
     }
@@ -944,6 +962,7 @@
   const reasons = new Map();
   function inTab(it) {
     if (tab === "all") return true;
+    if (tab === "flair") return it.type === "article" && !!flairOf(it.a);
     if (tab === "lessons") return it.type === "quiz" || (it.type === "article" && it.a.kind !== "story");
     return it.type === "article" && it.a.kind === "story" && it.a.section === tab;
   }
@@ -1142,6 +1161,7 @@
       el("article", { class: "focus", "data-key": date + "/" + a.id },
         el("header", { class: "who-row" }, avatar(kindOf(a)),
           el("p", { class: "by" }, el("b", { text: whereOf(a) }), publisher(a) ? el("span", { class: "from", text: publisher(a) }) : null)),
+        flairLine(a),
         el("h1", { text: a.headline }),
         dek ? el("p", { class: "say" }, rich(dek)) : null,
         a.number && a.number.value ? numberCard(a.number) : null,

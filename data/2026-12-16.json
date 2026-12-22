@@ -534,6 +534,10 @@
    "kind": "story",
    "section": "field",
    "headline": "Fannie Mae's AI rules bind servicers on 18 Jan",
+   "flair": {
+    "kind": "asked",
+    "why": "A funder could hand you the same AI checklist next."
+   },
    "dek": "The giant US mortgage buyer is imposing AI governance by contract on every lender, servicer and vendor it deals with. Incidents must be reported within 36 hours.",
    "keyPoints": [
     "Fannie Mae's revised security rulebook takes full effect on 18 January 2027 for lenders, servicers, technology providers and document custodians.",
@@ -1310,6 +1314,10 @@
    "kind": "story",
    "section": "market",
    "headline": "India bars bank agents from sharing loan losses",
+   "flair": {
+    "kind": "major",
+    "why": "Loss cover behind some Indian loan pools may fall away on 1 April 2027."
+   },
    "dek": "From 1 April 2027, the outside agents who find and service small loans for Indian banks may no longer guarantee them. Whether fintech lending partners are caught is unclear.",
    "keyPoints": [
     "India's central bank issued final rules on 15 December for business correspondents, the outside agents who serve customers on a bank's behalf.",
@@ -1564,6 +1572,10 @@
    "kind": "story",
    "section": "market",
    "headline": "Indonesia: BI raises rate to 6.25%",
+   "flair": {
+    "kind": "major",
+    "why": "Dearer funding feeds through to Indonesian lenders and squeezes loan margins."
+   },
    "dek": "The central bank added a quarter point this afternoon, its second rise in two months, to defend the rupiah. Forecasters had been split down the middle.",
    "keyPoints": [
     "Bank Indonesia raised its policy rate by a quarter point to 6.25% on 16 December, the second monthly rise in a row.",

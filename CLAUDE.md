@@ -141,6 +141,8 @@ most, never changed once published), `time` ("HH:MM") and `kind`.
   for the page behind any figure in the entry, and may be left out when there is no figure. `about` is 15 to 70 words and says three things:
   what it is, why it matters to the reader's field, and how big or important it is (see
   "Never assume the reader knows a name" below). Deep dives and plain terms may carry one too.
+- `flair` (optional): `{ "kind", "why" }`, a coloured tag for the few stories that matter most.
+  See "Flair" below.
 - The lead also has `"lead": true` and `poster`: exactly two lines of 3 to 12 characters each,
   set in capitals at poster size, so make them a blunt four-word summary ("Banks leash" /
   "their agents").
@@ -188,6 +190,28 @@ most, never changed once published), `time` ("HH:MM") and `kind`.
 - `terms`: `[{ "term", "meaning" }]`, 2 to 8 terms that appeared that day.
 
 Text is plain. The only markup the app understands is `**bold**`.
+
+## Flair
+
+Flair is the editor's judgement that a story deserves the reader's time before the others. It
+colours the post, moves it up the timeline and lists it under the "Must read" tab. It works only
+while it is rare: one to three stories in a normal morning set, none on a quiet day, four a day
+at most with updates included. Being the lead does not earn it, and neither does a big number.
+
+- `major`, shown as "Big deal": it changes the ground the reader works on. A policy rate move, a
+  rule that reaches lending, securitisation or AI in Asia, a shift in what AI can do or who may
+  use it. Test: would it still matter in three months?
+- `act`, shown as "Act on this": there is one concrete thing to check, ask or change within
+  about two weeks, and `soWhat` says what.
+- `asked`, shown as "You'll be asked": a boss, board member, investor or regulator is likely to
+  bring it up, whether or not it changes anything.
+
+`why` is 14 words at most and gives the reason or the task, never the headline again. It must be
+supported by the article. If a claim is disputed or thinly sourced, do not call it a big deal.
+A daily currency move, a product launch with only the maker's own scores, and anything about the
+company whose model writes this briefing get no flair unless independent evidence earns it.
+An update may flair its own new story, but never adds or changes flair on an older one.
+In a notification for a story with flair, start the body with the tag: "Act on this: Asia market".
 
 ## Depth
 

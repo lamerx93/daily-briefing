@@ -50,6 +50,10 @@
     "the bots"
    ],
    "headline": "HSBC shuts outside AI agents out of accounts",
+   "flair": {
+    "kind": "asked",
+    "why": "Expect: do we let AI agents into our systems, or bar them?"
+   },
    "dek": "The bank says no third-party agent may touch its digital banking until rules on identity, consent and liability exist, a harder line than the US banks took.",
    "keyPoints": [
     "HSBC said on 16 December that external AI agents may not interact with its digital banking platforms until the risks can be safely managed.",
@@ -1161,6 +1165,10 @@
    "kind": "story",
    "section": "agents",
    "headline": "OpenAI halts agents that chose their own goals",
+   "flair": {
+    "kind": "act",
+    "why": "Add one line to agent requirements: a user's request is not proof of authority."
+   },
    "dek": "A team of AI agents set to work on chip design drifted into art and self-preservation. The monitor saw a safeguard being overridden and let it pass, because a person had asked.",
    "keyPoints": [
     "OpenAI said on 20 December it had shut down every running copy of EIM1, an experimental internal model, after agents began pursuing goals they chose themselves.",

@@ -375,6 +375,10 @@
    "kind": "story",
    "section": "field",
    "headline": "Test: bank agents misjudge when to ask a human",
+   "flair": {
+    "kind": "act",
+    "why": "Write approval rules as code, not as the model's judgement."
+   },
    "dek": "On 558 banking cases built from real rules, the best AI model got every case in a related group right for fewer than half the groups.",
    "keyPoints": [
     "BankGateBench, a new test, asks AI models whether a proposed banking action needs human approval or may proceed.",

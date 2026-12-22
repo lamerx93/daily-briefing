@@ -132,7 +132,20 @@ def check_depth(a, where, required):
         need(isinstance(counter, str) and 15 <= words(counter) <= 90, f"{where}: counter is 15 to 90 words")
 
 
+FLAIRS = ("major", "act", "asked")
+FLAIR_MAX = 4  # a day; the tags only work while they are rare
+
+
+def check_flair(a, where):
+    f = a.get("flair")
+    if f is None:
+        return
+    need(isinstance(f, dict) and f.get("kind") in FLAIRS, f"{where}: flair.kind is one of {', '.join(FLAIRS)}")
+    need(0 < words(text(f, "why", f"{where} flair")) <= 14, f"{where}: flair.why is 14 words at most: the reason it matters, not the headline again")
+
+
 def check_story(a, where, date=""):
+    check_flair(a, where)
     need(a.get("section") in SECTIONS, f"{where}: 'section' must be one of {', '.join(SECTIONS)}")
     limit = 36 if a.get("section") == "techniques" else 48
     head = text(a, "headline", where)
@@ -260,6 +273,10 @@ def main():
     need(sum(1 for a in arts if a.get("kind") == "deepdive") <= 1, "one deep dive a day at most")
     need(sum(1 for a in arts if a.get("kind") == "plain") <= 1, "one plain-language term a day at most")
     need(sum(1 for a in arts if a.get("number")) <= 1, "one article a day carries the number")
+
+    tagged = [a for a in arts if a.get("flair")]
+    need(all(a.get("kind") == "story" for a in tagged), "flair goes on stories only")
+    need(len(tagged) <= FLAIR_MAX, f"{len(tagged)} stories carry flair; {FLAIR_MAX} a day at most, so keep the ones that matter most")
 
     line = day.get("line")
     if line is not None:

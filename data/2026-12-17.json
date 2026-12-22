@@ -187,6 +187,10 @@
    "kind": "story",
    "section": "agents",
    "headline": "Suspected AI agent hit Citrix flaw in five days",
+   "flair": {
+    "kind": "act",
+    "why": "Check that no edge device shows its management screen to the internet."
+   },
    "dek": "A security firm says one automated agent exploited a newly patched NetScaler hole about 115 hours after the fix came out. The claim rests on a single post.",
    "keyPoints": [
     "Citrix patched a flaw rated 9.4 out of 10 in NetScaler appliances on 10 December. A security firm reported exploitation about 115 hours later.",
@@ -1285,6 +1289,10 @@
    "kind": "story",
    "section": "market",
    "headline": "Philippines: BSP lifts rate to 5.75%",
+   "flair": {
+    "kind": "major",
+    "why": "Funding costs keep rising while small-loan prices stay capped."
+   },
    "dek": "The central bank's fifth rise in a row came this afternoon, as expected. Lenders' funding costs keep climbing while the prices they may charge small borrowers are capped.",
    "keyPoints": [
     "The Philippine central bank raised its policy rate by a quarter point to 5.75% on 17 December, its fifth rise in a row.",

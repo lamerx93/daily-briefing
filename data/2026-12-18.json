@@ -926,6 +926,10 @@
    "kind": "story",
    "section": "market",
    "headline": "Singapore: banks shed $44bn on AI loan fears",
+   "flair": {
+    "kind": "asked",
+    "why": "Will Singapore banks still fund consumer loans as readily in 2027?"
+   },
    "dek": "DBS, OCBC and UOB have lost about $44 billion of market value since US chip curbs in mid-November, and the Straits Times Index is nearing a bear market.",
    "keyPoints": [
     "Singapore's three big banks have lost about $44 billion in market value since the US tightened AI chip export rules in mid-November, Bloomberg reports.",

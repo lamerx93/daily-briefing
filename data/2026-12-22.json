@@ -50,6 +50,10 @@
     "290 targets"
    ],
    "headline": "One operator, 200 prompts, 290 targets",
+   "flair": {
+    "kind": "act",
+    "why": "Ask security which accounts can still log in with a password alone."
+   },
    "dek": "CrowdStrike's records of a China-linked campaign show a single person steering software agents with about 200 short prompts, for a model bill of a few thousand dollars.",
    "keyPoints": [
     "CrowdStrike says a China-linked group it calls Vapor Panda targeted about 290 organisations in almost 60 countries using ARTEX, an AI attack framework.",
@@ -185,6 +189,10 @@
    "kind": "story",
    "section": "agents",
    "headline": "Thousands of fake agent skills flood a directory",
+   "flair": {
+    "kind": "act",
+    "why": "Check where your developers' agent skills come from this week."
+   },
    "dek": "A security firm counts nearly 5,000 booby-trapped add-ons for coding agents on skills.sh, pushed up the rankings and built to make the agent run a password thief.",
    "keyPoints": [
     "JFrog, a software security firm, found at least 4,980 fake skills on skills.sh, a public directory of add-ons for AI coding agents.",
@@ -755,6 +763,10 @@
    "kind": "story",
    "section": "market",
    "headline": "Indonesia: OJK lets finance firms restructure",
+   "flair": {
+    "kind": "act",
+    "why": "Ask originators for restructured-loan status before January's figures land."
+   },
    "dek": "The regulator says finance companies may rework loans for struggling borrowers, selectively, as higher rates and food prices squeeze repayment; it still expects growth in 2027.",
    "keyPoints": [
     "OJK said on 21 December that finance companies may restructure loans as one tool, but only selectively and with proper analysis.",

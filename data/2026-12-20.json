@@ -418,6 +418,10 @@
    "kind": "story",
    "section": "field",
    "headline": "CarMax: AI takes every inbound call",
+   "flair": {
+    "kind": "asked",
+    "why": "Boards and investors now have a public example of AI making collection calls."
+   },
    "dek": "The US used-car retailer, which also runs a large car-loan book, says AI now answers all incoming calls and makes about 60% of first collection calls.",
    "keyPoints": [
     "CarMax's chief executive told investors on 17 December that AI handles 100% of inbound calls to its service centre and stores.",
