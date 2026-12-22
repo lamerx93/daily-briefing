@@ -32,11 +32,17 @@ reader can stop after (see "Depth" below).
 
 ## How the app is organised
 
-- The app opens on the feed: every unread article, one screen each, newest edition first, and
-  older editions follow without end. A card shows the headline, the `dek` and the first three
-  `keyPoints`, so those three fields decide whether an article gets opened. Reaching the end
-  of an article marks it read and offers the next one.
-- "Editions" lists every day. A day opens its front page. A front-page row opens one article.
+- The app is a timeline. It opens on every unread article as a short post, newest edition first,
+  and older editions follow without end. A post shows the section, the first source's publisher,
+  the `headline` and the `dek`; "Show more" opens the `keyPoints` in place. Those three fields
+  decide whether an article gets opened, so write the `dek` as a post: the most surprising
+  concrete fact first, readable on its own by someone scrolling past. Tabs filter by section.
+- Tapping a post opens it as a thread: `keyPoints`, then "So what for you", "What happened" (the
+  `body`, two paragraphs before "Show more"), each `deeper` part, "The other side", "How we got
+  here", questions, "What to watch" and the background. Every part folds, and must make sense
+  read alone. Reaching the end marks the article read and offers the next ones.
+- The bar at the foot has Home, Search, Saved and Editions. "Editions" lists every day; a day
+  shows all its posts and that day's `terms`.
 - `data/YYYY-MM-DD.json` holds one day: `{ "date", "line", "terms", "articles": [...] }`.
   Dates and times are Asia/Singapore.
 - `data/index.json` is generated. Never edit it by hand: run `python3 scripts/build_index.py`.
@@ -96,18 +102,18 @@ most, never changed once published), `time` ("HH:MM") and `kind`.
 **`kind: "story"`** is a news article.
 
 - `section`: `agents`, `techniques`, `field` or `market`.
-- `headline`: 48 characters at most, no full stop. In `techniques` it is set at poster size,
-  so 36 at most there, and it names the technique ("Replay tests for agents"). In `market`,
+- `headline`: 48 characters at most, no full stop. In `techniques`, 36 at most,
+  and it names the technique ("Replay tests for agents"). In `market`,
   start with the country when the story is about one market.
-- `dek` (optional): one sentence, 32 words at most, shown under the headline and on the
-  front page. Without it the front page shows the opening sentence of the body.
+- `dek` (optional): one sentence, 32 words at most, shown under the headline in the
+  timeline and the thread. Without it the post shows the opening sentence of the body.
 - `body`: 2 to 7 short paragraphs, 150 to 600 words in all, none over 110 words. Say what
   happened, with dates and figures exactly as the source gives them.
-- `keyPoints`: 3 to 5 lines of 26 words at most, shown as "In brief" above the body and on the
-  feed card. Each is a complete fact that stands alone: the event, the figure that matters,
+- `keyPoints`: 3 to 5 lines of 26 words at most, shown above the body and under
+  "Show more" in the timeline. Each is a complete fact that stands alone: the event, the figure that matters,
   what changes. Never a teaser.
-- `deeper`: 1 to 4 parts of `{ "title", "body" }`, shown as "Go deeper" (the lead has at least
-  2). `title` is 40 characters at most and names the part plainly ("How the proof works",
+- `deeper`: 1 to 4 parts of `{ "title", "body" }`, each shown as its own reply in the
+  thread (the lead has at least 2). `title` is 40 characters at most and names the part plainly ("How the proof works",
   "Why the rupiah matters here"). `body` is one paragraph or a list of paragraphs, 50 to 220
   words. See "Depth" below for what belongs here.
 - `timeline` (optional): 3 to 7 rows of `{ "date", "event" }`, oldest first, shown as "How we
@@ -123,8 +129,8 @@ most, never changed once published), `time` ("HH:MM") and `kind`.
 - `soWhat`: 70 words at most, addressed to the reader. What to do, ask or watch. No generic
   "this shows AI is growing" lines.
 - `sources`: at least one `{ "title", "publisher", "url" }`.
-- `background`: required, 1 to 6 entries of `{ "name", "about", "source" }`, shown under the
-  body as "Background". `name` is 40 characters at most. `source` is `{ "publisher", "url" }`
+- `background`: required, 1 to 6 entries of `{ "name", "about", "source" }`, shown at the
+  end of the thread as "Who and what". `name` is 40 characters at most. `source` is `{ "publisher", "url" }`
   for the page behind any figure in the entry, and may be left out when there is no figure. `about` is 15 to 70 words and says three things:
   what it is, why it matters to the reader's field, and how big or important it is (see
   "Never assume the reader knows a name" below). Deep dives and plain terms may carry one too.

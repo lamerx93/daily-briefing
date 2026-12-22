@@ -1,26 +1,21 @@
 (() => {
   "use strict";
 
-  /* Four views, addressed by the hash:
-       #/                    the feed: every unread article, one screen each, newest first, without end
+  /* A timeline. Views are addressed by the hash:
+       #/                    the timeline: unread posts, newest edition first, without end
+       #/search              search, and the terms of the last few days
+       #/saved               posts kept for later
        #/editions            every edition, newest first
-       #/2026-11-24          the front page for one day
-       #/2026-11-24/slug     one article
+       #/2026-11-24          one day, every post
+       #/2026-11-24/slug     one article, as a thread
      Each day is one file in data/. Articles can be added to a day at any hour. */
 
   const app = document.getElementById("app");
-  const paydown = document.getElementById("paydown");
+  const bar = document.getElementById("bar");
   const dock = document.getElementById("dock");
   const notice = document.getElementById("notice");
-  const navUp = document.getElementById("navUp");
-  const navSearch = document.getElementById("navSearch");
-  const navEditions = document.getElementById("navEditions");
   const fresh = document.getElementById("fresh");
-  const readBtn = document.getElementById("readToggle");
-  const sheet = document.getElementById("sheet");
-  const sheetTitle = document.getElementById("sheetTitle");
-  const sheetBody = document.getElementById("sheetBody");
-  const reduced = matchMedia("(prefers-reduced-motion: reduce)");
+  const toast = document.getElementById("toast");
 
   const SECTIONS = [
     ["agents", "AI and agents"],
@@ -30,8 +25,9 @@
   ];
   const SECTION_NAME = Object.fromEntries(SECTIONS);
   const KIND_NAME = { deepdive: "Deep dive", plain: "Say it simply" };
-  const FIELD = { agents: "", techniques: "on-night", field: "on-surface", market: "on-moss", deepdive: "", plain: "on-night" };
-  const INK = { "": "dark", "on-surface": "dark", "on-night": "light", "on-moss": "light" };
+  const TABS = [
+    ["all", "For you"], ["agents", "AI"], ["market", "Asia"], ["techniques", "Requirements"], ["field", "Our field"], ["lessons", "Lessons"]
+  ];
 
   /* ---------- small helpers ---------- */
 
@@ -80,11 +76,6 @@
     });
     return out;
   }
-  // Sources set inside the end of a paragraph, so no stray label sits above the next title.
-  function withSources(text, list) {
-    const links = sourceLinks(list);
-    return el("p", null, rich(text), links.length ? [" ", el("span", { class: "src" }, "From ", links, ".")] : null);
-  }
 
   function parseDate(iso) {
     const [y, m, d] = iso.split("-").map(Number);
@@ -94,25 +85,6 @@
   const longDate = fmt({ weekday: "long", day: "numeric", month: "long" });
   const midDate = fmt({ weekday: "short", day: "numeric", month: "short" });
   const shortDate = fmt({ day: "numeric", month: "short" });
-
-  function splitLines(text, n) {
-    const words = String(text || "").trim().split(/\s+/);
-    const total = words.join(" ").length;
-    const lines = [];
-    let line = [];
-    let used = 0;
-    words.forEach((w, i) => {
-      line.push(w);
-      used += w.length + 1;
-      const left = words.length - i - 1;
-      if (lines.length < n - 1 && used >= (total * (lines.length + 1)) / n - 2 && left >= n - lines.length - 1) {
-        lines.push(line.join(" "));
-        line = [];
-      }
-    });
-    if (line.length) lines.push(line.join(" "));
-    return lines;
-  }
 
   function bodyOf(a) { return Array.isArray(a.body) ? a.body : a.body ? [a.body] : []; }
   function teaser(a) {
@@ -184,13 +156,13 @@
     has(date, id) { return keptList("briefing.quiz.v1").includes(date + "/" + id); },
     add(date, id) { keepIn("briefing.quiz.v1", date + "/" + id, 400); }
   };
-  // "6 of 14 today. 3 days in a row."
+  // "6 of 14 read, 3 days running"
   function tally() {
     const today = index && (index.days || [])[0];
     if (!today) return "";
     const total = today.ids.length;
     const run = streak.count();
-    return (total - unreadCount(today.date, today.ids)) + " of " + total + " today" + (run > 1 ? ". " + run + " days in a row" : "") + ".";
+    return (total - unreadCount(today.date, today.ids)) + " of " + total + " read" + (run > 1 ? ", " + run + " days running" : "");
   }
   function unreadCount(date, ids) {
     const set = store.all();
@@ -244,101 +216,305 @@
     ["kiyotaki", "Kiyotaki Kannon Waterfall at Sakanoshita on the Tōkaidō", 1427]
   ];
   function dayNumber(date) { return Math.round(parseDate(date).getTime() / 86400000); }
-  function plate(n) {
-    const f = FALLS[((n % 8) + 8) % 8];
-    const img = el("img", { src: "pictures/" + f[0] + ".webp", width: 1000, height: f[2], alt: f[1] + ", a colour woodblock print by Katsushika Hokusai", loading: "lazy", decoding: "async" });
-    img.addEventListener("error", () => { const fig = img.closest(".plate"); if (fig) fig.hidden = true; });
-    return el("figure", { class: "plate", "data-ink": "light" },
-      el("div", { class: "frame" }, img),
-      el("figcaption", null, el("span", { text: f[1] }), el("span", { text: "Katsushika Hokusai, about 1832" })));
+
+  /* ---------- drawing ---------- */
+
+  const ICONS = {
+    home: "M3 10.5 12 3l9 7.5V21h-6v-6H9v6H3z",
+    search: "M10.5 4a6.5 6.5 0 1 0 0 13 6.5 6.5 0 0 0 0-13zM15.4 15.4 21 21",
+    saved: "M6 3.5h12V21l-6-4.6L6 21z",
+    editions: "M4 5.5h16V20H4zM4 10h16M8 3v4M16 3v4",
+    thread: "M4 4.5h16v11.5h-8L7 20.5V16H4z",
+    check: "M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM8 12.2l2.8 2.8L16.2 9.5",
+    share: "M12 15V3.5M7.5 7.5 12 3l4.5 4.5M5 12v8.5h14V12",
+    back: "M20 12H4.5M11 5l-7 7 7 7",
+    chevron: "M6 9l6 6 6-6",
+    pin: "M9 3.5h6l-1 6 3.5 3.5h-11L10 9.5zM12 13v8"
+  };
+  function icon(name) {
+    const ns = "http://www.w3.org/2000/svg";
+    const svg = document.createElementNS(ns, "svg");
+    svg.setAttribute("viewBox", "0 0 24 24");
+    svg.setAttribute("class", "i i-" + name);
+    svg.setAttribute("aria-hidden", "true");
+    const path = document.createElementNS(ns, "path");
+    path.setAttribute("d", ICONS[name]);
+    svg.append(path);
+    return svg;
+  }
+  function avatar(kind) {
+    return el("img", { class: "av", src: "pictures/av-" + kind + ".webp", width: 44, height: 44, alt: "", decoding: "async" });
+  }
+  function kindOf(a) { return a.kind === "story" ? a.section || "agents" : a.kind; }
+  function lines(v) { return (Array.isArray(v) ? v : v ? [v] : []).filter((x) => typeof x === "string" && x.trim()); }
+  function publisher(a) { return a.kind === "story" && a.sources && a.sources[0] ? a.sources[0].publisher || "" : ""; }
+
+  // "12m", "3h", then the date. Articles are stamped in Singapore time.
+  function ago(date, time) {
+    const then = Date.parse(date + "T" + (time || "07:00") + ":00+08:00");
+    const mins = Math.floor((Date.now() - then) / 60000);
+    if (!Number.isFinite(mins) || mins < 0) return shortDate(date);
+    if (mins < 60) return Math.max(1, mins) + "m";
+    if (mins < 24 * 60) return Math.floor(mins / 60) + "h";
+    return shortDate(date);
+  }
+
+  let toastTimer = 0;
+  function flash(msg) {
+    toast.textContent = msg;
+    toast.hidden = false;
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => { toast.hidden = true; }, 1800);
+  }
+
+  /* ---------- kept for later, and already seen (this device only) ---------- */
+
+  const saved = {
+    has(key) { return keptList("briefing.saved.v1").includes(key); },
+    toggle(key) {
+      const list = keptList("briefing.saved.v1");
+      const next = list.includes(key) ? list.filter((k) => k !== key) : [key, ...list];
+      try { localStorage.setItem("briefing.saved.v1", JSON.stringify(next.slice(0, 500))); } catch (e) { /* private mode */ }
+      return next.includes(key);
+    }
+  };
+  // A post that has rested on screen drops below the ones not seen yet, next time the timeline is built.
+  const watcher = "IntersectionObserver" in window ? new IntersectionObserver((entries) => {
+    entries.forEach((e) => {
+      clearTimeout(e.target.seenTimer);
+      if (e.isIntersecting) e.target.seenTimer = setTimeout(() => {
+        keepIn("briefing.seen.v1", e.target.dataset.key, 1500);
+        watcher.unobserve(e.target);
+      }, 1500);
+    });
+  }, { threshold: 0.6 }) : null;
+
+  /* ---------- a post ---------- */
+
+  function actions(date, a, big) {
+    const key = date + "/" + a.id;
+    const parts = threadLength(a);
+    const read = el("button", { type: "button", class: "act act-read" }, icon("check"), el("span"));
+    read.addEventListener("click", () => {
+      store.set(date, a.id, !store.has(date, a.id));
+      sync();
+    });
+    const keep = el("button", { type: "button", class: "act act-save" }, icon("saved"));
+    keep.addEventListener("click", () => {
+      flash(saved.toggle(key) ? "Saved for later" : "Removed from saved");
+      sync();
+    });
+    const send = el("button", { type: "button", class: "act act-share", "aria-label": "Share" }, icon("share"));
+    send.addEventListener("click", async () => {
+      const url = location.origin + location.pathname + "#/" + key;
+      try {
+        if (navigator.share) await navigator.share({ title: a.headline, url });
+        else { await navigator.clipboard.writeText(url); flash("Link copied"); }
+      } catch (e) { /* closed without sharing */ }
+    });
+    return el("div", { class: "acts" },
+      big ? null : el("a", { class: "act act-thread", href: "#/" + key, "aria-label": parts + " parts in this thread" }, icon("thread"), el("span", { text: parts })),
+      read, keep, send,
+      big ? null : el("span", { class: "len", text: minutes(a) + " min" }));
+  }
+
+  function byline(kind, name, detail, when) {
+    return el("p", { class: "by" }, el("b", { text: name }), detail ? el("span", { class: "from", text: detail }) : null, when ? el("span", { class: "when", text: when }) : null);
+  }
+
+  function posterCard(a) {
+    const n = Math.max(...a.poster.map((l) => l.length));
+    const box = el("div", { class: "media poster", "aria-hidden": "true" }, a.poster.map((l) => el("span", { text: l })));
+    box.style.setProperty("--n", n);
+    return box;
+  }
+  function numberCard(num) {
+    return el("div", { class: "media num" }, el("p", { class: "big", text: num.value }), el("p", null, rich(num.caption)));
+  }
+
+  // What sits under the words: the figure, the outline of a lesson, or the lead's poster.
+  function mediaOf(a) {
+    if (a.kind === "deepdive") return el("ol", { class: "media outline" }, (a.steps || []).map((s) => el("li", { text: s.title })));
+    if (a.kind === "plain") return a.simple ? el("div", { class: "media quote" }, el("p", null, rich(a.simple))) : null;
+    if (a.number && a.number.value) return numberCard(a.number);
+    if (a.lead && a.poster && a.poster.length === 2) return posterCard(a);
+    return null;
+  }
+
+  function post(date, a, opts) {
+    const o = opts || {};
+    const key = date + "/" + a.id;
+    const points = a.kind === "story" ? lines(a.keyPoints) : [];
+    let more = null;
+    let list = null;
+    if (points.length && !o.short) {
+      list = el("ul", { class: "points", hidden: true }, points.map((p) => el("li", null, rich(p))));
+      more = el("button", { type: "button", class: "more", text: "Show more", "aria-expanded": "false" });
+      more.addEventListener("click", () => {
+        list.hidden = !list.hidden;
+        more.setAttribute("aria-expanded", String(!list.hidden));
+        more.textContent = list.hidden ? "Show more" : "Show less";
+      });
+    }
+    return el("article", { class: "post", "data-key": key },
+      o.why ? el("p", { class: "why" }, icon("pin"), o.why) : null,
+      avatar(kindOf(a)),
+      el("div", { class: "col" },
+        byline(kindOf(a), whereOf(a), publisher(a), ago(date, a.time)),
+        el("h2", null, el("a", { class: "open", href: "#/" + key, text: a.headline })),
+        el("p", { class: "say" }, rich(a.kind === "plain" ? a.stair || a.simple : teaser(a))),
+        list, more,
+        o.short ? null : mediaOf(a),
+        actions(date, a)));
+  }
+
+  // The lesson's question, answered in the timeline like a poll.
+  function pollBody(date, a) {
+    const quiz = a.quiz;
+    const explain = el("p", { class: "explain", role: "status" });
+    const buttons = quiz.options.map((opt, i) => {
+      const b = el("button", { type: "button" }, el("span", { text: opt }));
+      b.addEventListener("click", () => {
+        buttons.forEach((other, j) => {
+          other.disabled = true;
+          if (j === quiz.answer) { other.dataset.state = "right"; other.append(icon("check")); }
+        });
+        if (i !== quiz.answer) b.dataset.state = "wrong";
+        explain.replaceChildren(el("b", { text: i === quiz.answer ? "Correct. " : "Not this one. " }), rich(quiz.explanation));
+        answered.add(date, a.id);
+      });
+      return b;
+    });
+    return [el("p", { class: "say ask", text: quiz.question }), el("div", { class: "poll" }, buttons), explain];
+  }
+  function quizPost(date, a) {
+    return el("article", { class: "post plainpost", "data-key": date + "/" + a.id + "/quiz" },
+      avatar("quiz"),
+      el("div", { class: "col" },
+        byline("quiz", "Check yourself", "One question", ago(date, a.time)),
+        pollBody(date, a),
+        el("p", { class: "foot" }, el("a", { href: "#/" + date + "/" + a.id, text: "From the lesson: " + a.headline }))));
+  }
+  function linePost(day) {
+    return el("article", { class: "post plainpost", "data-key": day.date + "/line/line" },
+      avatar("line"),
+      el("div", { class: "col" },
+        byline("line", "A line for the room", "Say this today", ""),
+        el("p", { class: "say loud", text: "“" + day.line.line + "”" }),
+        day.line.backup ? el("details", { class: "media quote backup" }, el("summary", null, el("span", { text: "If challenged" }), icon("chevron")), el("p", null, rich(day.line.backup))) : null));
+  }
+
+  // Bring every post on screen into line with the reading record.
+  function sync() {
+    const read = store.all();
+    app.querySelectorAll("[data-key]").forEach((node) => {
+      const key = node.dataset.key;
+      const isRead = read.has(key);
+      const isSaved = saved.has(key);
+      node.classList.toggle("is-read", isRead);
+      const r = node.querySelector(".act-read");
+      if (r) {
+        r.setAttribute("aria-pressed", String(isRead));
+        r.setAttribute("aria-label", isRead ? "Read. Mark as unread" : "Mark as read");
+        r.lastElementChild.textContent = isRead ? "Read" : "Mark read";
+      }
+      const s = node.querySelector(".act-save");
+      if (s) {
+        s.setAttribute("aria-pressed", String(isSaved));
+        s.setAttribute("aria-label", isSaved ? "Saved. Remove" : "Save for later");
+      }
+    });
+    const count = bar.querySelector(".tally");
+    if (count) count.textContent = tally();
   }
 
   /* ---------- routing ---------- */
 
   function parseRoute() {
     const h = location.hash.replace(/^#\/?/, "");
-    if (h === "editions") return { view: "home", key: "/editions" };
+    if (h === "editions" || h === "search" || h === "saved") return { view: h, key: "/" + h };
     const m = h.match(/^(\d{4}-\d{2}-\d{2})(?:\/([a-z0-9-]+))?$/);
     if (!m) return { view: "feed", key: "/" };
     return m[2] ? { view: "article", date: m[1], id: m[2], key: "/" + m[1] + "/" + m[2] } : { view: "day", date: m[1], key: "/" + m[1] };
   }
   let swReg = null;
   let reloadDue = false;
-  const depth = { feed: 0, home: 1, day: 2, article: 3 };
-  const scrolls = {};
   let route = null;
   let rendering = 0;
-  let origin = "feed";   // where the article on screen was opened from: the feed or a front page
-  let feedDays = 1;      // how many editions the feed has unrolled so far
+  const scrolls = {};
+  const trail = [];      // the views walked through, so Back steps back through them
+  let tab = "all";
+  let feedDays = 0;      // how many editions the timeline has unrolled so far
+  let feedKept = null;   // the timeline as it was left, so coming back lands on the same post
   let scrolled = false;  // whether the reader has moved this view
 
   function go(path) {
-    if (location.hash === "#" + path) show();
+    if (location.hash === "#" + path || (path === "/" && !location.hash)) show();
     else location.hash = path;
+  }
+  function goBack() {
+    if (trail.length > 1) history.back();
+    else go("/");
   }
 
   async function show() {
     if (reloadDue) { reloadDue = false; location.reload(); return; }
     const next = parseRoute();
     if (route) scrolls[route.key] = window.scrollY;
-    const back = route && (depth[next.view] < depth[route.view] || next.key === route.key);
+    if (route && route.view === "feed" && next.view !== "feed") feedKept = [...app.childNodes];
     const mine = ++rendering;
-    // Coming back to the feed from an article lands on whatever follows it.
-    const anchor = route && route.view === "article" && next.view === "feed" ? route.date + "/" + route.id : null;
-    if (next.view === "article" && route && route.view !== "article") origin = route.view === "day" ? "day" : "feed";
-    if (next.view === "article" && !route) origin = "feed";
-    closeSheet();
+    const back = trail.length > 1 && trail[trail.length - 2] === next.key;
+    const same = route && route.key === next.key;
     try {
       await loadIndex();
       let nodes;
+      let restore = back || same;
       if (next.view === "feed") {
-        await fillFeed(anchor);
-        if (mine !== rendering) return;
-        nodes = feed(anchor);
-      } else if (next.view === "home") {
-        const first = (index.days || [])[0];
-        const today = first ? await loadDay(first.date).catch(() => null) : null;
-        if (mine !== rendering) return;
-        nodes = home(today);
-      } else {
+        if (feedKept) { nodes = feedKept; restore = true; }
+        else nodes = await feed();
+        feedKept = null;
+      } else if (next.view === "editions") nodes = editions();
+      else if (next.view === "search") nodes = await searchView();
+      else if (next.view === "saved") nodes = await savedView();
+      else {
         const day = await loadDay(next.date);
-        if (mine !== rendering) return;
-        if (next.view === "day") nodes = front(day);
+        if (next.view === "day") nodes = dayView(day);
         else {
           let art = (day.articles || []).find((a) => a.id === next.id);
           if (!art) {
             // It may have been published since this day was last loaded.
-            const fresh = await loadDay(next.date, true).catch(() => day);
-            if (mine !== rendering) return;
-            art = (fresh.articles || []).find((a) => a.id === next.id);
-            if (!art) { location.replace("#/" + next.date); return; }
+            const again = await loadDay(next.date, true).catch(() => day);
+            art = (again.articles || []).find((a) => a.id === next.id);
+            if (!art) { if (mine === rendering) location.replace("#/" + next.date); return; }
             await loadIndex(true).catch(() => {});
           }
           nodes = article(days[next.date] || day, art);
         }
       }
-      if (mine !== rendering) return;
+      if (mine !== rendering) { if (next.view === "feed") feedKept = nodes; return; }
+      if (back) trail.pop();
+      else if (!same) trail.push(next.key);
       route = next;
-      app.className = next.view === "day" ? "front" : next.view;
-      // The feed stops on each card; every other view scrolls freely.
-      document.documentElement.classList.remove("snap");
-      app.replaceChildren(...nodes);
+      app.className = "v-" + next.view;
+      app.replaceChildren(...nodes.flat(Infinity).filter(Boolean));
       chrome();
-      fresh.hidden = true;
+      sync();
+      watch();
       scrolled = false;
-      fitAll();
-      const resume = anchor && app.querySelector("[data-resume]");
-      window.scrollTo(0, resume ? resume.offsetTop : back && scrolls[next.key] ? scrolls[next.key] : 0);
-      if (next.view === "feed") document.documentElement.classList.add("snap");
-      buildBar();
-      entrances();
+      window.scrollTo(0, restore ? scrolls[next.key] || 0 : 0);
+      onScroll();
       say(offline ? "You're offline. This is what was saved on this phone." : "");
       keepRecent();
     } catch (err) {
+      if (mine !== rendering) return;
       if (next.view !== "feed" && index) { location.replace("#/"); return; }
-      const sub = app.querySelector(".hero-sub");
-      if (sub) sub.textContent = "The briefing couldn't load. Connect to the internet and open it again.";
+      app.replaceChildren(empty("The briefing couldn't load", "Connect to the internet and open it again."));
     }
+  }
+  function watch() {
+    if (!watcher) return;
+    watcher.disconnect();
+    if (route.view === "feed") app.querySelectorAll(".post").forEach((n) => watcher.observe(n));
   }
 
   // Keep the last week available offline.
@@ -349,54 +525,67 @@
     (index.days || []).slice(0, 7).forEach((d) => { if (!days[d.date]) loadDay(d.date).catch(() => {}); });
   }
 
-  /* ---------- the bar at the top ---------- */
+  /* ---------- the bar above and the bar below ---------- */
 
   function chrome() {
-    if (route.view === "feed") {
-      navUp.textContent = "Daily Briefing";
-      document.title = "Daily Briefing";
-    } else if (route.view === "home") {
-      navUp.textContent = "Feed";
-      document.title = "Every edition";
-    } else if (route.view === "day") {
-      navUp.textContent = "All editions";
-      document.title = "Briefing, " + shortDate(route.date);
+    const v = route.view;
+    bar.className = v === "feed" ? "has-tabs" : "";
+    if (v === "feed") {
+      bar.replaceChildren(
+        el("div", { class: "top" }, el("h1", { text: "Briefing" }), el("p", { class: "tally" })),
+        el("div", { class: "tabs", role: "tablist", "aria-label": "Topics" }, TABS.map(([id, name]) => {
+          const b = el("button", { type: "button", role: "tab", "aria-selected": String(id === tab) }, el("span", { text: name }));
+          b.addEventListener("click", () => pick(id));
+          return b;
+        })));
+      const on = bar.querySelector('[aria-selected="true"]');
+      const strip = bar.querySelector(".tabs");
+      if (on) strip.scrollLeft = on.offsetLeft - (strip.clientWidth - on.offsetWidth) / 2;
     } else {
-      navUp.textContent = origin === "day" ? midDate(route.date) : "Feed";
-      const a = (days[route.date].articles || []).find((x) => x.id === route.id);
-      document.title = a ? a.headline : "Briefing";
+      const title = { editions: "Editions", search: "Search", saved: "Saved", day: route.date ? longDate(route.date) : "", article: "Thread" }[v];
+      const b = el("button", { type: "button", class: "back", "aria-label": "Back" }, icon("back"));
+      b.addEventListener("click", goBack);
+      const root = v === "editions" || v === "search" || v === "saved";
+      bar.replaceChildren(el("div", { class: "top" }, root ? null : b, el(v === "article" ? "p" : "h1", { class: "ttl", text: title })));
+      if (v === "article") bar.append(el("i", { class: "prog" }));
     }
-    navEditions.hidden = route.view !== "feed";
-    readBtn.hidden = route.view !== "article";
-    syncRead();
+    const a = v === "article" && (days[route.date].articles || []).find((x) => x.id === route.id);
+    document.title = a ? a.headline : v === "feed" ? "Daily Briefing" : "Briefing, " + bar.querySelector(".ttl").textContent;
+    const spot = v === "day" ? "editions" : v === "article" ? "" : v;
+    dock.querySelectorAll("a").forEach((l) => {
+      if (l.dataset.view === spot) l.setAttribute("aria-current", "page"); else l.removeAttribute("aria-current");
+    });
   }
-  navUp.addEventListener("click", () => {
-    if (!route || route.view === "feed") toTop();
-    else if (route.view === "home") go("/");
-    else if (route.view === "day") go("/editions");
-    else go(origin === "day" ? "/" + route.date : "/");
-  });
-  navEditions.addEventListener("click", () => go("/editions"));
-  function toTop() {
-    // A smooth scroll and a snapping page fight each other, so the feed jumps.
-    window.scrollTo({ top: 0, behavior: reduced.matches || (route && route.view === "feed") ? "auto" : "smooth" });
-  }
-
-  function syncRead() {
-    if (!route || route.view !== "article") return;
-    const isRead = store.has(route.date, route.id);
-    readBtn.setAttribute("aria-pressed", String(isRead));
-    readBtn.textContent = isRead ? "Read" : "Mark read";
-    const status = app.querySelector(".end .streak");
-    if (status) status.textContent = (isRead ? "Marked as read. " : "") + tally();
-  }
-  readBtn.addEventListener("click", () => {
-    if (!route || route.view !== "article") return;
-    store.set(route.date, route.id, !store.has(route.date, route.id));
-    syncRead();
+  dock.querySelectorAll("a").forEach((l) => {
+    l.prepend(icon(l.dataset.view === "feed" ? "home" : l.dataset.view));
+    l.addEventListener("click", (e) => {
+      // A second tap goes to the top, and from there picks up anything new.
+      if (!route || route.view !== l.dataset.view) return;
+      e.preventDefault();
+      if (window.scrollY > 10) window.scrollTo({ top: 0, behavior: "smooth" });
+      else if (route.view === "feed") rebuild();
+    });
   });
 
-  /* ---------- the feed: one screen per unread article, newest first, without end ---------- */
+  async function rebuild() {
+    fresh.hidden = true;
+    feedKept = null;
+    scrolls["/"] = 0;
+    window.scrollTo(0, 0);
+    await loadIndex(true).catch(() => {});
+    (index && index.days || []).slice(0, 2).forEach((d) => { delete days[d.date]; });
+    await show();
+    window.scrollTo(0, 0);
+  }
+  async function pick(id) {
+    tab = id;
+    feedKept = null;
+    scrolls["/"] = 0;
+    window.scrollTo(0, 0);
+    await show();
+  }
+
+  /* ---------- the timeline ---------- */
 
   // The order a day is read in. Anything published after the morning set comes first, then the
   // lead, then the four sections taken in turn so no two neighbours look alike. The lesson, its
@@ -406,10 +595,16 @@
     const stories = arts.filter((a) => a.kind === "story");
     const first = stories.reduce((t, a) => (a.time < t ? a.time : t), "99:99");
     const late = stories.filter((a) => !a.lead && a.time > first).sort((x, y) => (x.time < y.time ? 1 : x.time > y.time ? -1 : 0));
-    const rest = SECTIONS.map(([id]) => stories.filter((a) => a.section === id && !a.lead && !late.includes(a)));
+    // The turn starts after the lead's own section, so the second post never looks like the first.
+    const lead = stories.find((a) => a.lead);
+    const at = lead ? SECTIONS.findIndex(([id]) => id === lead.section) + 1 : 0;
+    const rest = [...SECTIONS.slice(at), ...SECTIONS.slice(0, at)].map(([id]) => stories.filter((a) => a.section === id && !a.lead && !late.includes(a)));
     const turn = [];
     for (let i = 0; rest.some((r) => r[i]); i += 1) rest.forEach((r) => { if (r[i]) turn.push(r[i]); });
-    const items = [...late, ...stories.filter((a) => a.lead), ...turn].map((a) => ({ type: "article", a }));
+    const items = [
+      ...late.map((a) => ({ type: "article", a, why: "New since the morning" })),
+      ...stories.filter((a) => a.lead).map((a) => ({ type: "article", a, why: "Top story" })),
+      ...turn.map((a) => ({ type: "article", a }))];
     const dive = arts.find((a) => a.kind === "deepdive");
     const plain = arts.find((a) => a.kind === "plain");
     const put = (at, item) => items.splice(Math.min(at, items.length), 0, item);
@@ -419,186 +614,67 @@
     if (dive && dive.quiz && Array.isArray(dive.quiz.options)) put(3, { type: "quiz", a: dive });
     return items;
   }
-
-  // The unread article that follows this one: later in its own day, then earlier in it, then older days.
-  function nextUnread(date, id) {
-    const set = store.all();
-    const open = (day) => sequence(day).filter((it) => it.type === "article" && !set.has(day.date + "/" + it.a.id) && !(day.date === date && it.a.id === id));
-    const day = days[date];
-    if (day) {
-      const seq = sequence(day).filter((it) => it.type === "article");
-      const at = seq.findIndex((it) => it.a.id === id);
-      const after = seq.slice(at + 1).find((it) => !set.has(date + "/" + it.a.id));
-      if (after) return { date, a: after.a };
-      const before = open(day)[0];
-      if (before) return { date, a: before.a };
-    }
-    for (const d of (index.days || [])) {
-      if (d.date === date || !days[d.date]) continue;
-      const hit = open(days[d.date])[0];
-      if (hit) return { date: d.date, a: hit.a };
-    }
-    return null;
+  function inTab(it) {
+    if (tab === "all") return true;
+    if (tab === "lessons") return it.type === "quiz" || (it.type === "article" && it.a.kind !== "story");
+    return it.type === "article" && it.a.kind === "story" && it.a.section === tab;
+  }
+  function draw(day, it) {
+    if (it.type === "quiz") return quizPost(day.date, it.a);
+    if (it.type === "line") return linePost(day);
+    return post(day.date, it.a, { why: it.why });
   }
 
-  function fieldOf(a) { return a.lead ? "on-moss" : a.kind === "story" ? FIELD[a.section] || "" : FIELD[a.kind] || ""; }
-
-  function card(date, a) {
-    const field = fieldOf(a);
-    const m = minutes(a);
-    let main;
-    if (a.kind === "plain") {
-      main = [
-        el("h2", { class: "card-h", text: a.headline }),
-        el("p", { class: "card-dek jargon", text: a.jargon }),
-        el("p", { class: "steps-stmt" }, splitLines(a.stair || a.simple, 4).map((line, i) => {
-          const span = el("span", { text: line + " " });
-          span.style.setProperty("--i", i);
-          return span;
-        }))];
-    } else if (a.kind === "deepdive") {
-      main = [
-        el("h2", { class: "card-h", text: a.headline }),
-        el("p", { class: "card-dek", text: a.dek }),
-        el("ol", { class: "card-steps" }, (a.steps || []).slice(0, 5).map((st) => el("li", { text: st.title })))];
-    } else {
-      const poster = a.lead && a.poster && a.poster.length === 2 ? a.poster : null;
-      const points = Array.isArray(a.keyPoints) ? a.keyPoints.slice(0, 3) : [];
-      const dek = a.dek || teaser(a);
-      const opening = bodyOf(a)[0] || "";
-      main = [
-        poster ? el("h2", { class: "poster fit", "aria-label": a.headline }, poster.map((l) => el("span", { text: l }))) : el("h2", { class: "card-h", text: a.headline }),
-        el("p", { class: "card-dek", text: poster ? a.headline + "." : dek }),
-        a.number && a.number.value ? el("div", { class: "card-num" }, el("p", { class: "total", text: a.number.value }), el("p", { class: "note" }, rich(a.number.caption)))
-          : points.length ? el("ul", { class: "card-points" }, points.map((p) => el("li", null, rich(p))))
-          : poster ? el("p", { class: "card-hook" }, rich(dek))
-          : a.dek && opening ? el("p", { class: "card-hook" }, rich(opening)) : null];
-    }
-    return el("a", { class: "sec card " + field + (a.lead ? " lead-card" : "") + " kind-" + a.kind, href: "#/" + date + "/" + a.id, "data-ink": INK[field], "data-key": date + "/" + a.id },
-      el("div", { class: "card-main" }, main),
-      el("div", { class: "card-foot" },
-        el("span", { class: "small", text: whereOf(a) + ". " + midDate(date) + (a.time ? ", " + a.time : "") + "." }),
-        el("span", { class: "btn", text: "Read, " + m + " min" })));
-  }
-
-  // The lesson's question, answered where it stands.
-  function quizCard(date, a) {
-    const quiz = a.quiz;
-    const more = el("a", { class: "btn", href: "#/" + date + "/" + a.id, text: "Read the lesson", hidden: true });
-    const explain = el("p", { class: "explain", hidden: true }, rich(quiz.explanation));
-    const buttons = quiz.options.map((opt, i) => {
-      const b = el("button", { type: "button", text: opt });
-      b.addEventListener("click", () => {
-        buttons.forEach((other, j) => {
-          other.disabled = true;
-          if (j === quiz.answer) other.dataset.state = "right";
-        });
-        if (i !== quiz.answer) b.dataset.state = "wrong";
-        explain.prepend(el("strong", { text: i === quiz.answer ? "Correct. " : "Not this one. " }));
-        explain.hidden = false;
-        more.hidden = false;
-        answered.add(date, a.id);
-      });
-      return b;
-    });
-    return el("section", { class: "sec card on-surface quiz quiz-card", "data-ink": "dark" },
-      el("div", { class: "card-main" },
-        el("h2", { class: "card-h", text: "Check yourself" }),
-        el("p", { class: "question", text: quiz.question }),
-        el("div", { class: "answers", "data-ui": true }, el("div", { class: "options" }, buttons), explain)),
-      el("div", { class: "card-foot" },
-        el("span", { class: "small", text: "From the lesson, " + a.headline + ". " + midDate(date) + "." }),
-        more));
-  }
-
-  function lineCard(day) {
-    return el("section", { class: "sec card line-card", "data-ink": "light" },
-      el("div", { class: "card-main" },
-        el("h2", { class: "card-h", text: "A line for the room" }),
-        el("blockquote", { text: "“" + day.line.line + "”" })),
-      el("div", { class: "card-foot" },
-        day.line.backup ? el("p", { class: "backup" }, el("strong", { text: "If challenged. " }), rich(day.line.backup)) : null,
-        el("span", { class: "small", text: midDate(day.date) + "." })));
-  }
-
-  // One day's cards: only what is still unread. `state.after` carries the article just left, so
-  // the card that follows it can be marked as the place to land.
-  function dayCards(day, state, heading) {
+  // One day's posts: only what is still unread, with anything already seen moved to the end.
+  function dayPosts(day, heading) {
     const date = day.date;
-    const set = store.all();
-    const total = (day.articles || []).length;
-    const left = unreadCount(date, (day.articles || []).map((a) => a.id));
-    const out = [];
-    sequence(day).forEach((it) => {
-      let node = null;
-      if (it.type === "article") {
-        const key = date + "/" + it.a.id;
-        if (!set.has(key)) node = card(date, it.a);
-        if (key === state.anchor) state.after = true;
-      } else if (it.type === "quiz") {
-        if (!answered.has(date, it.a.id)) node = quizCard(date, it.a);
-      } else if (it.type === "line" && left) {
-        node = lineCard(day);
-      }
-      if (node && state.after) { node.setAttribute("data-resume", ""); state.after = false; }
-      if (node) out.push(node);
-    });
-    if (!out.length) return out;
-    state.cards += out.length;
-    if (heading) {
-      out.unshift(el("header", { class: "card-day", "data-ink": "light" },
-        el("h2", { class: "head", text: longDate(date) }),
-        el("p", { text: left + " of " + total + " still to read." }),
-        el("a", { class: "btn", href: "#/" + date, text: "Open the front page" })));
-    }
-    out.push(plate(dayNumber(date)));
-    return out;
+    const read = store.all();
+    const seen = new Set(keptList("briefing.seen.v1"));
+    const open = sequence(day).filter((it) => inTab(it) && (
+      it.type === "article" ? !read.has(date + "/" + it.a.id)
+        : it.type === "quiz" ? !answered.has(date, it.a.id) : true));
+    if (!open.some((it) => it.type !== "line")) return [];
+    const keyOf = (it) => date + "/" + (it.type === "line" ? "line/line" : it.a.id + (it.type === "quiz" ? "/quiz" : ""));
+    const unseen = open.filter((it) => !seen.has(keyOf(it)));
+    const rest = open.filter((it) => seen.has(keyOf(it)));
+    return [
+      heading ? el("a", { class: "daybreak", href: "#/" + date }, el("b", { text: longDate(date) }), el("span", { text: "See the whole day" })) : null,
+      unseen.map((it) => draw(day, it)),
+      unseen.length && rest.length ? el("p", { class: "daybreak" }, el("b", { text: "Seen earlier, still unread" })) : null,
+      rest.map((it) => draw(day, it))
+    ].flat().filter(Boolean);
   }
 
-  // Unroll enough editions to give the reader something to scroll into.
-  async function fillFeed(anchor) {
-    const list = index.days || [];
-    const set = store.all();
-    let open = 0;
-    let n = 0;
-    while (n < list.length && (n < feedDays || open < 6)) {
-      open += list[n].ids.filter((id) => !set.has(list[n].date + "/" + id)).length;
-      n += 1;
-    }
-    if (anchor) n = Math.max(n, list.findIndex((d) => d.date === anchor.slice(0, 10)) + 1);
-    feedDays = Math.max(1, n);
-    await Promise.all(list.slice(0, feedDays).map((d) => loadDay(d.date).catch(() => null)));
+  function empty(title, text) {
+    return el("div", { class: "empty" }, el("h2", { text: title }), el("p", { text }));
   }
-
   function feedEnd() {
-    const more = feedDays < (index.days || []).length;
-    return el("footer", { class: "foot feed-end", id: "end", "data-ink": "light" },
-      el("div", { class: "top" },
-        el("div", { class: "finish" },
-          el("h2", { class: "head", text: more ? "Older editions" : "All caught up" }),
-          el("p", { text: more ? "Loading the edition before this one." : "Everything published so far has been read. New articles arrive through the day, Singapore time." }),
-          el("a", { class: "btn", href: "#/editions", text: "Every edition" }))),
-      el("div"),
-      el("div", null, el("p", { class: "wordmark fit", text: "Briefing" })));
+    return feedDays < (index.days || []).length
+      ? el("p", { class: "feed-end", text: "Loading older posts" })
+      : el("div", { class: "feed-end" }, empty("All caught up", "New posts arrive through the day, Singapore time."));
   }
 
-  function feed(anchor) {
-    const list = (index.days || []).slice(0, feedDays);
-    const state = { anchor, after: false, cards: 0 };
+  async function feed() {
+    const list = index.days || [];
     const out = [];
-    const today = list[0];
-    if (today && !unreadCount(today.date, today.ids)) {
-      out.push(el("header", { class: "card-day done-day", "data-ink": "light" },
-        el("h1", { class: "head", text: "Today is read" }),
-        el("p", { text: tally() + " Older editions follow." }),
-        el("a", { class: "btn", href: "#/" + today.date, text: "Open today's front page" })));
+    let count = 0;
+    feedDays = 0;
+    while (feedDays < list.length && count < 8) {
+      const d = list[feedDays];
+      const day = await loadDay(d.date).catch(() => null);
+      const nodes = day ? dayPosts(day, feedDays > 0) : [];
+      if (feedDays === 0 && !unreadCount(d.date, d.ids)) {
+        out.push(el("div", { class: "done" }, empty("You're up to date", "Everything from today is read. Earlier posts follow.")));
+      }
+      out.push(...nodes);
+      count += nodes.length;
+      feedDays += 1;
     }
-    list.forEach((d, i) => { if (days[d.date]) out.push(...dayCards(days[d.date], state, i > 0)); });
     out.push(feedEnd());
     return out;
   }
 
-  // Near the end of the feed, the edition before the last one shown is added underneath.
+  // Near the end of the timeline, the edition before the last one shown is added underneath.
   let growing = false;
   async function growFeed() {
     const list = (index && index.days) || [];
@@ -607,33 +683,182 @@
     if (!end || end.getBoundingClientRect().top > window.innerHeight * 2.5) return;
     growing = true;
     const mine = rendering;
+    let ok = false;
     try {
-      const d = list[feedDays];
-      const day = await loadDay(d.date);
-      if (mine !== rendering) return;
-      feedDays += 1;
-      const nodes = dayCards(day, { anchor: null, after: false, cards: 0 }, true);
-      end.before(...nodes);
-      end.replaceWith(feedEnd());
-      fitAll();
-      chapters = [...app.querySelectorAll("[data-ink]")];
-      plates = [...app.querySelectorAll(".plate img")];
-      enter(nodes);
-    } catch (e) { /* offline, or the day is not saved: the feed ends here for now */ }
+      const day = await loadDay(list[feedDays].date);
+      if (mine === rendering) {
+        feedDays += 1;
+        const nodes = dayPosts(day, true);
+        end.before(...nodes);
+        end.replaceWith(feedEnd());
+        sync();
+        if (watcher) nodes.filter((n) => n.matches(".post")).forEach((n) => watcher.observe(n));
+        ok = true;
+      }
+    } catch (e) { end.textContent = "Older posts need a connection."; }
     growing = false;
-    growFeed();
+    if (ok) growFeed();
+  }
+
+  // The unread articles that follow this one: later in its own day, then earlier in it, then older days.
+  function nextUnread(date, id, want) {
+    const read = store.all();
+    const from = (day) => sequence(day).filter((it) => it.type === "article" && !(day.date === date && it.a.id === id) && !read.has(day.date + "/" + it.a.id)).map((it) => ({ date: day.date, a: it.a }));
+    const out = [];
+    if (days[date]) {
+      const order = sequence(days[date]).filter((it) => it.type === "article").map((it) => it.a.id);
+      const at = order.indexOf(id);
+      const mine = from(days[date]);
+      out.push(...mine.filter((x) => order.indexOf(x.a.id) > at), ...mine.filter((x) => order.indexOf(x.a.id) < at));
+    }
+    for (const d of (index.days || [])) {
+      if (out.length >= want) break;
+      if (d.date !== date && days[d.date]) out.push(...from(days[d.date]));
+    }
+    return out.slice(0, want);
+  }
+
+  /* ---------- one article, as a thread ---------- */
+
+  function good(list, ...need) { return (Array.isArray(list) ? list : []).filter((x) => x && need.every((k) => x[k])); }
+
+  // The replies under an article. Each one is short; what is long opens in place.
+  function threadParts(a) {
+    const paras = (v) => lines(v).map((p) => el("p", null, rich(p)));
+    const bullets = (v) => el("ul", { class: "points" }, lines(v).map((p) => el("li", null, rich(p))));
+    const out = [];
+    const add = (title, body, opts) => { if (body && (!Array.isArray(body) || body.length)) out.push({ title, body: [body].flat(), ...(opts || {}) }); };
+    if (a.kind === "story") {
+      if (a.soWhat) add("So what for you", el("p", null, rich(a.soWhat)), { tone: "key" });
+      add("What happened", paras(a.body), { show: 2 });
+      good(a.deeper, "title", "body").forEach((d) => add(d.title, paras(d.body), { show: 1 }));
+      if (a.counter) add("The other side", el("p", null, rich(a.counter)));
+      const t = good(a.timeline, "date", "event");
+      if (t.length) add("How we got here", el("ol", { class: "when-list" }, t.map((x) => el("li", null, el("b", { text: x.date }), el("span", null, rich(x.event))))), { closed: true });
+      if (lines(a.ask).length) add("Questions to ask", bullets(a.ask));
+      if (lines(a.watch).length) add("What to watch", bullets(a.watch), { closed: true });
+      if (a.number && a.number.rows && a.number.rows.length) add("Inside the number", slip(a.number));
+    } else if (a.kind === "deepdive") {
+      good(a.steps, "title", "body").forEach((s) => add(s.title, paras(s.body)));
+      if (a.example && good(a.example.rows, "actor", "text").length) add(a.example.title || "One run, step by step",
+        el("ol", { class: "trace" }, a.example.rows.map((r) => el("li", { "data-state": r.state || null }, el("b", { text: r.actor }), el("span", { text: r.text })))));
+      if (lines(a.forRequirements).length) add("What to put in the requirement", bullets(a.forRequirements), { tone: "key" });
+      const p = good(a.pitfalls, "title", "body");
+      if (p.length) add("Where it goes wrong", el("ul", { class: "points" }, p.map((x) => el("li", null, el("b", { text: x.title + ". " }), rich(x.body)))));
+      if (a.quiz && Array.isArray(a.quiz.options)) add("Check yourself", pollBody(drawing, a));
+      const f = good(a.further, "url").filter((x) => safeUrl(x.url));
+      if (f.length) add("Read further", el("ul", { class: "points" }, f.map((x) => el("li", null,
+        el("a", { href: safeUrl(x.url), target: "_blank", rel: "noopener" }, x.title || x.publisher), x.title && x.publisher ? ", " + x.publisher + ". " : ". ", x.why ? rich(x.why) : null))), { closed: true });
+    } else {
+      if (a.simple) add("In plain words", el("p", null, rich(a.simple)));
+      if (a.analogy) add("Think of it like this", el("p", null, rich(a.analogy)));
+      if (a.jargon) add("How an insider says it", el("p", null, rich(a.jargon)));
+    }
+    const who = good(a.background, "name", "about");
+    if (who.length) add("Who and what", el("dl", { class: "who" }, who.map((b) => el("div", null, el("dt", { text: b.name }),
+      el("dd", null, rich(b.about), b.source && sourceLinks([b.source]).length ? [" ", el("span", { class: "src" }, "From ", sourceLinks([b.source]), ".")] : null)))), { closed: true });
+    return out;
+  }
+  let drawing = "";   // the day of the article being drawn
+  function threadLength(a) {
+    const n = (v) => (Array.isArray(v) ? v.length : v ? 1 : 0);
+    const some = (v) => (n(v) ? 1 : 0);
+    if (a.kind === "story") return some(a.soWhat) + some(a.body) + n(a.deeper) + some(a.counter) + some(a.timeline) + some(a.ask) + some(a.watch) + (a.number && n(a.number.rows) ? 1 : 0) + some(a.background);
+    if (a.kind === "deepdive") return n(a.steps) + some(a.example) + some(a.forRequirements) + some(a.pitfalls) + some(a.quiz) + some(a.further) + some(a.background);
+    return some(a.simple) + some(a.analogy) + some(a.jargon) + some(a.background);
+  }
+
+  function slip(num) {
+    return el("div", null,
+      num.unit ? el("p", { class: "src", text: num.unit }) : null,
+      el("dl", { class: "slip" }, num.rows.map((r) => el("div", null, el("dt", { text: r.label }), el("dd", { text: r.value }))),
+        num.total ? el("div", { class: "sum" }, el("dt", { text: "Total" }), el("dd", { text: num.total })) : null),
+      num.source ? el("p", { class: "src" }, "From ", sourceLinks([num.source]), ".") : null);
+  }
+
+  function reply(part) {
+    const hiddenFrom = part.show || part.body.length;
+    const body = el("div", { class: "reply-body", hidden: !!part.closed }, part.body);
+    const extra = part.body.slice(hiddenFrom);
+    if (extra.length) {
+      extra.forEach((n) => { n.hidden = true; });
+      const more = el("button", { type: "button", class: "more", text: "Show more" });
+      more.addEventListener("click", () => { extra.forEach((n) => { n.hidden = false; }); more.remove(); });
+      body.append(more);
+    }
+    const head = el("button", { type: "button", class: "reply-head", "aria-expanded": String(!part.closed) }, el("span", { text: part.title }), icon("chevron"));
+    head.addEventListener("click", () => {
+      body.hidden = !body.hidden;
+      head.setAttribute("aria-expanded", String(!body.hidden));
+    });
+    return el("section", { class: "reply" + (part.tone ? " is-" + part.tone : "") }, el("h2", null, head), body);
+  }
+
+  function article(day, a) {
+    const date = day.date;
+    drawing = date;
+    const src = good(a.sources, "url").filter((s) => safeUrl(s.url));
+    const dek = a.kind === "plain" ? a.stair : a.dek;
+    const next = nextUnread(date, a.id, 3);
+    const points = a.kind === "story" ? lines(a.keyPoints) : [];
+    return [
+      el("article", { class: "focus", "data-key": date + "/" + a.id },
+        el("header", { class: "who-row" }, avatar(kindOf(a)),
+          el("p", { class: "by" }, el("b", { text: whereOf(a) }), publisher(a) ? el("span", { class: "from", text: publisher(a) }) : null)),
+        el("h1", { text: a.headline }),
+        dek ? el("p", { class: "say" }, rich(dek)) : null,
+        a.number && a.number.value ? numberCard(a.number) : null,
+        points.length ? el("ul", { class: "points" }, points.map((p) => el("li", null, rich(p)))) : null,
+        el("p", { class: "stamp", text: (a.time ? a.time + ", " : "") + longDate(date) + ", " + minutes(a) + " min read" }),
+        actions(date, a, true)),
+      el("div", { class: "replies" }, threadParts(a).map(reply)),
+      src.length ? el("section", { class: "sources" }, el("h2", { text: "Sources" }), src.map((s) =>
+        el("a", { class: "linkcard", href: safeUrl(s.url), target: "_blank", rel: "noopener" }, el("span", { text: s.publisher || "" }), el("b", { text: s.title || s.url })))) : null,
+      el("section", { class: "nextup", id: "end" },
+        el("h2", { text: next.length ? "Next for you" : "All caught up" }),
+        next.map((x) => post(x.date, x.a, { short: true })))
+    ];
+  }
+
+  /* ---------- one day ---------- */
+
+  function dayView(day) {
+    const date = day.date;
+    const ids = (day.articles || []).map((a) => a.id);
+    const list = index.days || [];
+    const at = list.findIndex((d) => d.date === date);
+    const f = FALLS[((dayNumber(date) % 8) + 8) % 8];
+    const step = (label, d) => d ? el("a", { class: "btn", href: "#/" + d.date, text: label }) : null;
+    return [
+      el("header", { class: "profile" },
+        el("img", { class: "banner", src: "pictures/" + f[0] + ".webp", width: 1000, height: f[2], alt: f[1] + ", a colour woodblock print by Katsushika Hokusai" }),
+        el("p", { text: countLine(ids.length, unreadCount(date, ids)) })),
+      sequence(day).map((it) => draw(day, it)),
+      day.terms && day.terms.length ? termList("Terms used this day", day.terms) : null,
+      el("div", { class: "pair" }, step("Older day", list[at + 1]), step("Newer day", list[at - 1]))
+    ];
+  }
+  function termList(title, terms) {
+    return el("section", { class: "terms" }, el("h2", { text: title }), terms.map((t) =>
+      el("details", null, el("summary", null, el("span", { text: t.term }), icon("chevron")), el("p", null, rich(t.meaning)))));
   }
 
   /* ---------- every edition ---------- */
 
-  function footer(extra) {
-    return el("footer", { class: "foot", id: "end", "data-ink": "light" },
-      el("div", { class: "top" }, extra),
-      el("div"),
-      el("div", null,
-        el("p", { class: "wordmark fit", text: "Briefing" }),
+  function editions() {
+    const list = index.days || [];
+    return [
+      el("div", { class: "days" }, list.map((d) => {
+        const u = unreadCount(d.date, d.ids);
+        const f = FALLS[((dayNumber(d.date) % 8) + 8) % 8];
+        return el("a", { class: "day-row" + (u ? "" : " is-read"), href: "#/" + d.date },
+          el("img", { class: "av", src: "pictures/" + f[0] + ".webp", width: 44, height: 44, alt: "", loading: "lazy", decoding: "async" }),
+          el("span", { class: "col" }, el("span", { class: "by" }, el("b", { text: midDate(d.date) }), el("span", { class: "from", text: countLine(d.ids.length, u) })), el("span", { class: "say", text: d.headline })));
+      })),
+      el("section", { class: "about" }, notifyBlock(),
         el("p", { class: "legal", text: "Written from public sources. Each article links to where it came from. Prints: Katsushika Hokusai, A Tour of Waterfalls in Various Provinces, about 1832, The Metropolitan Museum of Art, public domain." }),
-        versionLine()));
+        versionLine())
+    ];
   }
 
   // Which version of the app this phone is running, read from the saved copy.
@@ -647,55 +872,18 @@
     return p;
   }
 
-  // The newest unread articles, for the foot of a first screen.
-  function latest(day) {
-    if (!day) return null;
-    const set = store.all();
-    const rows = (day.articles || [])
-      .map((a, i) => ({ a, i }))
-      .filter(({ a }) => !set.has(day.date + "/" + a.id) && !a.lead)
-      .sort((x, y) => (x.a.time < y.a.time ? 1 : x.a.time > y.a.time ? -1 : x.i - y.i))
-      .slice(0, 3);
-    if (!rows.length) return null;
-    return el("ul", { class: "inside" }, rows.map(({ a }) =>
-      el("li", null, el("a", { href: "#/" + day.date + "/" + a.id }, el("span", { text: (a.time || "") + ", " + whereOf(a) }), el("span", { text: a.headline })))));
-  }
+  /* ---------- saved ---------- */
 
-  function home(todayDay) {
-    const list = index.days || [];
-    const today = list[0];
-    const out = [];
-    if (!today) {
-      return [el("header", { class: "hero", "data-ink": "light" },
-        el("h1", { class: "poster fit" }, el("span", { text: "Daily" }), el("span", { text: "Briefing" })),
-        el("p", { class: "hero-sub", text: "The first edition has not been published yet." }))];
-    }
-    const unread = unreadCount(today.date, today.ids);
-    const poster = today.poster && today.poster.length === 2 ? today.poster : splitLines(today.headline, 2);
-    out.push(el("header", { class: "hero", id: "top", "data-ink": "light" },
-      el("h1", { class: "poster fit", "aria-label": "Daily Briefing: " + poster.join(" ") }, poster.map((l) => el("span", { text: l }))),
-      el("p", { class: "hero-sub", text: today.headline + "." }),
-      el("a", { class: "btn", href: "#/" + today.date, text: "Open today's edition" }),
-      el("div", { class: "hero-foot" },
-        latest(todayDay),
-        el("p", { class: "hero-meta", text: "Daily Briefing, " + longDate(today.date) + ". " + countLine(today.ids.length, unread) + "." }))));
-
-    out.push(el("section", { class: "sec editions", id: "editions", "data-ink": "dark" },
-      el("div", { class: "grid" },
-        el("h2", { class: "head", text: "Every edition" }),
-        el("div", { class: "rows" }, list.map((d) => {
-          const u = unreadCount(d.date, d.ids);
-          return el("a", { class: "day-row", href: "#/" + d.date, "data-read": String(!u) },
-            el("span", { class: "when", text: midDate(d.date) }),
-            el("span", { class: "what", text: d.headline }),
-            el("span", { class: "small", text: countLine(d.ids.length, u) }));
-        })))));
-    out.push(plate(dayNumber(today.date)));
-    out.push(footer([el("div", { class: "finish" },
-      el("h2", { class: "head", text: "How it works" }),
-      el("p", { text: "New articles are added through the day, Singapore time. Anything you have opened stays on this phone and reads without a connection." })),
-      el("div", { class: "cols" }, notifyBlock())]));
-    return out;
+  async function savedView() {
+    const keys = keptList("briefing.saved.v1");
+    const found = await Promise.all(keys.map(async (key) => {
+      const [date, id] = key.split("/");
+      const day = await loadDay(date).catch(() => null);
+      const a = day && (day.articles || []).find((x) => x.id === id);
+      return a ? post(date, a) : null;
+    }));
+    const posts = found.filter(Boolean);
+    return posts.length ? posts : [empty("Nothing saved yet", "Tap the bookmark on any post to keep it here.")];
   }
 
   /* ---------- notifications from the app itself ---------- */
@@ -767,471 +955,9 @@
     return box;
   }
 
-  /* ---------- the front page for one day ---------- */
-
-  function rowMeta(date, a) {
-    const read = store.has(date, a.id);
-    const m = minutes(a);
-    return (a.time || "") + (m > 1 ? ", " + m + " min" : "") + (read ? ", read" : "");
-  }
-  function link(date, a, cls, ...kids) {
-    return el("a", { class: "row " + (cls || ""), href: "#/" + date + "/" + a.id, "data-read": String(store.has(date, a.id)) }, kids);
-  }
-
-  function numberBlock(num, title, href) {
-    const dots = "·".repeat(80);
-    const slip = num.rows && num.rows.length ? el("div", { class: "slip", "data-ui": true },
-      num.unit ? el("p", { class: "unit", text: num.unit }) : null,
-      el("ul", null,
-        num.rows.map((r) => el("li", null, el("span", { text: r.label }), el("span", { class: "dots", "aria-hidden": "true", text: dots }), el("span", { text: r.value }))),
-        num.total ? el("li", { class: "sum" }, el("span", { text: "Total" }), el("span", { class: "dots", "aria-hidden": "true", text: dots }), el("span", { text: num.total })) : null)) : null;
-    const total = el("p", { class: "total", text: num.value });
-    return el("div", { class: "split" },
-      el("div", { class: "left" },
-        title ? el("h2", { class: "head", text: title }) : null,
-        el("p", { class: "note" }, rich(num.caption)),
-        href ? el("a", { class: "total-link", href, "aria-label": num.value + ". Read the article" }, total) : total,
-        num.source ? el("p", { class: "caption" }, "From ", sourceLinks([num.source]), ".") : null),
-      slip);
-  }
-
-  function front(day) {
-    const date = day.date;
-    const arts = day.articles || [];
-    const lead = arts.find((a) => a.lead) || arts[0];
-    const unread = unreadCount(date, arts.map((a) => a.id));
-    const poster = lead.poster && lead.poster.length === 2 ? lead.poster : splitLines(lead.headline, 2);
-    const out = [];
-
-    out.push(el("header", { class: "hero", id: "top", "data-ink": "light" },
-      el("h1", { class: "poster fit", "aria-label": poster.join(" ") }, poster.map((l) => el("span", { text: l }))),
-      el("p", { class: "hero-sub", text: lead.headline + "." }),
-      el("a", { class: "btn", href: "#/" + date + "/" + lead.id, text: store.has(date, lead.id) ? "Read the top story again" : "Read the top story" }),
-      el("div", { class: "hero-foot" },
-        latest(day),
-        el("p", { class: "hero-meta", text: longDate(date) + ". " + countLine(arts.length, unread) + "." }))));
-
-    const by = (id) => arts.filter((a) => a.kind === "story" && a.section === id).sort((x, y) => (x.time < y.time ? 1 : x.time > y.time ? -1 : 0));
-    const n = dayNumber(date);
-
-    const agents = by("agents");
-    if (agents.length) {
-      out.push(el("section", { class: "sec lineup", id: "agents", "data-ink": "dark" },
-        el("h2", { class: "head", text: SECTION_NAME.agents }),
-        agents.map((a) => link(date, a, "",
-          el("h3", { class: "title", text: a.headline }),
-          el("p", { class: "side small", text: rowMeta(date, a) }),
-          el("p", { class: "text", text: teaser(a) })))));
-    }
-
-    const tech = by("techniques");
-    if (tech.length) {
-      out.push(el("section", { class: "sec on-night poster-list", id: "techniques", "data-ink": "light" },
-        el("h2", { class: "head", text: SECTION_NAME.techniques }),
-        tech.map((a) => link(date, a, "",
-          el("h3", { class: "name", text: a.headline }),
-          el("div", { class: "desc" }, el("p", { class: "small", text: rowMeta(date, a) }), el("p", { class: "tease", text: teaser(a) }))))));
-    }
-    out.push(plate(n));
-
-    const lessons = arts.filter((a) => a.kind === "deepdive" || a.kind === "plain");
-    if (lessons.length) {
-      out.push(el("section", { class: "sec ended lesson", id: "lesson", "data-ink": "dark" },
-        el("div", { class: "grid" },
-          el("h2", { class: "head", text: "Today's lesson" }),
-          el("div", { class: "rows" }, lessons.map((a) => link(date, a, "",
-            el("div", { class: "ends" }, el("h3", { class: "title", text: a.headline }), el("span", { class: "small", text: KIND_NAME[a.kind] + ", " + rowMeta(date, a) })),
-            el("div", { class: "rt" }, el("p", { text: teaser(a) }))))))));
-    }
-
-    const field = by("field");
-    if (field.length) {
-      out.push(el("section", { class: "sec on-surface ended", id: "field", "data-ink": "dark" },
-        el("div", { class: "grid" },
-          el("h2", { class: "head", text: SECTION_NAME.field }),
-          el("div", { class: "rows" }, field.map((a) => link(date, a, "",
-            el("div", { class: "ends" }, el("h3", { class: "title", text: a.headline }), el("span", { class: "small", text: rowMeta(date, a) })),
-            el("div", { class: "rt" }, el("p", { text: teaser(a) }))))))));
-    }
-
-    const market = by("market");
-    if (market.length) {
-      const withNum = market.find((a) => a.number && a.number.value);
-      out.push(el("section", { class: "sec on-moss figure", id: "market", "data-ink": "light" },
-        withNum ? numberBlock(withNum.number, SECTION_NAME.market, "#/" + date + "/" + withNum.id) : el("h2", { class: "head", text: SECTION_NAME.market }),
-        el("div", { class: "market-rows" }, market.map((a) => link(date, a, "",
-          el("h3", { class: "title", text: a.headline }),
-          el("p", { class: "small", text: rowMeta(date, a) }),
-          el("p", { class: "tease", text: teaser(a) }))))));
-    }
-
-    if (day.line && day.line.line) {
-      out.push(el("section", { class: "room", id: "room", "data-ink": "light" },
-        el("div", { class: "quote" },
-          el("h2", { class: "head", text: "A line for the room" }),
-          el("blockquote", { text: "“" + day.line.line + "”" })),
-        day.line.backup ? el("div", { class: "who" }, el("p", null, el("strong", { text: "If challenged" }), rich(day.line.backup))) : null));
-    }
-
-    if (day.terms && day.terms.length) {
-      out.push(el("section", { class: "sec terms", id: "glossary", "data-ink": "dark" },
-        el("div", { class: "grid" },
-          el("h2", { class: "head", text: "Terms used today" }),
-          el("div", { class: "list" }, day.terms.map((g) => el("details", null, el("summary", { text: g.term }), el("p", null, rich(g.meaning))))))));
-    }
-
-    const list = index.days || [];
-    const at = list.findIndex((d) => d.date === date);
-    const step = (label, d) => d ? el("a", { class: "btn", href: "#/" + d.date, text: label }) : null;
-    out.push(footer(el("div", { class: "finish" },
-      el("h2", { class: "head", text: unread ? unread + " left to read" : "All read" }),
-      el("div", { class: "pair" }, step("Older edition", list[at + 1]), step("Newer edition", list[at - 1]), el("a", { class: "btn", href: "#/editions", text: "All editions" })))));
-    return out;
-  }
-
-  /* ---------- one article ---------- */
-
-  function quizBlock(quiz) {
-    const explain = el("p", { class: "explain", hidden: true }, rich(quiz.explanation));
-    const buttons = quiz.options.map((opt, i) => {
-      const b = el("button", { type: "button", text: opt });
-      b.addEventListener("click", () => {
-        buttons.forEach((other, j) => {
-          other.disabled = true;
-          if (j === quiz.answer) other.dataset.state = "right";
-        });
-        if (i !== quiz.answer) b.dataset.state = "wrong";
-        explain.hidden = false;
-        explain.prepend(el("strong", { text: i === quiz.answer ? "Correct. " : "Not this one. " }));
-      });
-      return b;
-    });
-    return el("section", { class: "sec on-surface quiz", id: "quiz", "data-ink": "dark" },
-      el("div", { class: "grid" },
-        el("h2", { class: "head", text: "Check yourself" }),
-        el("p", { class: "question", text: quiz.question }),
-        el("div", { class: "answers", "data-ui": true }, el("div", { class: "options" }, buttons), explain)));
-  }
-
-  function backgroundBlock(a) {
-    const list = (Array.isArray(a.background) ? a.background : []).filter((b) => b && b.name && b.about);
-    if (!list.length) return null;
-    return el("section", { class: "sec on-night background", id: "background", "data-ink": "light" },
-      el("div", { class: "grid" },
-        el("h2", { class: "head", text: "Background" }),
-        el("dl", { class: "bg-list" }, list.map((b) =>
-          el("div", null, el("dt", { class: "title", text: b.name }),
-            el("dd", null, rich(b.about), b.source && sourceLinks([b.source]).length ? [" ", el("span", { class: "src" }, "From ", sourceLinks([b.source]), ".")] : null))))));
-  }
-
-  function article(day, a) {
-    const date = day.date;
-    const arts = day.articles || [];
-    const field = a.kind === "story" ? FIELD[a.section] || "" : FIELD[a.kind] || "";
-    const ink = INK[field];
-    const out = [];
-    const meta = whereOf(a) + ". " + longDate(date) + (a.time ? ", " + a.time : "") + ". A " + minutes(a) + " minute read.";
-
-    const paras = bodyOf(a);
-    const story = a.kind === "story";
-    out.push(el("header", { class: "sec art-head " + (story ? "" : "solo " + field), id: "top", "data-ink": story ? "dark" : ink },
-      el("div", { class: "grid" },
-        el("h1", { class: "art-h1", text: a.headline }),
-        a.kind === "plain" ? el("p", { class: "dek jargon", text: a.jargon }) : a.dek ? el("p", { class: "dek", text: a.dek }) : null,
-        el("p", { class: "small meta", text: meta }),
-        story && lines(a.keyPoints).length ? el("ul", { class: "brief", "aria-label": "In brief" }, lines(a.keyPoints).map((p) => el("li", null, rich(p)))) : null,
-        story ? el("div", { class: "body" }, paras.map((p, i) => i === paras.length - 1 ? withSources(p, a.sources) : el("p", null, rich(p)))) : null)));
-
-    if (story) {
-      // Depth, for the reader who wants more than what happened: the mechanics, the history, the doubt.
-      const deeper = (Array.isArray(a.deeper) ? a.deeper : []).filter((d) => d && d.title && d.body);
-      if (deeper.length) {
-        out.push(el("section", { class: "sec on-surface deeper", id: "deeper", "data-ink": "dark" },
-          el("div", { class: "grid" },
-            el("h2", { class: "head", text: "Go deeper" }),
-            el("div", { class: "parts" }, deeper.map((d) => el("div", { class: "part" },
-              el("h3", { class: "title", text: d.title }),
-              lines(d.body).map((p) => el("p", null, rich(p)))))))));
-      }
-      const timeline = (Array.isArray(a.timeline) ? a.timeline : []).filter((t) => t && t.date && t.event);
-      if (timeline.length) {
-        out.push(el("section", { class: "sec history", id: "history", "data-ink": "dark" },
-          el("div", { class: "grid" },
-            el("h2", { class: "head", text: "How we got here" }),
-            el("ol", { class: "when-list", "data-ui": true }, timeline.map((t) =>
-              el("li", null, el("span", { class: "who", text: t.date }), el("span", null, rich(t.event))))))));
-      }
-      out.push(backgroundBlock(a));
-      if (a.counter) {
-        out.push(el("section", { class: "sec on-moss matters other", id: "other", "data-ink": "light" },
-          el("div", { class: "grid" }, el("h2", { class: "head", text: "The other side" }), el("p", null, rich(a.counter)))));
-      }
-      if (a.soWhat) {
-        const list = (title, items) => items.length ? el("div", { class: "reqs" },
-          el("h3", { class: "title", text: title }),
-          el("ul", null, items.map((r) => el("li", null, rich(r))))) : null;
-        out.push(el("section", { class: "sec on-surface matters", id: "matters", "data-ink": "dark" },
-          el("div", { class: "grid" }, el("h2", { class: "head", text: "So what" }), el("p", null, rich(a.soWhat))),
-          list("Questions to ask", lines(a.ask)),
-          list("What to watch", lines(a.watch))));
-      }
-      if (a.number && a.number.value) {
-        out.push(el("section", { class: "sec on-moss figure", id: "number", "data-ink": "light" }, numberBlock(a.number, "The number")));
-      }
-    } else if (a.kind === "deepdive") {
-      out.push(el("section", { class: "sec dive", id: "steps", "data-ink": "dark" },
-        el("h2", { class: "head", text: "Step by step" }),
-        el("ol", { class: "bar", "data-ui": true }, (a.steps || []).map((st) =>
-          el("li", null, el("h3", { class: "title", text: st.title }), el("p", null, rich(st.body))))),
-        a.example && a.example.rows && a.example.rows.length ? el("div", { class: "run" },
-          el("h3", { class: "title", text: a.example.title || "One run, step by step" }),
-          el("ol", { class: "trace", "data-ui": true }, a.example.rows.map((r) =>
-            el("li", { "data-state": r.state || null }, el("span", { class: "who", text: r.actor }), el("span", { text: r.text }))))) : null,
-        a.forRequirements && a.forRequirements.length ? el("div", { class: "reqs" },
-          el("h3", { class: "title", text: "What to put in the requirement" }),
-          el("ul", null, a.forRequirements.map((r) => el("li", null, rich(r))))) : null,
-        pitfalls(a),
-        further(a),
-        sourceLinks(a.sources).length ? el("p", { class: "small" }, "From ", sourceLinks(a.sources), ".") : null));
-      if (a.quiz && Array.isArray(a.quiz.options)) out.push(quizBlock(a.quiz));
-    } else if (a.kind === "plain") {
-      const wide = matchMedia("(min-width: 900px)").matches;
-      out.push(el("section", { class: "sec on-night stair", id: "plain", "data-ink": "light" },
-        el("h2", { class: "head", text: "Say it simply" }),
-        el("p", { class: "steps-stmt" }, splitLines(a.stair || a.simple, wide ? 3 : 4).map((line, i) => {
-          const span = el("span", { text: line + " " });
-          span.style.setProperty("--i", i);
-          return span;
-        })),
-        el("div", { class: "after" },
-          a.stair && a.simple ? el("p", { class: "more" }, rich(a.simple)) : null,
-          a.analogy ? el("p", { class: "more" }, rich(a.analogy)) : null)));
-    }
-
-    if (!story) out.push(backgroundBlock(a));
-    out.push(plate(dayNumber(date) + 2 + arts.indexOf(a)));
-
-    // Reaching the end marks the article read, and the next unread one is already waiting there.
-    const up = nextUnread(date, a.id);
-    let upNext = null;
-    if (up) {
-      upNext = el("a", { class: "upnext", href: "#/" + up.date + "/" + up.a.id },
-        el("span", { class: "head", text: up.a.headline }),
-        el("span", { class: "tease", text: teaser(up.a) }),
-        el("span", { class: "small", text: whereOf(up.a) + (up.date !== date ? ". " + midDate(up.date) : "") + "." }),
-        el("span", { class: "btn", text: "Keep reading, " + minutes(up.a) + " min" }));
-      upNext.addEventListener("click", () => store.set(date, a.id, true));
-    }
-    out.push(el("footer", { class: "foot end", id: "end", "data-ink": "light" },
-      el("div", { class: "top" },
-        el("div", { class: "finish" },
-          el("h2", { class: up ? "title" : "head", text: up ? "Up next" : "All caught up" }),
-          upNext,
-          el("p", { class: "streak", role: "status" })),
-        el("div", { class: "cols" },
-          el("div", null,
-            el("h3", { text: "Or go back" }),
-            el("a", { class: "next", href: "#/" }, el("span", { class: "what", text: "The feed" })),
-            el("a", { class: "next", href: "#/" + date }, el("span", { class: "what", text: "Front page, " + midDate(date) })),
-            el("a", { class: "next", href: "#/editions" }, el("span", { class: "what", text: "All editions" }))))),
-      el("div"),
-      el("div", null, el("p", { class: "wordmark fit", text: "Briefing" }))));
-    return out;
-  }
-
-  function lines(v) { return (Array.isArray(v) ? v : v ? [v] : []).filter((x) => typeof x === "string" && x.trim()); }
-
-  function pitfalls(a) {
-    const list = (Array.isArray(a.pitfalls) ? a.pitfalls : []).filter((p) => p && p.title && p.body);
-    if (!list.length) return null;
-    return el("div", { class: "reqs pits" },
-      el("h3", { class: "title", text: "Where it goes wrong" }),
-      el("ul", null, list.map((p) => el("li", null, el("strong", { text: p.title + ". " }), rich(p.body)))));
-  }
-  function further(a) {
-    const list = (Array.isArray(a.further) ? a.further : []).filter((f) => f && safeUrl(f.url) && (f.title || f.publisher));
-    if (!list.length) return null;
-    return el("div", { class: "reqs more-reading" },
-      el("h3", { class: "title", text: "Read further" }),
-      el("ul", null, list.map((f) => el("li", null,
-        el("a", { href: safeUrl(f.url), target: "_blank", rel: "noopener" }, f.title || f.publisher),
-        f.title && f.publisher ? ", " + f.publisher + ". " : ". ",
-        f.why ? rich(f.why) : null))));
-  }
-
-  /* ---------- type fitted to the measure ---------- */
-
-  function fitAll() {
-    app.querySelectorAll(".fit").forEach((node) => {
-      const box = node.parentElement;
-      const style = getComputedStyle(box);
-      const avail = box.clientWidth - parseFloat(style.paddingLeft) - parseFloat(style.paddingRight);
-      const lines = node.children.length ? [...node.children] : [node];
-      node.style.fontSize = "100px";
-      lines.forEach((p) => { p.style.width = "max-content"; });
-      const widest = Math.max(...lines.map((p) => p.getBoundingClientRect().width));
-      lines.forEach((p) => { p.style.width = ""; });
-      let size = (100 * avail) / Math.max(1, widest);
-      if (node.classList.contains("poster")) {
-        const share = window.innerWidth >= 900 ? 0.42 : 0.5;
-        size = Math.min(size, (window.innerHeight * share) / (lines.length * 0.86), 260);
-      } else {
-        size *= 0.995;
-      }
-      node.style.fontSize = Math.floor(size) + "px";
-    });
-  }
-
-  /* ---------- the progress bar and the bar's colour ---------- */
-
-  let dockOn = null;
-  let chapters = [];
-  let segs = [];
-  let plates = [];
-  let ticking = false;
-
-  function buildBar() {
-    dockOn = null;
-    chapters = [...app.querySelectorAll("[data-ink]")];
-    plates = [...app.querySelectorAll(".plate img")];
-    const barDay = route.view === "day" ? route.date : route.view === "feed" && (index.days || [])[0] ? index.days[0].date : null;
-    if (barDay && days[barDay]) {
-      // One segment per article, filled once it has been read. The feed shows today's.
-      const arts = days[barDay].articles || [];
-      segs = [];
-      paydown.replaceChildren(...arts.map((a) => {
-        const i = el("i");
-        i.style.setProperty("--read", store.has(barDay, a.id) ? 1 : 0);
-        return i;
-      }));
-      paydown.hidden = false;
-    } else if (route.view === "article") {
-      segs = [app];
-      paydown.replaceChildren(el("i"));
-      paydown.hidden = false;
-    } else {
-      segs = [];
-      paydown.replaceChildren();
-      paydown.hidden = true;
-    }
-    paintBar();
-  }
-
-  function paintBar() {
-    ticking = false;
-    stage(false);
-    const doc = document.documentElement;
-    const total = Math.max(1, doc.scrollHeight - window.innerHeight);
-    const done = Math.min(1, Math.max(0, window.scrollY / total));
-    if (route && route.view === "article" && paydown.firstElementChild) {
-      paydown.firstElementChild.style.setProperty("--read", done.toFixed(3));
-    }
-    paydown.setAttribute("aria-valuenow", String(Math.round(done * 100)));
-    if (route && route.view === "article" && scrolled && !store.has(route.date, route.id)) {
-      const end = document.getElementById("end");
-      if (end && end.getBoundingClientRect().top < window.innerHeight * 0.8) {
-        store.set(route.date, route.id, true);
-        syncRead();
-      }
-    }
-    if (route && route.view === "feed") growFeed();
-    let ink = "dark";
-    let under = chapters[0];
-    chapters.forEach((c) => {
-      const r = c.getBoundingClientRect();
-      if (r.top <= 50 && r.bottom > 50) { ink = c.dataset.ink; under = c; }
-    });
-    if (paydown.dataset.ink !== ink) paydown.dataset.ink = ink;
-    // The bar takes the ground and ink of the chapter beneath it, changing exactly at the edge.
-    if (under && under !== dockOn) {
-      dockOn = under;
-      let cs = getComputedStyle(under);
-      if (/rgba\(0, 0, 0, 0\)|transparent/.test(cs.backgroundColor) && under.firstElementChild) cs = getComputedStyle(under.firstElementChild);
-      dock.style.backgroundColor = cs.backgroundColor;
-      dock.style.color = cs.color;
-    }
-    // The prints drift a little against the scroll.
-    if (!reduced.matches) {
-      const H = window.innerHeight;
-      plates.forEach((img) => {
-        const r = img.parentElement.getBoundingClientRect();
-        if (r.bottom < -50 || r.top > H + 50) return;
-        const t = Math.min(1, Math.max(0, (H - r.top) / (H + r.height)));
-        img.style.transform = "scale(1.14) translateY(" + ((t - 0.5) * -9).toFixed(2) + "%)";
-      });
-    }
-  }
-
-  window.addEventListener("scroll", () => {
-    if (window.scrollY > 40) scrolled = true;
-    if (!ticking) { ticking = true; requestAnimationFrame(paintBar); }
-  }, { passive: true });
-  window.addEventListener("resize", () => { fitAll(); paintBar(); });
-  if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => { fitAll(); paintBar(); });
-
-  /* ---------- entrances ---------- */
-
-  // Each part waits just below the fold, hidden only while it is about to be scrolled into view,
-  // then rises as it crosses the line. Nothing far down the page is ever hidden.
-  let parts = [];
-  const PARTS = ".card-h, .card-dek, .card-hook, .card-points li, .card-steps li, .card-num, .card-foot, .card-day p, .card-day .btn, .backup, .brief li, .part, .when-list li, .upnext, .poster span, .hero-sub, .hero .btn, .hero-meta, .art-h1, .dek, .meta, .head, .body, .row, .day-row, .bar li, .run .title, .trace li, .reqs .title, .reqs li, .note, .total, .caption, .slip, .steps-stmt span, .more, blockquote, .who p, .question, .options button, details, figcaption, .matters p, .bg-list > div, .done, .next, .pair .btn, .wordmark";
-
-  function stage(first) {
-    if (!parts.length) return;
-    const H = window.innerHeight;
-    parts.forEach((p) => {
-      if (p.state === "done") return;
-      const top = p.node.getBoundingClientRect().top;
-      if (p.state === "idle") {
-        if ((first && top < H * 0.94) || (top >= H && top < H * 1.35)) {
-          p.node.classList.add("rise");
-          p.state = "armed";
-        } else if (top < H) {
-          p.state = "done";
-        }
-      } else if (top < H * 0.94 && !first) {
-        p.node.classList.add("in");
-        p.state = "done";
-      } else if (top > H * 1.7) {
-        p.node.classList.remove("rise");
-        p.state = "idle";
-      }
-    });
-  }
-
-  function enter(nodes) {
-    if (reduced.matches) return;
-    nodes.forEach((root) => {
-      const chapters = root.matches && root.matches("[data-ink]") ? [root] : [...root.querySelectorAll("[data-ink]")];
-      chapters.forEach((chapter) => {
-        let within = 0;
-        chapter.querySelectorAll(PARTS).forEach((node) => {
-          node.style.setProperty("--d", Math.min(within++, 5));
-          parts.push({ node, state: "idle" });
-        });
-      });
-    });
-  }
-
-  function entrances() {
-    parts = [];
-    if (reduced.matches) return;
-    document.documentElement.classList.add("motion");
-    enter([app]);
-    stage(true);
-    requestAnimationFrame(() => requestAnimationFrame(() => stage(false)));
-  }
-
   /* ---------- search across every edition ---------- */
 
-  function closeSheet() { if (sheet.open) sheet.close(); }
-  function openSheet(title, body) {
-    sheetTitle.textContent = title;
-    sheetBody.replaceChildren(...[body].flat());
-    if (!sheet.open) sheet.showModal();
-    sheet.scrollTop = 0;
-  }
-
+  let lastSearch = "";
   let corpus = null;
   let corpusFor = 0;
   async function loadCorpus() {
@@ -1242,7 +968,7 @@
     const docs = [];
     loaded.filter(Boolean).forEach((day) => (day.articles || []).forEach((a) => {
       docs.push({
-        date: day.date, id: a.id, where: whereOf(a), title: a.headline,
+        date: day.date, id: a.id, kind: kindOf(a), where: whereOf(a), title: a.headline,
         text: [a.dek, bodyOf(a), a.soWhat, (a.steps || []).map((s) => s.title + ". " + s.body), a.forRequirements,
           ((a.example || {}).rows || []).map((r) => r.text), a.jargon, a.stair, a.simple, a.analogy, (a.background || []).map((b) => b.name + ". " + b.about),
           a.keyPoints, (a.deeper || []).map((d) => [d.title + ".", d.body]), (a.timeline || []).map((t) => t.date + ": " + t.event), a.counter, a.ask, a.watch,
@@ -1270,47 +996,83 @@
     return frag;
   }
 
-  function showSearch() {
+  async function searchView() {
     const input = el("input", { type: "search", id: "q", placeholder: "Search every edition", autocomplete: "off", enterkeyhint: "search", "aria-label": "Search every edition" });
-    const status = el("p", { class: "small", role: "status", text: "Type a word, a company or a term." });
-    const list = el("ul", { class: "hits" });
+    input.value = lastSearch;
+    const status = el("p", { class: "status", role: "status" });
+    const list = el("div", { class: "hits" });
     let run = 0;
+
+    // With nothing typed: the words worth knowing from the last few days.
+    const recent = await Promise.all((index.days || []).slice(0, 4).map((d) => loadDay(d.date).catch(() => null)));
+    const met = new Set();
+    const terms = recent.filter(Boolean).flatMap((d) => d.terms || []).filter((t) => {
+      const k = t.term.toLowerCase();
+      if (met.has(k)) return false;
+      met.add(k);
+      return true;
+    }).slice(0, 14);
+    const idle = terms.length ? termList("Words to know this week", terms) : null;
+
     async function search() {
-      const terms = input.value.toLowerCase().split(/\s+/).filter((t) => t.length > 1);
+      lastSearch = input.value;
+      const words = input.value.toLowerCase().split(/\s+/).filter((t) => t.length > 1);
       const mine = ++run;
-      if (!terms.length) { list.replaceChildren(); status.textContent = "Type a word, a company or a term."; return; }
+      if (!words.length) { list.replaceChildren(...(idle ? [idle] : [])); status.textContent = ""; return; }
       const docs = await loadCorpus();
       if (mine !== run) return;
       const hits = docs
         .map((d) => {
           const title = d.title.toLowerCase();
           const body = d.text.toLowerCase();
-          if (!terms.every((t) => title.includes(t) || body.includes(t))) return null;
-          return { d, score: terms.filter((t) => title.includes(t)).length };
+          if (!words.every((t) => title.includes(t) || body.includes(t))) return null;
+          return { d, score: words.filter((t) => title.includes(t)).length };
         })
         .filter(Boolean)
         .sort((a, b) => b.score - a.score || (a.d.date < b.d.date ? 1 : -1))
         .slice(0, 40);
       status.textContent = hits.length ? hits.length + (hits.length === 1 ? " result" : " results") : "Nothing found for that. Try one word.";
-      list.replaceChildren(...hits.map(({ d }) => {
-        const b = el("button", { type: "button" },
-          el("span", { class: "small", text: shortDate(d.date) + ", " + d.where + (store.has(d.date, d.id) ? ", read" : "") }),
-          el("span", { class: "what", text: d.title }),
-          el("span", { class: "snip" }, snippet(d, terms)));
-        b.addEventListener("click", () => go("/" + d.date + "/" + d.id));
-        return el("li", null, b);
-      }));
+      list.replaceChildren(...hits.map(({ d }) => el("article", { class: "post", "data-key": d.date + "/" + d.id },
+        avatar(d.kind),
+        el("div", { class: "col" },
+          el("p", { class: "by" }, el("b", { text: d.where }), el("span", { class: "when", text: shortDate(d.date) })),
+          el("h2", null, el("a", { class: "open", href: "#/" + d.date + "/" + d.id, text: d.title })),
+          el("p", { class: "say" }, snippet(d, words))))));
+      sync();
     }
     input.addEventListener("input", search);
-    openSheet("Search", [input, status, list]);
-    input.focus();
+    await search();
+    return [el("div", { class: "searchbox" }, icon("search"), input), status, list];
   }
-  navSearch.addEventListener("click", showSearch);
-  document.getElementById("sheetClose").addEventListener("click", closeSheet);
+
+  /* ---------- scrolling ---------- */
+
+  let ticking = false;
+  function onScroll() {
+    ticking = false;
+    if (!route) return;
+    if (route.view === "feed") growFeed();
+    if (route.view !== "article") return;
+    const end = document.getElementById("end");
+    if (!end) return;
+    const top = end.getBoundingClientRect().top;
+    const prog = bar.querySelector(".prog");
+    const span = Math.max(1, top + window.scrollY - window.innerHeight);
+    if (prog) prog.style.transform = "scaleX(" + Math.min(1, Math.max(0, window.scrollY / span)).toFixed(3) + ")";
+    // Reaching the end marks the article read.
+    if (scrolled && top < window.innerHeight * 0.85 && !store.has(route.date, route.id)) {
+      store.set(route.date, route.id, true);
+      sync();
+    }
+  }
+  window.addEventListener("scroll", () => {
+    if (window.scrollY > 40) scrolled = true;
+    if (!ticking) { ticking = true; requestAnimationFrame(onScroll); }
+  }, { passive: true });
 
   /* ---------- keeping up with new articles ---------- */
 
-  // Coming back to the app picks up anything published since, without disturbing an article being read.
+  // Coming back to the app picks up anything published since, without moving the page under a thumb.
   async function checkForNew() {
     try {
       const before = JSON.stringify(index);
@@ -1318,18 +1080,19 @@
       if (JSON.stringify(index) === before) return;
       corpus = null;
       (index.days || []).slice(0, 2).forEach((d) => { delete days[d.date]; });
-      if (!route || route.view === "article") return;
-      // Deep in the feed, offer the new articles instead of pulling the page out from under a thumb.
-      if (route.view === "feed" && window.scrollY > window.innerHeight * 0.5) fresh.hidden = false;
-      else show();
+      if (!route) return;
+      if (route.view === "feed" && window.scrollY < 200) rebuild();
+      else if (route.view === "editions") show();
+      else fresh.hidden = false;
     } catch (e) { /* offline: keep what is on screen */ }
   }
-  fresh.addEventListener("click", async () => {
-    document.documentElement.classList.remove("snap");
-    window.scrollTo(0, 0);
+  fresh.addEventListener("click", () => {
+    fresh.hidden = true;
+    tab = "all";
+    if (route && route.view === "feed") { rebuild(); return; }
+    feedKept = null;
     scrolls["/"] = 0;
-    await show();
-    window.scrollTo(0, 0);
+    go("/");
   });
 
   if ("scrollRestoration" in history) history.scrollRestoration = "manual";

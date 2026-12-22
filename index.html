@@ -5,7 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Daily Briefing</title>
 <meta name="description" content="A daily briefing on AI, agents and consumer credit in Asia.">
-<meta name="theme-color" content="#3f5a2a">
+<meta name="theme-color" content="#3f5a2a" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0b0d09" media="(prefers-color-scheme: dark)">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
@@ -13,33 +14,21 @@
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
-<link rel="preload" href="fonts/barlow-condensed-700.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="fonts/barlow-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<div class="paydown" id="paydown" role="progressbar" aria-label="Reading progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"></div>
-<nav class="dock" id="dock" aria-label="Move around the briefing">
-  <button type="button" id="navUp">Daily Briefing</button>
-  <button type="button" id="navEditions" hidden>Editions</button>
-  <button type="button" id="navSearch">Search</button>
-  <button type="button" id="readToggle" aria-pressed="false" hidden>Mark read</button>
-</nav>
-<button type="button" class="fresh" id="fresh" hidden>New articles. Show them</button>
+<div class="status-strip" aria-hidden="true"></div>
+<header id="bar"><div class="top"><h1>Briefing</h1></div></header>
+<button type="button" class="fresh" id="fresh" hidden>New posts</button>
 <p class="notice" id="notice" role="status" hidden></p>
-<main id="app">
-  <header class="hero">
-    <h1 class="poster"><span>Daily</span><span>Briefing</span></h1>
-    <p class="hero-sub">Loading today's edition.</p>
-  </header>
-</main>
-<dialog class="sheet" id="sheet" aria-labelledby="sheetTitle">
-  <div class="sheet-top">
-    <h2 class="head" id="sheetTitle">Sections</h2>
-    <button type="button" class="btn" id="sheetClose">Close</button>
-  </div>
-  <div id="sheetBody"></div>
-</dialog>
+<main id="app"></main>
+<p class="toast" id="toast" role="status" hidden></p>
+<nav class="dock" id="dock" aria-label="Main">
+  <a href="#/" data-view="feed">Home</a>
+  <a href="#/search" data-view="search">Search</a>
+  <a href="#/saved" data-view="saved">Saved</a>
+  <a href="#/editions" data-view="editions">Editions</a>
+</nav>
 <noscript><p class="notice">The briefing needs JavaScript to load each day's edition.</p></noscript>
 <script src="app.js" defer></script>
 </body>
