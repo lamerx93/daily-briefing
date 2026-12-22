@@ -5,6 +5,7 @@
        #/                    the timeline: unread posts, newest edition first, without end
        #/search              search, and the terms of the last few days
        #/saved               posts kept for later
+       #/history             what has been read, latest first
        #/editions            every edition, newest first
        #/2026-11-24          one day, every post
        #/2026-11-24/slug     one article, as a thread
@@ -118,8 +119,28 @@
         const set = this.all();
         if (read) set.add(date + "/" + id); else set.delete(date + "/" + id);
         localStorage.setItem("briefing.read.v2", JSON.stringify([...set].sort().slice(-4000)));
+        readLog.set(date + "/" + id, read);
         if (read) streak.mark();
       } catch (e) { /* private mode: nothing is kept between visits */ }
+    }
+  };
+
+  // When each article was read, kept beside the record above: { "2026-12-22/slug": 1766371380000 }.
+  // Articles read before this existed have no time, and are never given one.
+  const readLog = {
+    all() {
+      try {
+        const v = JSON.parse(localStorage.getItem("briefing.readlog.v1") || "{}");
+        return v && typeof v === "object" && !Array.isArray(v) ? v : {};
+      } catch (e) {
+        return {};
+      }
+    },
+    set(key, read) {
+      const log = this.all();
+      if (read) log[key] = Date.now(); else delete log[key];
+      const newest = Object.entries(log).sort((a, b) => b[1] - a[1]).slice(0, 4000);
+      localStorage.setItem("briefing.readlog.v1", JSON.stringify(Object.fromEntries(newest)));
     }
   };
 
@@ -223,6 +244,7 @@
     home: "M3 10.5 12 3l9 7.5V21h-6v-6H9v6H3z",
     search: "M10.5 4a6.5 6.5 0 1 0 0 13 6.5 6.5 0 0 0 0-13zM15.4 15.4 21 21",
     saved: "M6 3.5h12V21l-6-4.6L6 21z",
+    history: "M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM12 7.5V12l3.2 2",
     editions: "M4 5.5h16V20H4zM4 10h16M8 3v4M16 3v4",
     thread: "M4 4.5h16v11.5h-8L7 20.5V16H4z",
     check: "M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM8 12.2l2.8 2.8L16.2 9.5",
@@ -399,9 +421,9 @@
       o.why ? el("p", { class: "why" }, icon("pin"), o.why) : null,
       avatar(kindOf(a)),
       el("div", { class: "col" },
-        byline(kindOf(a), whereOf(a), publisher(a), ago(date, a.time)),
+        byline(kindOf(a), whereOf(a), publisher(a), o.when || ago(date, a.time)),
         el("h2", null, el("a", { class: "open", href: "#/" + key, text: a.headline })),
-        el("p", { class: "say" }, rich(a.kind === "plain" ? a.stair || a.simple : teaser(a))),
+        o.bare ? null : el("p", { class: "say" }, rich(a.kind === "plain" ? a.stair || a.simple : teaser(a))),
         list, more,
         o.short ? null : mediaOf(a),
         actions(date, a)));
@@ -471,7 +493,7 @@
 
   function parseRoute() {
     const h = location.hash.replace(/^#\/?/, "");
-    if (h === "editions" || h === "search" || h === "saved") return { view: h, key: "/" + h };
+    if (h === "editions" || h === "search" || h === "saved" || h === "history") return { view: h, key: "/" + h };
     const m = h.match(/^(\d{4}-\d{2}-\d{2})(?:\/([a-z0-9-]+))?$/);
     if (!m) return { view: "feed", key: "/" };
     return m[2] ? { view: "article", date: m[1], id: m[2], key: "/" + m[1] + "/" + m[2] } : { view: "day", date: m[1], key: "/" + m[1] };
@@ -515,6 +537,7 @@
       } else if (next.view === "editions") nodes = editions();
       else if (next.view === "search") nodes = await searchView();
       else if (next.view === "saved") nodes = await savedView();
+      else if (next.view === "history") nodes = await historyView();
       else {
         const day = await loadDay(next.date);
         if (next.view === "day") nodes = dayView(day);
@@ -571,7 +594,7 @@
     bar.className = v === "feed" ? "has-tabs" : "";
     if (v === "feed") {
       bar.replaceChildren(
-        el("div", { class: "top" }, el("h1", { text: "Briefing" }), el("p", { class: "tally" })),
+        el("div", { class: "top" }, el("h1", { text: "Briefing" }), el("a", { class: "tally", href: "#/history" })),
         el("div", { class: "tabs", role: "tablist", "aria-label": "Topics" }, TABS.map(([id, name]) => {
           const b = el("button", { type: "button", role: "tab", "aria-selected": String(id === tab) }, el("span", { text: name }));
           b.addEventListener("click", () => pick(id));
@@ -581,10 +604,10 @@
       const strip = bar.querySelector(".tabs");
       if (on) strip.scrollLeft = on.offsetLeft - (strip.clientWidth - on.offsetWidth) / 2;
     } else {
-      const title = { editions: "Editions", search: "Search", saved: "Saved", day: route.date ? longDate(route.date) : "", article: "Thread" }[v];
+      const title = { editions: "Editions", search: "Search", saved: "Saved", history: "Read history", day: route.date ? longDate(route.date) : "", article: "Thread" }[v];
       const b = el("button", { type: "button", class: "back", "aria-label": "Back" }, icon("back"));
       b.addEventListener("click", goBack);
-      const root = v === "editions" || v === "search" || v === "saved";
+      const root = v === "editions" || v === "search" || v === "saved" || v === "history";
       bar.replaceChildren(el("div", { class: "top" }, root ? null : b, el(v === "article" ? "p" : "h1", { class: "ttl", text: title })));
       if (v === "article") bar.append(el("i", { class: "prog" }));
     }
@@ -917,6 +940,68 @@
     }));
     const posts = found.filter(Boolean);
     return posts.length ? posts : [empty("Nothing saved yet", "Tap the bookmark on any post to keep it here.")];
+  }
+
+  /* ---------- what has been read ---------- */
+
+  const HISTORY_PAGE = 30;
+  async function historyView() {
+    const log = readLog.all();
+    const keys = [...store.all()];
+    if (!keys.length) return [empty("Nothing read yet", "Reach the end of a thread, or tap Mark read on a post, and it is listed here.")];
+    // Latest first. Those read before times were kept come last, newest article first.
+    const timed = keys.filter((k) => log[k]).sort((a, b) => log[b] - log[a]);
+    const rest = keys.filter((k) => !log[k]).sort().reverse();
+    const all = [...timed, ...rest];
+
+    const today = isoOf(new Date());
+    const y = new Date();
+    y.setDate(y.getDate() - 1);
+    const yesterday = isoOf(y);
+    const groupOf = (k) => (log[k] ? isoOf(new Date(log[k])) : "earlier");
+    const nameOf = (g) => g === "earlier" ? "Read earlier, time not recorded" : g === today ? "Today" : g === yesterday ? "Yesterday" : longDate(g);
+    const sizes = {};
+    all.forEach((k) => { sizes[groupOf(k)] = (sizes[groupOf(k)] || 0) + 1; });
+    const clock = (t) => new Intl.DateTimeFormat("en-GB", { hour: "2-digit", minute: "2-digit" }).format(new Date(t));
+
+    const out = el("div");
+    const more = el("button", { type: "button", class: "btn", text: "Show older" });
+    let shown = 0;
+    let last = "";
+    async function page() {
+      more.disabled = true;
+      const batch = all.slice(shown, shown + HISTORY_PAGE);
+      const loaded = await Promise.all(batch.map((k) => loadDay(k.split("/")[0]).catch(() => null)));
+      batch.forEach((k, i) => {
+        const [date, id] = k.split("/");
+        const a = loaded[i] && (loaded[i].articles || []).find((x) => x.id === id);
+        if (!a) return;
+        const g = groupOf(k);
+        if (g !== last) {
+          out.append(el("p", { class: "daybreak" }, el("b", { text: nameOf(g) }), el("i", { text: sizes[g] + " read" })));
+          last = g;
+        }
+        out.append(post(date, a, { short: true, bare: true, when: log[k] ? "read " + clock(log[k]) : shortDate(date) }));
+      });
+      shown += batch.length;
+      more.disabled = false;
+      more.parentElement.hidden = shown >= all.length;
+      if (route && route.view === "history") sync();
+    }
+    const foot = el("div", { class: "pair" }, more);
+    more.addEventListener("click", page);
+    await page();
+
+    const since = Date.now() - 7 * 86400000;
+    const stat = (n, label) => el("div", null, el("dt", { text: label }), el("dd", { text: n }));
+    return [
+      el("dl", { class: "stats" },
+        stat(sizes[today] || 0, "today"),
+        timed.length === all.length || timed.some((k) => log[k] < since) ? stat(timed.filter((k) => log[k] >= since).length, "last 7 days") : null,
+        stat(all.length, "in all"),
+        streak.count() > 1 ? stat(streak.count(), "days running") : null),
+      out, foot
+    ];
   }
 
   /* ---------- notifications from the app itself ---------- */

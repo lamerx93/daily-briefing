@@ -43,7 +43,8 @@ reader can stop after (see "Depth" below).
   read alone. Reaching the end marks the article read and offers the next ones.
 - "Ask Claude" on a post or thread opens a new Claude chat with a question ready to send, carrying
   the headline, `dek`, `keyPoints` and up to five `sources`. Good source links make good answers.
-- The bar at the foot has Home, Search, Saved and Editions. "Editions" lists every day; a day
+- The bar at the foot has Home, Search, Saved, History (what has been read, by the day
+  it was read) and Editions. "Editions" lists every day; a day
   shows all its posts and that day's `terms`.
 - `data/YYYY-MM-DD.json` holds one day: `{ "date", "line", "terms", "articles": [...] }`.
   Dates and times are Asia/Singapore.
