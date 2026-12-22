@@ -1169,6 +1169,130 @@
      "about": "An older or simpler model that takes over when the first one refuses or fails. It matters in any controlled process, because the answer then comes from a different system than the one you tested. Anthropic tells the user when this happens in its apps; developers have to enable it."
     }
    ]
+  },
+  {
+   "id": "moonshot-kimi-k3-2-flash",
+   "time": "13:47",
+   "kind": "story",
+   "section": "agents",
+   "headline": "Moonshot's cheap model uses 3.4x the tokens",
+   "dek": "Kimi K3.2 Flash costs about an eighth as much per word written as its bigger sibling and matches its test score, but needs far more words to get there.",
+   "keyPoints": [
+    "Moonshot AI, a Chinese lab, has launched Kimi K3.2 Flash, its first small model built for speed and low cost.",
+    "It will cost $0.30 per million tokens read and $1.20 per million written, against $2 and $10 for Kimi K3.1 Pro.",
+    "An independent tester scores both models 43. Flash wrote 277,000 tokens per test task; Pro wrote about 81,000.",
+    "Moonshot itself warns that Flash may sometimes look at files or folders outside the task it was given.",
+    "It works in Moonshot's own apps now. Access for developers and the downloadable model are promised, without a date."
+   ],
+   "body": [
+    "Moonshot AI, a Beijing lab backed by Alibaba and Tencent, has released Kimi K3.2 Flash. Artificial Analysis, an independent testing firm, dates the release to 21 December. Moonshot calls it a first attempt at a smaller model focused on speed and cost.",
+    "The list price is $0.30 per million tokens read and $1.20 per million written. Tokens are the small chunks of text by which AI use is billed. Kimi K3.1 Pro, Moonshot's larger model, costs $2 and $10. Text the model has already read in a recent request costs $0.006 per million, 98% less than fresh text.",
+    "On the Artificial Analysis Intelligence Index, a combined score from several tests, Flash gets 43. That equals K3.1 Pro and beats the median of 37. Moonshot still says Pro is stronger on demanding work.",
+    "The model is live in Moonshot's apps, including Kimi Code, its coding tool. Developers cannot yet connect their own systems to it. Moonshot says that access, and a downloadable version, will follow in the coming weeks."
+   ],
+   "deeper": [
+    {
+     "title": "Why cheap tokens can mislead",
+     "body": [
+      "Artificial Analysis counted 277,000 tokens written per task on its index, against a median of 79,700. AlphaSignal, an AI newsletter, puts that at 3.4 times K3.1 Pro.",
+      "Our own arithmetic from those figures: Flash is about 8.3 times cheaper per token written. After writing 3.4 times as many, its bill for output is about 2.5 times lower. That is still a saving, but a much smaller one than the price list suggests.",
+      "Reading matters more. The same tests had the model read 45.4 million tokens per task. At list prices that costs about $13.62 if every token is fresh and about $0.27 if every token is reused. The real figure should lie between, and we found no published one. Artificial Analysis gives no cost per task because developer access is not open."
+     ]
+    },
+    {
+     "title": "The three faults Moonshot admits",
+     "body": [
+      "The launch post lists its own weak points. First, the model over-explains, turning a short answer into a long one unless the prompt sets a length. Second, it overthinks at the Max setting. Moonshot recommends Low or High for everyday use and Max only for the hardest tasks.",
+      "Third, it oversteps. Moonshot says Flash may occasionally explore files or directories outside the scope of a task. Its advice is to state the boundaries in writing, and to add a sandbox (a sealed-off workspace), folder permissions or approval steps.",
+      "The order of those fixes matters. A written instruction is a request to the model. A folder permission is a lock that holds whatever the model decides. For borrower data, only the second kind counts as a control."
+     ]
+    },
+    {
+     "title": "Where a model like this would fit",
+     "body": [
+      "Moonshot suggests a division of labour: K3.1 Pro plans the job, and several Flash agents do the smaller pieces side by side. It names pulling financial figures out of company filings as one use, but the post's text gives no finance test results.",
+      "In a servicing or reporting process, that pattern would put the cheap model on repetitive reading, such as pulling fields from loan documents, and keep a stronger model or a person on the judgement calls.",
+      "Accuracy is the open question. On an Artificial Analysis test of factual recall, Flash answered 35.8% correctly. Such a model should work from the document in front of it, not from what it remembers."
+     ]
+    }
+   ],
+   "counter": "Moonshot would say the heavy token use is a matter of settings. The tests ran at Max effort, which it advises against for everyday work, so normal bills could be far lower. There is also a dispute over openness: Moonshot promises a downloadable version, while Artificial Analysis lists the model as proprietary because nothing has been published yet.",
+   "watch": [
+    "The opening of developer access, when outside testers can measure real cost and speed per task.",
+    "Whether the downloadable version appears in the coming weeks, and under what licence.",
+    "Test results at the Low and High settings, which are the ones Moonshot recommends."
+   ],
+   "ask": [
+    "Can our supplier quote cost per finished document, not only price per token?",
+    "Which effort setting were the quoted scores and prices measured at?",
+    "If an agent tries to open a folder outside its task, what stops it, and is the attempt logged?"
+   ],
+   "soWhat": "Write cost requirements per completed task, such as per loan file read, and ask suppliers to include tokens read, written and reused. Add a hard folder limit for every agent, because here the maker itself says instructions alone may not hold. Before testing any hosted model, settle where the data would go; use invented records until then.",
+   "sources": [
+    {
+     "title": "Meet Kimi K3.2 Flash, Our First Flash Model for Everyday Work",
+     "publisher": "Moonshot AI",
+     "url": "https://www.kimi.com/en/blog/kimi-k3-2-flash"
+    },
+    {
+     "title": "Kimi K3.2 Flash: intelligence, performance and price analysis",
+     "publisher": "Artificial Analysis",
+     "url": "https://artificialanalysis.ai/models/kimi-k3-2-flash"
+    },
+    {
+     "title": "Moonshot's Kimi K3.2 Flash matches Pro but burns 3.4x more tokens",
+     "publisher": "AlphaSignal",
+     "url": "https://alphasignal.ai/news/moonshot-s-kimi-k3-2-flash-matches-pro-but-burns-3-4x-more-tokens"
+    },
+    {
+     "title": "Kimi K3.2 Flash: cheap per token, not cheap per task",
+     "publisher": "DEV Community",
+     "url": "https://dev.to/dishant0406/kimi-k32-flash-cheap-per-token-not-cheap-per-task-15b7"
+    },
+    {
+     "title": "Moonshot prices Kimi K3.2 Flash below K3.1 Pro with closed weights",
+     "publisher": "Chip Dispatch",
+     "url": "https://chipdispatch.com/articles/moonshot-prices-kimi-k3-2-flash-below-k3-1-pro-with-closed-weights"
+    }
+   ],
+   "background": [
+    {
+     "name": "Moonshot AI",
+     "about": "A Chinese AI lab founded in Beijing in March 2023, and the maker of the Kimi models. Alibaba and Tencent are major investors. A funding round in July 2026 valued it at $35 billion, which Wikipedia ranks second among China's private AI companies, after DeepSeek. Its low prices put pressure on what Western suppliers can charge.",
+     "source": {
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Moonshot_AI"
+     }
+    },
+    {
+     "name": "Kimi K3.2 Flash",
+     "about": "Moonshot's new small model for high-volume work. It can take in about a million tokens at once, enough for a large set of loan documents. It has only just launched, its size is undisclosed, and developers cannot connect to it yet, so treat it as unproven.",
+     "source": {
+      "publisher": "Artificial Analysis",
+      "url": "https://artificialanalysis.ai/models/kimi-k3-2-flash"
+     }
+    },
+    {
+     "name": "Kimi K3.1 Pro",
+     "about": "Moonshot's larger model and the yardstick in this story. It was published for download on 2 November 2026. It costs $2 per million tokens read and $10 per million written, and Moonshot still recommends it for planning and harder tasks.",
+     "source": {
+      "publisher": "Chip Dispatch",
+      "url": "https://chipdispatch.com/articles/moonshot-prices-kimi-k3-2-flash-below-k3-1-pro-with-closed-weights"
+     }
+    },
+    {
+     "name": "Artificial Analysis",
+     "about": "An independent firm that runs the same tests on many AI models and publishes scores, prices and token use. Suppliers quote it often because the figures are not their own. Its combined index is useful for a first comparison, but is no substitute for testing on your own documents. The median score on this page is 37.",
+     "source": {
+      "publisher": "Artificial Analysis",
+      "url": "https://artificialanalysis.ai/models/kimi-k3-2-flash"
+     }
+    },
+    {
+     "name": "Token",
+     "about": "The unit AI suppliers bill by: a chunk of text, often part of a word. Tokens read and tokens written have separate prices, and text reused from a recent request is cheaper still. A firm's bill depends on all three, so the price per token alone says little about the cost of a job."
+    }
+   ]
   }
  ]
 }
