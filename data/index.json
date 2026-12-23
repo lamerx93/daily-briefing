@@ -21,7 +21,9 @@
         "which-steps-to-give-an-agent",
         "silent-failure",
         "metr-tests-anthropic-agent-monitoring",
-        "action-gate-rules-before-ai"
+        "action-gate-rules-before-ai",
+        "openai-safety-case-every-research-job",
+        "thailand-holds-1-lifts-growth-forecast"
       ]
     },
     {
