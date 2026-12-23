@@ -1,6 +1,48 @@
 {
   "days": [
     {
+      "date": "2026-12-24",
+      "poster": [
+        "Banker's AI",
+        "Half marks"
+      ],
+      "headline": "OpenAI's banker AI scores 51 out of 100",
+      "ids": [
+        "openai-finance-ai-scores-51-of-100",
+        "finance-ai-fails-on-vague-briefs",
+        "harvey-sp-data-needs-a-licence",
+        "anthropic-agents-3-percent-human-orders",
+        "cloudflare-forgotten-test-sites",
+        "check-the-release-not-the-reply",
+        "a-cache-with-a-second-opinion",
+        "indonesia-rupiah-18436-us-inflation",
+        "indonesia-online-lenders-profit-falls",
+        "philippines-peso-record-low-64",
+        "india-svatantra-microfin-lists",
+        "when-ai-checks-the-numbers",
+        "tie-out"
+      ],
+      "kinds": [
+        "field",
+        "field",
+        "field",
+        "agents",
+        "agents",
+        "techniques",
+        "techniques",
+        "market",
+        "market",
+        "market",
+        "market",
+        "deepdive",
+        "plain"
+      ],
+      "flair": [
+        "openai-finance-ai-scores-51-of-100",
+        "cloudflare-forgotten-test-sites"
+      ]
+    },
+    {
       "date": "2026-12-23",
       "poster": [
         "AI does 23",
