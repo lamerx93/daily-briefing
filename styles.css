@@ -32,6 +32,8 @@
   --dock: 52px;
   --text: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
   --display: "Barlow Condensed", "Arial Narrow", "Helvetica Neue", sans-serif;
+  --spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --glide: cubic-bezier(0.32, 0.72, 0, 1);
   color-scheme: light dark;
 }
 @media (prefers-color-scheme: dark) {
@@ -93,9 +95,9 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 .tabs::-webkit-scrollbar { display: none; }
 .tabs button, .tabs a { flex: 1 0 auto; height: 44px; padding: 0 12px; color: var(--muted); font-size: 15px; font-weight: 500; }
 .tabs a { display: block; text-decoration: none; }
-.tabs span { display: inline-flex; align-items: center; height: 44px; border-bottom: 3px solid transparent; }
+.tabs span { display: inline-flex; align-items: center; height: 44px; transition: transform 0.35s var(--spring); }
+.ink { position: absolute; left: 0; bottom: 0; height: 3px; border-radius: 2px; background: var(--accent); }
 .tabs [aria-selected="true"] { color: var(--ink); font-weight: 700; }
-.tabs [aria-selected="true"] span { border-color: var(--accent); }
 
 .dock {
   position: fixed;
@@ -145,7 +147,8 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 
 .post, .day-row { position: relative; display: grid; grid-template-columns: 44px minmax(0, 1fr); column-gap: 10px; padding: 12px var(--m) 4px; border-bottom: 1px solid var(--line); }
 .post:active:has(.open:active) { background: var(--soft); }
-.av { display: block; width: 44px; height: 44px; border-radius: 50%; object-fit: cover; }
+.av { display: block; width: 44px; height: 44px; border-radius: 50%; object-fit: cover; overflow: hidden; }
+.av img { display: block; width: 100%; height: 100%; }
 .why { grid-column: 1 / -1; display: flex; align-items: center; gap: 6px; margin: -2px 0 6px 28px; font-size: 13px; font-weight: 600; color: var(--muted); }
 .why .i { width: 16px; height: 16px; margin-right: 4px; }
 .by { display: flex; align-items: baseline; gap: 6px; font-size: 15px; line-height: 1.3; white-space: nowrap; }
@@ -216,7 +219,6 @@ main:not(.v-history) .post.is-read .av { opacity: 0.55; }
 .acts { position: relative; z-index: 1; display: flex; align-items: center; margin: 2px 0 0 -10px; color: var(--muted); font-size: 13px; pointer-events: none; }
 .act { pointer-events: auto; white-space: nowrap; display: inline-flex; align-items: center; gap: 5px; min-width: 44px; height: 44px; padding: 0 10px; text-decoration: none; font-variant-numeric: tabular-nums; }
 .act .i { width: 19px; height: 19px; }
-.act:active .i { transform: scale(0.88); }
 .act[aria-pressed="true"] { color: var(--accent); }
 .act-down[aria-pressed="true"] { color: var(--wrong); }
 .act-up[aria-pressed="true"] .i, .act-down[aria-pressed="true"] .i { fill: currentColor; }
@@ -286,8 +288,12 @@ p.feed-end { padding: 24px var(--m); text-align: center; color: var(--muted); }
 @keyframes spin { from { transform: rotate(-90deg); } to { transform: rotate(270deg); } }
 
 /* Swipe right to go back. Sideways moves belong to the app; scrolling stays with the phone. */
-main:not(.v-feed) { touch-action: pan-y pinch-zoom; }
-main.sliding { transition: transform 180ms cubic-bezier(0.2, 0.8, 0.2, 1); }
+main { touch-action: pan-y pinch-zoom; }
+main.sliding { transition: transform 200ms var(--glide); }
+main.over { position: relative; z-index: 2; min-height: 100vh; background: var(--bg); box-shadow: -1px 0 0 var(--line); }
+.under { --p: 0; position: fixed; inset: 0; z-index: 1; width: 100%; max-width: 620px; margin: 0 auto; overflow: hidden; background: var(--bg); pointer-events: none; }
+.under main { position: absolute; inset: 0 0 auto; transform: translate(calc((1 - var(--p)) * -24%), var(--y)); }
+main.sliding ~ .under main { transition: transform 200ms var(--glide); }
 main.arrive { animation: arrive 180ms ease-out; }
 @keyframes arrive { from { opacity: 0; transform: translateX(-28px); } }
 .swipe { --go: 0; position: fixed; z-index: 15; left: 14px; top: 50%; display: grid; place-items: center; width: 44px; height: 44px; border-radius: 50%; background: var(--accent); color: var(--accent-ink); opacity: var(--go); transform: translateY(-50%) scale(calc(0.5 + var(--go) * 0.5)); pointer-events: none; }
@@ -423,4 +429,67 @@ main.arrive { animation: arrive 180ms ease-out; }
 .code { width: 100%; padding: 10px; border: 1px solid var(--line); border-radius: 12px; background: var(--soft); color: var(--ink); font-size: 16px; }
 .legal { font-size: 14px; color: var(--muted); }
 
-@media (prefers-reduced-motion: reduce) { * { transition: none !important; scroll-behavior: auto !important; } .pop, .cheer, .pull.busy .ring, main.arrive { animation: none; } .cheer { transform: translateX(-50%); } .cheer i { display: none; } }
+/* ---------- Touch and movement ---------- */
+
+/* Press: down at once, back with a spring. */
+.btn, .chip, .flair, .linkcard, .poll button, .goals .chip, .meter, .day-row, .post { transition: transform 0.4s var(--spring), background-color 0.2s, border-color 0.2s, opacity 0.35s; }
+.act .i, .dock .i, .back .i, .more span, .reply-head span { transition: transform 0.4s var(--spring); }
+.btn:active, .chip:active, .flair:active, .poll button:not(:disabled):active, .meter:active { transform: scale(0.93); transition-duration: 0.07s; }
+.linkcard:active, .day-row:active { transform: scale(0.975); transition-duration: 0.07s; }
+.linkcard:active, .day-row:active, .meter:active { background-color: var(--soft); }
+.act:active .i, .dock a:active .i { transform: scale(0.7); transition-duration: 0.07s; }
+.back:active .i { transform: translateX(-5px); transition-duration: 0.07s; }
+.tabs button:active span, .tabs a:active span { transform: scale(0.92); transition-duration: 0.07s; }
+.more:active span, .reply-head:active span { transform: translateX(4px); transition-duration: 0.07s; }
+.post:has(.open:active) { transform: scale(0.982); background-color: var(--soft); transition-duration: 0.09s; }
+.post h2, .post .say, .post .av, .act { transition: color 0.35s, opacity 0.35s; }
+
+/* The invisible switch that lets an iPhone answer a tap. */
+.act, .btn, .chip, .poll button, .reply-head, .back, .tabs button { position: relative; }
+.tick { position: absolute; inset: 0; z-index: 2; opacity: 0; cursor: pointer; -webkit-touch-callout: none; -webkit-user-select: none; user-select: none; }
+.tick input { position: absolute; left: 50%; top: 50%; width: 1px; height: 1px; margin: 0; pointer-events: none; }
+
+.spark { position: fixed; z-index: 40; width: 6px; height: 6px; border-radius: 50%; pointer-events: none; }
+.track i { transform-origin: left; }
+.terms details.closing summary .i, .backup.closing summary .i { transform: none; }
+.terms summary .i, .backup summary .i, .reply-head .i { transition: transform 0.35s var(--spring); }
+
+.dock { transition: transform 0.32s var(--glide); }
+.dock.away { transform: translateY(105%); }
+.fresh:not([hidden]) { animation: drop 0.5s var(--spring); }
+.fresh:active { transform: translateX(-50%) scale(0.93); }
+@keyframes drop { from { transform: translate(-50%, -48px) scale(0.8); opacity: 0; } }
+
+/* Scrolling: the waterfall at the top of a day drifts as it leaves. */
+.post { transition: transform 0.5s var(--glide), background-color 0.2s, opacity 0.4s; }
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) {
+    .profile .banner { animation: drift linear both; animation-timeline: view(); }
+    @keyframes drift { from { object-position: 50% 58%; } to { object-position: 50% 22%; } }
+  }
+}
+
+/* From one view to the next. */
+html[data-turn] .status-strip { view-transition-name: strip; }
+html[data-turn] #bar { view-transition-name: bar; }
+html[data-turn] #dock { view-transition-name: dock; }
+::view-transition { pointer-events: none; }
+::view-transition-group(*) { animation-duration: 0.34s; animation-timing-function: cubic-bezier(0.32, 0.72, 0, 1); }
+::view-transition-old(root), ::view-transition-new(root) { mix-blend-mode: normal; animation: none; }
+/* The bars stay solid. Safari shows the page through them if they cross-fade, and ghosts a page
+   that fades while it moves, so the page underneath only moves. */
+::view-transition-old(bar), ::view-transition-old(dock), ::view-transition-old(strip) { display: none; }
+::view-transition-new(bar), ::view-transition-new(dock), ::view-transition-new(strip) { animation: none; mix-blend-mode: normal; }
+html[data-turn="fwd"]::view-transition-new(root), html[data-turn="back"]::view-transition-old(root) { box-shadow: 0 0 28px rgb(0 0 0 / 0.18); }
+html[data-turn="fwd"]::view-transition-new(root) { animation: cover 0.34s cubic-bezier(0.32, 0.72, 0, 1) both; }
+html[data-turn="fwd"]::view-transition-old(root) { animation: recede 0.34s cubic-bezier(0.32, 0.72, 0, 1) both; }
+html[data-turn="back"]::view-transition-old(root) { z-index: 2; animation: uncover 0.32s cubic-bezier(0.32, 0.72, 0, 1) both; }
+html[data-turn="back"]::view-transition-new(root) { animation: approach 0.32s cubic-bezier(0.32, 0.72, 0, 1) both; }
+html[data-turn="side"]::view-transition-new(root) { animation: lift 0.2s cubic-bezier(0.32, 0.72, 0, 1) both; }
+@keyframes cover { from { transform: translateX(100%); } }
+@keyframes uncover { to { transform: translateX(100%); } }
+@keyframes approach { from { transform: translateX(-24%); } }
+@keyframes recede { to { transform: translateX(-24%); } }
+@keyframes lift { from { transform: translateY(12px); opacity: 0; } }
+
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; scroll-behavior: auto !important; } .pop, .cheer, .pull.busy .ring, main.arrive, .fresh:not([hidden]) { animation: none; } .cheer { transform: translateX(-50%); } .cheer i { display: none; } }

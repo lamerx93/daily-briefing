@@ -278,7 +278,7 @@
     return svg;
   }
   function avatar(kind) {
-    return el("img", { class: "av", src: "pictures/av-" + kind + ".webp", width: 44, height: 44, alt: "", decoding: "async" });
+    return el("span", { class: "av" }, el("img", { src: "pictures/av-" + kind + ".webp", width: 44, height: 44, alt: "", decoding: "async" }));
   }
   function kindOf(a) { return a.kind === "story" ? a.section || "agents" : a.kind; }
   function lines(v) { return (Array.isArray(v) ? v : v ? [v] : []).filter((x) => typeof x === "string" && x.trim()); }
@@ -298,9 +298,188 @@
   function flash(msg) {
     toast.textContent = msg;
     toast.hidden = false;
+    move(toast, [{ transform: "translate(-50%, 28px) scale(0.85)", opacity: 0 }, { transform: "translate(-50%, 0)", opacity: 1 }], 380, SPRING);
     clearTimeout(toastTimer);
-    toastTimer = setTimeout(() => { toast.hidden = true; }, 1800);
+    toastTimer = setTimeout(() => {
+      const out = move(toast, [{ transform: "translate(-50%, 0)", opacity: 1 }, { transform: "translate(-50%, 16px) scale(0.95)", opacity: 0 }], 160);
+      if (out) out.onfinish = () => { toast.hidden = true; }; else toast.hidden = true;
+    }, 1800);
   }
+
+  /* ---------- motion ---------- */
+
+  // Every movement answers something the reader did, is over in under half a second, never holds
+  // up a tap, and is left out altogether when the phone is set to reduce motion.
+  const calm = window.matchMedia("(prefers-reduced-motion: reduce)");
+  const SPRING = "cubic-bezier(0.34, 1.56, 0.64, 1)";
+  const GLIDE = "cubic-bezier(0.32, 0.72, 0, 1)";
+  function move(node, frames, ms, easing, extra) {
+    if (!node || !node.animate || calm.matches) return null;
+    return node.animate(frames, { duration: ms, easing: easing || GLIDE, ...(extra || {}) });
+  }
+
+  // A real tap on the phone's motor. iPhones only allow it when the finger lands on a native
+  // switch, so each button carries an invisible one. Its own click stops there, or the button
+  // would hear every tap twice.
+  const canTick = "switch" in HTMLInputElement.prototype;
+  function tick(button) {
+    if (!canTick) return button;
+    const input = el("input", { type: "checkbox", switch: "", tabindex: "-1" });
+    input.addEventListener("click", (e) => e.stopPropagation());
+    button.append(el("label", { class: "tick", "aria-hidden": "true" }, input));
+    return button;
+  }
+
+  // Open or close something in place.
+  function unfold(node, open, done) {
+    if (node.folding) { node.folding.cancel(); node.folding = null; }
+    node.hidden = false;
+    const cs = getComputedStyle(node);
+    const full = { height: node.offsetHeight + "px", marginTop: cs.marginTop, paddingTop: cs.paddingTop, paddingBottom: cs.paddingBottom, opacity: 1 };
+    const none = { height: "0px", marginTop: "0px", paddingTop: "0px", paddingBottom: "0px", opacity: 0 };
+    const end = () => { node.style.overflow = ""; node.folding = null; if (!open) node.hidden = true; if (done) done(); };
+    const anim = move(node, open ? [none, full] : [full, none], open ? 300 : 220);
+    if (!anim) { end(); return; }
+    node.style.overflow = "hidden";
+    node.folding = anim;
+    anim.onfinish = end;
+    if (open) [...node.children].slice(0, 8).forEach((c, i) => move(c, [{ transform: "translateY(10px)", opacity: 0 }, { transform: "none", opacity: 1 }], 280, GLIDE, { delay: 40 + i * 35, fill: "backwards" }));
+  }
+
+  function burst(from, colour) {
+    if (calm.matches || !from) return;
+    const r = from.getBoundingClientRect();
+    for (let i = 0; i < 10; i += 1) {
+      const dot = el("i", { class: "spark", "aria-hidden": "true" });
+      dot.style.left = r.left + r.width / 2 + "px";
+      dot.style.top = r.top + r.height / 2 + "px";
+      dot.style.background = colour || ["var(--accent)", "#e8b84a", "#4d86a8"][i % 3];
+      document.body.append(dot);
+      const a = i * 0.628 + Math.random() * 0.4;
+      const d = 20 + Math.random() * 18;
+      const fly = dot.animate([
+        { transform: "translate(-50%, -50%) scale(1)" },
+        { transform: "translate(calc(-50% + " + Math.cos(a) * d + "px), calc(-50% + " + Math.sin(a) * d + "px)) scale(0.9)", offset: 0.6 },
+        { transform: "translate(calc(-50% + " + Math.cos(a) * d * 1.15 + "px), calc(-50% + " + Math.sin(a) * d * 1.15 + "px)) scale(0)" }
+      ], { duration: 460 + Math.random() * 160, easing: "cubic-bezier(0.1, 0.8, 0.3, 1)", fill: "both" });
+      fly.onfinish = () => dot.remove();
+    }
+  }
+
+  // How each icon answers when its button is pressed.
+  function zing(button, how) {
+    const i = button && button.querySelector(".i");
+    if (!i) return;
+    if (how === "up" || how === "down") {
+      const s = how === "up" ? -1 : 1;
+      move(i, [{ transform: "none" }, { transform: "translateY(" + s * 10 + "px) scale(1.2)", offset: 0.35 }, { transform: "translateY(" + s * -3 + "px) scale(0.92)", offset: 0.7 }, { transform: "none" }], 420, "ease-out");
+    } else if (how === "draw") {
+      const p = i.firstElementChild;
+      p.setAttribute("pathLength", "100");
+      move(p, [{ strokeDasharray: "100 100", strokeDashoffset: "100" }, { strokeDasharray: "100 100", strokeDashoffset: "0" }], 420, "ease-out");
+      move(i, [{ transform: "scale(0.7)" }, { transform: "scale(1.25)", offset: 0.6 }, { transform: "none" }], 420, "ease-out");
+    } else {
+      move(i, [{ transform: "scale(0.6)" }, { transform: "none" }], 420, SPRING);
+    }
+  }
+  function shake(node) {
+    move(node, [0, -8, 7, -5, 3, 0].map((x) => ({ transform: "translateX(" + x + "px)" })), 360, "ease-out");
+  }
+
+  // Run a number up to its new value.
+  function count(node, from, to, write) {
+    if (calm.matches || from === to) { node.textContent = write(to); return; }
+    const t0 = performance.now();
+    const step = (t) => {
+      const k = Math.min(1, Math.max(0, (t - t0) / 600));
+      node.textContent = write(Math.round(from + (to - from) * (1 - Math.pow(1 - k, 3))));
+      if (k < 1) requestAnimationFrame(step);
+    };
+    node.textContent = write(from);
+    requestAnimationFrame(step);
+  }
+
+  // Posts settle into place as they are scrolled to, and only what is on screen is ever animated:
+  // a long timeline would stutter otherwise. They stay readable throughout, so a fast flick never
+  // meets a blank page.
+  const risen = new WeakSet();
+  const riser = "IntersectionObserver" in window ? new IntersectionObserver((entries) => {
+    entries.forEach((e) => {
+      const n = e.target;
+      if (!e.isIntersecting) return;
+      riser.unobserve(n);
+      if (risen.has(n)) return;
+      risen.add(n);
+      if (e.boundingClientRect.top > window.innerHeight * 0.55 && window.scrollY > lastTop) {
+        move(n, [{ transform: "translateY(36px) scale(0.97)", opacity: 0.3 }, { transform: "none", opacity: 1 }], 480);
+      }
+    });
+    lastTop = window.scrollY;
+  }) : null;
+  let lastTop = 0;
+  function rise(nodes) {
+    if (riser && !calm.matches) nodes.forEach((n) => { if (n.matches && n.matches(".post")) riser.observe(n); });
+  }
+  // The posts already on screen, one after another.
+  function cascade() {
+    [...app.children].filter((n) => n.getBoundingClientRect().top < window.innerHeight).slice(0, 7).forEach((n, i) =>
+      move(n, [{ transform: "translateY(26px)", opacity: 0 }, { transform: "none", opacity: 1 }], 420, GLIDE, { delay: i * 45, fill: "backwards" }));
+  }
+
+  // Going from one view to the next: forward slides in over the old page, Back uncovers it, and the
+  // section's picture travels with the article. Phones without view transitions get a plain slide.
+  let turning = null;
+  function pictureOf(key) {
+    const n = key && app.querySelector('[data-key="' + key + '"] .av');
+    if (!n) return null;
+    const r = n.getBoundingClientRect();
+    return r.top > 40 && r.bottom < window.innerHeight - 40 ? n : null;
+  }
+  async function turn(kind, key, swap) {
+    if (kind === "none" || calm.matches || document.hidden) { swap(); return; }
+    if (!document.startViewTransition) {
+      swap();
+      move(app, [{ transform: kind === "fwd" ? "translateX(60px)" : kind === "back" ? "translateX(-40px)" : "translateY(10px)", opacity: 0 }, { transform: "none", opacity: 1 }], 260);
+      return;
+    }
+    const root = document.documentElement;
+    const was = pictureOf(key);
+    let now = null;
+    root.dataset.turn = kind;
+    if (was) was.style.viewTransitionName = "picture";
+    const t = document.startViewTransition(() => {
+      if (was) was.style.viewTransitionName = "";
+      swap();
+      now = was && pictureOf(key);
+      if (now) now.style.viewTransitionName = "picture";
+      const from = kind === "fwd" ? 36 : kind === "back" ? -28 : 0;
+      if (from) move(bar.querySelector("h1, .ttl"), [{ transform: "translateX(" + from + "px)", opacity: 0 }, { transform: "none", opacity: 1 }], 320);
+    });
+    turning = t;
+    t.ready.catch(() => {});
+    t.finished.catch(() => {}).then(() => {
+      if (now) now.style.viewTransitionName = "";
+      if (turning === t) { turning = null; delete root.dataset.turn; }
+    });
+    await t.updateCallbackDone;
+  }
+
+  // Folding lists open and close softly too.
+  document.addEventListener("click", (e) => {
+    const s = e.target.closest && e.target.closest("summary");
+    const box = s && s.parentElement;
+    const inner = s && s.nextElementSibling;
+    if (!inner || calm.matches) return;
+    e.preventDefault();
+    if (box.open && !box.classList.contains("closing")) {
+      box.classList.add("closing");
+      unfold(inner, false, () => { box.open = false; inner.hidden = false; box.classList.remove("closing"); });
+    } else {
+      box.classList.remove("closing");
+      box.open = true;
+      unfold(inner, true);
+    }
+  });
 
   /* ---------- kept for later, and already seen (this device only) ---------- */
 
@@ -426,6 +605,7 @@
     return svg;
   }
   // The streak and today's ring at the top of the timeline.
+  let metered = null;   // the points last shown
   function meter() {
     const box = bar.querySelector(".meter");
     if (!box) return;
@@ -434,10 +614,14 @@
     const got = play.today(p);
     box.setAttribute("aria-label", got + " of " + p.goal + " points today" + (run > 1 ? ", " + run + " days running" : "") + ". Your progress");
     let r = box.querySelector(".ring");
-    if (!r) { r = ring(0); box.append(el("span", { class: "run" }), r, el("span", { class: "pts" })); }
+    const from = metered === null ? got : metered;
+    if (!r) { r = ring(from / p.goal); box.append(el("span", { class: "run" }), r, el("span", { class: "pts" })); }
     box.querySelector(".run").replaceChildren(...(run > 1 ? [icon("flame"), String(run)] : []));
-    box.querySelector(".pts").textContent = got + "/" + p.goal;
-    r.style.setProperty("--share", Math.min(1, got / p.goal));
+    // Points earned since it was last on screen run up in front of the reader.
+    count(box.querySelector(".pts"), from, got, (n) => n + "/" + p.goal);
+    if (got > from) move(box, [{ transform: "none" }, { transform: "scale(1.14)", offset: 0.4 }, { transform: "none" }], 520, "ease-out");
+    metered = got;
+    requestAnimationFrame(() => requestAnimationFrame(() => r.style.setProperty("--share", Math.min(1, got / p.goal))));
     r.classList.toggle("is-full", got >= p.goal);
   }
 
@@ -510,27 +694,30 @@
     const k = t.term.toLowerCase();
     const rounds = (words.all()[k] || {}).n || 0;
     const answer = el("div", { class: "answer", hidden: true });
-    const show = el("button", { type: "button", class: "btn", text: "Show the answer" });
+    const show = tick(el("button", { type: "button", class: "btn", text: "Show the answer" }));
     show.addEventListener("click", () => {
       show.remove();
       const done = (knew) => (e) => {
         words.mark(t, knew);
         award("word", k + (back ? "/" + rounds + "/" + isoOf(new Date()) : ""), PAY.word, e.currentTarget);
+        if (knew) burst(e.currentTarget);
         pair.replaceChildren(el("p", { class: "foot", text: knew ? "Good. You'll see it again in a couple of weeks." : "It will come back in three days." }));
       };
-      const yes = el("button", { type: "button", class: "btn", text: "Knew it" });
-      const no = el("button", { type: "button", class: "btn", text: "New to me" });
+      const yes = tick(el("button", { type: "button", class: "btn", text: "Knew it" }));
+      const no = tick(el("button", { type: "button", class: "btn", text: "New to me" }));
       yes.addEventListener("click", done(true));
       no.addEventListener("click", done(false));
       const pair = el("div", { class: "duo" }, yes, no);
       answer.append(el("p", null, rich(t.meaning)), pair);
-      answer.hidden = false;
+      unfold(answer, true);
+      move(word, [{ transform: "perspective(500px) rotateX(-80deg)", opacity: 0 }, { transform: "none", opacity: 1 }], 480, SPRING);
     });
+    const word = el("p", { class: "say loud term", text: t.term });
     return el("article", { class: "post plainpost", "data-key": "word/" + k },
       avatar("plain"),
       el("div", { class: "col" },
         byline("plain", back ? "Do you still know this?" : "Do you know this?", "Word check", ""),
-        el("p", { class: "say loud term", text: t.term }), show, answer));
+        word, show, answer));
   }
 
   /* ---------- asking Claude ---------- */
@@ -599,7 +786,7 @@
   function actions(date, a, big) {
     const key = date + "/" + a.id;
     const button = (cls, name, fn, label) => {
-      const b = el("button", { type: "button", class: "act " + cls, "aria-label": label || null }, icon(name));
+      const b = tick(el("button", { type: "button", class: "act " + cls, "aria-label": label || null }, icon(name)));
       b.addEventListener("click", fn);
       return b;
     };
@@ -608,22 +795,39 @@
       votes.set(key, a, now);
       sync();
       const node = e.currentTarget.closest(".post");
-      if (now === 1) flash("More like this");
+      zing(e.currentTarget, now ? (v > 0 ? "up" : "down") : "");
+      if (now === 1) { burst(e.currentTarget.querySelector(".i")); flash("More like this"); }
       if (now === -1 && node && route.view === "feed") {
         const undo = el("button", { type: "button", class: "more", text: "Undo" });
         const gone = el("p", { class: "daybreak" }, el("i", { text: "You'll see less like this" }), undo);
-        undo.addEventListener("click", () => { votes.set(key, a, 0); gone.replaceWith(node); sync(); });
-        node.replaceWith(gone);
+        undo.addEventListener("click", () => {
+          votes.set(key, a, 0);
+          node.hidden = false;
+          gone.replaceWith(node);
+          sync();
+          unfold(node, true);
+        });
+        unfold(node, false, () => { if (node.isConnected && votes.of(key) === -1) { node.replaceWith(gone); move(gone, [{ opacity: 0 }, { opacity: 1 }], 200); } });
       }
     };
     const read = button("act-read", "check", () => {
-      store.set(date, a.id, !store.has(date, a.id));
+      const on = !store.has(date, a.id);
+      store.set(date, a.id, on);
       sync();
+      zing(read, on ? "draw" : "");
+      if (on) burst(read.querySelector(".i"));
     });
-    if (big) read.append(el("span"));
+    if (big) read.querySelector(".i").after(el("span"));
     const keep = button("act-save", "saved", () => {
-      flash(saved.toggle(key) ? "Saved for later" : "Removed from saved");
+      const on = saved.toggle(key);
+      flash(on ? "Saved for later" : "Removed from saved");
       sync();
+      zing(keep, on ? "down" : "");
+      if (on) {
+        burst(keep.querySelector(".i"));
+        dock.classList.remove("away");
+        setTimeout(() => zing(dock.querySelector('[data-view="saved"]'), "up"), 160);
+      }
     });
     const send = big ? button("act-share", "share", async () => {
       const url = location.origin + location.pathname + "#/" + key;
@@ -670,12 +874,13 @@
     let list = null;
     if (points.length && !o.short) {
       list = el("ul", { class: "points", hidden: true }, points.map((p) => el("li", null, rich(p))));
-      more = el("button", { type: "button", class: "more", text: "Show more", "aria-expanded": "false" });
+      more = tick(el("button", { type: "button", class: "more", "aria-expanded": "false" }, el("span", { text: "Show more" })));
       more.addEventListener("click", () => {
-        if (list.hidden) award("facts", key, PAY.facts, more);   // before the button moves
-        list.hidden = !list.hidden;
-        more.setAttribute("aria-expanded", String(!list.hidden));
-        more.textContent = list.hidden ? "Show more" : "Show less";
+        const open = more.getAttribute("aria-expanded") !== "true";
+        if (open) award("facts", key, PAY.facts, more);   // before the button moves
+        more.setAttribute("aria-expanded", String(open));
+        more.firstElementChild.textContent = open ? "Show less" : "Show more";
+        unfold(list, open);
       });
     }
     return el("article", { class: "post", "data-key": key, "data-flair": o.bare ? null : flairOf(a) || null },
@@ -698,14 +903,16 @@
     const quiz = a.quiz;
     const explain = el("p", { class: "explain", role: "status" });
     const buttons = quiz.options.map((opt, i) => {
-      const b = el("button", { type: "button" }, el("span", { text: opt }));
+      const b = tick(el("button", { type: "button" }, el("span", { text: opt })));
       b.addEventListener("click", () => {
         buttons.forEach((other, j) => {
           other.disabled = true;
-          if (j === quiz.answer) { other.dataset.state = "right"; other.append(icon("check")); }
+          if (j === quiz.answer) { other.dataset.state = "right"; other.append(icon("check")); zing(other, "draw"); }
         });
-        if (i !== quiz.answer) b.dataset.state = "wrong";
+        if (i !== quiz.answer) { b.dataset.state = "wrong"; shake(b); }
+        else { move(b, [{ transform: "scale(0.96)" }, { transform: "none" }], 420, SPRING); burst(b.querySelector(".i")); }
         explain.replaceChildren(el("b", { text: i === quiz.answer ? "Correct. " : "Not this one. " }), rich(quiz.explanation));
+        unfold(explain, true);
         answered.add(date, a.id);
         const right = i === quiz.answer;
         award("quiz", date + "/" + a.id, right ? PAY.right : PAY.tried, b);
@@ -732,9 +939,9 @@
   }
 
   // Bring every post on screen into line with the reading record.
-  function sync() {
+  function sync(root) {
     const read = store.all();
-    app.querySelectorAll("[data-key]").forEach((node) => {
+    (root || app).querySelectorAll("[data-key]").forEach((node) => {
       const key = node.dataset.key;
       const isRead = read.has(key);
       const isSaved = saved.has(key);
@@ -793,7 +1000,10 @@
     if (reloadDue) { reloadDue = false; location.reload(); return; }
     const next = parseRoute();
     if (route) scrolls[route.key] = window.scrollY;
-    if (route && route.view === "feed" && next.view !== "feed") feedKept = [...app.childNodes];
+    if (route && route.view === "feed" && next.view !== "feed") {
+      feedKept = [...app.childNodes];
+      peek = glimpse();
+    }
     const mine = ++rendering;
     const back = trail.length > 1 && trail[trail.length - 2] === next.key;
     const same = route && route.key === next.key;
@@ -826,18 +1036,32 @@
         }
       }
       if (mine !== rendering) { if (next.view === "feed") feedKept = nodes; return; }
+      const left = route;
+      const carried = under ? "seamless" : leaving ? "swiped" : "";
+      const deep = next.view === "article" || next.view === "day";
+      const kind = !left || same || carried ? "none" : back ? "back" : deep ? "fwd" : "side";
+      const about = back ? left && left.key.slice(1) : next.key.slice(1);
+      await turn(kind, about, () => {
+      if (mine !== rendering) { if (next.view === "feed") feedKept = nodes; return; }
       if (back) trail.pop();
       else if (!same) trail.push(next.key);
       route = next;
-      const swiped = settle();
-      app.className = "v-" + next.view + (swiped ? " arrive" : "");
+      settle();
+      app.className = "v-" + next.view + (carried === "swiped" ? " arrive" : "");
       app.replaceChildren(...nodes.flat(Infinity).filter(Boolean));
       chrome();
       sync();
       watch();
       scrolled = false;
       window.scrollTo(0, restore ? scrolls[next.key] || 0 : 0);
+      lastY = window.scrollY;
+      dock.classList.remove("away");
+      if (!same && next.view === "you") lively();
       onScroll();
+      });
+      if (mine !== rendering) return;
+      if (next.view === "feed" && (!left || (same && !window.scrollY && !quiet))) cascade();
+      quiet = false;
       say(offline ? "You're offline. This is what was saved on this phone." : "");
       keepRecent();
     } catch (err) {
@@ -849,6 +1073,7 @@
   function watch() {
     if (!watcher) return;
     watcher.disconnect();
+    if (riser) { riser.disconnect(); lastTop = Infinity; rise([...app.querySelectorAll(".post")]); }
     if (route.view === "feed") app.querySelectorAll(".post").forEach((n) => watcher.observe(n));
   }
 
@@ -862,6 +1087,22 @@
 
   /* ---------- the bar above and the bar below ---------- */
 
+  // The line under the chosen tab slides from the last one.
+  let inked = null;
+  function ink(set) {
+    const strip = bar.querySelector(".tabs");
+    const on = strip.querySelector('[aria-selected="true"] span');
+    const line = el("i", { class: "ink", "aria-hidden": "true" });
+    strip.append(line);
+    const at = { set, x: on.parentElement.offsetLeft + on.offsetLeft - (on.offsetParent === strip ? on.parentElement.offsetLeft : 0), w: on.offsetWidth };
+    line.style.width = at.w + "px";
+    line.style.transform = "translateX(" + at.x + "px)";
+    if (inked && inked.set === set && inked.x !== at.x) {
+      move(line, [{ transform: "translateX(" + inked.x + "px)", width: inked.w + "px" }, { transform: "translateX(" + at.x + "px)", width: at.w + "px" }], 340);
+    }
+    inked = at;
+  }
+
   function chrome() {
     const v = route.view;
     bar.className = v === "feed" || v === "you" || v === "history" ? "has-tabs" : "";
@@ -869,21 +1110,23 @@
       bar.replaceChildren(
         el("div", { class: "top" }, el("h1", { text: "Briefing" }), el("a", { class: "meter", href: "#/you" })),
         el("div", { class: "tabs", role: "tablist", "aria-label": "Topics" }, TABS.map(([id, name]) => {
-          const b = el("button", { type: "button", role: "tab", "aria-selected": String(id === tab) }, el("span", { text: name }));
+          const b = tick(el("button", { type: "button", role: "tab", "aria-selected": String(id === tab) }, el("span", { text: name })));
           b.addEventListener("click", () => pick(id));
           return b;
         })));
       const on = bar.querySelector('[aria-selected="true"]');
       const strip = bar.querySelector(".tabs");
       if (on) strip.scrollLeft = on.offsetLeft - (strip.clientWidth - on.offsetWidth) / 2;
+      ink("feed");
     } else if (v === "you" || v === "history") {
       bar.replaceChildren(
         el("div", { class: "top" }, el("h1", { class: "ttl", text: "You" })),
         el("nav", { class: "tabs", "aria-label": "You" }, [["you", "Progress"], ["history", "Read history"]].map(([id, name]) =>
           el("a", { href: "#/" + id, "aria-selected": String(id === v) }, el("span", { text: name })))));
+      ink("you");
     } else {
       const title = { editions: "Editions", search: "Search", saved: "Saved", day: route.date ? longDate(route.date) : "", article: "Thread" }[v];
-      const b = el("button", { type: "button", class: "back", "aria-label": "Back" }, icon("back"));
+      const b = tick(el("button", { type: "button", class: "back", "aria-label": "Back" }, icon("back")));
       b.addEventListener("click", goBack);
       const root = v === "editions" || v === "search" || v === "saved";
       bar.replaceChildren(el("div", { class: "top" }, root ? null : b, el(v === "article" ? "p" : "h1", { class: "ttl", text: title })));
@@ -899,6 +1142,7 @@
   dock.querySelectorAll("a").forEach((l) => {
     l.prepend(icon(l.dataset.view === "feed" ? "home" : l.dataset.view));
     l.addEventListener("click", (e) => {
+      zing(l, "pop");
       // A second tap goes to the top, and from there picks up anything new.
       if (!route || route.view !== l.dataset.view) return;
       e.preventDefault();
@@ -927,12 +1171,18 @@
     await show();
     window.scrollTo(0, 0);
   }
-  async function pick(id) {
+  let quiet = false;   // set when a tab change brings its own movement
+  async function pick(id, far) {
+    if (id === tab && !far) { window.scrollTo({ top: 0, behavior: calm.matches ? "auto" : "smooth" }); return; }
+    const place = (x) => TABS.findIndex(([t]) => t === x);
+    const way = Math.sign(place(id) - place(tab)) || 1;
+    quiet = true;
     tab = id;
     feedKept = null;
     scrolls["/"] = 0;
     window.scrollTo(0, 0);
     await show();
+    move(app, [{ transform: "translateX(" + way * (far ? window.innerWidth * 0.5 : 56) + "px)", opacity: 0 }, { transform: "none", opacity: 1 }], 280);
   }
 
   /* ---------- the timeline ---------- */
@@ -1067,6 +1317,7 @@
         end.before(...nodes);
         end.replaceWith(feedEnd());
         sync();
+        rise(nodes);
         if (watcher) nodes.filter((n) => n.matches(".post")).forEach((n) => watcher.observe(n));
         ok = true;
       }
@@ -1150,14 +1401,15 @@
     const extra = part.body.slice(hiddenFrom);
     if (extra.length) {
       extra.forEach((n) => { n.hidden = true; });
-      const more = el("button", { type: "button", class: "more", text: "Show more" });
-      more.addEventListener("click", () => { extra.forEach((n) => { n.hidden = false; }); more.remove(); });
+      const more = tick(el("button", { type: "button", class: "more", text: "Show more" }));
+      more.addEventListener("click", () => { more.remove(); extra.forEach((n) => unfold(n, true)); });
       body.append(more);
     }
-    const head = el("button", { type: "button", class: "reply-head", "aria-expanded": String(!part.closed) }, el("span", { text: part.title }), icon("chevron"));
+    const head = tick(el("button", { type: "button", class: "reply-head", "aria-expanded": String(!part.closed) }, el("span", { text: part.title }), icon("chevron")));
     head.addEventListener("click", () => {
-      body.hidden = !body.hidden;
-      head.setAttribute("aria-expanded", String(!body.hidden));
+      const open = head.getAttribute("aria-expanded") !== "true";
+      head.setAttribute("aria-expanded", String(open));
+      unfold(body, open);
     });
     return el("section", { class: "reply" + (part.tone ? " is-" + part.tone : "") }, el("h2", null, head), body);
   }
@@ -1268,6 +1520,19 @@
 
   /* ---------- progress ---------- */
 
+  // The first look at the page: bars fill, the calendar lights up, the total runs up.
+  function lively() {
+    app.querySelectorAll(".track i").forEach((n, i) => move(n, [{ transform: "scaleX(0)" }, { transform: "none" }], 700, GLIDE, { delay: 120 + i * 50, fill: "backwards" }));
+    app.querySelectorAll(".cal i").forEach((n, i) => move(n, [{ transform: "scale(0)" }, { transform: "none" }], 320, SPRING, { delay: 80 + i * 14, fill: "backwards" }));
+    move(app.querySelector(".grade"), [{ transform: "scale(0.6) rotate(-6deg)" }, { transform: "none" }], 520, SPRING);
+    const r = app.querySelector(".today .ring");
+    if (r && !calm.matches) {
+      const share = r.style.getPropertyValue("--share");
+      r.style.setProperty("--share", 0);
+      requestAnimationFrame(() => requestAnimationFrame(() => r.style.setProperty("--share", share)));
+    }
+  }
+
   function youView() {
     const p = play.get();
     const got = play.today(p);
@@ -1276,7 +1541,7 @@
     const count = (n, one, many) => n + " " + (n === 1 ? one : many);
 
     const goals = el("div", { class: "goals", role: "group", "aria-label": "Daily goal" }, [[20, "Light"], [50, "Steady"], [100, "Keen"]].map(([n, name]) => {
-      const b = el("button", { type: "button", class: "chip", "aria-pressed": String(p.goal === n) }, name + ", " + n);
+      const b = tick(el("button", { type: "button", class: "chip", "aria-pressed": String(p.goal === n) }, name + ", " + n));
       b.addEventListener("click", () => { const q = play.get(); q.goal = n; play.put(q); show(); });
       return b;
     }));
@@ -1551,9 +1816,19 @@
   /* ---------- scrolling ---------- */
 
   let ticking = false;
+  let lastY = 0;
+  let tall = Infinity;   // the height of the page, kept so that scrolling never has to measure it
+  if ("ResizeObserver" in window) new ResizeObserver((e) => { tall = e[0].contentRect.height + 150; }).observe(app);
   function onScroll() {
     ticking = false;
     if (!route) return;
+    // The bar at the foot steps aside while reading down, and returns on the way up.
+    const y = window.scrollY;
+    if (Math.abs(y - lastY) > 8) {
+      const away = y > lastY && y > 160 && y + window.innerHeight < tall - 120;
+      if (away !== dock.classList.contains("away")) dock.classList.toggle("away", away);
+      lastY = y;
+    }
     if (route.view === "feed") growFeed();
     if (route.view !== "article") return;
     const end = document.getElementById("end");
@@ -1574,7 +1849,8 @@
         const now = play.today(p);
         const r = ring((now - got) / p.goal, "big");
         box.replaceChildren(r, el("p", null, el("b", { text: "Thread finished, +" + got }), el("span", { text: now >= p.goal ? now + " points today. Goal done." : now + " of " + p.goal + " points today" })));
-        box.hidden = false;
+        unfold(box, true);
+        burst(r);
         requestAnimationFrame(() => requestAnimationFrame(() => r.style.setProperty("--share", Math.min(1, now / p.goal))));
       }
     }
@@ -1585,35 +1861,58 @@
     if (!ticking) { ticking = true; requestAnimationFrame(onScroll); }
   }, { passive: true });
 
-  /* ---------- swipe right to go back ---------- */
+  /* ---------- swiping sideways ---------- */
 
-  // Works from anywhere on the page, everywhere but Home. The page follows the finger; letting go
-  // past a third of the way, or with a flick, goes back. The phone's own edge swipe, where it has
-  // one, cancels these touches, so the two never both fire.
+  // On Home, a swipe turns to the next or the previous tab. Everywhere else, a swipe to the right
+  // goes back: the page follows the finger, with the timeline waiting underneath when that is where
+  // it leads. Letting go past a third of the way, or with a flick, finishes it. The phone's own
+  // edge swipe, where it has one, cancels these touches, so the two never both fire.
   const arrow = document.getElementById("swipe");
   arrow.append(icon("back"));
   let swipe = null;
   let leaving = 0;
+  let under = null;
   function slide(px) {
     app.style.transform = px ? "translateX(" + px + "px)" : "";
-    arrow.style.setProperty("--go", Math.min(1, px / (window.innerWidth * 0.33)));
+    arrow.style.setProperty("--go", under || px < 0 ? 0 : Math.min(1, px / (window.innerWidth * 0.33)));
+    if (under) under.style.setProperty("--p", Math.min(1, px / window.innerWidth));
   }
-  // Put the page back where it belongs. True when a swipe had carried it off.
+  // The few posts that were on screen when the timeline was left. Only these are laid out under a
+  // swipe, so a long timeline costs no more than a short one.
+  let peek = null;
+  function glimpse() {
+    const seen = [...app.children].filter((n) => { const r = n.getBoundingClientRect(); return r.bottom > 0 && r.top < window.innerHeight; });
+    return seen.length ? { nodes: seen, top: seen[0].getBoundingClientRect().top } : null;
+  }
+  function lift() {
+    if (!feedKept || !peek || calm.matches || trail[trail.length - 2] !== "/") return;
+    const page = el("main", { class: "v-feed" }, peek.nodes);
+    under = el("div", { class: "under", "aria-hidden": "true" }, page);
+    under.style.setProperty("--y", peek.top + "px");
+    sync(page);
+    document.body.append(under);
+    app.classList.add("over");
+  }
+  // Put the page back where it belongs.
   function settle() {
-    const was = !!leaving;
     clearTimeout(leaving);
     leaving = 0;
-    app.classList.remove("sliding");
+    if (under) { under.remove(); under = null; }
+    app.classList.remove("sliding", "over");
     slide(0);
-    return was;
+  }
+  function letBack() {
+    app.classList.add("sliding");
+    slide(0);
+    setTimeout(() => { if (!swipe && !leaving) settle(); }, 240);
   }
   window.addEventListener("touchstart", (e) => {
     swipe = null;
-    if (!route || route.view === "feed" || leaving || e.touches.length !== 1) return;
-    if (e.target.closest && e.target.closest("input, textarea, .dock")) return;
+    if (!route || leaving || e.touches.length !== 1) return;
+    if (e.target.closest && e.target.closest("input[type=search], textarea, .dock, .tabs")) return;
     if (String(window.getSelection() || "")) return;
     const t = e.touches[0];
-    swipe = { hash: location.hash, x: t.clientX, y: t.clientY, on: false, px: 0, lastX: t.clientX, lastT: e.timeStamp, speed: 0 };
+    swipe = { hash: location.hash, tabs: route.view === "feed", x: t.clientX, y: t.clientY, on: false, px: 0, lastX: t.clientX, lastT: e.timeStamp, speed: 0 };
   }, { passive: true });
   window.addEventListener("touchmove", (e) => {
     if (!swipe) return;
@@ -1623,15 +1922,23 @@
     const dy = Math.abs(t.clientY - swipe.y);
     if (!swipe.on) {
       if (Math.abs(dx) < 10 && dy < 10) return;
-      if (dx < 10 || dx < dy * 1.5) { swipe = null; return; }   // scrolling, or going the other way
+      if ((dx < 10 && !swipe.tabs) || Math.abs(dx) < dy * 1.5) { swipe = null; return; }   // scrolling, or going the other way
+      settle();
       swipe.on = true;
-      app.classList.remove("sliding", "arrive");
+      pullFrom = null;
+      showPull(0);
+      app.classList.remove("arrive");
+      if (!swipe.tabs) lift();
     }
     const dt = e.timeStamp - swipe.lastT;
     if (dt > 0) swipe.speed = (t.clientX - swipe.lastX) / dt;
     swipe.lastX = t.clientX;
     swipe.lastT = e.timeStamp;
-    swipe.px = Math.max(0, dx - 10);
+    if (swipe.tabs) {
+      const at = TABS.findIndex(([id]) => id === tab) + (dx < 0 ? 1 : -1);
+      swipe.to = TABS[at] ? TABS[at][0] : null;
+      swipe.px = (dx - Math.sign(dx) * 10) * (swipe.to ? 1 : 0.25);   // past the last tab it only gives a little
+    } else swipe.px = Math.max(0, dx - 10);
     slide(swipe.px);
   }, { passive: true });
   window.addEventListener("touchend", (e) => {
@@ -1640,16 +1947,21 @@
     if (!s || !s.on) return;
     if (location.hash !== s.hash) { settle(); return; }   // the phone already went back
     const held = e.timeStamp - s.lastT > 120;   // paused before letting go, so not a flick
-    const far = s.px > window.innerWidth * 0.33 && s.speed > -0.2;
+    const way = Math.sign(s.px);
+    const far = Math.abs(s.px) > window.innerWidth * 0.33 && s.speed * way > -0.2;
+    const flick = Math.abs(s.px) > 36 && s.speed * way > 0.4 && !held;
+    if ((!far && !flick) || (s.tabs && !s.to)) { letBack(); return; }
     app.classList.add("sliding");
-    if (!far && !(s.px > 36 && s.speed > 0.4 && !held)) { slide(0); return; }
-    slide(window.innerWidth);
-    // If the earlier page never comes, this one is put back.
-    leaving = setTimeout(() => { settle(); }, 1500);
-    setTimeout(() => { if (location.hash === s.hash) goBack(); }, 140);
+    slide(way * window.innerWidth);
+    // If the other page never comes, this one is put back.
+    leaving = setTimeout(settle, 1500);
+    setTimeout(() => {
+      if (location.hash !== s.hash) return;
+      if (s.tabs) pick(s.to, true); else goBack();
+    }, under ? 190 : 140);
   }, { passive: true });
   window.addEventListener("touchcancel", () => {
-    if (swipe && swipe.on) { app.classList.add("sliding"); slide(0); }
+    if (swipe && swipe.on) { swipe = null; letBack(); }
     swipe = null;
   }, { passive: true });
 
@@ -1671,7 +1983,9 @@
   window.addEventListener("touchmove", (e) => {
     if (pullFrom === null) return;
     if (window.scrollY > 0) { pullFrom = null; showPull(0); return; }
+    const was = pulled;
     showPull(Math.max(0, Math.min(80, (e.touches[0].clientY - pullFrom) * 0.5)));
+    if (was < 64 && pulled >= 64) move(puller.firstElementChild, [{ transform: "rotate(-90deg) scale(1.5)" }, { transform: "rotate(-90deg)" }], 360, SPRING);
   }, { passive: true });
   async function letGo() {
     if (pullFrom === null) return;
