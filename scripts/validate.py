@@ -325,6 +325,8 @@ def main():
         need(entry is not None, "data/index.json has no entry for this day; run scripts/build_index.py")
         if entry and leads:
             need(entry.get("ids") == ids, "data/index.json: ids do not match the day file; run scripts/build_index.py")
+            need(entry.get("flair") == [a.get("id") for a in arts if a.get("flair")] and len(entry.get("kinds") or []) == len(ids),
+                 "data/index.json: flair or kinds do not match the day file; run scripts/build_index.py")
             need(entry.get("headline") == leads[0].get("headline"), "data/index.json: headline does not match the lead; run scripts/build_index.py")
         for d in days:
             need((ROOT / "data" / f"{d.get('date')}.json").exists(), f"data/index.json lists {d.get('date')} but the file is missing")

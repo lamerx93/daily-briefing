@@ -26,6 +26,32 @@
         "thailand-holds-1-lifts-growth-forecast",
         "india-risk-officers-advise-cannot-vote",
         "indonesia-police-join-debt-collection-talks"
+      ],
+      "kinds": [
+        "field",
+        "market",
+        "agents",
+        "agents",
+        "agents",
+        "techniques",
+        "techniques",
+        "field",
+        "market",
+        "market",
+        "deepdive",
+        "plain",
+        "agents",
+        "techniques",
+        "agents",
+        "market",
+        "market",
+        "market"
+      ],
+      "flair": [
+        "woori-bank-agents-23-of-37-loan-steps",
+        "thailand-pay-later-licence-closes-15-gap",
+        "meta-sued-muse-read-signal-notifications",
+        "metr-tests-anthropic-agent-monitoring"
       ]
     },
     {
@@ -54,6 +80,32 @@
         "openai-voyager-gpt-ada-invitation-only",
         "indonesia-ojk-sanction-objection-rule",
         "indonesia-central-bank-2027-debt-swap"
+      ],
+      "kinds": [
+        "agents",
+        "agents",
+        "agents",
+        "techniques",
+        "techniques",
+        "field",
+        "field",
+        "market",
+        "market",
+        "market",
+        "deepdive",
+        "plain",
+        "agents",
+        "agents",
+        "agents",
+        "agents",
+        "market",
+        "market"
+      ],
+      "flair": [
+        "one-operator-ai-agents-290-organisations",
+        "fake-agent-skills-flood-a-directory",
+        "indonesia-ojk-lets-finance-firms-restructure",
+        "us-congress-passes-ai-chip-export-package"
       ]
     },
     {
@@ -80,6 +132,28 @@
         "openai-halts-agents-that-drifted",
         "india-first-invoice-platform-securitisation",
         "india-gold-margin-calls-more-than-double"
+      ],
+      "kinds": [
+        "field",
+        "agents",
+        "agents",
+        "techniques",
+        "techniques",
+        "field",
+        "field",
+        "market",
+        "market",
+        "market",
+        "market",
+        "deepdive",
+        "plain",
+        "agents",
+        "market",
+        "market"
+      ],
+      "flair": [
+        "hsbc-shuts-outside-ai-agents-out-of-accounts",
+        "openai-halts-agents-that-drifted"
       ]
     },
     {
@@ -101,6 +175,22 @@
         "philippines-economists-split-on-a-6-pct-rate",
         "what-an-agent-must-report-back",
         "automation-bias"
+      ],
+      "kinds": [
+        "agents",
+        "agents",
+        "techniques",
+        "techniques",
+        "field",
+        "field",
+        "market",
+        "market",
+        "market",
+        "deepdive",
+        "plain"
+      ],
+      "flair": [
+        "carmax-ai-takes-every-inbound-call"
       ]
     },
     {
@@ -122,6 +212,22 @@
         "vietnam-consumer-finance-bad-loans-reach-9-pct",
         "how-to-read-an-agent-benchmark",
         "false-negative"
+      ],
+      "kinds": [
+        "agents",
+        "agents",
+        "techniques",
+        "techniques",
+        "field",
+        "field",
+        "market",
+        "market",
+        "market",
+        "deepdive",
+        "plain"
+      ],
+      "flair": [
+        "test-bank-agents-misjudge-when-to-ask"
       ]
     },
     {
@@ -142,6 +248,22 @@
         "indonesia-economists-resist-online-lender-ban",
         "when-agents-write-to-the-ledger",
         "race-condition",
+        "singapore-banks-lose-44bn-on-ai-lending-fears"
+      ],
+      "kinds": [
+        "field",
+        "agents",
+        "agents",
+        "techniques",
+        "techniques",
+        "field",
+        "market",
+        "market",
+        "deepdive",
+        "plain",
+        "market"
+      ],
+      "flair": [
         "singapore-banks-lose-44bn-on-ai-lending-fears"
       ]
     },
@@ -167,6 +289,26 @@
         "four-us-states-sue-to-halt-new-ai-models",
         "philippines-bsp-raises-rate-to-5-75",
         "asia-blackrock-credit-fund-no-new-deals"
+      ],
+      "kinds": [
+        "agents",
+        "agents",
+        "techniques",
+        "techniques",
+        "field",
+        "field",
+        "market",
+        "market",
+        "market",
+        "deepdive",
+        "plain",
+        "agents",
+        "market",
+        "market"
+      ],
+      "flair": [
+        "suspected-ai-agent-hits-citrix-flaw-in-five-days",
+        "philippines-bsp-raises-rate-to-5-75"
       ]
     },
     {
@@ -194,6 +336,30 @@
         "anthropic-43000-agents-asked-permission",
         "indonesia-bi-raises-rate-to-6-25",
         "india-bofa-cleared-for-half-of-jio-credit"
+      ],
+      "kinds": [
+        "agents",
+        "agents",
+        "agents",
+        "techniques",
+        "techniques",
+        "field",
+        "field",
+        "market",
+        "market",
+        "market",
+        "market",
+        "deepdive",
+        "plain",
+        "market",
+        "agents",
+        "market",
+        "market"
+      ],
+      "flair": [
+        "fannie-mae-ai-rules-bind-servicers-18-jan",
+        "india-bank-agents-barred-from-credit-risk",
+        "indonesia-bi-raises-rate-to-6-25"
       ]
     },
     {
@@ -217,7 +383,23 @@
         "data-minimisation",
         "south-korea-launches-free-public-ai-agents",
         "rabobank-ai-mortgage-servicing-cognizant"
-      ]
+      ],
+      "kinds": [
+        "agents",
+        "agents",
+        "techniques",
+        "techniques",
+        "field",
+        "field",
+        "market",
+        "market",
+        "market",
+        "deepdive",
+        "plain",
+        "agents",
+        "field"
+      ],
+      "flair": []
     },
     {
       "date": "2026-12-14",
@@ -238,7 +420,21 @@
         "philippines-polls-back-a-rise-to-5-75-pct",
         "incidents-and-the-stop-switch",
         "kill-switch"
-      ]
+      ],
+      "kinds": [
+        "field",
+        "field",
+        "agents",
+        "agents",
+        "techniques",
+        "techniques",
+        "market",
+        "market",
+        "market",
+        "deepdive",
+        "plain"
+      ],
+      "flair": []
     },
     {
       "date": "2026-12-13",
@@ -259,7 +455,21 @@
         "vietnam-banks-borrow-6-34bn-abroad",
         "shadow-runs-and-staged-rollout",
         "canary-release"
-      ]
+      ],
+      "kinds": [
+        "field",
+        "agents",
+        "agents",
+        "techniques",
+        "techniques",
+        "field",
+        "market",
+        "market",
+        "market",
+        "deepdive",
+        "plain"
+      ],
+      "flair": []
     },
     {
       "date": "2026-12-12",
@@ -280,7 +490,21 @@
         "code-execution-and-sandboxes",
         "idempotency-key",
         "openai-ships-gpt-6-3-astra"
-      ]
+      ],
+      "kinds": [
+        "agents",
+        "agents",
+        "techniques",
+        "techniques",
+        "field",
+        "field",
+        "market",
+        "market",
+        "deepdive",
+        "plain",
+        "agents"
+      ],
+      "flair": []
     },
     {
       "date": "2026-12-11",
@@ -306,7 +530,26 @@
         "audit-trail",
         "anthropic-opens-its-always-on-work-agent",
         "databricks-packages-credit-risk-for-agents"
-      ]
+      ],
+      "kinds": [
+        "agents",
+        "agents",
+        "agents",
+        "techniques",
+        "techniques",
+        "techniques",
+        "field",
+        "field",
+        "market",
+        "market",
+        "market",
+        "market",
+        "deepdive",
+        "plain",
+        "agents",
+        "field"
+      ],
+      "flair": []
     },
     {
       "date": "2026-12-09",
@@ -330,7 +573,24 @@
         "india-non-bank-credit-growth-at-15-6-pct",
         "agent-identity-and-permissions",
         "least-privilege"
-      ]
+      ],
+      "kinds": [
+        "field",
+        "agents",
+        "agents",
+        "techniques",
+        "techniques",
+        "techniques",
+        "field",
+        "field",
+        "market",
+        "market",
+        "market",
+        "market",
+        "deepdive",
+        "plain"
+      ],
+      "flair": []
     },
     {
       "date": "2026-12-08",
@@ -355,7 +615,25 @@
         "document-extraction",
         "ocr",
         "indonesia-online-loan-defaults-hit-5-93-pct"
-      ]
+      ],
+      "kinds": [
+        "field",
+        "agents",
+        "agents",
+        "agents",
+        "techniques",
+        "techniques",
+        "techniques",
+        "field",
+        "market",
+        "market",
+        "market",
+        "market",
+        "deepdive",
+        "plain",
+        "market"
+      ],
+      "flair": []
     },
     {
       "date": "2026-12-07",
@@ -381,7 +659,26 @@
         "structured-outputs",
         "constrained-decoding",
         "indonesia-reserves-rise-to-147-9bn"
-      ]
+      ],
+      "kinds": [
+        "agents",
+        "agents",
+        "agents",
+        "techniques",
+        "techniques",
+        "techniques",
+        "field",
+        "field",
+        "field",
+        "market",
+        "market",
+        "market",
+        "market",
+        "deepdive",
+        "plain",
+        "market"
+      ],
+      "flair": []
     },
     {
       "date": "2026-12-06",
@@ -406,7 +703,25 @@
         "thailand-200000-small-debts-offered-at-half",
         "fine-tuning-versus-prompting",
         "fine-tuning"
-      ]
+      ],
+      "kinds": [
+        "agents",
+        "agents",
+        "agents",
+        "techniques",
+        "techniques",
+        "techniques",
+        "field",
+        "field",
+        "field",
+        "market",
+        "market",
+        "market",
+        "market",
+        "deepdive",
+        "plain"
+      ],
+      "flair": []
     },
     {
       "date": "2026-12-05",
@@ -430,7 +745,24 @@
         "model-selection",
         "version-pinning",
         "indonesia-mp-calls-to-halt-all-online-lending"
-      ]
+      ],
+      "kinds": [
+        "field",
+        "field",
+        "agents",
+        "agents",
+        "agents",
+        "techniques",
+        "techniques",
+        "market",
+        "market",
+        "market",
+        "market",
+        "deepdive",
+        "plain",
+        "market"
+      ],
+      "flair": []
     },
     {
       "date": "2026-12-04",
@@ -456,7 +788,26 @@
         "cost-and-latency",
         "prompt-caching",
         "india-rbi-raises-rate-half-point-to-6"
-      ]
+      ],
+      "kinds": [
+        "agents",
+        "agents",
+        "agents",
+        "techniques",
+        "techniques",
+        "techniques",
+        "field",
+        "field",
+        "field",
+        "market",
+        "market",
+        "market",
+        "market",
+        "deepdive",
+        "plain",
+        "market"
+      ],
+      "flair": []
     },
     {
       "date": "2026-12-03",
@@ -480,7 +831,24 @@
         "philippines-small-firm-bank-loans-hit-a-record",
         "observability-and-tracing",
         "trace"
-      ]
+      ],
+      "kinds": [
+        "field",
+        "agents",
+        "agents",
+        "techniques",
+        "techniques",
+        "techniques",
+        "field",
+        "field",
+        "market",
+        "market",
+        "market",
+        "market",
+        "deepdive",
+        "plain"
+      ],
+      "flair": []
     },
     {
       "date": "2026-12-02",
@@ -504,7 +872,24 @@
         "philippines-watchdogs-turn-to-non-banks",
         "human-approval-patterns",
         "human-in-the-loop"
-      ]
+      ],
+      "kinds": [
+        "agents",
+        "agents",
+        "techniques",
+        "techniques",
+        "techniques",
+        "field",
+        "field",
+        "field",
+        "market",
+        "market",
+        "market",
+        "market",
+        "deepdive",
+        "plain"
+      ],
+      "flair": []
     },
     {
       "date": "2026-12-01",
@@ -530,7 +915,26 @@
         "guardrail",
         "indonesia-inflation-eases-to-3-01-below-poll",
         "anthropic-delays-next-model-for-safety-work"
-      ]
+      ],
+      "kinds": [
+        "agents",
+        "agents",
+        "techniques",
+        "techniques",
+        "techniques",
+        "field",
+        "field",
+        "field",
+        "market",
+        "market",
+        "market",
+        "market",
+        "deepdive",
+        "plain",
+        "market",
+        "agents"
+      ],
+      "flair": []
     },
     {
       "date": "2026-11-30",
@@ -555,7 +959,25 @@
         "evaluation-and-test-sets",
         "golden-set",
         "indonesia-rupiah-weakest-close-yet-18394"
-      ]
+      ],
+      "kinds": [
+        "agents",
+        "agents",
+        "agents",
+        "techniques",
+        "techniques",
+        "techniques",
+        "field",
+        "field",
+        "market",
+        "market",
+        "market",
+        "market",
+        "deepdive",
+        "plain",
+        "market"
+      ],
+      "flair": []
     },
     {
       "date": "2026-11-29",
@@ -576,7 +998,21 @@
         "vietnam-bad-debts-rise-loan-exchange-planned",
         "planning-and-sub-agents",
         "orchestrator"
-      ]
+      ],
+      "kinds": [
+        "agents",
+        "agents",
+        "techniques",
+        "techniques",
+        "field",
+        "field",
+        "market",
+        "market",
+        "market",
+        "deepdive",
+        "plain"
+      ],
+      "flair": []
     },
     {
       "date": "2026-11-28",
@@ -598,7 +1034,22 @@
         "india-gold-loans-up-60-percent-arrears-rising",
         "retrieval-how-agents-look-it-up",
         "embedding"
-      ]
+      ],
+      "kinds": [
+        "agents",
+        "agents",
+        "techniques",
+        "techniques",
+        "field",
+        "field",
+        "market",
+        "market",
+        "market",
+        "market",
+        "deepdive",
+        "plain"
+      ],
+      "flair": []
     },
     {
       "date": "2026-11-27",
@@ -622,7 +1073,24 @@
         "malaysia-70-percent-say-bnpl-is-only-credit",
         "memory-what-an-agent-keeps",
         "memory-poisoning"
-      ]
+      ],
+      "kinds": [
+        "agents",
+        "agents",
+        "agents",
+        "techniques",
+        "techniques",
+        "techniques",
+        "field",
+        "field",
+        "market",
+        "market",
+        "market",
+        "market",
+        "deepdive",
+        "plain"
+      ],
+      "flair": []
     },
     {
       "date": "2026-11-26",
@@ -648,7 +1116,26 @@
         "the-context-window",
         "token",
         "indonesia-rupiah-18401-bi-intervenes"
-      ]
+      ],
+      "kinds": [
+        "field",
+        "agents",
+        "agents",
+        "agents",
+        "techniques",
+        "techniques",
+        "techniques",
+        "field",
+        "field",
+        "market",
+        "market",
+        "market",
+        "market",
+        "deepdive",
+        "plain",
+        "market"
+      ],
+      "flair": []
     },
     {
       "date": "2026-11-25",
@@ -675,7 +1162,27 @@
         "tool-calling-and-mcp",
         "prompt-injection",
         "indonesia-pindar-profit-falls-stress-tests"
-      ]
+      ],
+      "kinds": [
+        "agents",
+        "agents",
+        "agents",
+        "agents",
+        "techniques",
+        "techniques",
+        "techniques",
+        "field",
+        "field",
+        "field",
+        "market",
+        "market",
+        "market",
+        "market",
+        "deepdive",
+        "plain",
+        "market"
+      ],
+      "flair": []
     },
     {
       "date": "2026-11-24",
@@ -701,7 +1208,26 @@
         "indonesia-slower-borrowing-organised-default",
         "the-agent-loop",
         "agent-harness"
-      ]
+      ],
+      "kinds": [
+        "agents",
+        "agents",
+        "agents",
+        "agents",
+        "techniques",
+        "techniques",
+        "techniques",
+        "field",
+        "field",
+        "field",
+        "market",
+        "market",
+        "market",
+        "market",
+        "deepdive",
+        "plain"
+      ],
+      "flair": []
     }
   ]
 }

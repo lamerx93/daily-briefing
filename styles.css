@@ -451,6 +451,7 @@ main.arrive { animation: arrive 180ms ease-out; }
 
 .spark { position: fixed; z-index: 40; width: 6px; height: 6px; border-radius: 50%; pointer-events: none; }
 .track i { transform-origin: left; }
+main.waiting { opacity: 0.4; transition: opacity 0.2s 0.12s; }
 .terms details.closing summary .i, .backup.closing summary .i { transform: none; }
 .terms summary .i, .backup summary .i, .reply-head .i { transition: transform 0.35s var(--spring); }
 

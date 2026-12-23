@@ -218,11 +218,13 @@
     offline = got.cached || navigator.onLine === false;
     return index;
   }
+  const coming = {};   // days on their way, so that no day is fetched twice at once
   async function loadDay(date, force) {
     if (days[date] && !force) return days[date];
-    const got = await getJson("data/" + date + ".json");
-    days[date] = got.data;
-    return got.data;
+    if (coming[date] && !force) return coming[date];
+    const p = getJson("data/" + date + ".json").then((got) => { days[date] = got.data; return got.data; });
+    coming[date] = p;
+    try { return await p; } finally { if (coming[date] === p) delete coming[date]; }
   }
   let offline = false;
   function say(msg) {
@@ -1181,7 +1183,16 @@
     feedKept = null;
     scrolls["/"] = 0;
     window.scrollTo(0, 0);
-    await show();
+    // The tab answers the tap at once, whatever the posts are doing.
+    const buttons = bar.querySelectorAll(".tabs button");
+    if (route && route.view === "feed" && buttons.length) {
+      buttons.forEach((b, i) => b.setAttribute("aria-selected", String(TABS[i][0] === id)));
+      bar.querySelectorAll(".ink").forEach((n) => n.remove());
+      ink("feed");
+      app.classList.add("waiting");
+    }
+    try { await show(); } finally { app.classList.remove("waiting"); }
+    if (tab !== id) return;
     move(app, [{ transform: "translateX(" + way * (far ? window.innerWidth * 0.5 : 56) + "px)", opacity: 0 }, { transform: "none", opacity: 1 }], 280);
   }
 
@@ -1272,19 +1283,41 @@
   function empty(title, text) {
     return el("div", { class: "empty" }, el("h2", { text: title }), el("p", { text }));
   }
+  // The index says what each day holds, so a day with nothing left for this tab is passed over
+  // without being loaded. An index from before that was recorded passes over nothing.
+  function spent(d) {
+    if (!Array.isArray(d.kinds) || !Array.isArray(d.flair)) return false;
+    const read = store.all();
+    const voted = votes.all();
+    return !d.ids.some((id, i) => {
+      const kind = d.kinds[i];
+      const story = !!SECTION_NAME[kind];
+      if (tab === "flair" ? !d.flair.includes(id) : tab === "lessons" ? story : tab !== "all" && kind !== tab) return false;
+      const key = d.date + "/" + id;
+      return (!read.has(key) && !(voted[key] && voted[key].v < 0)) || (kind === "deepdive" && !answered.has(d.date, id));
+    });
+  }
   function feedEnd() {
-    return feedDays < (index.days || []).length
-      ? el("p", { class: "feed-end", text: "Loading older posts" })
-      : el("div", { class: "feed-end" }, empty("All caught up", "New posts arrive through the day, Singapore time."));
+    if (feedDays < (index.days || []).length) return el("p", { class: "feed-end", text: "Loading older posts" });
+    return el("div", { class: "feed-end" }, tab === "flair"
+      ? empty("That's every must-read", "Stories you've read leave this list. New ones show up here.")
+      : empty("All caught up", "New posts arrive through the day, Singapore time."));
   }
 
+  // The first screen never waits for more than one day to arrive. growFeed adds the rest underneath.
   async function feed() {
     const list = index.days || [];
     const out = [];
     let count = 0;
+    let waited = false;
     feedDays = 0;
     while (feedDays < list.length && count < 8) {
       const d = list[feedDays];
+      if ((feedDays > 0 || tab !== "all") && spent(d)) { feedDays += 1; continue; }
+      if (!days[d.date]) {
+        if (waited || count) break;
+        waited = true;
+      }
       const day = await loadDay(d.date).catch(() => null);
       const nodes = day ? dayPosts(day, feedDays > 0) : [];
       if (feedDays === 0 && day && tab === "all" && !nodes.length) {
@@ -1306,9 +1339,13 @@
     if (growing || !route || route.view !== "feed" || feedDays >= list.length) return;
     const end = app.querySelector(".feed-end");
     if (!end || end.getBoundingClientRect().top > window.innerHeight * 2.5) return;
+    while (feedDays < list.length && spent(list[feedDays])) feedDays += 1;
+    if (feedDays >= list.length) { end.replaceWith(feedEnd()); return; }
     growing = true;
     const mine = rendering;
     let ok = false;
+    // The next few days are fetched together, not one after another.
+    list.slice(feedDays, feedDays + 6).filter((d) => !days[d.date] && !spent(d)).slice(0, 3).forEach((d) => { loadDay(d.date).catch(() => {}); });
     try {
       const day = await loadDay(list[feedDays].date);
       if (mine === rendering) {
@@ -1323,7 +1360,8 @@
       }
     } catch (e) { end.textContent = "Older posts need a connection."; }
     growing = false;
-    if (ok) growFeed();
+    // Also when another tab was opened meanwhile: that one has been waiting its turn.
+    if (ok || mine !== rendering) growFeed();
   }
 
   // The unread articles that follow this one: later in its own day, then earlier in it, then older days.
