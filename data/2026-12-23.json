@@ -1824,6 +1824,134 @@
      "url": "https://www.nationthailand.com/business/economy/40074903"
     }
    ]
+  },
+  {
+   "id": "india-risk-officers-advise-cannot-vote",
+   "kind": "story",
+   "section": "market",
+   "time": "17:48",
+   "headline": "India: risk officers may advise, not vote",
+   "dek": "From 1 April, a chief risk officer at a large Indian non-bank lender gets no vote on big loans. Overrule the advice without enough protection, and the decision moves up a level.",
+   "keyPoints": [
+    "India's central bank issued final rules on risk, compliance and audit teams on 22 December. For banks and non-bank lenders they start 1 April 2027.",
+    "Pay for these teams may not depend on the lender's financial results or those of any business area.",
+    "The three functions may not be outsourced. Outside experts may help with specialist tasks, under the lender's own supervision.",
+    "Non-bank lenders with assets of ₹5,000 crore (₹50 billion) or more need a chief risk officer. Deposit-taking ones need one at any size.",
+    "Heads of these teams normally serve at least three years, and only the board can approve an early removal."
+   ],
+   "body": [
+    "The Reserve Bank of India (RBI), the country's central bank and lending regulator, has issued final rules on who checks the lenders. They came out on Tuesday 22 December as 11 sets of directions. These cover banks, non-bank lenders, credit bureaus and the firms that buy bad loans. A draft was published on 10 June.",
+    "The rules deal with three \"control functions\": risk management, compliance and internal audit. The text for non-bank lenders says these teams must be independent of the business and must not bring in revenue. Their heads report to the board or a board committee on substance, and to the chief executive only for administration. At least once a quarter they meet the board or its committee with no senior managers in the room.",
+    "The chief risk officer's part in lending is limited to advice. On a committee that approves high-value loans, that officer has no vote. The advice must be recorded with reasons.",
+    "We could not open the RBI's own pages. This article relies on the text republished by TaxGuru, an Indian tax and law site, and on press reports."
+   ],
+   "deeper": [
+    {
+     "title": "What happens when advice is ignored",
+     "body": [
+      "The rule sets out a route. A committee wants to make a large loan. The risk officer advises against it, and the reasons go on record. If the committee goes ahead without doing enough to reduce the risk, it can no longer approve the loan itself. The decision passes to the next level up in the lender's approval chain.",
+      "The case must also be reported to the board or its risk committee. The one exception to moving up a level is when the board itself is the approver, since nobody sits above it.",
+      "The RBI has not set a common threshold for \"high-value\", according to Adda247, an Indian exam-preparation site that summarised the rules. Each lender's own definition will therefore matter."
+     ]
+    },
+    {
+     "title": "What it asks of systems and data",
+     "body": [
+      "The rules set no technology standard, but several lines need one to work. Control teams must have full and unconditional access to records, files, management reports and the minutes of decision-making bodies. Compliance must test a sufficient and representative sample. Internal audit must cover the reliability of reporting systems, and also any activity the lender has outsourced.",
+      "Internal audit must reach every significant activity over a cycle that ordinarily lasts no more than three years, with riskier areas getting priority.",
+      "Our reading: a lending platform would need a read-only role for these teams, a field for the risk officer's advice, and a log showing when a decision was sent up a level."
+     ]
+    },
+    {
+     "title": "Which lenders are caught",
+     "body": [
+      "Size decides part of it. The requirement for a board risk committee and a chief risk officer applies to non-bank lenders with total assets of ₹5,000 crore or more, measured at the previous 31 March. Lenders that take deposits are included whatever their size.",
+      "The smallest class, called the base layer, gets some room. It may appoint \"suitably senior\" people to run compliance and audit. Others must choose someone no more than two levels below the chief executive.",
+      "The republished text amends an earlier rulebook from November 2025 and refers to its categories without repeating them. So we cannot say exactly which small lenders each paragraph reaches."
+     ]
+    }
+   ],
+   "timeline": [
+    {
+     "date": "28 Nov 2025",
+     "event": "The RBI issues the governance rulebook for non-bank lenders that these changes amend."
+    },
+    {
+     "date": "10 Jun 2026",
+     "event": "Draft rules on control functions are published for comment."
+    },
+    {
+     "date": "22 Dec 2026",
+     "event": "Final rules are issued in 11 sets of directions."
+    },
+    {
+     "date": "1 Apr 2027",
+     "event": "The rules take effect for commercial banks and non-bank lenders."
+    },
+    {
+     "date": "1 Jul 2027",
+     "event": "They take effect for India's state-backed development lenders, six months later than first planned."
+    }
+   ],
+   "counter": "The rules leave gaps. A lender below ₹5,000 crore that takes no deposits does not have to appoint a chief risk officer, and small lenders can sell loan pools too. An adviser without a vote can also be outvoted politely every time. The protection then rests on whether the board reads the overrides it is sent. We found no published industry objection to the final text.",
+   "watch": [
+    "1 April 2027, when the rules start for banks and non-bank lenders.",
+    "How individual lenders define a \"high-value\" loan, since no common threshold has been reported.",
+    "Any RBI questions and answers on audit work shared with outside firms, which press reports say now counts as banned outsourcing."
+   ],
+   "ask": [
+    "Does your chief risk officer vote on credit decisions today, and what changes on 1 April?",
+    "How many loans were approved against risk advice last year, and who saw the list?",
+    "Which risk, compliance or audit tasks are done by an outside firm now?"
+   ],
+   "soWhat": "If you assess Indian originators, add three checks: who the risk officer reports to, how overrides are logged, and whether any audit work is outsourced. The override route is also a good pattern for a requirements document. Record the advice, block approval at the same level, pass it up, and report it. It would suit an AI agent that gives advice as well as a person.",
+   "background": [
+    {
+     "name": "Reserve Bank of India (RBI)",
+     "about": "India's central bank, which also licenses and supervises banks and non-bank lenders. It writes the rules on lending, governance and securitisation, so its changes reach every Indian loan pool an investor might buy. Lenders depend on it for their licences, which gives its directions real force."
+    },
+    {
+     "name": "Non-bank lender (NBFC)",
+     "about": "Short for non-banking financial company: an Indian lender without a banking licence. NBFCs write much of India's consumer, vehicle and small-business credit and are major sellers of securitised loans. The sector's combined balance sheet was ₹70.12 trillion at the end of March 2026.",
+     "source": {
+      "publisher": "Business Standard",
+      "url": "https://www.business-standard.com/finance/news/nbfcs-rising-reliance-on-bank-borrowings-needs-monitoring-rbi-bulletin-126112501212_1.html"
+     }
+    },
+    {
+     "name": "Chief risk officer",
+     "about": "The executive who runs a lender's risk team and judges whether loans and limits are safe. The role matters to investors because it is a main internal check on the quality of loans that later go into a pool. Under these rules the officer advises on credit but does not approve it."
+    },
+    {
+     "name": "Control functions",
+     "about": "The teams that check a business without running it: risk management, compliance and internal audit. Investors in loan pools lean on them because they cannot inspect every loan themselves. If the teams answer to the people they check, problems can stay hidden."
+    }
+   ],
+   "quips": [
+    "A quarterly meeting where senior management is not allowed in the room. Expect record attendance."
+   ],
+   "sources": [
+    {
+     "title": "RBI NBFC Governance Second Amendment Directions, 2026 (republished text)",
+     "publisher": "TaxGuru",
+     "url": "https://taxguru.in/rbi/rbi-nbfc-governance-amendment-directions-2026-revised-risk-compliance-internal-audit-framework.html"
+    },
+    {
+     "title": "RBI Final Control Norms: 3-Year Tenure for Risk, Audit Heads",
+     "publisher": "The Indian Wire",
+     "url": "https://www.theindianwire.com/business/rbi-final-control-function-norms-banks-nbfcs-april-2027-357145/"
+    },
+    {
+     "title": "RBI Issues Final Control Function Norms for Banks, NBFCs",
+     "publisher": "Elets BFSI",
+     "url": "https://bfsi.eletsonline.com/rbi-control-function-norms-banks"
+    },
+    {
+     "title": "RBI Rules 2026: Risk, Audit Staff Pay Delinked from Profit",
+     "publisher": "Adda247",
+     "url": "https://currentaffairs.adda247.com/rbi-governance-directions-2026/"
+    }
+   ]
   }
  ]
 }
