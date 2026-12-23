@@ -1952,6 +1952,140 @@
      "url": "https://currentaffairs.adda247.com/rbi-governance-directions-2026/"
     }
    ]
+  },
+  {
+   "id": "indonesia-police-join-debt-collection-talks",
+   "kind": "story",
+   "section": "market",
+   "time": "19:49",
+   "headline": "Indonesia: police join talks on debt collection",
+   "dek": "Detectives, the lending regulator and the digital ministry plan to draft guidelines on how online loans are collected. Licensed lenders were discussed as well as illegal ones.",
+   "keyPoints": [
+    "National police detectives met the regulator OJK and the digital ministry on Tuesday 22 December to discuss online lending.",
+    "They recommended a joint working group and plan collection guidelines that rule out intimidation and misuse of personal data. No date was given.",
+    "The meeting covered legal and illegal lenders, and flagged gaps on repayment schedules and borrowers' data, CNBC Indonesia reports.",
+    "Police separately said five debt collectors were arrested on 15 December over threats to spread a borrower's data."
+   ],
+   "body": [
+    "Indonesia's police are moving into a subject that has mostly belonged to the financial regulator: how online loans are collected. The national police's Criminal Investigation Agency, known as Bareskrim, hosted a meeting on Tuesday 22 December. At the table were OJK, the financial regulator, and Komdigi, the ministry for communications and digital affairs. CNBC Indonesia, a business news site, reported it on Wednesday.",
+    "The three recommended setting up a joint working group. Its planned jobs are enforcement, tighter regulation, blocking illegal lending content online and exchanging data. They also intend to draft collection guidelines that put consumer protection first and bar intimidation and the misuse of personal data.",
+    "Most of the public message is about illegal lenders. But a second CNBC Indonesia report says both legal and illegal lenders were discussed. It says the meeting found gaps in the rules on repayment schedules and on protecting borrowers' data.",
+    "This is still a plan. The reports describe a recommendation, with no start date, no draft text and no statement of which lenders the guidelines would bind. We relied on press reports and did not see the police statement itself.",
+    "The same day, police described a live case. Five people working as debt collectors were arrested on 15 December at their office in Serpong, near Jakarta. They are accused of threatening to spread a borrower's personal data and shame the family unless the debt was paid, IDX Channel, a financial news outlet, reports. It does not say whether their client was a licensed lender."
+   ],
+   "deeper": [
+    {
+     "title": "What is new for licensed lenders",
+     "body": [
+      "Collection conduct is already a live topic for the 94 licensed platforms. In November OJK had lenders and outside collection firms sign an integrity pledge: protect the consumer, keep data confidential, no intimidation or violence. OJK stressed that the lender answers for all collection done in its name.",
+      "What changes is who is asking. A pledge sits between a regulator and the firms it licenses. The police bring criminal law. The laws discussed on Tuesday, according to CNBC Indonesia, were those on the financial sector, electronic information, personal data protection and money laundering, plus the criminal code.",
+      "In the Serpong case, IDX Channel cites a maximum of six years in prison for the suspects accused of making threats."
+     ]
+    },
+    {
+     "title": "How it could reach a loan pool",
+     "body": [
+      "This part is our reading; nothing has been drafted. Two of the topics raised touch loan data directly. Rules on repayment schedules could affect how instalments are set, and so the timing of cash from a pool. Rules on borrower data could limit which contact details a lender may pass to an outside collector.",
+      "Collection limits matter most for loans already late. If contact becomes harder, recoveries may slow. The starting point is weak: 5.93% of licensed online loans were more than 90 days late in October, above OJK's 5% line, as this briefing reported on 18 December.",
+      "There is a second channel. The digital ministry says phone numbers used for unlawful collection can be switched off within 24 hours of a report. That measure is aimed at illegal lenders. The report does not explain how a wrongly reported number would be restored."
+     ]
+    }
+   ],
+   "timeline": [
+    {
+     "date": "11 Nov 2026",
+     "event": "OJK announces an integrity pledge on collection between licensed lenders and outside collection firms."
+    },
+    {
+     "date": "3 Dec 2026",
+     "event": "A deputy speaker of parliament, Cucun Ahmad Syamsurijal, proposes halting all online lending."
+    },
+    {
+     "date": "14 Dec 2026",
+     "event": "The digital ministry's plan to cut off unlawful collectors' phone numbers within 24 hours is reported."
+    },
+    {
+     "date": "17 Dec 2026",
+     "event": "The national police chief meets Cucun and promises firm action on threats and violence in collection."
+    },
+    {
+     "date": "22 Dec 2026",
+     "event": "Police, OJK and the digital ministry recommend a joint working group."
+    }
+   ],
+   "counter": "This may change little for licensed firms. The announced targets are mainly illegal operators, and licensed lenders have long asked for action against them. A working group that has only been recommended, with no deadline, could also fade once the political heat does.",
+   "watch": [
+    "Whether the working group is formally set up, and who leads it.",
+    "Any draft of the collection guidelines, and whether it binds licensed lenders and their outside collectors.",
+    "OJK's November figures on late loans, due in January."
+   ],
+   "ask": [
+    "Which outside collection firms work our originators' loans, and did each one sign OJK's November pledge?",
+    "What borrower data is passed to a collector, and can we show a log of who opened it?"
+   ],
+   "soWhat": "Closure talk gets the headlines, but collection conduct is where rules look likelier to land. Two things are worth specifying now: a record of every collection contact, and strict limits on which borrower fields a collector can see. Both would be useful whatever the guidelines end up saying.",
+   "sources": [
+    {
+     "title": "Report on the police and OJK response to online lending",
+     "publisher": "CNBC Indonesia",
+     "url": "https://www.cnbcindonesia.com/market/20261223155417-17-796847/ada-yang-bunuh-diri-karena-pinjaman-online-ini-tindakan-polri-dan-ojk"
+    },
+    {
+     "title": "Bareskrim Turun Tangan Bareng OJK Bahas Pinjaman Online",
+     "publisher": "CNBC Indonesia",
+     "url": "https://www.cnbcindonesia.com/market/20261223113948-17-796701/bareskrim-turun-tangan-bareng-ojk-bahas-pinjaman-online"
+    },
+    {
+     "title": "Bareskrim Ungkap 6 Kasus Judol Internasional dan Ancaman Tagih Pinjol",
+     "publisher": "IDX Channel",
+     "url": "https://www.idxchannel.com/news/bareskrim-ungkap-6-kasus-judol-internasional-dan-ancaman-tagih-pinjol-87-orang-ditangkap"
+    },
+    {
+     "title": "Kapolri Bakal Tindak Tegas Pinjol yang Lakukan Ancaman dan Intimidasi",
+     "publisher": "Media Indonesia",
+     "url": "https://mediaindonesia.com/politik-dan-hukum/969032/kapolri-bakal-tindak-tegas-pinjol-yang-lakukan-ancaman-dan-intimidasi"
+    },
+    {
+     "title": "Nomor Penagih Bisa Dinonaktifkan dalam 24 Jam",
+     "publisher": "Bisnis Indonesia",
+     "url": "https://finansial.bisnis.com/read/20261214/563/2029551/penindakan-pinjol-ilegal-nomor-penagih-bisa-dinonaktifkan-dalam-24-jam"
+    },
+    {
+     "title": "OJK Luncurkan Pedoman Keamanan Siber dan Pakta Integritas Penagihan",
+     "publisher": "Bisnis Indonesia",
+     "url": "https://finansial.bisnis.com/read/20261111/563/2020469/perkuat-industri-pinjol-ojk-luncurkan-pedoman-keamanan-siber-dan-pakta-integritas-penagihan"
+    }
+   ],
+   "background": [
+    {
+     "name": "Bareskrim",
+     "about": "The Criminal Investigation Agency of Indonesia's national police, led by Commissioner General Asep Safrudin. It handles serious and nationwide cases, including financial and cyber crime. It matters here because it can bring criminal charges against collectors, which a financial regulator's conduct pledge cannot do."
+    },
+    {
+     "name": "OJK",
+     "about": "Otoritas Jasa Keuangan, Indonesia's financial services regulator. It licenses and supervises banks, finance companies and online lenders, so its rules shape most consumer loans that could go into an Indonesian securitisation. It currently licenses 94 online lending platforms.",
+     "source": {
+      "publisher": "CNBC Indonesia",
+      "url": "https://www.cnbcindonesia.com/market/20261223113948-17-796701/bareskrim-turun-tangan-bareng-ojk-bahas-pinjaman-online"
+     }
+    },
+    {
+     "name": "Komdigi",
+     "about": "Indonesia's Ministry of Communication and Digital Affairs. It can block apps, websites and content, and works with mobile operators on phone numbers. It said it had dealt with 70,394 pieces of content linked to illegal lending as of 2 December 2026.",
+     "source": {
+      "publisher": "Bisnis Indonesia",
+      "url": "https://finansial.bisnis.com/read/20261214/563/2029551/penindakan-pinjol-ilegal-nomor-penagih-bisa-dinonaktifkan-dalam-24-jam"
+     }
+    },
+    {
+     "name": "Pindar and pinjol",
+     "about": "Pindar is the official word for licensed online lending platforms. Pinjol is the everyday word and often covers illegal lenders too. The mix-up matters, because rules aimed at one can land on the other. A government task force says it has stopped 13,072 illegal lenders since 2017.",
+     "source": {
+      "publisher": "CNBC Indonesia",
+      "url": "https://www.cnbcindonesia.com/market/20261223113948-17-796701/bareskrim-turun-tangan-bareng-ojk-bahas-pinjaman-online"
+     }
+    }
+   ]
   }
  ]
 }
