@@ -1,6 +1,49 @@
 {
   "days": [
     {
+      "date": "2026-12-25",
+      "poster": [
+        "Tell the AI",
+        "the rules"
+      ],
+      "headline": "Given the rules, loan AI doubles its accuracy",
+      "ids": [
+        "mortgage-bench-show-the-ai-the-rules",
+        "korea-agents-threaten-loan-comparison-fees",
+        "servicenow-flaw-patch-deadline-today",
+        "pymilvus-robot-account-ships-credential-thief",
+        "altman-asks-us-for-an-ai-agency",
+        "checks-that-fail-closed",
+        "ask-for-the-plan-then-run-it",
+        "audit-the-agents-rulebook",
+        "india-vehicle-loan-abs-arrears-halve",
+        "vietnam-bank-credit-passes-its-target",
+        "indonesia-rupiah-18430-into-christmas",
+        "putting-your-rules-into-an-agent",
+        "fail-closed"
+      ],
+      "kinds": [
+        "field",
+        "field",
+        "agents",
+        "agents",
+        "agents",
+        "techniques",
+        "techniques",
+        "techniques",
+        "market",
+        "market",
+        "market",
+        "deepdive",
+        "plain"
+      ],
+      "flair": [
+        "mortgage-bench-show-the-ai-the-rules",
+        "servicenow-flaw-patch-deadline-today",
+        "altman-asks-us-for-an-ai-agency"
+      ]
+    },
+    {
       "date": "2026-12-24",
       "poster": [
         "Banker's AI",

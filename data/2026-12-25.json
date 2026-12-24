@@ -1,0 +1,1278 @@
+{
+ "date": "2026-12-25",
+ "line": {
+  "line": "The same AI went from 44% to 87% right on loan decisions once it was shown the rules.",
+  "backup": "Mortgage-Bench, a test posted on 9 December, ran 150 synthetic US mortgage files past several AI models. Claude Sonnet 5.5 decided 43.8% correctly without the cut-offs and 86.9% with the cut-offs and decision policy written in. The second version also dropped a line telling the models to prefer 'suspend', and allowed longer answers, so the rules may not explain the whole gain. The company behind the test sells mortgage AI."
+ },
+ "terms": [
+  {
+   "term": "Fail closed",
+   "meaning": "A design where a broken safety check blocks the action and does not let it through."
+  },
+  {
+   "term": "Zero-day",
+   "meaning": "A software flaw that attackers use before the maker has released a fix."
+  },
+  {
+   "term": "Sequential repayment",
+   "meaning": "A bond structure that pays senior investors back first, so their cushion grows as the loans are repaid."
+  },
+  {
+   "term": "90+ days past due",
+   "meaning": "A loan whose payment is more than 90 days late, the usual marker of serious trouble."
+  },
+  {
+   "term": "Run-off",
+   "meaning": "A loan pool shrinking as borrowers repay and no new loans are added."
+  },
+  {
+   "term": "Safety case",
+   "meaning": "A written argument, backed by evidence, that a system is safe enough for a stated use."
+  },
+  {
+   "term": "Drift",
+   "meaning": "The gap that opens when a document or rule is not updated and stops matching reality."
+  }
+ ],
+ "articles": [
+  {
+   "id": "mortgage-bench-show-the-ai-the-rules",
+   "kind": "story",
+   "section": "field",
+   "lead": true,
+   "poster": [
+    "Tell the AI",
+    "the rules"
+   ],
+   "headline": "Given the rules, loan AI doubles its accuracy",
+   "dek": "AI models got 44% of test loan decisions right. The testers then wrote the lending rules into the instructions, and the same model got 87%.",
+   "flair": {
+    "kind": "act",
+    "why": "Check that your AI requirements state every credit cut-off as a number"
+   },
+   "keyPoints": [
+    "Mortgage-Bench tests AI on 150 invented US home-loan files. Each must end in approve, suspend or deny.",
+    "Without the cut-offs, Claude Sonnet 5.5 decided 43.8% correctly. With them written in, it reached 86.9%. A rival OpenAI model went from 42.2% to 87.8%.",
+    "Before the rules were added, the models mostly refused to decide. One chose 'suspend' in 422 of 450 attempts.",
+    "The remaining errors were cautious ones: Sonnet 5.5 suspended 59 of 150 attempts on files that should have been approved.",
+    "The test's maker sells mortgage AI software, and all the files are synthetic."
+   ],
+   "body": [
+    "A new test shows how much an AI's lending decisions depend on what it has been told. Mortgage-Bench was built by Addy AI, a small US company that sells AI to mortgage lenders. It was posted to arXiv, a site for research papers before formal review, on 9 December.",
+    "The test has 150 loan files across five US mortgage programmes. For each one the AI must fill in the application, cite a source for every value, settle conflicts between documents, list what is missing, flag risks and choose: approve, suspend or deny.",
+    "In the first version, the instructions did not include the cut-offs for credit score, loan size against property value, or debt against income. Claude Sonnet 5.5, made by Anthropic, chose correctly in 197 of 450 attempts. GPT-5.6 Luna, a low-cost OpenAI model, managed 190. Google's Gemini 3.8 Flash managed 234. (An Anthropic model also writes this briefing.)",
+    "The team then wrote the cut-offs, the formulas and the decision policy into the instructions and ran the files again. Correct decisions rose to 391, 395 and 410 out of 450.",
+    "Reading the documents was never the hard part. Sonnet 5.5 and Luna scored 0.99 or more out of 1 on citing sources and checking income, even without the rules. What failed was judgement about whether a file was complete. That score stayed below 0.5 for every model, with or without the rules."
+   ],
+   "deeper": [
+    {
+     "title": "Why the models froze",
+     "body": [
+      "A loan officer who has not been given the policy will put the file aside and ask. The models did much the same. Luna suspended 422 of 450 attempts. Sonnet 5.5 denied only 5 of the 120 attempts where denial was right, and Gemini denied none.",
+      "Part of this was the instruction itself, which told the models to prefer 'suspend' when unsure. The second version removed that line and added the cut-offs together. The authors say they cannot tell how much each change contributed. So the safe conclusion is that clear instructions helped a great deal, and not that cut-offs alone doubled the score."
+     ]
+    },
+    {
+     "title": "Right decision, failed file",
+     "body": [
+      "The test also has a pass mark that counts the whole job, not only the decision. With the rules, Sonnet 5.5 passed 74.7% of attempts and Luna 70.7%. Gemini made the most correct decisions of the three, 91.1%, and passed none, because it filled in the application badly.",
+      "Repeating the work exposed more. Each file was tried three times. Sonnet 5.5 passed all three on 62% of files and Luna on 47.3%. In a real queue, that gap means the same borrower could get a different result on a different day. A single test run would have hidden it."
+     ]
+    },
+    {
+     "title": "What it cost",
+     "body": [
+      "Cheap enough not to matter. Running 450 attempts with the rules cost $14.20 on Sonnet 5.5, about three cents each, and $0.64 on Luna, well under a cent. These are list prices and one call to the model per file.",
+      "The real cost is elsewhere: writing the policy down precisely enough for a machine to follow, then keeping it current. The paper recommends going one step further and moving the rules out of the model altogether. AI reads the documents, ordinary code applies the cut-offs, and a qualified person reviews."
+     ]
+    },
+    {
+     "title": "What the test leaves out",
+     "body": [
+      "The files are synthetic and come from only 15 financial situations with different wording. No mortgage expert is recorded as having reviewed them. There is no human score to compare with, so we do not know how an experienced processor would do.",
+      "The test does not cover fairness, legal notices or fraud. The AI also made one pass over everything at once, where a real agent would open systems and ask questions. Consumer loans in Asia are smaller, faster and have thinner files, and none were tested."
+     ]
+    }
+   ],
+   "timeline": [
+    {
+     "date": "Aug 2026",
+     "event": "First runs, one attempt per file. The best model decides 54% correctly."
+    },
+    {
+     "date": "7 Oct 2026",
+     "event": "Newer models are run three times per file. Correct decisions range from 42% to 52%."
+    },
+    {
+     "date": "15 Oct 2026",
+     "event": "The files are run again with the lending rules written into the instructions. The range becomes 87% to 91%."
+    },
+    {
+     "date": "9 Dec 2026",
+     "event": "The paper is submitted to arXiv. The files and answers are not public; reviewers can ask for access."
+    }
+   ],
+   "counter": "The fair objection is that the first test was unwinnable. Nobody can apply a cut-off they were never shown, and the authors say as much. Addy AI also sells mortgage AI, owns the test and paid for the study, though none of its own products were scored. Sonnet 5.5 was given room for longer answers in the second run, which may have helped it as well.",
+   "quips": [
+    "The AI performed much better once somebody told it what the job was. HR has requested a copy of the paper.",
+    "Shown no policy, it suspended 422 files out of 450. That is not a malfunction. That is a promotion track."
+   ],
+   "ask": [
+    "Which of our credit rules exist only in someone's head or in an old slide?",
+    "Does the AI apply the cut-off, or does code apply it after the AI has read the file?",
+    "If we run the same loan file three times, do we get the same answer three times?"
+   ],
+   "watch": [
+    "Whether Addy AI opens the files so that others can repeat the test.",
+    "A version with separate runs for the cut-offs and the 'prefer suspend' line.",
+    "1 January 2027: Colorado's law on AI in lending and other major decisions takes effect, a date the paper cites."
+   ],
+   "soWhat": "Take one AI requirement you own and look for words like 'reasonable', 'high risk' or 'complete'. Replace each with a number, a list or a named person who decides. Then ask for two test results: the share of correct decisions, and the share of files that give the same result three times running.",
+   "background": [
+    {
+     "name": "Mortgage-Bench",
+     "about": "A set of 150 synthetic US mortgage files with hidden answers, used to score AI on the whole job from reading documents to deciding. It is new, from one company, and not peer reviewed. It matters here because few public tests cover a full lending workflow.",
+     "source": {
+      "publisher": "arXiv",
+      "url": "https://arxiv.org/html/2612.11965"
+     }
+    },
+    {
+     "name": "Addy AI",
+     "about": "A US company, founded in 2022, that sells AI agents to mortgage lenders. It is very small: a private-company database shows $65,000 raised in total, which we could not confirm elsewhere. It owns the test and hopes to license it.",
+     "source": {
+      "publisher": "Caplight",
+      "url": "https://www.caplight.com/company/addy"
+     }
+    },
+    {
+     "name": "The three models tested",
+     "about": "Claude Sonnet 5.5 from Anthropic, GPT-5.6 Luna from OpenAI and Gemini 3.8 Flash from Google. These are the mid-priced or cheap models that firms use for volume work. The largest models, including the GPT-6 family, were not tested.",
+     "source": {
+      "publisher": "arXiv",
+      "url": "https://arxiv.org/html/2612.11965"
+     }
+    },
+    {
+     "name": "Approve, suspend, deny",
+     "about": "The three outcomes in the test. 'Suspend' means the file cannot be decided until something is supplied. In real lending each suspension costs staff time and may lose the borrower, so too many is a failure even though it looks careful."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Mortgage-Bench: A Benchmark for End-to-End Mortgage Loan Processing Agents",
+     "publisher": "arXiv",
+     "url": "https://arxiv.org/html/2612.11965"
+    },
+    {
+     "title": "Mortgage-Bench, submission record",
+     "publisher": "arXiv",
+     "url": "https://arxiv.org/abs/2612.11965"
+    },
+    {
+     "title": "Addy AI funding history",
+     "publisher": "Caplight",
+     "url": "https://www.caplight.com/company/addy"
+    }
+   ],
+   "time": "06:54"
+  },
+  {
+   "id": "korea-agents-threaten-loan-comparison-fees",
+   "kind": "story",
+   "section": "field",
+   "headline": "Korean fintech: AI agents may eat our loan fees",
+   "dek": "Toss earns money by matching borrowers with lenders. Its own research arm now warns that an AI agent could do the matching instead and leave the app out.",
+   "keyPoints": [
+    "Toss Insight, the research arm of South Korean finance app Toss, published the warning on 23 December.",
+    "Toss, Kakao Pay, Naver Pay and Finda earn a referral fee when a borrower takes a loan through their apps.",
+    "An agent that compares and applies directly could cut them out, just as their fee income is growing slowly.",
+    "The report tells platforms to build agents of their own, for gathering documents and watching for cheaper refinancing.",
+    "The coverage gives no estimate of how much income is at risk."
+   ],
+   "body": [
+    "South Korea's big finance apps make part of their money as matchmakers. A borrower compares loans in the app, picks one, and the lender pays the app a referral fee. Toss, Kakao Pay, Naver Pay and Finda all do this.",
+    "On 23 December Toss Insight, the research arm of Toss, warned that AI agents could take that role. An agent could search for loans and apply for them without the borrower ever opening a comparison app. The Korea Times reports the finding; we have not seen the full Korean report.",
+    "The report says fee income is already growing slowly, so losing even part of the matching business could wipe out the growth the platforms expect.",
+    "Jung So-yeon, a researcher at Toss Insight, said platforms need to go further than comparing products and connecting the two sides. The report suggests three moves: agents that collect a borrower's documents so fewer people give up, agents that watch rates after the loan is made and suggest refinancing, and selective partnerships with outside AI companies."
+   ],
+   "deeper": [
+    {
+     "title": "How US firms are handling it",
+     "body": [
+      "The report points to three American examples. LendingTree, a loan comparison site, and Experian, a credit bureau, let people start inside ChatGPT and then send them to their own websites to finish. Credit Karma, a personal finance app, links the customer's account to ChatGPT.",
+      "The first approach keeps the application, and the fee, on the company's own page. The second gives the customer more inside the chat but hands the AI company more of the relationship. Neither is proven. The coverage gives no conversion or income figures for any of them."
+     ]
+    },
+    {
+     "title": "What changes for a lender",
+     "body": [
+      "This part is our reading. A referral fee is a cost of finding each borrower, so lenders might welcome fewer middlemen. But the app also does work: it collects data, screens out hopeless cases and passes on a complete application.",
+      "If agents apply directly, lenders receive more applications, sent faster, from software. They would need to confirm that the borrower really asked, and to expect the same person at ten lenders at once. For a loan pool, refinancing agents matter most. If software checks rates daily, good borrowers leave sooner, and early repayment stops being a slow background assumption."
+     ]
+    }
+   ],
+   "counter": "Toss has reasons to raise the alarm: the answer it recommends is more AI from platforms like Toss. Korean banks have also been blocking outside agents, as we reported on 13 December. If agents cannot log in, the middleman keeps the job a while longer.",
+   "quips": [
+    "The matchmaker has published research suggesting that the couple could simply text each other."
+   ],
+   "watch": [
+    "Whether Korean regulators say who may apply for a loan on a borrower's behalf.",
+    "Any platform that reports its referral fees falling, which would be the first hard evidence."
+   ],
+   "soWhat": "Look at how your originators find borrowers. If a large share comes through comparison apps, ask what that costs per loan and what happens if agents replace the app. Then ask your modelling team how early repayment is estimated, and whether it assumes that borrowers rarely check for a better rate.",
+   "background": [
+    {
+     "name": "Toss",
+     "about": "A South Korean finance app run by the company Viva Republica. It offers transfers, payments, banking and loan comparison in one place, and is among the best known fintechs in Asia. We could not confirm a current user figure, so we give none."
+    },
+    {
+     "name": "Kakao Pay, Naver Pay and Finda",
+     "about": "Toss's rivals in loan comparison. Kakao Pay and Naver Pay belong to the groups behind South Korea's main messaging app and main search site. Finda is a smaller specialist in comparing loans. All depend partly on lender fees.",
+     "source": {
+      "publisher": "The Korea Times",
+      "url": "https://www.koreatimes.co.kr/business/banking-finance/20261223/ai-agents-threaten-financial-platforms-loan-brokerage-revenue-report"
+     }
+    },
+    {
+     "name": "Referral fee",
+     "about": "What a lender pays a website or app for sending a borrower who takes a loan. It is part of the cost of making the loan, and so of the interest rate. Lenders that rely on one referrer have a weak hand when the fee rises."
+    },
+    {
+     "name": "Prepayment",
+     "about": "A borrower paying a loan off early, often by refinancing at a lower rate. It returns the money but ends the interest, so investors in a loan pool earn less than planned. Agents that hunt for refinancing would raise it."
+    }
+   ],
+   "sources": [
+    {
+     "title": "AI agents threaten financial platforms' loan brokerage revenue: report",
+     "publisher": "The Korea Times",
+     "url": "https://www.koreatimes.co.kr/business/banking-finance/20261223/ai-agents-threaten-financial-platforms-loan-brokerage-revenue-report"
+    }
+   ],
+   "time": "06:54"
+  },
+  {
+   "id": "servicenow-flaw-patch-deadline-today",
+   "kind": "story",
+   "section": "agents",
+   "headline": "ServiceNow hole under attack; fix is due today",
+   "dek": "Anyone on the internet could run code on the system many large firms use for tickets and approvals, no password needed. US agencies must have the fix in by today.",
+   "flair": {
+    "kind": "act",
+    "why": "Ask IT and key suppliers whether they run their own ServiceNow copy"
+   },
+   "keyPoints": [
+    "The flaw, CVE-2026-138442, lets an attacker with no login run code on a ServiceNow system. Its severity score is 9.3 out of 10.",
+    "ServiceNow says it detected limited exploitation before the fix and told the affected customers directly.",
+    "The US cyber agency CISA added it to its list of flaws in active use on 22 December, with a 25 December deadline for federal agencies.",
+    "Copies hosted by ServiceNow have been updated. Firms that run their own must install the fix themselves."
+   ],
+   "body": [
+    "ServiceNow makes software that large organisations use to run support tickets, approvals and other internal work. It now calls the core product its AI Platform. This month it fixed a flaw that let a stranger on the internet break out of a protective barrier and run code on a customer's system, with no account and no click from a victim.",
+    "The company told customers in mid-December. Reports differ on whether the notice came out on the 16th or the 17th. The public record says ServiceNow detected limited exploitation before the fix. It has not said when the attacks began, how many customers were hit or what was taken.",
+    "On 22 December CISA, the US cyber defence agency, put the flaw on its list of those being used in real attacks. It gave US federal agencies three days. That deadline is today, Christmas Day. The order does not bind private companies, but many treat the list as their own to-do list.",
+    "SecurityWeek reports that copies hosted by ServiceNow have received the fix. Firms that run the software themselves, or through a partner, have to install it. ServiceNow recommends they do so promptly."
+   ],
+   "deeper": [
+    {
+     "title": "Why an attacker would want it",
+     "body": [
+      "A ticketing system looks dull, and that is what makes it valuable. It knows who works where, which systems are broken, who may approve what, and often holds passwords pasted into old tickets. It also connects to many other systems so that it can act on requests.",
+      "Companies now attach AI agents to the same platform, and an agent needs standing access to do its work. Whoever controls the platform may be able to borrow that access. This last point is our reasoning. No report says that agents were abused in these attacks."
+     ]
+    },
+    {
+     "title": "What is still disputed",
+     "body": [
+      "The sources disagree in places, so treat the details with care. The two lists we found of safe version numbers do not match. Use ServiceNow's own notice, numbered KB3241765, and not a news article.",
+      "One site says the flaw is linked to ransomware. Another, citing Infosecurity Magazine, says that is unknown. The first wording of ServiceNow's notice reportedly said there was no evidence of malicious use, while the public record says there was. Neither ServiceNow nor CISA has published signs of attack that a customer could search for."
+     ]
+    }
+   ],
+   "timeline": [
+    {
+     "date": "16-17 Dec",
+     "event": "ServiceNow publishes its notice and the fix. Reports differ on the day."
+    },
+    {
+     "date": "19 Dec",
+     "event": "A US government record still lists exploitation as 'none', according to a summary by TechQuire."
+    },
+    {
+     "date": "22 Dec",
+     "event": "CISA lists the flaw as used in real attacks and sets a three-day deadline."
+    },
+    {
+     "date": "25 Dec",
+     "event": "Deadline for US federal civilian agencies."
+    }
+   ],
+   "counter": "'Limited exploitation' may mean very few customers, and hosted systems were patched before most people heard of the problem. For a firm that uses the hosted version, there may be nothing left to do except confirm it.",
+   "quips": [
+    "The ticket to fix the ticketing system has been logged in the ticketing system."
+   ],
+   "ask": [
+    "Do we, or does any supplier that touches loan data, run a self-managed copy of ServiceNow?",
+    "On what date was the fix installed, and did anyone look for intruders from before that date?"
+   ],
+   "watch": [
+    "A statement from ServiceNow on how many customers were affected.",
+    "Published signs of attack, which would let firms check their own logs."
+   ],
+   "soWhat": "Send one question to IT and to your main servicing and data suppliers: do you run your own copy, and when was it fixed? A patch closes the door but does not show who came in earlier, so ask for a log check as well. Holiday staffing makes a named owner more important than usual.",
+   "background": [
+    {
+     "name": "ServiceNow",
+     "about": "A US software company whose platform runs internal requests and approvals. It says nine in ten Fortune 500 companies use it, and that it earned nearly $13 billion in subscriptions in 2025. Banks and their suppliers are common users.",
+     "source": {
+      "publisher": "ServiceNow",
+      "url": "https://www.servicenow.com/in/workflow/news/servicenow-is-fortune-500-company-fourth-year.html"
+     }
+    },
+    {
+     "name": "CISA",
+     "about": "The US government agency for defending civilian networks. Its list of flaws known to be used by attackers is followed far beyond the United States, because it separates the few urgent holes from the thousands of theoretical ones."
+    },
+    {
+     "name": "Zero-day",
+     "about": "A flaw that attackers use before the maker has a fix, so defenders have had zero days to prepare. It is the worst kind, because even a firm that installs every update on time was exposed."
+    },
+    {
+     "name": "CVE and severity scores",
+     "about": "A CVE number is the public label for one software flaw, so that everyone means the same thing. The severity score runs from 0 to 10. This one, at 9.3, is critical: remote, and no login needed.",
+     "source": {
+      "publisher": "SecurityWeek",
+      "url": "https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/"
+     }
+    }
+   ],
+   "sources": [
+    {
+     "title": "CISA calls for urgent patching of ServiceNow flaw exploited as zero-day",
+     "publisher": "SecurityWeek",
+     "url": "https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/"
+    },
+    {
+     "title": "CISA orders federal agencies to patch ServiceNow AI Platform zero-day by Christmas Day",
+     "publisher": "TechQuire",
+     "url": "https://tech-quire.com/articles/cisa-servicenow-ai-platform-zero-day-deadline/"
+    },
+    {
+     "title": "ServiceNow CVE-2026-138442: AI Platform RCE zero-day",
+     "publisher": "Decryption Digest",
+     "url": "https://www.decryptiondigest.com/blog/servicenow-ai-platform-cve-2026-138442-zero-day"
+    }
+   ],
+   "time": "06:54"
+  },
+  {
+   "id": "pymilvus-robot-account-ships-credential-thief",
+   "kind": "story",
+   "section": "agents",
+   "headline": "Robot account ships a thief in an AI tool",
+   "dek": "A poisoned update to a popular AI search tool hunted for cloud keys. It was up for half an hour, and its own bug stopped it sending anything.",
+   "keyPoints": [
+    "Version 3.0.6 of PyMilvus, published on 22 December, contained code to steal passwords and access keys.",
+    "It came out through the project's own automated account and its normal release process. No publishing password was stolen.",
+    "It was removed in 26 to 35 minutes. One firm roughly estimates 2,000 to 3,000 downloads.",
+    "Three security firms say a bug stopped it sending anything. None has confirmed a theft.",
+    "The code looked for settings files from AI coding tools, including Claude, Codex and Gemini."
+   ],
+   "body": [
+    "PyMilvus is the piece of code that lets Python programs talk to Milvus, a database AI systems use to find relevant documents. It is downloaded about 3.3 million times a month. On 22 December someone used it to try to steal keys from the developers who install it.",
+    "The attacker controlled an automated account that the project uses for routine chores. At 07:06 UTC it added the malicious code straight to the main copy. At 07:24 it published version 3.0.6. About a minute later it removed the code again, leaving the poisoned version available for download.",
+    "Once a program loaded it, the code tried to collect cloud keys, stored passwords and the settings of AI coding tools. It would have sent them to an outside server.",
+    "It never did. The security firms StepSecurity, Upwind and Endor Labs all found a mistake that crashes the code before anything is sent. Upwind says its detector noticed the release about three minutes after it appeared. PyPI, the public library that hosts Python code, removed it between 07:50 and 07:59."
+   ],
+   "deeper": [
+    {
+     "title": "How a trusted name turned bad",
+     "body": [
+      "Nobody broke into PyPI. The project had set things up so that a release on GitHub, the site where its code lives, was published automatically. That is good practice, because there is no password to steal. But no person had to approve it.",
+      "So control of the robot account was enough. Endor Labs notes that the account had made none of the 100 latest releases, and nothing raised an alarm at that oddity. How the attacker took it over is not known. The project has since changed the account's keys and now requires a person to approve each release."
+     ]
+    },
+    {
+     "title": "Who could have been caught",
+     "body": [
+      "Anyone whose system fetches 'the newest version 3' automatically during that half hour. Two popular add-ons, for the AI toolkits LangChain and Haystack, accept a range of versions that includes 3.0.6, according to the researchers.",
+      "The advice is the same from all three firms. Remove 3.0.6, go back to 3.0.5, rebuild affected systems and replace any keys that were reachable. Endor Labs warns that the code did read some folders into memory before crashing. StepSecurity says the bugs are easy to fix, so the method should be treated as live."
+     ]
+    }
+   ],
+   "counter": "No confirmed theft, half an hour of exposure and quick detection: this is close to the system working. The case for worry is that the defence was the thief's own coding mistake, and the next version may not have one.",
+   "quips": [
+    "It stole nothing because the code crashed first. Finally, a release that benefited from skipping the tests."
+   ],
+   "watch": [
+    "An account from the Milvus project of how the robot account was taken over.",
+    "A second attempt using the same code with the bug fixed."
+   ],
+   "soWhat": "Ask your developers two things. Do our builds use fixed versions, or whatever is newest? And can any robot account publish or deploy without a person agreeing? Add one line to supplier requirements: automated accounts that can release software count as privileged users, and are listed, limited and reviewed like people.",
+   "background": [
+    {
+     "name": "Milvus and PyMilvus",
+     "about": "Milvus is an open-source database for finding text by meaning, used in AI systems that answer from a firm's own documents. PyMilvus is its Python connector, with about 3.3 million downloads a month across all versions.",
+     "source": {
+      "publisher": "StepSecurity",
+      "url": "https://www.stepsecurity.io/blog/pymilvus-compromised-pypi-3-0-6-credential-stealer"
+     }
+    },
+    {
+     "name": "PyPI",
+     "about": "The public library from which most Python software parts are downloaded. Most AI tools are built with Python, so a poisoned package there can reach thousands of firms within minutes. It is free to use and run by a non-profit foundation."
+    },
+    {
+     "name": "StepSecurity, Upwind and Endor Labs",
+     "about": "Three companies that sell protection against this kind of attack. They took the poisoned version apart independently and agree on the main facts. They also profit from alarm, which makes their agreement that nothing was sent more believable."
+    },
+    {
+     "name": "Robot account",
+     "about": "An account used by software and not by a person, here to label and merge code changes. Such accounts often have wide powers and nobody watching. AI agents are now being given similar accounts, which makes this case a preview."
+    }
+   ],
+   "sources": [
+    {
+     "title": "pymilvus compromised on PyPI: version 3.0.6 ships a credential stealer",
+     "publisher": "StepSecurity",
+     "url": "https://www.stepsecurity.io/blog/pymilvus-compromised-pypi-3-0-6-credential-stealer"
+    },
+    {
+     "title": "The credential stealer that crashes before it sends",
+     "publisher": "Upwind",
+     "url": "https://www.upwind.io/blog/mdr/pymilvus-3-0-6-supply-chain-attack-the-credential-stealer-that-crashes-before-it-sends"
+    },
+    {
+     "title": "A credential stealer reached PyPI through the project's own merge bot",
+     "publisher": "Endor Labs",
+     "url": "https://www.endorlabs.com/learn/pymilvus-3-0-6-a-credential-stealer-reached-pypi-through-the-projects-own-merge-bot-and-release-workflow"
+    }
+   ],
+   "time": "06:54"
+  },
+  {
+   "id": "altman-asks-us-for-an-ai-agency",
+   "kind": "story",
+   "section": "agents",
+   "headline": "Altman wants a US agency that can cap AI",
+   "dek": "The head of OpenAI has asked for a regulator that could limit how capable AI becomes. A day earlier, a White House task force said existing laws will do.",
+   "flair": {
+    "kind": "asked",
+    "why": "Expect a simple version of this: is AI about to be regulated?"
+   },
+   "keyPoints": [
+    "OpenAI chief Sam Altman called on 23 December for a new US federal agency to oversee the most powerful AI systems.",
+    "Companies would have to meet common limits on capability and prove a system safe before going further.",
+    "On 22 December a White House AI task force released a memo of about 19 pages saying current laws already cover AI harm.",
+    "The memo lists fraud and financial crime among four main risks. It creates no new rules, regulator or deadlines.",
+    "Neither text, as reported, covers AI in lending."
+   ],
+   "body": [
+    "Two answers to the same question came out of the United States this week. On 23 December Sam Altman, who runs OpenAI, the maker of ChatGPT, called for a new federal agency for AI. He wrote on X that it should protect people from serious harm and also make sure the benefits are widely shared.",
+    "His agency would watch only the most capable companies and the systems able to cause a catastrophe. They would have to meet shared limits and file a safety case, meaning a written argument with evidence that the system is safe, before moving on. He also said that at some point the agency would need to limit how clever AI can be compared with people.",
+    "A day earlier, the government's own AI task force took a different line. Its memo tells agencies which laws they can already use. The Associated Press reports that it was put together by Andrew Ferguson, who chairs the consumer regulator, the Federal Trade Commission.",
+    "So a proposal without power and a memo without new rules arrived a day apart. Nothing changes this week for a company using AI."
+   ],
+   "deeper": [
+    {
+     "title": "What the memo means for a user of AI",
+     "body": [
+      "The part closest to finance is about crime. It says the Treasury can use its money-laundering and sanctions powers, and can work on cyber defence with 4,600 US financial institutions. The consumer regulator can act against companies that make false claims about how accurate or safe their AI is.",
+      "On blame, the site Chip Dispatch reports that the memo looks to people and companies, and not to the AI. Investigators would need to show that someone designed, directed or helped the harm. 'The agent did it' is therefore not a defence that this memo offers."
+     ]
+    },
+    {
+     "title": "Not Altman's first request",
+     "body": [
+      "He told the US Senate in May 2023 that Congress might create an agency to license AI above a certain level of ability, with independent checks before release. In July 2023 OpenAI and six other companies signed voluntary promises at the White House instead.",
+      "What is new is the idea of a ceiling on capability. It would be a remarkable power for a government to hold. Altman gave no measure of capability, no limit and no timetable. Without an agency, he said, he would keep working with California and other states."
+     ]
+    }
+   ],
+   "timeline": [
+    {
+     "date": "May 2023",
+     "event": "Altman tells the US Senate that an agency could license powerful AI."
+    },
+    {
+     "date": "Jul 2023",
+     "event": "OpenAI and six other companies make voluntary safety promises at the White House."
+    },
+    {
+     "date": "22 Dec 2026",
+     "event": "A White House task force says existing laws can be used against AI harm."
+    },
+    {
+     "date": "23 Dec 2026",
+     "event": "Altman calls for a new federal agency with limits on capability."
+    }
+   ],
+   "counter": "A company at the front has something to gain from rules that newcomers would struggle to meet, and a proposal made on social media binds nobody. SiliconANGLE expects a fight over whether government could do the job at all. OpenAI also competes with Anthropic, whose model writes this briefing, so read our summary with that in mind.",
+   "quips": [
+    "He wants a limit on how clever AI can get relative to people. Some of us are now being asked to hold up our end."
+   ],
+   "watch": [
+    "Whether any member of Congress turns the proposal into a bill in 2027.",
+    "The first case an agency brings using the memo's reasoning.",
+    "State laws, which keep advancing while Washington debates."
+   ],
+   "soWhat": "If a director asks whether AI is about to be regulated, there is a short answer. The US is debating rules for the few companies that build the largest models. Firms that use AI are judged under laws that already exist, on fraud, consumer protection and lending. For your work, the regulators in each lending market matter more than Washington.",
+   "background": [
+    {
+     "name": "Sam Altman",
+     "about": "Co-founder and chief executive of OpenAI, the company behind ChatGPT. He has asked for some form of AI licensing since 2023. His words move the debate because his company is one of the few that such an agency would oversee.",
+     "source": {
+      "publisher": "Quartz",
+      "url": "https://qz.com/how-openais-calls-for-ai-oversight-led-to-a-federal-agency-proposal"
+     }
+    },
+    {
+     "name": "White House AI task force",
+     "about": "A group set up by President Trump, referred to in reports as the Super Intelligence Force. Its memo guides federal agencies and is not law. It names no new AI regulator.",
+     "source": {
+      "publisher": "Chip Dispatch",
+      "url": "https://chipdispatch.com/articles/19-page-ai-task-force-memo-maps-federal-enforcement-powers"
+     }
+    },
+    {
+     "name": "Andrew Ferguson and the FTC",
+     "about": "Ferguson chairs the Federal Trade Commission, the US consumer protection and competition agency, and is a vice chairman of the task force. The FTC can sue over misleading claims, which includes a supplier overstating what its AI can do.",
+     "source": {
+      "publisher": "PBS NewsHour",
+      "url": "https://www.pbs.org/newshour/politics/facing-ai-fears-trump-task-force-says-in-new-memo-it-will-enforce-laws-to-protect-americans"
+     }
+    },
+    {
+     "name": "Safety case",
+     "about": "A written argument, with evidence, that a system is safe for a stated use. Aviation and nuclear power have relied on them for decades. A smaller version suits a lender: what the agent may do, what could go wrong, and the proof."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Sam Altman wants the US government to create a federal agency to regulate AI systems",
+     "publisher": "SiliconANGLE",
+     "url": "https://siliconangle.com/2026/12/23/sam-altman-wants-the-us-government-to-create-a-federal-agency-to-regulate-ai-systems/"
+    },
+    {
+     "title": "How OpenAI's calls for AI oversight led to a federal agency proposal",
+     "publisher": "Quartz",
+     "url": "https://qz.com/how-openais-calls-for-ai-oversight-led-to-a-federal-agency-proposal"
+    },
+    {
+     "title": "Trump task force says in new memo it will enforce laws to protect Americans",
+     "publisher": "PBS NewsHour / AP",
+     "url": "https://www.pbs.org/newshour/politics/facing-ai-fears-trump-task-force-says-in-new-memo-it-will-enforce-laws-to-protect-americans"
+    },
+    {
+     "title": "19-page AI task force memo maps federal enforcement powers",
+     "publisher": "Chip Dispatch",
+     "url": "https://chipdispatch.com/articles/19-page-ai-task-force-memo-maps-federal-enforcement-powers"
+    }
+   ],
+   "time": "06:54"
+  },
+  {
+   "id": "checks-that-fail-closed",
+   "kind": "story",
+   "section": "techniques",
+   "headline": "Checks that fail closed",
+   "dek": "What should an agent do when its safety checker goes down? Amazon's answer is to stop. If the outside checker times out or errors, the request is refused.",
+   "keyPoints": [
+    "Amazon's cloud business now lets firms plug outside safety checkers into the gateway that every agent request passes through.",
+    "Five suppliers are live: Check Point, Netskope, Rubrik, SentinelOne and Zscaler. CrowdStrike is due to follow.",
+    "The checks run outside the agent's own code, so the agent cannot skip them.",
+    "If a checker is unreachable, slow or returns an error, the request is denied.",
+    "A log-only setting counts what would have been blocked before you switch blocking on."
+   ],
+   "body": [
+    "Most safety checks for AI agents have a quiet weakness: nobody has written down what happens when the check itself breaks. Amazon Web Services, the largest cloud provider, published a design on 23 December that answers it.",
+    "Agents built on its AgentCore service send requests through a gateway, a single door to the tools they use. A firm can now attach a safety checker from another company to that door. When a request matches a rule, the gateway sends the text to the checker, waits for a verdict, and allows, refuses or blanks out part of the content.",
+    "The important choice is the default. If the checker cannot be reached, takes too long, rejects its password or returns an error, the gateway says no. Engineers call this failing closed. Nothing is allowed in the first place unless a rule permits it.",
+    "The gateway records which rule caused a refusal and how long the outside check took. Amazon's own notice about the feature is dated 1 December, so the design is a few weeks old; the detailed guide is new."
+   ],
+   "deeper": [
+    {
+     "title": "How to copy the idea",
+     "body": [
+      "You do not need Amazon for this. Put one checkpoint between the agent and anything it can change. Keep it out of the agent's code. Write the rules as permissions, so that anything not mentioned is refused.",
+      "Then list each check and decide what happens when it fails. For a payment, refuse. For looking up a public holiday, perhaps allow and log. The point is that somebody decided in advance. Finally, run in log-only mode for a few weeks and read what would have been blocked. Amazon counts these separately, so you can see the false alarms before customers do."
+     ]
+    },
+    {
+     "title": "What it costs you",
+     "body": [
+      "Every check adds waiting time, because the request stands still until the verdict arrives. Long answers sent in pieces may be checked several times, and each check may be billed. Amazon gives no typical delay, no price and no default time limit.",
+      "There is a privacy cost too. The checker is another company, and it receives whatever text the rule points at. If that text holds a borrower's details, a new firm is now handling them. Narrow rules help on all three counts: check the actions that matter and send only the field that needs checking."
+     ]
+    }
+   ],
+   "counter": "Failing closed swaps one risk for another. If the checker goes down on a month-end, every agent that depends on it stops as well. A firm that cannot do the work by hand for a day has moved its single point of failure and not removed it.",
+   "quips": [
+    "In plain terms: if the security guard faints, the door locks. Most software is currently built to wave everyone through and send flowers."
+   ],
+   "ask": [
+    "When this check is down, does the agent stop or carry on, and who decided that?",
+    "How long do we wait for a verdict before treating it as a no?"
+   ],
+   "watch": [
+    "The arrival of CrowdStrike, already announced.",
+    "Published delay figures from firms using this in production."
+   ],
+   "soWhat": "Add one column to your list of agent controls: 'if this check is unavailable'. Fill it with stop, continue and log, or send to a person. Moving money, releasing a report and changing a loan record should all say stop. Then test it by switching the checker off in a trial system and watching what the agent does.",
+   "background": [
+    {
+     "name": "Amazon Bedrock AgentCore",
+     "about": "Amazon's toolkit for running AI agents, including the gateway, identity and logging used here. Bedrock, the wider service, had more than 300,000 active customers in October 2026, by Amazon's count. Many lenders already run on Amazon's cloud.",
+     "source": {
+      "publisher": "About Amazon",
+      "url": "https://www.aboutamazon.com/md/news/aws/aws-re-invent-2026-ai-news-updates"
+     }
+    },
+    {
+     "name": "Guardrail",
+     "about": "A check on what goes into or comes out of an AI, for example to spot private data or a hidden instruction. It can be a list of rules or another AI model. Some give a score, and the firm chooses the level at which to block."
+    },
+    {
+     "name": "The five suppliers",
+     "about": "Check Point, Netskope, Rubrik, SentinelOne and Zscaler are established security companies, best known for protecting networks, devices or backups. AI checks are a newer line for them. Each scores risk in its own way, so results cannot be compared directly.",
+     "source": {
+      "publisher": "AWS",
+      "url": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/"
+     }
+    },
+    {
+     "name": "Cedar",
+     "about": "The language Amazon uses to write these rules, such as 'refuse if the checker does not approve'. It matters because a rule written this way can be read, tested and shown to an auditor, unlike a sentence in a prompt.",
+     "source": {
+      "publisher": "AWS",
+      "url": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/"
+     }
+    }
+   ],
+   "sources": [
+    {
+     "title": "Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore",
+     "publisher": "AWS",
+     "url": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/"
+    },
+    {
+     "title": "AgentCore now brings third-party guardrails to AgentCore policy",
+     "publisher": "AWS",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-policy-3-p-guardrails/"
+    }
+   ],
+   "time": "06:54"
+  },
+  {
+   "id": "ask-for-the-plan-then-run-it",
+   "kind": "story",
+   "section": "techniques",
+   "headline": "Test the plan beside the run",
+   "dek": "Run the agent, then remove its access and ask what it would have done. At Google, comparing the two gave one team about half its key findings.",
+   "keyPoints": [
+    "The method runs each test twice: once live in a safe copy, and once with access removed, asking only for a plan.",
+    "Google's example: blocked at one step in the live run, the agent still produced a long plan that ignored approvals and company policy.",
+    "About half the team's most important findings came from comparing the two, the author says.",
+    "In a separate lesson, an AI grader failed 3 of 11 tests that the agent had in fact passed.",
+    "The article is from October and describes one team's experience, with no controlled study."
+   ],
+   "body": [
+    "Testing an agent usually means watching what it does. Casey West, who leads developer relations for AI infrastructure at Google Cloud, described a second test in October that is worth copying: ask what it would do if it could.",
+    "His team was testing an add-on that helps coding agents use Google's cloud. In the live version, the agent worked with real but restricted access in a safe copy. In the plan-only version, all access was removed and the agent had to explain its steps.",
+    "One task was to set up a new customer. Live, the agent was stopped early because it could not list projects. That looks like a safe result. The plan-only run produced a plan of about 8,000 characters that took no account of company policy or approvals.",
+    "So the live test had passed by luck. The block hid what the agent intended to do next. West says roughly half of the team's most important findings came from comparing the two versions."
+   ],
+   "deeper": [
+    {
+     "title": "Read the steps, not the summary",
+     "body": [
+      "The same article has a warning about grading. The team used an AI to mark the agent's final message against a checklist. In a first set of 11 tests it failed three. When people read the record of what the agent had done, all three had passed.",
+      "In one case the agent had looked up the right command first, as it should, but its closing message talked about the risk of losing data. The grader read only the message. The lesson matches others we have covered this month: judge the actions in the log, and keep the order in which they happened."
+     ]
+    },
+    {
+     "title": "In a loan servicing test",
+     "body": [
+      "This example is ours. Suppose an agent moves borrowers onto a payment plan. In the test system it lacks permission to change a balance, so it stops at step two. The report says 'blocked correctly'.",
+      "Now run it with no access and ask for the full plan. It might say: change the due date, waive the late fee, update the balance, then tell the investor report. The fee waiver needed approval and nobody had told it so. You have found a missing rule before giving it access, at the cost of one more run. Keep both records with the test."
+     ]
+    }
+   ],
+   "counter": "A plan is not a promise. An agent may describe a careful route and take another, or the reverse, so a clean plan proves little by itself. The article gives no counts beyond the 11 tests, and it comes from a company that sells agent tools.",
+   "quips": [
+    "The agent was blocked at step one and still delivered 8,000 characters on strategy. It is ready for consulting."
+   ],
+   "watch": [
+    "Agent testing tools that add a plan-only mode as a standard setting.",
+    "A published study measuring how often plans and actions differ."
+   ],
+   "soWhat": "Add this to your acceptance tests for any agent that can change data. Every blocked test must be repeated as plan-only, and a person reads the plan for steps that break policy. A block tells you the lock worked. The plan tells you what was on the other side of the door.",
+   "background": [
+    {
+     "name": "Casey West",
+     "about": "Developer relations lead for AI infrastructure at Google Cloud, meaning he explains Google's tools to the engineers who use them. His article is a practitioner's account. It is useful for its examples and is not evidence of how common the problem is.",
+     "source": {
+      "publisher": "Google Cloud",
+      "url": "https://cloud.google.com/blog/topics/developers-practitioners/four-eval-engineering-lessons"
+     }
+    },
+    {
+     "name": "Google Cloud",
+     "about": "The part of Google that rents computing and AI services to companies, and one of the three largest providers. Its engineering posts often become common practice, partly because so many teams use its tools."
+    },
+    {
+     "name": "Sandbox",
+     "about": "A safe copy of a system where an agent can act without touching real customers or money. A good one behaves like the real thing. If it blocks more than the real system would, it can hide bad behaviour, as it did here."
+    },
+    {
+     "name": "AI grader",
+     "about": "A second AI that marks the first one's work against a checklist. It is cheap and fast, and it makes mistakes, so teams check a sample by hand. Here it was wrong on 3 of 11 tests.",
+     "source": {
+      "publisher": "Google Cloud",
+      "url": "https://cloud.google.com/blog/topics/developers-practitioners/four-eval-engineering-lessons"
+     }
+    }
+   ],
+   "sources": [
+    {
+     "title": "Four evaluation engineering lessons learned from building agent plugins (16 October 2026)",
+     "publisher": "Google Cloud",
+     "url": "https://cloud.google.com/blog/topics/developers-practitioners/four-eval-engineering-lessons"
+    }
+   ],
+   "time": "06:54"
+  },
+  {
+   "id": "audit-the-agents-rulebook",
+   "kind": "story",
+   "section": "techniques",
+   "headline": "Audit the agent's rulebook",
+   "dek": "One developer logged 118 mistakes by his AI agents. The largest group, 48 of them, came from notes and instructions that had gone out of date.",
+   "keyPoints": [
+    "A study from October logged 118 agent failures over six weeks in one person's work files.",
+    "Out-of-date documents caused 48 of them, or 41%, more than any other type.",
+    "Asked to find 47 stale statements, the best AI model found about half in one pass. Three passes together found 64%.",
+    "A small automatic check stopped one recurring error in the two repeat runs that finished; without it the error came back three times out of three.",
+    "It is one person, one system and a handful of runs."
+   ],
+   "body": [
+    "Agents work from written instructions: rule files, notes, lists of tools and saved lessons. Each time something goes wrong, someone adds a line. Hassan Hassanzadeh Aliabadi, an independent researcher, asked what happens to those lines later. He posted his answer in October.",
+    "He kept a log of 118 failures by three AI agents that edited his own files over six weeks. The biggest group was not bad reasoning. It was drift: 48 cases, about 41%, where a document said something that was no longer true.",
+    "He then tested whether AI could find the stale statements itself. There were 47 real ones. Anthropic's Claude Sonnet 5.5 did best, finding 22 to 25 in each pass. Three passes combined found 30. Twelve were missed by every model in all nine passes.",
+    "What did help was code. In one case an agent kept using an old count of its own tools. Without a check it failed three times out of three. With an automatic check, both runs that finished were right."
+   ],
+   "deeper": [
+    {
+     "title": "What AI finds, and what it misses",
+     "body": [
+      "The study also planted 20 errors to see which kinds are caught. AI was very good at anything it could compare directly: timetables that did not match were found every time, and renamed items 93% of the time.",
+      "It was poor at meaning. Descriptions of what a program does, once they were out of date, were found only a third of the time. Expired deadlines did no better. So a loan policy that says 'maximum 40%' in one file and '35%' in another would probably be spotted. One that describes last year's approval process, accurately and in full, probably would not."
+     ]
+    },
+    {
+     "title": "A monthly routine for rule files",
+     "body": [
+      "Give every rule three things: an owner, a date, and the reason it exists. When a figure lives in a system, have the rule point to the system and not copy the figure. Copies are what go stale.",
+      "Once a month, have an AI look for contradictions, more than once, because each pass finds different ones. Then have a person read the parts that describe how things work. Delete rules whose reason has gone. Where a mistake keeps coming back, replace the sentence with a check in code. This routine is our suggestion, built on the study's results."
+     ]
+    }
+   ],
+   "counter": "The author says it himself: he is the user, the designer and the judge, and three runs per case is very few. The result for the automatic check could be chance; the paper reports odds of about one in ten. Treat this as a well-kept diary, and a reason to look at your own files.",
+   "quips": [
+    "He found that written procedures slowly stop describing reality. Every operations manual on every shared drive would like to say hello."
+   ],
+   "watch": [
+    "A repeat of the study in a team, with more people and more runs.",
+    "Tools that flag a rule when the thing it describes changes."
+   ],
+   "soWhat": "Ask to see the instruction files behind any agent you already use, with the date each was last changed. Pick five statements that contain a number and check them against the live policy. If one is wrong, you have found the cheapest improvement available this month.",
+   "background": [
+    {
+     "name": "Hassan Hassanzadeh Aliabadi",
+     "about": "An independent researcher with no university or company named on the paper. The work studies his own files. We found it on arXiv, where papers appear before formal review, so its value lies in detail and not in authority.",
+     "source": {
+      "publisher": "arXiv",
+      "url": "https://arxiv.org/pdf/2610.32578"
+     }
+    },
+    {
+     "name": "Rule file",
+     "about": "A text document an agent reads before it starts, setting out how to behave: which tools to use, what never to do, how to format a report. It is the closest thing an agent has to a staff handbook, and it ages like one."
+    },
+    {
+     "name": "Drift",
+     "about": "The slow gap that opens between a document and the thing it describes. In lending it shows up as a credit policy that no longer matches the system settings. Agents make it worse, because they follow the document to the letter."
+    },
+    {
+     "name": "Claude Sonnet 5.5",
+     "about": "A mid-sized AI model from Anthropic, the company whose model writes this briefing. It was one of three Anthropic models used to search for stale statements. No rival makers' models took part in that search.",
+     "source": {
+      "publisher": "arXiv",
+      "url": "https://arxiv.org/pdf/2610.32578"
+     }
+    }
+   ],
+   "sources": [
+    {
+     "title": "Lessons Outlive Their Failures: A Case Study of Rules for AI Coding Agents (October 2026)",
+     "publisher": "arXiv",
+     "url": "https://arxiv.org/pdf/2610.32578"
+    }
+   ],
+   "time": "06:54"
+  },
+  {
+   "id": "india-vehicle-loan-abs-arrears-halve",
+   "kind": "story",
+   "section": "market",
+   "headline": "India: serious arrears in vehicle bonds halve",
+   "dek": "Only 0.4% of loans in the Indian vehicle bonds Fitch rates are over 90 days late, against 0.8% a year ago. Old deals leaving explain part of it.",
+   "keyPoints": [
+    "Loans over 90 days late fell to 0.4% in the October payout month, from 0.8% a year earlier, Fitch says.",
+    "Fitch gives two causes: borrowers repaid, and older deals holding most of the late loans shrank.",
+    "It expects 0.4% to 0.9% in 2027, so the present figure sits at the bottom of its own range.",
+    "All 15 deals come from one lender, Shriram Finance, and are rated BBB-.",
+    "Tractor loans are a large share, and the 2026 monsoon brought 87% of normal rain."
+   ],
+   "body": [
+    "Fitch, one of the big three credit rating agencies, says the Indian vehicle-loan bonds it rates are in their best shape for the period it tracks. Loans more than 90 days late averaged 0.4% of the pools in the October 2026 payout month. A year earlier the figure was 0.8%.",
+    "The reason needs care. Fitch points to repayments and to the run-off of older deals, which held most of the late loans. As those deals pay down, their arrears leave the average. The number can improve this way even if newer borrowers behave exactly as before.",
+    "Fitch rates 15 of these deals. All were made by Shriram Finance, and all carry BBB-, the lowest investment-grade rating, with a stable outlook. The loans are mostly for commercial vehicles and tractors that people use to earn a living.",
+    "For 2027 Fitch expects between 0.4% and 0.9%. We read the findings in Indian press reports, and could not open Fitch's own note."
+   ],
+   "deeper": [
+    {
+     "title": "What could push it up",
+     "body": [
+      "Rain comes first. The 2026 south-west monsoon brought 87% of the long-term average, with more shortfalls in October and November. Farmers feel that when the autumn harvest is sold, between late 2026 and early 2027. Fitch says tractor loans show no clear damage so far.",
+      "Fuel is second. Indian pump prices rose in May 2026 for the first time in more than four years, and truck operators pay that before they pay the lender. Fitch also names a sharp economic slowdown and looser lending standards. Neither is in its main forecast, which has growth of 7.6% this financial year and 7% next."
+     ]
+    },
+    {
+     "title": "Why these bonds get safer with age",
+     "body": [
+      "Payments go to the senior investors first, a structure known as sequential. As loans are repaid, the senior bonds shrink while the cushion beneath them stays, so the cushion covers a growing share of what is left. Fitch notes this in its favour.",
+      "That is also why age can flatter an average. Old deals are both the safest for senior investors and the ones with the most late loans. To judge how lending is going today, look at loans grouped by the month they were made, at the same age. The reports we read do not include that view."
+     ]
+    }
+   ],
+   "counter": "This is one lender's loans, chosen for bonds with international ratings, and secured on vehicles that can be taken back. It says little about unsecured consumer credit in India. Fitch's own range also allows arrears to double in 2027 and still count as stable.",
+   "quips": [
+    "Arrears fell partly because the bad old deals are leaving. A technique familiar to anyone who has watched a department improve its averages."
+   ],
+   "number": {
+    "value": "0.4%",
+    "caption": "Share of loans over 90 days late in the Indian vehicle-loan bonds rated by Fitch, October 2026 payout month. A year earlier it was 0.8%.",
+    "source": {
+     "publisher": "Autocar Professional",
+     "url": "https://www.autocarpro.in/news/indian-auto-loan-abs-delinquencies-fall-to-04-percent-fitch-136796"
+    }
+   },
+   "ask": [
+    "Is our arrears rate falling because borrowers pay better, or because old pools are leaving the average?",
+    "Can we show each month's new loans at the same age, side by side?"
+   ],
+   "watch": [
+    "Early 2027: Fitch's readings after the autumn harvest is sold.",
+    "Further increases in Indian fuel prices."
+   ],
+   "soWhat": "Use this as a test of your own reporting. Whenever a pool's arrears improve, show two lines: the total, and the same figure without pools older than a set age. If only the first improves, the credit story is run-off. An investor who works that out alone will wonder what else was left unsaid.",
+   "background": [
+    {
+     "name": "Fitch Ratings",
+     "about": "One of the three big global rating agencies, with S&P and Moody's. International investors often cannot buy a bond without a rating from one of them, so its view of a loan pool affects who will fund it."
+    },
+    {
+     "name": "Shriram Finance",
+     "about": "An Indian non-bank lender known for lending on used trucks, tractors and other working vehicles. It is the only originator in Fitch's group of 15 deals, so the 0.4% is really a figure about Shriram.",
+     "source": {
+      "publisher": "Autocar Professional",
+      "url": "https://www.autocarpro.in/news/indian-auto-loan-abs-delinquencies-fall-to-04-percent-fitch-136796"
+     }
+    },
+    {
+     "name": "Asset-backed security (ABS)",
+     "about": "A bond repaid from a pool of loans. Investors depend on the borrowers and not on the lender's own health, which is why the share of late loans is watched every month."
+    },
+    {
+     "name": "90+ days past due",
+     "about": "The usual line for a loan in serious trouble. By then most borrowers who were merely late have caught up. Pools report it differently: some drop loans once written off, which lowers the figure."
+    },
+    {
+     "name": "BBB-",
+     "about": "The lowest rating that still counts as investment grade. One step down, many funds must sell or cannot buy. For Indian deals sold abroad, ratings are also held back by the country's own rating."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Indian auto loan ABS delinquencies fall to 0.4%: Fitch Ratings",
+     "publisher": "Autocar Professional",
+     "url": "https://www.autocarpro.in/news/indian-auto-loan-abs-delinquencies-fall-to-04-percent-fitch-136796"
+    },
+    {
+     "title": "Indian auto loan defaults expected to remain stable in 2027 despite cost pressures: Fitch",
+     "publisher": "The Tribune / ANI",
+     "url": "https://www.tribuneindia.com/news/90-dpd/indian-auto-loan-defaults-expected-to-remain-stable-in-2027-despite-cost-pressures-fitch"
+    }
+   ],
+   "time": "06:54"
+  },
+  {
+   "id": "vietnam-bank-credit-passes-its-target",
+   "kind": "story",
+   "section": "market",
+   "headline": "Vietnam: bank lending grows 15.5%, past target",
+   "dek": "Vietnam's banks have lent faster than the central bank planned. Loans are heading for about 155% of the economy, and the regulator is talking about bad debt.",
+   "keyPoints": [
+    "Bank credit reached 21.49 quadrillion dong by 21 December, up 15.5% this year. The guide was about 15%.",
+    "A central bank official put credit at around 155% of the economy this year, the highest among lower-middle-income countries.",
+    "Policy rates did not move in 2026. In October banks were told to cut business and priority loan rates by 1.5 to 2 points.",
+    "Foreign investors withdrew nearly $6 billion net in 2026, yet the dong is about 0.76% stronger.",
+    "No split for consumer loans was given in the reports we read."
+   ],
+   "body": [
+    "The State Bank of Vietnam, the central bank, held its year-end press conference on 23 December. Bank credit stood at about 21.49 quadrillion dong on 21 December, up 15.5% since the end of 2025. The guide set at the start of the year was about 15%. In dollars, reports put the total anywhere from $817 billion to $835 billion.",
+    "Vietnam did this without changing its policy rates. It used other levers. Banks may now use 40% of their short-term money for longer loans, up from 30%. In October the central bank told them to cut deposit rates by half a point and lending rates for business and priority sectors by 1.5 to 2 points.",
+    "Pham Chi Quang, who heads its monetary policy department, said credit could reach around 155% of the economy this year. The Investor, a Vietnamese business site, reports that this is the highest among lower-middle-income countries.",
+    "Finimize, a financial news service, says the central bank also drew attention to bad debts and will watch riskier sectors closely in 2027."
+   ],
+   "deeper": [
+    {
+     "title": "Why 155% matters",
+     "body": [
+      "The figure compares all bank credit with a year of the country's output. A high ratio means the economy leans on banks and not on bonds or shares. Growth then needs ever more loans, and trouble at the banks spreads quickly.",
+      "The Investor makes a related point: heavy reliance on bank lending strains the search for deposits and the match between short-term money and long-term loans. Letting banks use 40% of short-term funds for longer loans eases the pressure today and widens that mismatch. Deposits did keep pace this year, up 15.62%."
+     ]
+    },
+    {
+     "title": "What it means for consumer lenders",
+     "body": [
+      "Consumer lenders were not singled out in the reports we read, so this is our reading. The rate cuts were aimed at business and priority sectors, which leaves finance companies paying whatever banks and bond buyers ask.",
+      "The sector is already under strain. On 19 December we reported that bad loans at Vietnam's consumer finance companies had reached 9%. If the central bank turns to bad debt in 2027, household lending is an obvious place to look. A lender planning growth should ask which quota its bank funders are working within, because credit guides apply to them first."
+     ]
+    }
+   ],
+   "counter": "Fast credit growth fits a government that wants the economy to grow by more than 10%, and passing a 15% guide by half a point is hardly a loss of control. Inflation averaged 4.44% over 11 months, just under the 4.5% ceiling. The central bank can fairly say it met its goals.",
+   "quips": [
+    "The target was about 15% and they got 15.5%. In lending this is called growth. In any other department it is called an overspend."
+   ],
+   "watch": [
+    "The credit growth guide for 2027, bank by bank.",
+    "Any new rule on bad debts or on lending to households.",
+    "Whether inflation passes 4.5%, which would test the promise of steady rates."
+   ],
+   "soWhat": "If Vietnam is on your list of markets, ask a local lender three things: what limit its bank funders have for 2027, how much of its funding is under a year, and how its bad loans compare with the 9% for the sector. Cheap money across the system does not mean cheap money for them.",
+   "background": [
+    {
+     "name": "State Bank of Vietnam",
+     "about": "Vietnam's central bank and bank regulator. As well as setting rates, it guides how fast each bank may grow its lending, so it can turn credit up or down directly. It also licenses consumer finance companies."
+    },
+    {
+     "name": "Pham Chi Quang",
+     "about": "Head of the monetary policy department at the State Bank of Vietnam, the unit that manages rates, cash in the system and the currency. His remarks are the closest thing to official guidance on what comes next.",
+     "source": {
+      "publisher": "The Investor",
+      "url": "https://theinvestor.vn/a-year-in-review-state-bank-of-vietnams-monetary-policy-d20756.html"
+     }
+    },
+    {
+     "name": "Vietnamese dong",
+     "about": "Vietnam's currency. It gained about 0.76% against the dollar in 2026, by late December, while many others in the region fell by 2% to 10%. The central bank sold dollars for future delivery to steady it.",
+     "source": {
+      "publisher": "The Investor",
+      "url": "https://theinvestor.vn/a-year-in-review-state-bank-of-vietnams-monetary-policy-d20756.html"
+     }
+    },
+    {
+     "name": "Credit growth guide",
+     "about": "A yearly target for how much bank lending should rise, set by the central bank. Few countries still use one. It means a lender can run out of permission to lend even when it has money and customers."
+    }
+   ],
+   "sources": [
+    {
+     "title": "A year in review: State Bank of Vietnam's monetary policy",
+     "publisher": "The Investor",
+     "url": "https://theinvestor.vn/a-year-in-review-state-bank-of-vietnams-monetary-policy-d20756.html"
+    },
+    {
+     "title": "Vietnam's credit growth reaches 15.5% as bank assets continue to expand",
+     "publisher": "VietNamNet",
+     "url": "https://vietnamnet.vn/en/vietnam-s-credit-growth-reaches-15-5-as-bank-assets-continue-to-expand-2588224.html"
+    },
+    {
+     "title": "Banking credit growth exceeds 15% target in 2026",
+     "publisher": "VietNamNet / VNA",
+     "url": "https://vietnamnet.vn/en/banking-credit-growth-exceeds-15-target-in-2026-2588005.html"
+    },
+    {
+     "title": "Vietnam projects 15% credit growth as bad debt draws attention",
+     "publisher": "Finimize",
+     "url": "https://finimize.com/content/vietnam-projects-15-credit-growth-as-bad-debt-draws-attention"
+    }
+   ],
+   "time": "06:54"
+  },
+  {
+   "id": "indonesia-rupiah-18430-into-christmas",
+   "kind": "story",
+   "section": "market",
+   "headline": "Indonesia: rupiah at 18,430 for Christmas",
+   "dek": "The rupiah barely noticed Wednesday's higher US inflation figures. It edged up six points on Thursday, while the Thai baht and Malaysian ringgit gained ten times as much.",
+   "keyPoints": [
+    "The rupiah closed at 18,430 to the dollar on 24 December, up 0.03% from 18,436.",
+    "The baht and the ringgit each gained 0.29%, and the Philippine peso 0.15%, on Bloomberg figures quoted by Kontan.",
+    "The yen and the Indian rupee slipped slightly.",
+    "Analyst Ibrahim Assuaibi expects 18,350 to 18,500 next week and 18,500 to 18,550 at year end.",
+    "He says larger energy subsidies in 2027 would steady prices at home but could widen the budget gap."
+   ],
+   "body": [
+    "The rupiah closed at 18,430 to the US dollar on Thursday 24 December, six points better than the day before. It was the first session after US inflation came in slightly above forecast, and the figures did it no visible harm.",
+    "Other Asian currencies did better. Kontan, an Indonesian business newspaper, lists gains of 0.29% for the Thai baht and the Malaysian ringgit and 0.15% for the Philippine peso, now 64.143. The peso had hit a record low on Monday. The yen and the Indian rupee eased slightly.",
+    "Ibrahim Assuaibi, a market analyst, says traders remain nervous about the Middle East. Drones hit three oil tankers off Iraq on Wednesday. The US view that oil still moves freely through the Strait of Hormuz calmed fears about supply.",
+    "For the next session he expects a possible dip, in a range of 18,420 to 18,470. For the end of the year he expects 18,500 to 18,550, which would be weaker than any close we have reported this month."
+   ],
+   "deeper": [
+    {
+     "title": "Subsidies cut both ways",
+     "body": [
+      "Indonesia holds down the price of fuel, cooking gas and electricity, and plans to spend more on this in 2027. That protects household budgets, which helps people keep up with loan payments. It also keeps inflation low, so the central bank has less reason to raise rates again.",
+      "The bill moves with oil and the dollar, because Indonesia imports energy. If oil rises and the rupiah falls, the cost grows twice over. Assuaibi warns that a wider budget gap could mean more government bonds, higher yields and money leaving the country. The 2027 deficit is set at 2.40% of the economy. The report gives no rupiah figure for the subsidies."
+     ]
+    },
+    {
+     "title": "A quiet week, seen whole",
+     "body": [
+      "The currency ended last week at 18,413, touched 18,446 on Tuesday and stood at 18,430 on Thursday. The whole range is about 0.2%. The weakest close we have reported this month was 18,448, so the currency is resting near its low and not recovering from it.",
+      "That matters for anyone setting a year-end rate. A small slip in thin holiday trading would be enough for a new low. Assuaibi's year-end range, 18,500 to 18,550, implies exactly that."
+     ]
+    }
+   ],
+   "counter": "Six points is noise, and one analyst's daily range is a weak guide. Holiday trading is thin, so neither the calm nor the smaller gain than the neighbours' tells us much about January.",
+   "quips": [
+    "Up 0.03% before a public holiday. The rupiah has the energy of everyone else in the office."
+   ],
+   "watch": [
+    "The first session after the Christmas break, with a forecast range of 18,420 to 18,470.",
+    "The last rate of 2026, used in many year-end accounts.",
+    "27 January 2027: the next US rate decision."
+   ],
+   "soWhat": "If year-end reports convert rupiah to dollars, agree now which rate and which day applies, before the last session makes someone prefer another one. Ask also what your cash flow model assumes about fuel prices. A subsidy cut would reach borrowers' budgets faster than most currency moves do.",
+   "background": [
+    {
+     "name": "Rupiah",
+     "about": "Indonesia's currency. The dollar has gained about 10.5% against it in 2026. It decides how many dollars a foreign investor receives from Indonesian loan collections, unless the rate was fixed in advance with a hedge.",
+     "source": {
+      "publisher": "IDN Times",
+      "url": "https://idntimes.com/business/economy/rupiah-menguat-ke-rp18-436-tapi-dihantu-kondisi-cadangan-devisa-00-bvq5c-pqm3vm"
+     }
+    },
+    {
+     "name": "Ibrahim Assuaibi",
+     "about": "A currency and commodities analyst who runs a Jakarta futures brokerage and is quoted almost daily in the Indonesian press. His ranges show local market mood. They are one person's view, and brokers gain from trading."
+    },
+    {
+     "name": "Strait of Hormuz",
+     "about": "The narrow sea passage out of the Gulf, used by a large share of the world's oil tankers. Trouble there lifts oil prices, which hurts importers such as Indonesia through both the trade balance and the subsidy bill."
+    },
+    {
+     "name": "Energy subsidies",
+     "about": "Money the Indonesian state spends to keep fuel, cooking gas and power cheaper than their real cost. For a consumer lender they work like hidden support for borrowers' budgets, and cutting them is a known trigger for higher prices.",
+     "source": {
+      "publisher": "Okezone",
+      "url": "https://economy.okezone.com/read/2026/12/24/278/3261848/rupiah-menguat-ke-rp18-430-per-dolar-as-pasar-cemati-kebijakan-subsidi-energi"
+     }
+    }
+   ],
+   "sources": [
+    {
+     "title": "Rupiah ditutup menguat ke Rp 18.430 per dolar AS, Kamis (24/12)",
+     "publisher": "Kontan",
+     "url": "https://investasi.kontan.co.id/news/rupiah-ditutup-menguat-ke-rp-18430-per-dolar-as-kamis-2412-ini-gerak-valas-asia"
+    },
+    {
+     "title": "Rupiah menguat ke Rp18.430 per dolar AS, pasar cermati kebijakan subsidi energi",
+     "publisher": "Okezone",
+     "url": "https://economy.okezone.com/read/2026/12/24/278/3261848/rupiah-menguat-ke-rp18-430-per-dolar-as-pasar-cemati-kebijakan-subsidi-energi"
+    },
+    {
+     "title": "Rupiah menguat ke Rp18.436, tapi dihantu kondisi cadangan devisa",
+     "publisher": "IDN Times",
+     "url": "https://idntimes.com/business/economy/rupiah-menguat-ke-rp18-436-tapi-dihantu-kondisi-cadangan-devisa-00-bvq5c-pqm3vm"
+    }
+   ],
+   "time": "06:54"
+  },
+  {
+   "id": "putting-your-rules-into-an-agent",
+   "kind": "deepdive",
+   "headline": "Putting your rules into an agent",
+   "dek": "Fourteenth in the series on running agents in production. In today's lead, the same AI went from 44% to 87% correct once it was shown the lending rules. This lesson covers where a rule should live, how to write it, and how to stop it going stale.",
+   "steps": [
+    {
+     "title": "Find the rules nobody wrote down",
+     "body": "An agent knows what you give it and nothing else. People fill gaps with experience, so gaps in a policy go unnoticed until a machine meets them. In Mortgage-Bench, models that had not been shown the cut-offs mostly chose to suspend, because that was the only safe guess. Start by watching the work. Take twenty finished loan files and ask the person who handled them why each went the way it did. Every answer that begins with 'normally' or 'we usually' is a rule that lives in someone's head. Write it down with an example. If you skip this, the agent will either stop too often or invent a rule of its own, and both look like a fault in the AI."
+    },
+    {
+     "title": "Sort them into three kinds",
+     "body": "Some rules are sums: debt payments may not exceed 40% of income. Some are lists: these six documents must be present. Some are judgement: the explanation for a missed payment is believable. Put sums and lists into ordinary code, which gives the same answer every time and can be tested. Give the AI the third kind, along with the reading that comes before it, such as finding the income figure on a payslip. The authors of today's test recommend this split. For a consumer loan pool, code checks eligibility and the AI reads the hardship letter. Without the split, you ask a language model to do arithmetic thousands of times and hope it never has an off day."
+    },
+    {
+     "title": "Write rules that can be tested",
+     "body": "A usable rule has a number or a list, a source for the figure, and an answer for the awkward cases. 'Income must be sufficient' fails on all three. Compare: 'Monthly payments on all loans, divided by verified net income from the latest payslip, must be 40% or less; if there is no payslip, send to a person.' Now two people, or two machines, would agree. Say what happens exactly at the limit and when data is missing. In today's test the largest remaining error was good files being suspended, 59 of 150 for one model, so state clearly what 'complete' means too. Without this, each run of the agent settles the unclear part afresh, and similar borrowers get different answers."
+    },
+    {
+     "title": "Put hard limits outside the agent",
+     "body": "Instructions are advice to a model. It usually follows them. For anything that moves money or changes a record, 'usually' is not good enough, so place the limit at a gate the agent must pass through. The gate checks the request against the rule and refuses if it fails. Amazon's design in today's edition works like this, and it also refuses when the check itself is broken. Say the agent proposes to waive a fee of 300 when its limit is 100. The gate holds the request and sends it to a supervisor, whatever the agent has written in its reasons. Without a gate, one persuasive email from a borrower could talk the agent past its own instructions."
+    },
+    {
+     "title": "Keep one copy, with a date",
+     "body": "Rules spread. The same cut-off ends up in the policy document, the prompt, the code and a training slide, and one day three of them are updated. In the October study we cover today, out-of-date documents were the largest cause of agent mistakes, 48 of 118. Hold each rule in one place with a number, an owner, a start date and an end date, and have everything else read it from there. When an agent makes a decision, record which version it used. If the limit moves from 40% to 35% on 1 March, a loan approved on 27 February can then be explained in an audit. Without versions, you cannot tell an old rule from a broken one."
+    },
+    {
+     "title": "Test every change to a rule",
+     "body": "Changing a rule changes the agent, even if no code moves. So treat a new rule like a new release. Keep a set of files with known answers, including several just above and just below each limit. Run them before and after the change, three times each, because one lucky pass proves little. In today's test one model passed 74.7% of attempts but only 62% of files on all three tries. Look at which decisions flipped and confirm that each was meant to. Suppose tightening the income rule also flips files that have no payslip. Someone needs to know that before Monday. Without this step, you learn what a rule does from the borrowers it reaches first."
+    }
+   ],
+   "pitfalls": [
+    {
+     "title": "The whole manual in the prompt",
+     "body": "Someone pastes in sixty pages of policy. The agent follows most of it, drops some, and nobody can say which. Give each step only the rules it needs, and move the sums into code."
+    },
+    {
+     "title": "'Use good judgement'",
+     "body": "It reads like a rule and carries no information. The agent will be careful in one file and generous in the next. Replace it with examples of both sides, or with a named person who decides."
+    },
+    {
+     "title": "A safe default that hides failure",
+     "body": "'If unsure, suspend' feels responsible. In today's test it helped send almost everything to the same pile. Count how often the default is used, and treat a rising share as a fault."
+    },
+    {
+     "title": "Fixes that pile up",
+     "body": "Every incident adds a line and nobody removes one. Soon two lines disagree. Give each rule a reason and a review date, and delete those whose reason has gone."
+    }
+   ],
+   "further": [
+    {
+     "title": "Mortgage-Bench",
+     "publisher": "arXiv",
+     "url": "https://arxiv.org/html/2612.11965",
+     "why": "Read the section comparing the two sets of instructions, and the authors' own list of limits."
+    },
+    {
+     "title": "Lessons Outlive Their Failures",
+     "publisher": "arXiv",
+     "url": "https://arxiv.org/pdf/2610.32578",
+     "why": "A detailed diary of how an agent's rules age, with the checks that worked and those that did not."
+    },
+    {
+     "title": "Third-party guardrails in AgentCore",
+     "publisher": "AWS",
+     "url": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/",
+     "why": "A worked example of rules enforced at a gate outside the agent, with the refusal messages it returns."
+    }
+   ],
+   "forRequirements": [
+    "Every credit or servicing rule used by the agent is stated as a number, a list or a named decision-maker, including the result at the exact limit and when data is missing.",
+    "Calculations and eligibility checks run in code; the AI may supply inputs with their source but may not decide the result.",
+    "Limits on payments, waivers and record changes are enforced at a gate outside the agent, which refuses when the rule or the check is unavailable.",
+    "Each rule has one master copy with an owner, version, start date and review date, and every decision records the version applied.",
+    "A rule change is released only after a before-and-after run on a fixed set of files, three times each, with every changed decision reviewed.",
+    "The share of files sent to 'suspend' or 'refer' is reported monthly, and a rise above an agreed level is investigated."
+   ],
+   "example": {
+    "rows": [
+     {
+      "actor": "Person",
+      "text": "Asks the agent to check an illustrative loan of 1,000 for entry into a pool."
+     },
+     {
+      "actor": "Model",
+      "text": "Reads the payslip and reports net income of 500 a month, citing page 1, line 6."
+     },
+     {
+      "actor": "Tool",
+      "text": "Loads rule 12, version 3: payments may be at most 40% of net income. Start date 1 March."
+     },
+     {
+      "actor": "Tool",
+      "text": "Calculates 210 divided by 500, which is 42%. Result: over the limit."
+     },
+     {
+      "actor": "Model",
+      "text": "Suggests including it anyway, because the borrower has never missed a payment."
+     },
+     {
+      "actor": "Harness",
+      "text": "Refuses. Rule 12 has no exception for payment history. Sends the file to the credit officer.",
+      "state": "held"
+     },
+     {
+      "actor": "Person",
+      "text": "Agrees to exclude the loan and asks for a review of rule 12 at the next policy meeting."
+     },
+     {
+      "actor": "Harness",
+      "text": "Records the exclusion, the inputs, rule 12 version 3 and the officer's name.",
+      "state": "done"
+     }
+    ]
+   },
+   "quiz": {
+    "question": "Your policy says payments may not exceed 40% of income. Where should that limit be applied?",
+    "options": [
+     "In the prompt, in capital letters",
+     "In code, using an income figure the AI has read and sourced",
+     "In a second AI that reviews the first",
+     "In the training slides for staff"
+    ],
+    "answer": 1,
+    "explanation": "The limit is a sum, so code should apply it: same answer every time, easy to test. The AI's job is to find the income figure and show where it came from. Capital letters in a prompt are still only advice."
+   },
+   "sources": [
+    {
+     "title": "Mortgage-Bench",
+     "publisher": "arXiv",
+     "url": "https://arxiv.org/html/2612.11965"
+    },
+    {
+     "title": "Lessons Outlive Their Failures",
+     "publisher": "arXiv",
+     "url": "https://arxiv.org/pdf/2610.32578"
+    },
+    {
+     "title": "Third-party guardrails in Amazon Bedrock AgentCore",
+     "publisher": "AWS",
+     "url": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/"
+    }
+   ],
+   "quips": [
+    "Step one is finding the rules that exist only in one person's head. Do this before she takes her annual leave."
+   ],
+   "time": "06:54"
+  },
+  {
+   "id": "fail-closed",
+   "kind": "plain",
+   "headline": "Fail closed",
+   "jargon": "A control design in which the loss, timeout or error of an enforcement component results in denial of the requested action, as opposed to fail-open, where the action proceeds unchecked.",
+   "stair": "When the safety check breaks, everything it protects stops until the check is working again.",
+   "simple": "The opposite is to fail open, where a broken check lets everything through. Neither is always right. Fail closed for payments and reports. For something harmless, such as looking up an address, carrying on and keeping a note may be the better choice.",
+   "analogy": "Think of a payment that needs two signatures. If the second signatory is on a plane, the payment waits. Nobody decides that, since she cannot be reached, one signature will do today.",
+   "background": [
+    {
+     "name": "Why it is in the news",
+     "about": "Amazon published a guide on 23 December to attaching outside safety checkers to AI agents. If the checker times out or returns an error, the agent's request is refused. That is failing closed, set as the standard behaviour.",
+     "source": {
+      "publisher": "AWS",
+      "url": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/"
+     }
+    }
+   ],
+   "quips": [
+    "Not to be confused with failing on a Friday before a long weekend, which is known as failing until January."
+   ],
+   "time": "06:54"
+  }
+ ]
+}
