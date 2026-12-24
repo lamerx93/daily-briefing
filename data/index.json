@@ -20,7 +20,8 @@
         "philippines-peso-record-low-64",
         "india-svatantra-microfin-lists",
         "when-ai-checks-the-numbers",
-        "tie-out"
+        "tie-out",
+        "microsoft-reads-attackers-agent-chats"
       ],
       "kinds": [
         "field",
@@ -35,11 +36,13 @@
         "market",
         "market",
         "deepdive",
-        "plain"
+        "plain",
+        "agents"
       ],
       "flair": [
         "openai-finance-ai-scores-51-of-100",
-        "cloudflare-forgotten-test-sites"
+        "cloudflare-forgotten-test-sites",
+        "microsoft-reads-attackers-agent-chats"
       ]
     },
     {
