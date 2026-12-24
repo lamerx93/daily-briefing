@@ -1446,6 +1446,153 @@
      "url": "https://www.group-ib.com/media-center/press-releases/ai-agent-financial-data-breach/"
     }
    ]
+  },
+  {
+   "id": "thailand-pay-later-law-28-percent-cap",
+   "time": "17:49",
+   "kind": "story",
+   "section": "market",
+   "headline": "Thailand: pay-later law sets a 28% outer cap",
+   "dek": "The 20% ceiling we told you to expect is not in the law. Thailand's finance ministry wrote in 28% a year, and left the central bank to set the working limits.",
+   "keyPoints": [
+    "Interest, penalties, service charges and fees together may not pass an effective 28% a year.",
+    "The cap covers all supervised personal loans in Thailand. Buy now, pay later is now one of them.",
+    "The central bank is still expected to set a lower limit for pay-later credit. The reported figure is 20%, and it has not been published.",
+    "The rules took effect this week. 1 January 2027 only starts the clock for existing providers to apply for a licence.",
+    "Reports disagree on the minimum capital: most say 10 million baht, two say 50 million."
+   ],
+   "body": [
+    "This updates our story of 23 December. We said then that Thailand's central bank would set the rate cap on buy now, pay later credit, known as BNPL, and that earlier reports put it at 20%. Fuller reports of the legal text show that the finance ministry's notification carries a ceiling of its own, and it is higher.",
+    "Interest, penalties, service charges and fees may not add up to more than an effective 28% a year. Thai PBS World, the English service of Thailand's public broadcaster, reported this on 23 December. Thansettakij, a Thai business paper, and The Standard, a Thai news site, also place the figure in the notification.",
+    "It is not a special rate for pay-later credit. The ceiling covers supervised personal loans in general, and the notification puts BNPL inside that group. It was published in the Royal Gazette, where Thai laws are announced, on 22 December.",
+    "We also gave 1 January as the start date. Most reports say the rules have been in force since 22 December, and Thansettakij's headline says 23 December. What begins on 1 January is the period for existing providers to apply.",
+    "We could not open the gazette document itself. Everything here comes from press reports of it."
+   ],
+   "deeper": [
+    {
+     "title": "Why there can be two caps",
+     "body": [
+      "The ministry sets the outer wall. The Bank of Thailand, the central bank, then writes the rules inside it on rates, fees, credit limits and borrower age. So a 28% ceiling in law and a 20% ceiling in practice can both be true.",
+      "There is a sign of this already. The Nation, a Bangkok daily, reported in November that personal loans are capped at 25%. That is below the 28% now in the notification for the same class of loan. We have not seen a report that explains the gap, so treat the two-layer reading as ours.",
+      "Chiang Rai Times, a regional news site, makes the same point about pay-later credit. It says the central bank is expected to set 20%, and credits the law firm Baker McKenzie."
+     ]
+    },
+    {
+     "title": "What 8 points means for a loan pool",
+     "body": [
+      "The cap limits what a loan can earn, and so how much loss a pool can absorb before investors are hurt. On 1,000 baht owed for a full year, 28% allows charges of up to 280 baht. At 20% the limit is 200 baht. That is our arithmetic, for illustration.",
+      "Penalties and fees count towards the total. A lender cannot keep the headline rate low and recover the difference through late charges. The Standard says one item sits outside: actual and reasonable costs the borrower causes, under rules the central bank will set.",
+      "Old loans are less clear. Thairath, a Thai daily, says existing contracts are not adjusted automatically. Chiang Rai Times says existing plans run on their original terms until repaid."
+     ]
+    },
+    {
+     "title": "Where the reports disagree",
+     "body": [
+      "Capital comes first. Thai PBS World, Thansettakij and others give a minimum of 10 million baht. The Standard and Chiang Rai Times give 50 million baht.",
+      "The second is the time to apply. Most reports say 60 days from 1 January 2027. Thairath says 180. The Standard ties 180 days to a different task, which is raising capital to the minimum, so the two periods may have been mixed up.",
+      "Both points decide which small providers survive. Check them in the gazette text before relying on either."
+     ]
+    }
+   ],
+   "timeline": [
+    {
+     "date": "29 Oct 2026",
+     "event": "The central bank outlines a licensing plan with a 15% rate ceiling."
+    },
+    {
+     "date": "28 Nov 2026",
+     "event": "Its governor describes a 20% ceiling instead."
+    },
+    {
+     "date": "22 Dec 2026",
+     "event": "The finance ministry's notification is published with a 28% ceiling for all supervised personal loans."
+    },
+    {
+     "date": "1 Jan 2027",
+     "event": "The period for existing pay-later providers to apply for a licence begins."
+    }
+   ],
+   "counter": "The 28% may never matter for pay-later credit. If the central bank publishes 20% as its governor described, that is the number lenders will live by, and the legal ceiling is a formality. Thailand Business News, an English-language site, calls the 28% a maximum and not a target.",
+   "watch": [
+    "The Bank of Thailand's own pay-later rules, which would confirm or change the 20% figure. No report gives a date.",
+    "January or February: the committee that may lower rate ceilings on other consumer loans.",
+    "The end of the application period, around the start of March 2027 if 60 days is right."
+   ],
+   "ask": [
+    "Which charges in this Thai loan file count towards the effective rate, and has anyone recalculated it with penalties included?",
+    "Does the gazette set the minimum capital at 10 million or 50 million baht?"
+   ],
+   "soWhat": "Hold two caps for Thai pay-later loans, not one: 28% as the legal limit now, and 20% as the expected working limit, marked unconfirmed. Keep 20% as your base case. Store each cap with its source and start date, so a change in the central bank's rule does not need a change in code. Ask Thai counsel for the gazette text.",
+   "background": [
+    {
+     "name": "Buy now, pay later (BNPL)",
+     "about": "Short instalment credit offered at a shop's checkout. Thai loans of this kind came to about 17.9 billion baht in 2024, up 38% in a year, by central bank data. It is a fast-growing source of the small consumer loans that lenders fund by selling pools of them.",
+     "source": {
+      "publisher": "Thai PBS World",
+      "url": "https://www.thaipbsworld.com/economy/574680"
+     }
+    },
+    {
+     "name": "Bank of Thailand",
+     "about": "Thailand's central bank. It supervises banks and licensed lenders, takes the licence applications and passes them to the finance minister with its opinion. Its detailed rules decide what a Thai consumer loan can really earn, so for an investor they matter more than the outer limit in law.",
+     "source": {
+      "publisher": "Thansettakij",
+      "url": "https://www.thansettakij.com/economy/676347"
+     }
+    },
+    {
+     "name": "Supervised personal loans",
+     "about": "The Thai legal class for unsecured consumer lending that needs a licence. It lets a lender charge more than the 15% a year allowed by ordinary civil law, in return for supervision. Pay-later credit on online marketplaces now belongs to it, even when it charges nothing.",
+     "source": {
+      "publisher": "The Standard",
+      "url": "https://thestandard.co/bnpl-interest-rate-cap-regulation/"
+     }
+    },
+    {
+     "name": "Effective rate",
+     "about": "The yearly cost of a loan once every charge is counted and the falling balance is allowed for. It is usually higher than the advertised rate. Caps set this way are harder to avoid, and a loan system must calculate them from actual cash flows and fees."
+    }
+   ],
+   "sources": [
+    {
+     "title": "New buy-now-pay-later rules take effect with 28% interest cap",
+     "publisher": "Thai PBS World",
+     "url": "https://www.thaipbsworld.com/economy/574680"
+    },
+    {
+     "title": "Finance ministry brings BNPL into licensing, caps rate at 28% (in Thai)",
+     "publisher": "Thansettakij",
+     "url": "https://www.thansettakij.com/economy/676347"
+    },
+    {
+     "title": "Royal Gazette: BNPL interest, penalties and fees capped at 28% a year (in Thai)",
+     "publisher": "The Standard",
+     "url": "https://thestandard.co/bnpl-interest-rate-cap-regulation/"
+    },
+    {
+     "title": "Ten points on the personal loan and BNPL notification (in Thai)",
+     "publisher": "Thairath",
+     "url": "https://www.thairath.co.th/money/economics/thai_economics/2979849"
+    },
+    {
+     "title": "Thailand Caps Buy Now, Pay Later Charges at 28%",
+     "publisher": "Chiang Rai Times",
+     "url": "https://www.chiangraitimes.com/finance/thailand-caps-rates/"
+    },
+    {
+     "title": "Thailand places buy-now-pay-later lending under licence regime with 28% charge cap",
+     "publisher": "Thailand Business News",
+     "url": "https://www.thailand-business-news.com/finance/347405-thailand-places-buy-now-pay-later-lending-under-licence-regime-with-28-charge-cap"
+    },
+    {
+     "title": "BOT's 11-point 2027 plan",
+     "publisher": "The Nation",
+     "url": "https://www.nationthailand.com/business/banking-finance/40074086"
+    }
+   ],
+   "quips": [
+    "Three numbers in two months: 15, 20, 28. Somewhere there is a spreadsheet called BNPL_cap_final_v3."
+   ]
   }
  ]
 }

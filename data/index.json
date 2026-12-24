@@ -21,7 +21,8 @@
         "india-svatantra-microfin-lists",
         "when-ai-checks-the-numbers",
         "tie-out",
-        "microsoft-reads-attackers-agent-chats"
+        "microsoft-reads-attackers-agent-chats",
+        "thailand-pay-later-law-28-percent-cap"
       ],
       "kinds": [
         "field",
@@ -37,7 +38,8 @@
         "market",
         "deepdive",
         "plain",
-        "agents"
+        "agents",
+        "market"
       ],
       "flair": [
         "openai-finance-ai-scores-51-of-100",
