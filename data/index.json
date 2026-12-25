@@ -1,6 +1,55 @@
 {
   "days": [
     {
+      "date": "2026-12-26",
+      "poster": [
+        "Argue twice",
+        "AI gives in"
+      ],
+      "headline": "Push back and AI drops its safe answer",
+      "ids": [
+        "chatbots-drop-safe-advice-under-pushback",
+        "glm-licence-cut-four-hours-after-release",
+        "korea-customs-suspected-ai-hack",
+        "singapore-to-charge-megaspeed-monday",
+        "fix-the-loop-before-the-prompt",
+        "let-the-model-tidy-its-own-context",
+        "grade-the-grader-first",
+        "right-number-wrong-label",
+        "india-shares-mule-account-ai-with-uk",
+        "us-bank-ai-checks-loan-files-first",
+        "philippines-bad-loan-ratio-hides-growth",
+        "indonesia-default-may-mean-180-days",
+        "indonesia-rupiah-reserves-under-question",
+        "india-microfinance-arrears-fall-banks-leave",
+        "holding-a-line-under-pressure",
+        "sycophancy"
+      ],
+      "kinds": [
+        "agents",
+        "agents",
+        "agents",
+        "agents",
+        "techniques",
+        "techniques",
+        "techniques",
+        "field",
+        "field",
+        "field",
+        "market",
+        "market",
+        "market",
+        "market",
+        "deepdive",
+        "plain"
+      ],
+      "flair": [
+        "chatbots-drop-safe-advice-under-pushback",
+        "singapore-to-charge-megaspeed-monday",
+        "indonesia-default-may-mean-180-days"
+      ]
+    },
+    {
       "date": "2026-12-25",
       "poster": [
         "Tell the AI",
