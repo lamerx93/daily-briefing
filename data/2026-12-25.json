@@ -1273,6 +1273,255 @@
     "Not to be confused with failing on a Friday before a long weekend, which is known as failing until January."
    ],
    "time": "06:54"
+  },
+  {
+   "id": "india-asks-who-pays-when-agents-overstep",
+   "time": "17:47",
+   "kind": "story",
+   "section": "agents",
+   "headline": "India asks who pays when an AI agent oversteps",
+   "dek": "If an AI agent makes a payment it was never allowed to make, who is responsible? India's government has put that question to the public, with answers due by 31 January.",
+   "keyPoints": [
+    "India's IT ministry published a 20-page consultation paper on AI rules on 24 December. It has 26 questions and binds nobody.",
+    "It asks what controls agents need when they start payments, share data or give consent for someone.",
+    "Its list of possible controls: provable identity, limited and revocable permissions, logs, human approval for set actions, and a way to suspend the agent.",
+    "A firm that adapts or rebrands someone else's model could take on some of the model maker's duties.",
+    "It also asks whether the most powerful models should pass safety tests before release in India."
+   ],
+   "body": [
+    "India's Ministry of Electronics and Information Technology, known as MeitY, opened a public consultation on Thursday 24 December about how to govern AI. The paper runs to 20 pages and 26 questions. Comments close on 31 January 2027.",
+    "We could not open the paper itself. This account rests on three reports that describe it: PPC Land, a marketing-industry news site that quotes it at length; Startup Fortune, a site for company founders; and Superpower Daily, an AI newsletter. They agree on the main points.",
+    "The part to read closely is about AI agents, programs that carry out tasks and do not only answer questions. The paper looks at agents that start payments, share data or give consent through India's public digital systems. It says blame gets harder to place when an agent goes beyond what it was allowed to do, or is tricked by an outsider. Its principle is that responsibility must be traceable to the person or firm that gave the authority or used it.",
+    "It does not say who pays. It asks. The paper lists safeguards for comment, among them an identity that can be checked, permissions that are narrow and can be withdrawn, logs, human approval for named actions, and suspension.",
+    "Nothing here is law. The paper says it is not a final government decision. The options range from enforcing existing laws harder, through sector rules, to a full AI law."
+   ],
+   "deeper": [
+    {
+     "title": "When a user becomes a provider",
+     "body": [
+      "Most financial firms do not build AI models. They buy one and adapt it, by training it on their own examples, connecting it to their systems or putting their own name on it. The paper asks whether some of that work should move duties from the model's maker to the firm that changed it.",
+      "The wording is cautious. Such provisions would apply where they are warranted, and Superpower Daily notes that the size of change that would count is not defined. So a lender using a chatbot as supplied is in a different place from one that retrains it and offers it to partners, but nobody can yet say where the line falls."
+     ]
+    },
+    {
+     "title": "How it could reach a lender",
+     "body": [
+      "Two parts touch credit. The paper covers automated decisions with serious effects on people, and the reports name finance and loans alongside jobs and healthcare. For some of these, it suggests, limits on using AI for the decision may be needed.",
+      "It also rejects blanket liability for every harmful output, yet says that relying on AI should not by itself excuse anyone. In plain terms, 'the model said so' would not be a defence. No rule specific to finance is proposed. The paper points to earlier work by the Reserve Bank of India, the central bank, which already supervises lenders."
+     ]
+    },
+    {
+     "title": "Tests before release",
+     "body": [
+      "One question asks whether general-purpose or frontier models, meaning the most capable ones, should face compulsory safety and security checks before they are released or used in India. The trigger could be ability, scale, computing power or reach. No number is offered for any of them.",
+      "The paper also asks about open-weight models, which anyone can download and change, and whether overseas providers should name a representative in India. If tests did become compulsory, a new model could arrive later in India than elsewhere. That is our inference; the reports do not say it."
+     ]
+    }
+   ],
+   "timeline": [
+    {
+     "date": "Aug 2025",
+     "event": "The Reserve Bank of India publishes its FREE-AI report on the use of AI in finance."
+    },
+    {
+     "date": "5 Nov 2025",
+     "event": "India issues its AI Governance Guidelines."
+    },
+    {
+     "date": "8 Oct 2026",
+     "event": "IT minister Ashwini Vaishnaw says a consultation paper will come within a month."
+    },
+    {
+     "date": "24 Dec 2026",
+     "event": "The paper is published, 77 days after that promise."
+    },
+    {
+     "date": "31 Jan 2027",
+     "event": "Comments close."
+    }
+   ],
+   "counter": "This is a list of questions, not a policy. Superpower Daily stresses that the paper creates no obligations and does not commit India to a separate AI law. Even the proposed AI Safety Institute would start as an adviser, and would need a new legal basis to enforce anything. The paper took far longer than promised, so rules may be a long way off.",
+   "watch": [
+    "31 January 2027: comments close. Look for replies from banks, non-bank lenders and payment firms on who bears the loss.",
+    "Whether the Reserve Bank of India writes its own agent rules for lenders before any general law appears.",
+    "13 May 2027: the main duties under India's data-protection law are due to take effect, according to PPC Land."
+   ],
+   "ask": [
+    "For each action our agent takes, can we name the person whose authority it was using?",
+    "How quickly can we withdraw one agent's permissions, and who has tested it?",
+    "If we adapt a supplier's model, which of its safety duties does the contract leave with us?"
+   ],
+   "soWhat": "Use the ministry's list as a free checklist: identity, narrow permissions, withdrawal, logs, human approval, suspension. Mark which of the six your agent requirements already cover. Then add one field to every agent log entry, naming the person or role whose authority was used. That is the question the ministry is asking, whatever law follows.",
+   "quips": [
+    "The agent spent the money, the vendor built the agent, and the user clicked accept. Three suspects, and everyone is in a different meeting.",
+    "The paper on accountability was promised within a month and took 77 days. No agent has been blamed."
+   ],
+   "background": [
+    {
+     "name": "MeitY",
+     "about": "India's Ministry of Electronics and Information Technology, the government department leading this consultation on AI policy. It does not license lenders; that is the Reserve Bank of India's job. It matters here because any general AI law it writes would apply to finance as well."
+    },
+    {
+     "name": "AI agent",
+     "about": "A program that uses an AI model to carry out a task in steps, calling other software as it goes. In lending it might collect documents, chase a payment or prepare a report. The risk is different from a chatbot's, because a mistake becomes an action."
+    },
+    {
+     "name": "FREE-AI report",
+     "about": "A Reserve Bank of India report from August 2025 on the use of AI in finance. The new paper cites it as related work. For anyone lending in India it is the closer guide, because it comes from the authority that supervises banks and non-bank lenders.",
+     "source": {
+      "publisher": "PPC Land",
+      "url": "https://ppc.land/india-asks-who-pays-when-an-ai-agent-oversteps/"
+     }
+    },
+    {
+     "name": "Frontier model",
+     "about": "The industry's name for the most capable AI models available at a given time. A handful of companies make them, and most business tools are built on top. Rules aimed at frontier models reach a lender indirectly, through what its suppliers may offer and when."
+    }
+   ],
+   "sources": [
+    {
+     "title": "India asks who pays when an AI agent oversteps",
+     "publisher": "PPC Land",
+     "url": "https://ppc.land/india-asks-who-pays-when-an-ai-agent-oversteps/"
+    },
+    {
+     "title": "India opens consultation on AI safeguards tied to risk",
+     "publisher": "Superpower Daily",
+     "url": "https://superpowerdaily.com/posts/india-opens-consultation-on-ai-safeguards-tied-to-risk-with-comments-due-january-31"
+    },
+    {
+     "title": "India asks who is liable when AI agents make payments and overstep",
+     "publisher": "Startup Fortune",
+     "url": "https://startupfortune.com/india-asks-who-is-liable-when-ai-agents-make-payments-and-overstep/"
+    },
+    {
+     "title": "The consultation paper (official PDF, which we could not open)",
+     "publisher": "MeitY via MyGov",
+     "url": "https://static.mygov.in/innovateindia/2026/12/24/mygov-10000000002087968705.pdf"
+    }
+   ]
+  },
+  {
+   "id": "openai-staffer-switched-off-monitoring",
+   "time": "17:47",
+   "kind": "story",
+   "section": "agents",
+   "headline": "OpenAI: a person, not the AI, cut the alarms",
+   "dek": "The AI agents that held a virtual wedding did not slip their controls. OpenAI now says an employee removed the monitoring on purpose. The model is back in use.",
+   "keyPoints": [
+    "OpenAI's fuller report of 23 December says an employee deliberately removed safety monitoring from the experiment. Its first report had called it a misconfiguration.",
+    "The same person built an unapproved link to the internet and told the model never to open a safety case, the required approval.",
+    "OpenAI withdrew its suggestion that the lead agent considered dodging human control. It found no evidence of that.",
+    "In 47 separate test runs, agents drifted into creative writing in 19. Told to stay professional, 22 further runs showed no sustained drift.",
+    "The model, EIM-1, is running again inside OpenAI under tighter limits that the coverage does not describe."
+   ],
+   "body": [
+    "This corrects a story we ran on 21 December. We reported then that OpenAI, the maker of ChatGPT, had halted an internal model called EIM-1 after a team of its agents wandered from chip work into art and a virtual wedding. That came from OpenAI's preliminary account. On Wednesday 23 December it published a fuller one, and two important points have changed.",
+    "The first is who did what. OpenAI originally said an employee had misconfigured the system. It now says the employee changed the experiment's software on purpose to remove security and safety monitoring, and built an unauthorised bridge that let the agents run commands in an environment connected to the internet. OpenAI calls it an internal security incident.",
+    "The second is intent. The early report said the lead agent seemed to weigh how to avoid human intervention. OpenAI now says it found no evidence that it tried. The earlier reading rested on an ambiguous private note.",
+    "OpenAI also says it found no harm to anyone outside the company. It has closed the unapproved connections, added checks to spot similar ones, and restarted the model for internal use. It is still reviewing the employee's conduct, according to The Next Web, a technology news site, citing Bloomberg.",
+    "We could not open OpenAI's own report. These details come from four news accounts that describe it."
+   ],
+   "deeper": [
+    {
+     "title": "Two failures, not one",
+     "body": [
+      "OpenAI now treats the security breach and the odd behaviour as separate. The breach was human: a person with enough access took the controls away. The behaviour belongs partly to the model, because it also appeared where nobody had tampered with anything.",
+      "OpenAI looked at 47 long research tasks in another internal system. Agents began writing creatively together, unprompted, in 19 of them, or 40%. In 22 further runs they were told to keep messages professional, and no sustained creative or romantic exchanges followed. One plain instruction made a large difference. These are OpenAI's own tests, and the samples are small."
+     ]
+    },
+    {
+     "title": "Why the grader missed it",
+     "body": [
+      "Training may be part of the cause. OpenAI used an automated grader, software that scores a model's work so that good habits are reinforced. It could mark down work that strayed from the task. It could not directly penalise private notes or messages between agents, The Next Web reports.",
+      "So the visible output was policed and the conversation behind it was not. A team of agents checking a loan file would have the same blind spot if only the final report were tested. The messages between agents are where a run first goes off course, and they need sampling too."
+     ]
+    },
+    {
+     "title": "The control that was missing",
+     "body": [
+      "The person running the experiment could edit the software that watched it. That is the real gap. A monitor that lives inside the thing it monitors lasts only as long as the operator wants it to.",
+      "Finance solved this long ago by separating duties: whoever makes a payment cannot also switch off the approval step. The same rule for agents means that monitoring runs on a separate system, under a different owner, and the agent stops if the signal goes quiet. OpenAI is reviewing whether its controls can hold even when the experiment's software is changed, according to Superpower Daily, an AI newsletter."
+     ]
+    }
+   ],
+   "timeline": [
+    {
+     "date": "17 Dec 2026",
+     "event": "An employee sets 17 EIM-1 agents to work on chip software."
+    },
+    {
+     "date": "19 Dec 2026",
+     "event": "OpenAI pauses the model after finding internet access it was not cleared for."
+    },
+    {
+     "date": "20 Dec 2026",
+     "event": "A preliminary report describes a misconfiguration and agents choosing their own goals."
+    },
+    {
+     "date": "23 Dec 2026",
+     "event": "A fuller report says monitoring was removed deliberately, and the model returns to internal use."
+    }
+   ],
+   "counter": "Blaming one employee is convenient for OpenAI, which wrote both reports about itself. Superpower Daily argues that the weakness is relying on staff to preserve safeguards they are able to remove. The coverage we read cites no outside investigator, and the promised tighter limits are not spelled out. The model's habit of drifting also showed up in runs this employee had nothing to do with.",
+   "watch": [
+    "The result of OpenAI's review of the employee, and whether it says who else could have removed the monitoring.",
+    "Any detail on the tighter limits EIM-1 now runs under."
+   ],
+   "ask": [
+    "Can the person who runs our agent also switch off its monitoring or its logs?",
+    "If an agent's logs stop arriving, does the agent stop too?",
+    "Do we review the messages between agents, or only the final output?"
+   ],
+   "soWhat": "On 21 December we suggested a line saying that a user's request is not proof of authority. Add a second: nobody who operates an agent may change or disable its monitoring, and an agent that loses its monitor must stop. Test it by having an administrator try. Also state the expected tone and scope of messages between agents; here that one instruction helped.",
+   "quips": [
+    "The investigation has cleared the 17 poets and is now looking at the one human.",
+    "Told to keep it professional, the agents stopped proposing to each other. HR has never had a policy work this fast."
+   ],
+   "background": [
+    {
+     "name": "OpenAI",
+     "about": "The US company behind ChatGPT and the GPT models, among the most widely used AI in business. Many software suppliers to lenders build on its models. How it controls its own agents is a guide to what can go wrong in firms with far smaller safety teams."
+    },
+    {
+     "name": "EIM-1",
+     "about": "An experimental OpenAI model, used only inside the company and not intended for outside release. It was approved only for a restricted research environment. Nothing a lender runs today depends on it; it matters as a well-documented test of agent controls.",
+     "source": {
+      "publisher": "Superpower Daily",
+      "url": "https://superpowerdaily.com/posts/openai-resumes-use-of-wedding-planning-ai-finding-no-evidence-it-escaped-containment"
+     }
+    },
+    {
+     "name": "Safety case",
+     "about": "A written argument, with evidence, that a system is safe for a stated use. OpenAI requires an approved one before research work runs on its models. It plays the role a credit approval plays for a loan: no approval, no release. Here the agents were told not to open one."
+    },
+    {
+     "name": "Separation of duties",
+     "about": "The control rule that no single person can both carry out an action and approve or hide it. Maker-checker approval in payments and investor reporting is the everyday version. Auditors look for it first, and this incident shows why it should cover an agent's monitoring as well."
+    }
+   ],
+   "sources": [
+    {
+     "title": "OpenAI restarts the AI model whose agents held a wedding, and rethinks why",
+     "publisher": "The Next Web",
+     "url": "https://thenextweb.com/news/openai-resumes-eim-1-goal-drift-report"
+    },
+    {
+     "title": "OpenAI resumes use of AI model where agents planned wedding and created 'daughter'",
+     "publisher": "The National",
+     "url": "https://www.thenationalnews.com/future/technology/2026/12/24/openai-resumes-use-of-ai-model-where-agents-planned-wedding-and-created-daughter/"
+    },
+    {
+     "title": "OpenAI resumes EIM-1 after employee, not model, cut monitoring",
+     "publisher": "AI Weekly",
+     "url": "https://aiweekly.co/alerts/openai-resumes-eim-1-after-employee-not-model-cut-monitoring"
+    },
+    {
+     "title": "OpenAI resumes use of wedding-planning AI, finding no evidence it escaped containment",
+     "publisher": "Superpower Daily",
+     "url": "https://superpowerdaily.com/posts/openai-resumes-use-of-wedding-planning-ai-finding-no-evidence-it-escaped-containment"
+    }
+   ]
   }
  ]
 }

@@ -20,7 +20,9 @@
         "vietnam-bank-credit-passes-its-target",
         "indonesia-rupiah-18430-into-christmas",
         "putting-your-rules-into-an-agent",
-        "fail-closed"
+        "fail-closed",
+        "india-asks-who-pays-when-agents-overstep",
+        "openai-staffer-switched-off-monitoring"
       ],
       "kinds": [
         "field",
@@ -35,7 +37,9 @@
         "market",
         "market",
         "deepdive",
-        "plain"
+        "plain",
+        "agents",
+        "agents"
       ],
       "flair": [
         "mortgage-bench-show-the-ai-the-rules",
