@@ -1698,6 +1698,153 @@
           "url": "https://otecosystem.com/bangladesh-banks-cyberattack-servers-down/"
         }
       ]
+    },
+    {
+      "id": "india-cred-cleared-to-own-newtap",
+      "time": "19:43",
+      "kind": "story",
+      "section": "market",
+      "headline": "India: CRED cleared to own its lender outright",
+      "dek": "Turned down in 2023, the Indian credit app may now take full control of Newtap, a lender that keeps only 19% of its loans on its own books.",
+      "keyPoints": [
+        "CRED may lift its stake in Newtap Finance from 25.22% to 100%, according to a public notice the two companies published today.",
+        "The Reserve Bank of India's approval letter is dated 22 December. The change takes effect 30 days after the notice, subject to agreed conditions.",
+        "Newtap managed 4,582 crore rupees (45.8 billion) of loans in March 2026. About 81% sat on partners' books.",
+        "Its profit was 2.4 crore rupees (24 million) in the year to March, a return on assets of 0.25%.",
+        "The price, and the conditions attached to the approval, have not been disclosed."
+      ],
+      "body": [
+        "CRED, an Indian app that sells loans and payment services to people with good credit scores, has approval to buy the rest of Newtap Finance, the licensed lender behind some of its loans. The news came in a joint public notice published today, 26 December, and reported by the Indian start-up news sites Entrackr and Inc42. We have not seen the notice itself.",
+        "The Reserve Bank of India (RBI), the central bank, gave its approval in a letter dated 22 December. CRED's parent company, Dreamplug Technologies, will go from 25.22% to 100%. It will buy shares from existing holders and also put in new money by subscribing to fresh shares. The change takes effect 30 days after the notice, subject to conditions agreed between the parties. Neither report gives the price or the conditions.",
+        "This is a second attempt. In August 2023 the RBI turned down an application by CRED to raise its stake, then 23.6%. Inc42 says the regulator had concerns about corporate governance and management.",
+        "The two firms were already close. Newtap began lending in September 2022. CRED finds the customers, supplies the technology and makes a first assessment. Newtap sets the price, makes the credit decision and runs the identity checks. In August, Inc42 reported that about 74.5% of Newtap belonged to CRED's founder, Kunal Shah, through a separate company, Newtap Technologies."
+      ],
+      "deeper": [
+        {
+          "title": "Where the loans really sit",
+          "body": [
+            "Newtap manages about five times the loans it owns. Of the 4,582 crore rupees it managed at the end of March 2026, 859 crore was its own. The rest, about 81%, was on the books of banks and other lenders that fund loans alongside it.",
+            "Inc42, citing the rating agency Crisil, says these loans are held without a first-loss guarantee. In such a guarantee the firm that sourced the loan promises to absorb the first slice of losses. Without one, the partners should carry the losses on their own share.",
+            "That keeps Newtap light on capital. Its net worth was 225 crore rupees, and it owed 3.1 rupees for each rupee of equity, down from 3.96 a year earlier."
+          ]
+        },
+        {
+          "title": "How healthy is the loan book",
+          "body": [
+            "Seriously impaired loans, typically those more than 90 days late, rose to 0.94% from 0.77% a year earlier. The reports do not say whether that covers all managed loans or only those Newtap owns. About 90% of the managed book is lent to people with a credit score above 750.",
+            "For context, Crisil puts the 90-day late rate at India's specialist personal-loan firms at 6.6% in March 2026, down from 8.5%. That figure adds back a year of written-off loans, so the two cannot be compared directly.",
+            "Fast growth also flatters any late-payment ratio, because new loans have had no time to go bad. Newtap's managed book has grown about 156% a year since March 2023."
+          ]
+        },
+        {
+          "title": "What full ownership changes",
+          "body": [
+            "On paper CRED was a minority shareholder. In practice it had already put in 56.4 crore rupees of equity and 80 crore of subordinated debt, which is repaid after other lenders. It had also guaranteed Newtap's outside borrowings.",
+            "So a funder of Newtap was already relying on CRED while owning a claim on a company CRED did not control. Full ownership brings support and control together. It also ties the two more tightly: trouble at the app and trouble at the lender become harder to separate. That second point is our reading, not a rating agency's."
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2021",
+          "event": "Newtap Technologies buys a small licensed lender, Parfait, and later renames it Newtap."
+        },
+        {
+          "date": "Sep 2022",
+          "event": "Newtap starts lending, with CRED finding the customers."
+        },
+        {
+          "date": "Aug 2023",
+          "event": "The central bank turns down CRED's application to raise its 23.6% stake."
+        },
+        {
+          "date": "Aug 2026",
+          "event": "Crisil raises Newtap's credit rating to A-."
+        },
+        {
+          "date": "22 Dec 2026",
+          "event": "The central bank approves full ownership by letter."
+        },
+        {
+          "date": "26 Dec 2026",
+          "event": "The companies publish a joint notice, starting a 30-day wait."
+        }
+      ],
+      "counter": "Owning the lender does not make it a strong business. Newtap earned 0.25% on its assets last year. Crisil has said it needs to become more profitable while protecting loan quality, and that unsecured lending makes loan quality the thing to monitor.",
+      "watch": [
+        "Late January 2027, when the 30 days run out and the change of control can take effect.",
+        "The size of the fresh share issue, which will show how much more Newtap means to lend from its own books.",
+        "Any rating action by Crisil or India Ratings once CRED is the sole owner."
+      ],
+      "ask": [
+        "For each app-based originator, who owns the licensed lender, and who guarantees its debt?",
+        "Is the late-payment ratio we are shown based on all managed loans or only on those the lender owns?"
+      ],
+      "soWhat": "When you look at an app-based originator, record three things separately: who finds the borrower, who holds the licence and who holds the loan. Here those were three different answers. Any data requirement for managed loans should label each figure as on-book or total, because Newtap's 0.94% is ambiguous without it.",
+      "sources": [
+        {
+          "title": "CRED gets RBI nod to acquire remaining 74.78% stake in Newtap Finance",
+          "publisher": "Entrackr",
+          "url": "https://entrackr.com/news/cred-gets-rbi-nod-to-acquire-remaining-7478-stake-in-newtap-finance-12950083"
+        },
+        {
+          "title": "CRED gets RBI nod to acquire remaining 74.78% stake in Newtap Finance",
+          "publisher": "Inc42",
+          "url": "https://inc42.com/buzz/cred-gets-rbi-nod-to-acquire-remaining-74-78-stake-in-newtap-finance/"
+        },
+        {
+          "title": "CRED-backed Newtap Finance's FY26 profit more than doubles (15 August 2026)",
+          "publisher": "Inc42",
+          "url": "https://inc42.com/buzz/cred-backed-newtap-finances-fy26-profit-more-than-doubles-to-%E2%82%B92-4-cr/"
+        },
+        {
+          "title": "Newtap Finance upgraded to Crisil A- (14 August 2026)",
+          "publisher": "CIOL",
+          "url": "https://www.ciol.com/news/newtap-finance-upgraded-to-crisil-a-as-portfolio-reaches-4582-crore-12259842"
+        },
+        {
+          "title": "Risk recalibration begins to pay off for personal-loan NBFCs (13 October 2026)",
+          "publisher": "Crisil Ratings",
+          "url": "https://www.crisilratings.com/content/crisilratings/en/home/newsroom/press-releases/2026/10/risk-recalibration-begins-to-pay-off-for-personal-loan-nbfcs.html"
+        }
+      ],
+      "background": [
+        {
+          "name": "CRED",
+          "about": "An Indian consumer finance app aimed at people with good credit scores. It arranges loans from partner lenders, so it is a large originator without being the lender itself. Loans managed through it passed 23,000 crore rupees (230 billion) in the year to March 2026, and it has over 14 million monthly transacting users.",
+          "source": {
+            "publisher": "Inc42",
+            "url": "https://inc42.com/buzz/cred-gets-rbi-nod-to-acquire-remaining-74-78-stake-in-newtap-finance/"
+          }
+        },
+        {
+          "name": "Newtap Finance",
+          "about": "A licensed Indian non-bank lender making unsecured personal loans, mostly alongside banks and other lenders. It is small, at about a fifth of the loans CRED manages, but shows how an app, a licence and outside funding fit together. Rated A- by Crisil, which signals adequate safety.",
+          "source": {
+            "publisher": "CIOL",
+            "url": "https://www.ciol.com/news/newtap-finance-upgraded-to-crisil-a-as-portfolio-reaches-4582-crore-12259842"
+          }
+        },
+        {
+          "name": "Reserve Bank of India (RBI)",
+          "about": "India's central bank, which also licenses and supervises banks and non-bank lenders. A change of control at a licensed lender needs its approval, so it decides who may own the companies that originate and sell consumer loans in India."
+        },
+        {
+          "name": "Kunal Shah",
+          "about": "The founder of CRED. Through a separate company, Newtap Technologies, he held about 74.5% of Newtap Finance as reported in August 2026. That made him the lender's controlling owner while CRED itself held a quarter. The new reports do not name him as the seller.",
+          "source": {
+            "publisher": "Inc42",
+            "url": "https://inc42.com/buzz/cred-backed-newtap-finances-fy26-profit-more-than-doubles-to-%E2%82%B92-4-cr/"
+          }
+        },
+        {
+          "name": "Crisil",
+          "about": "One of India's main credit rating agencies. Its ratings affect what a non-bank lender pays to borrow, and its reports are a main public source on loan quality at lenders such as Newtap."
+        }
+      ],
+      "quips": [
+        "CRED already found its customers, ran its technology and guaranteed its debts. Three years later, the paperwork has caught up with the relationship."
+      ]
     }
   ]
 }
