@@ -1,6 +1,51 @@
 {
   "days": [
     {
+      "date": "2026-12-27",
+      "poster": [
+        "Pay later",
+        "capped at 20"
+      ],
+      "headline": "Thailand: final rules cap pay-later at 20%",
+      "ids": [
+        "thailand-pay-later-final-limits-20-percent",
+        "lenders-want-ai-chip-loans-repaid-in-three-years",
+        "loandepot-sued-over-ai-caller-lindsay",
+        "ai-credit-models-miss-most-defaults",
+        "ai-agents-signed-up-as-air-force-colonel",
+        "papercut-print-servers-fix-29-december",
+        "trump-says-he-will-sign-ai-chip-bill",
+        "train-agents-on-broken-tool-calls",
+        "safety-shield-must-let-work-finish",
+        "bookmarks-instead-of-summaries",
+        "indonesia-year-end-rupiah-msci-deadlines",
+        "india-non-bank-complaints-and-licences",
+        "when-a-tool-fails-mid-task",
+        "circuit-breaker"
+      ],
+      "kinds": [
+        "market",
+        "field",
+        "field",
+        "field",
+        "agents",
+        "agents",
+        "agents",
+        "techniques",
+        "techniques",
+        "techniques",
+        "market",
+        "market",
+        "deepdive",
+        "plain"
+      ],
+      "flair": [
+        "thailand-pay-later-final-limits-20-percent",
+        "lenders-want-ai-chip-loans-repaid-in-three-years",
+        "papercut-print-servers-fix-29-december"
+      ]
+    },
+    {
       "date": "2026-12-26",
       "poster": [
         "Argue twice",

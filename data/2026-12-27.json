@@ -1,0 +1,1441 @@
+{
+  "date": "2026-12-27",
+  "line": {
+    "line": "Thailand is capping pay-later credit at 20% a year all-in, late fees included.",
+    "backup": "The Bank of Thailand's rules were published on 25 December and take effect on 1 January 2027. The limit is 20,000 baht on shopping data, or 50,000 baht after a full affordability check. The Nation says the cap itself applies from 1 May. The finance ministry's 28% ceiling, reported on 24 December, is the outer limit in law."
+  },
+  "terms": [
+    {
+      "term": "Effective rate",
+      "meaning": "The yearly cost of a loan once every fee and penalty is counted and the shrinking balance is allowed for."
+    },
+    {
+      "term": "Residual value",
+      "meaning": "What an asset is worth when its lease ends. A lender not fully repaid by then depends on it."
+    },
+    {
+      "term": "Circuit breaker",
+      "meaning": "A rule that stops calls to a failing system after several errors, then tests it again after a pause."
+    },
+    {
+      "term": "Idempotent",
+      "meaning": "Said of an action that can be repeated without any further effect, so it is safe to retry."
+    },
+    {
+      "term": "Calibration",
+      "meaning": "Adjusting a model's stated chances until they match reality: of cases given 10%, one in ten happens."
+    },
+    {
+      "term": "Zero-day",
+      "meaning": "A software flaw that attackers are using before the maker has released a fix."
+    },
+    {
+      "term": "Ombudsman",
+      "meaning": "An independent service that settles disputes between customers and financial firms without going to court."
+    }
+  ],
+  "articles": [
+    {
+      "id": "thailand-pay-later-final-limits-20-percent",
+      "time": "06:58",
+      "kind": "story",
+      "section": "market",
+      "lead": true,
+      "poster": [
+        "Pay later",
+        "capped at 20"
+      ],
+      "headline": "Thailand: final rules cap pay-later at 20%",
+      "dek": "Thailand's central bank has published its pay-later rules. The rate cap is 20%, and a borrower who passes a full income check can owe 50,000 baht, not 20,000.",
+      "flair": {
+        "kind": "major",
+        "why": "It fixes what a Thai pay-later loan can earn, and for how long"
+      },
+      "keyPoints": [
+        "The Bank of Thailand's rules on buy now, pay later credit were published on 25 December and take effect on 1 January 2027.",
+        "All charges together may not exceed an effective 20% a year. That includes late penalties, fees and any higher price for choosing to pay later.",
+        "There are two limits: 20,000 baht with six months to repay, or 50,000 baht with twelve months after a full affordability check.",
+        "Existing providers have 60 days from 1 January to notify the central bank.",
+        "Older contracts above the new limits may keep their terms for up to one year from 1 May 2027."
+      ],
+      "body": [
+        "Thailand's central bank has settled the terms for buy now, pay later credit, known as BNPL: short instalment loans offered at an online checkout. Its rules were published in the Royal Gazette, where Thai laws are announced, on Friday 25 December. They take effect on 1 January 2027, report The Nation, a Bangkok daily, and Post Today, a Thai business news site.",
+        "The price cap is 20% a year. It is an effective rate, so it counts interest, penalties, service charges and fees, plus any increase in the goods' price because the shopper chose to pay later. It applies whoever collects the money, the lender or its partner.",
+        "The size of the loan depends on how well the lender checks the borrower. With alternative data, such as online shopping and payment history, the limit is 20,000 baht and each purchase must be repaid within six months. With a full affordability check the limit is 50,000 baht and twelve months.",
+        "That second tier is new. In October the central bank proposed one limit of 20,000 baht, six months and a 15% cap. In November its governor spoke of 20%.",
+        "This settles a point we left open on 24 December. The finance ministry's own notification set an outer ceiling of 28%. We said 20% was the expected working limit, unconfirmed. It is now the rule.",
+        "We have not read the gazette text. This account rests on the two press reports, which agree on the figures and differ on one date, set out below."
+      ],
+      "deeper": [
+        {
+          "title": "What the bigger limit costs a lender",
+          "body": [
+            "The 50,000 baht tier has to be earned. The lender must compare existing debts with the borrower's combined income, or study at least six months of bank-account cash flow. It must then confirm that enough is left to live on after all debt payments.",
+            "That is close to the work behind an ordinary personal loan. The lower tier can run on shopping data alone. So expect two different products under one name: a small, fast loan judged on behaviour, and a larger, slower one judged on income.",
+            "The limits count across lenders in the same business group on the platforms covered. A group cannot give one shopper two accounts to get round the ceiling. The reports do not say that unrelated lenders must add up their limits, so one person could still borrow from several."
+          ]
+        },
+        {
+          "title": "What it does to a pool of loans",
+          "body": [
+            "Take 1,000 baht owed for a full year. The cap allows up to 200 baht of charges in total, on our arithmetic. Funding, losses, servicing and any currency hedge must all come out of that. A deal that relied on late fees for extra income has lost it, because penalties sit inside the cap.",
+            "One item stays outside, The Nation reports: separate charges for collecting an individual overdue debt. Unpaid interest and fees may not be added to the loan to earn more interest. Early repayment must be free, so borrowers can leave at any time.",
+            "Term matters as well. A pool of six-month loans empties fast and has to be refilled with new ones. Twelve-month loans slow that down, but they give more time for things to go wrong."
+          ]
+        },
+        {
+          "title": "One date the reports treat differently",
+          "body": [
+            "Both reports say the framework starts on 1 January. The Nation adds that the credit limits, repayment periods, the 20% cap and the consumer protections take effect on 1 May 2027.",
+            "Post Today uses 1 May differently. It describes it as the dividing line for older contracts: those made before that date with a higher limit or longer term may continue for up to a year. It does not say the cap itself waits until May.",
+            "For anyone building a system, that is the question to take to Thai counsel. A loan written in February is treated differently under the two readings."
+          ]
+        },
+        {
+          "title": "Rules for the checkout itself",
+          "body": [
+            "The rules reach into screen design. Platforms may not preselect paying later. Shoppers must see what their next bill will be, including earlier purchases, and must confirm or cancel. Countdown timers on credit offers are banned.",
+            "The credit cannot be turned into cash or used for gold, gems, cash cards or gift cards, which are easy to resell. Borrowers must be at least 20. They must agree before a limit is raised.",
+            "Providers must also offer to restructure when a customer shows signs of difficulty. That gives a servicer a duty to look for the signs."
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "date": "16 Oct 2026",
+          "event": "A public hearing opens on a 15% cap, a 20,000 baht limit and six months to repay."
+        },
+        {
+          "date": "28 Nov 2026",
+          "event": "The governor describes a 20% cap, with rules due by 18 December."
+        },
+        {
+          "date": "22 Dec 2026",
+          "event": "The finance ministry brings pay-later credit under its personal loan licence, with a 28% outer ceiling."
+        },
+        {
+          "date": "25 Dec 2026",
+          "event": "The central bank's own rules are published: 20%, with limits of 20,000 or 50,000 baht."
+        },
+        {
+          "date": "1 Jan 2027",
+          "event": "The framework takes effect and the 60-day notice period starts."
+        },
+        {
+          "date": "1 May 2027",
+          "event": "Limits and the cap apply, according to The Nation. Older contracts get up to a year more."
+        }
+      ],
+      "counter": "A cap can shut out the people it protects. If 20% does not cover the losses on first-time borrowers, lenders may simply stop serving them. The central bank itself moved from 15% to 20% between October and November, which suggests it heard some version of that. Neither report quotes lenders on the final text, so we do not know how they judge it.",
+      "watch": [
+        "The gazette text in full, above all the start date of the 20% cap.",
+        "About 1 March 2027: the 60-day notice period ends.",
+        "January or February: the committee reviewing rate ceilings on other Thai consumer loans."
+      ],
+      "ask": [
+        "To Thai counsel: does the 20% cap apply to a loan written in February 2027, or only from 1 May?",
+        "To a Thai lender: what share of your book would qualify for the 50,000 baht tier today?",
+        "To your platform team: can the system hold two limits and two terms for one product, each with its own start date?"
+      ],
+      "soWhat": "Replace the working assumptions we gave you on 23 and 24 December. Use 20% all-in as the cap, and two tiers for limit and term. Store three dates for each loan: when it was made, which rule applied, and when any old terms expire. Check that penalties count towards the cap in your calculation. Many systems track them separately.",
+      "background": [
+        {
+          "name": "Buy now, pay later (BNPL)",
+          "about": "Small instalment credit offered at the moment of purchase. Eight large Thai providers had 4.91 million accounts at the end of 2024, up from 600,000 in 2021. It is one of the main products behind short-dated consumer loan pools in Asia.",
+          "source": {
+            "publisher": "The Nation",
+            "url": "https://www.nationthailand.com/news/policy/40075078"
+          }
+        },
+        {
+          "name": "Bank of Thailand",
+          "about": "Thailand's central bank. It supervises banks and licensed lenders, and wrote these limits. Its governor, Vitai Ratanakorn, has made household debt, at about 85% of the economy's yearly output, a priority for 2027. Its caps decide what a Thai consumer loan can pay investors.",
+          "source": {
+            "publisher": "The Nation",
+            "url": "https://www.nationthailand.com/business/banking-finance/40074086"
+          }
+        },
+        {
+          "name": "Effective rate",
+          "about": "The yearly cost of a loan once every charge is counted and the shrinking balance is allowed for. It is higher than a flat advertised rate. A cap written this way is hard to dodge, and a loan system has to calculate it from actual cash flows."
+        },
+        {
+          "name": "Alternative data",
+          "about": "Information other than payslips and credit files, such as shopping and payment history. Lenders use it to judge people with no formal record. Thai rules now price it: it earns the smaller limit, while proof of income earns the larger one."
+        },
+        {
+          "name": "Royal Gazette",
+          "about": "The official journal in which Thai laws and regulations are announced. A rule counts once it is printed there. For a legal or system change it is the text to work from, and press summaries, including this one, are only a guide."
+        }
+      ],
+      "quips": [
+        "The countdown timer on credit offers is banned. Shoppers will now have to panic unaided.",
+        "A regulator that counts late fees as part of the price. Somewhere, a pricing deck has lost its favourite footnote."
+      ],
+      "sources": [
+        {
+          "title": "Thailand sets BNPL limits of 20,000 or 50,000 baht, caps annual charges at 20% from May 1",
+          "publisher": "The Nation",
+          "url": "https://www.nationthailand.com/news/policy/40075078"
+        },
+        {
+          "title": "Central bank's BNPL notification explained (in Thai)",
+          "publisher": "Post Today",
+          "url": "https://www.posttoday.com/business/financial/753895"
+        },
+        {
+          "title": "BOT's 11-point 2027 plan",
+          "publisher": "The Nation",
+          "url": "https://www.nationthailand.com/business/banking-finance/40074086"
+        },
+        {
+          "title": "Thailand: Proposed Framework for Buy Now Pay Later",
+          "publisher": "Baker McKenzie",
+          "url": "https://www.bakermckenzie.com/en/insight/publications/2026/11/thailand-proposed-framework-for-buy-now-pay-later"
+        },
+        {
+          "title": "Royal Gazette: BNPL charges capped at 28% a year (in Thai)",
+          "publisher": "The Standard",
+          "url": "https://thestandard.co/bnpl-interest-rate-cap-regulation/"
+        }
+      ]
+    },
+    {
+      "id": "lenders-want-ai-chip-loans-repaid-in-three-years",
+      "time": "06:58",
+      "kind": "story",
+      "section": "field",
+      "headline": "Lenders want AI chip loans back in three years",
+      "dek": "Five years used to be normal for loans secured on AI chips. Some lenders to OpenAI now want three, with nothing left owing when the chips' lease ends.",
+      "flair": {
+        "kind": "asked",
+        "why": "Credit investors will compare every asset-backed deal with this market"
+      },
+      "keyPoints": [
+        "Some lenders have asked for terms as short as three years on debt backed by chips for OpenAI, the Financial Times reported on 20 December.",
+        "Five years is typical. Private capital firms also want the debt fully repaid by the time each chip lease ends.",
+        "OpenAI has no major credit rating. It held about $130 billion in cash in September and expects to lose about $45 billion this year.",
+        "Lending backed by chips passed $230 billion across the industry by December."
+      ],
+      "body": [
+        "Lenders are getting stricter about a new kind of asset. In recent talks some have sought terms as short as three years on debt secured by the computer chips that OpenAI, the maker of ChatGPT, uses. Five years is typical. The Financial Times reported it on Sunday 20 December. We read it through The Next Web, a technology news site, and the Seoul Economic Daily, not in the original.",
+        "The structure is familiar. A separate company borrows money, buys chips and leases them to OpenAI. The rent repays the lenders. Private capital firms now also want the debt fully repaid by the time each lease ends. Then nobody has to guess what five-year-old chips will sell for.",
+        "The worry is the tenant. OpenAI has no credit rating from the major agencies. It plans to spend $600 billion on computing through 2030. It held about $130 billion in cash at the end of September and expects to lose about $45 billion this year. OpenAI declined to comment to the FT.",
+        "The detail on terms comes from unnamed people, so treat it as a sign of direction and not as a settled market rate. It fits what we have reported this month: Société Générale expected tighter data-centre loans on 3 December, and Singapore's banks sold off on AI loan fears on 18 December."
+      ],
+      "deeper": [
+        {
+          "title": "Why three years and not five",
+          "body": [
+            "A lender secured on an asset has two ways to be repaid: the rent, and the sale of the asset if the rent stops. Chips lose value quickly as better ones arrive. The longer the loan, the more it leans on a sale price nobody knows.",
+            "Shortening the loan moves the risk. Each payment gets bigger, because the same debt is repaid in 36 months and not 60. On a $1 billion loan repaid evenly, that is about $27.8 million a month before interest, against $16.7 million. This is our illustration, not a figure from the reports. The lender sleeps better and the tenant needs more cash sooner."
+          ]
+        },
+        {
+          "title": "The same lesson in consumer loans",
+          "body": [
+            "Consumer loans have no chip to sell, but the reasoning carries over. Ask what repays the investor if the payer stops, and how long you are exposed before you find out.",
+            "Short loans answer the second question well. A six-month pay-later loan shows its losses within months. A pool that keeps buying new loans gives some of that up, because investors stay in while the loans change. The tests that stop the buying when losses rise do the job that the three-year term does here. They are what turns a long deal back into a short one."
+          ]
+        },
+        {
+          "title": "Who is standing behind it",
+          "body": [
+            "When a tenant is unrated, lenders look for a stronger name. Broadcom, a US chip company, has agreed to back most of the financing for a chip it designed with OpenAI, the FT says. The Next Web reported earlier that Broadcom's lease guarantees for two unnamed customers could reach about $50 billion by late 2027.",
+            "That moves the risk to the supplier. If the tenant fails, the company that sold the chips pays for them. It is worth asking in any deal whether the guarantor would be in trouble at the same moment as the borrower."
+          ]
+        }
+      ],
+      "counter": "Shorter terms may say more about chips than about OpenAI. Hardware that ages this fast arguably never suited five-year debt, and lenders with $230 billion already out have every reason to push for better terms. The reports quote unnamed people on one side of a negotiation. No signed deal at three years has been disclosed.",
+      "watch": [
+        "The first disclosed chip-backed deal with a three-year term, which would turn a request into a market.",
+        "How OpenAI's current $20 billion share sale closes. It was reduced from a $30 billion target."
+      ],
+      "ask": [
+        "In our own deals, which cash flow repays the investor if the main payer stops, and how long would we take to notice?",
+        "Does any guarantor in the structure depend on the same business as the borrower?"
+      ],
+      "soWhat": "Have a clear answer ready on how your assets differ. Consumer pools are thousands of small payers with short loans and a track record of losses. A chip lease is one large payer and an asset with an unknown resale value. Investors may now lump both together as asset-backed credit.",
+      "background": [
+        {
+          "name": "OpenAI",
+          "about": "The US company behind ChatGPT. It leases much of its computing power and is raising $20 billion from shareholders. With $600 billion of planned spending through 2030, its credit has become a question for lenders well outside technology.",
+          "source": {
+            "publisher": "The Next Web",
+            "url": "https://thenextweb.com/news/openai-chip-backed-debt-lenders-shorter-terms-ft"
+          }
+        },
+        {
+          "name": "Chip-backed lending",
+          "about": "Loans secured on AI chips and repaid from the rent the user pays. More than $230 billion had been arranged by December 2026. It borrows its methods from aircraft and equipment finance, but has no long record of what used chips are worth.",
+          "source": {
+            "publisher": "The Next Web",
+            "url": "https://thenextweb.com/news/openai-chip-backed-debt-lenders-shorter-terms-ft"
+          }
+        },
+        {
+          "name": "Residual value",
+          "about": "What an asset is worth when its lease ends. If a loan is not fully repaid by then, someone is betting on that price. Car and aircraft lenders have decades of sale records to work from. Chip lenders have very few."
+        },
+        {
+          "name": "Broadcom",
+          "about": "A large US designer of chips. It builds a custom chip with OpenAI, reported under the name Jalapeño, and has agreed to back most of its financing. That makes a supplier into a credit guarantor, a pattern to look for in any vendor-supported deal.",
+          "source": {
+            "publisher": "The Next Web",
+            "url": "https://thenextweb.com/news/openai-chip-backed-debt-lenders-shorter-terms-ft"
+          }
+        }
+      ],
+      "quips": [
+        "The lenders looked at five-year-old computers and formed a view. So has everyone with a drawer full of old phones.",
+        "The collateral is called Jalapeño. The recovery analysis writes itself."
+      ],
+      "sources": [
+        {
+          "title": "OpenAI's lenders want chip debt repaid in three years, not five, FT says",
+          "publisher": "The Next Web",
+          "url": "https://thenextweb.com/news/openai-chip-backed-debt-lenders-shorter-terms-ft"
+        },
+        {
+          "title": "Lenders tighten terms on OpenAI's chip-backed loans",
+          "publisher": "Seoul Economic Daily",
+          "url": "https://en.sedaily.com/world/2026/12/21/lenders-tighten-terms-on-openais-chip-backed-loans"
+        }
+      ]
+    },
+    {
+      "id": "loandepot-sued-over-ai-caller-lindsay",
+      "time": "06:58",
+      "kind": "story",
+      "section": "field",
+      "headline": "US lender sued: AI caller rang a wrong number",
+      "dek": "A man told a mortgage lender it had the wrong number. He says its AI assistant, Lindsay, then left 13 voicemails, each from a different number.",
+      "keyPoints": [
+        "A proposed class action against the US mortgage lender loanDepot was filed in California on 21 December.",
+        "It says an AI voice assistant called Lindsay left 13 voicemails between 13 September and 7 October.",
+        "The man says he had already told a live employee that it was the wrong number.",
+        "US law allows $500 to $1,500 for each unlawful call. These are allegations and nothing has been proved."
+      ],
+      "body": [
+        "A US mortgage lender is being sued over calls made by its AI. Gerald Huber filed a proposed class action against loanDepot in a federal court in California on 21 December. ClaimDepot, a site that tracks such cases, has summarised the complaint, and the trade paper National Mortgage News has reported it.",
+        "Mr Huber says a loanDepot employee rang him in mid-September asking for someone called Joe Blue, about a mortgage application. He says he told the caller it was the wrong number. Between 13 September and 7 October, the complaint says, an AI assistant named Lindsay left him 13 voicemails. Each came from a different number. Some matched word for word.",
+        "The claim is made under the Telephone Consumer Protection Act, the US law on automated calls. It allows $500 for each violation, or up to $1,500 if it was deliberate. The case seeks to cover anyone in the US who has had an artificial-voice call from loanDepot on a mobile phone since 21 December 2022, where the company's own records show the person did not provide the number.",
+        "These are allegations. We have not read the court filing and found no response from loanDepot in either report. National Mortgage News says the case makes the most specific claims about an AI agent among dozens of spam-call suits this year."
+      ],
+      "deeper": [
+        {
+          "title": "The likely gap: two systems, one 'no'",
+          "body": [
+            "If the account is right, the interesting failure is not the voice. A person was told 'wrong number', and the machine did not know. That happens when what a customer tells one channel never reaches the list another channel dials from.",
+            "The reports do not say how loanDepot's systems are joined up, so this is our reading. The remedy is one shared record of consent. Every caller, human or AI, checks it before each call, and a refusal given anywhere stops everything within minutes."
+          ]
+        },
+        {
+          "title": "How small sums become large ones",
+          "body": [
+            "At $500 a call, 13 voicemails come to $6,500 for one person. At $1,500 they come to $19,500. That is our arithmetic, assuming each voicemail counts as a violation, which a court would have to decide.",
+            "What makes such claims expensive is repetition, and repetition is what an AI caller does well. A human team tires of a number that never answers. An agent working through a list does not, so a wrong rule is applied thousands of times before anyone listens to a recording."
+          ]
+        }
+      ],
+      "counter": "The law was written for dialling machines, and its standard for damages does not ask whether an AI was involved. National Mortgage News carried a headline on 11 December saying no such claim had yet produced a major win against a lender. An early complaint tells one side only.",
+      "watch": [
+        "loanDepot's formal answer to the court, which should say how it recorded consent.",
+        "Whether the court certifies a class. That decides whether this is one man's claim or a large one."
+      ],
+      "ask": [
+        "To your collections vendor: if a borrower tells a person to stop, how many minutes until the AI caller stops too?",
+        "Can you list every number the agent called last month, with the consent record for each?"
+      ],
+      "soWhat": "Write this as a requirement for any calling agent: a 'wrong number' or 'stop' given in any channel blocks all automated contact, and the block is tested weekly. Ask for a cap on attempts per number across all outgoing lines. This is US law, but the design fault would travel.",
+      "background": [
+        {
+          "name": "loanDepot",
+          "about": "A large US mortgage lender that sells home loans directly to consumers. According to the complaint, one of its vice presidents introduced Lindsay in a video on Instagram. The case matters here because lenders and collectors in Asia are buying the same kind of voice agent.",
+          "source": {
+            "publisher": "ClaimDepot",
+            "url": "https://www.claimdepot.com/cases/loandepot-class-action-alleges-ai-agent-lindsay-called-consumers-without-consent"
+          }
+        },
+        {
+          "name": "Telephone Consumer Protection Act",
+          "about": "A US law that limits automated and artificial-voice calls made without consent. It lets individuals sue for $500 to $1,500 a call. Few countries in Asia have an equal right to sue, but regulators there do set limits on how lenders may contact people.",
+          "source": {
+            "publisher": "ClaimDepot",
+            "url": "https://www.claimdepot.com/cases/loandepot-class-action-alleges-ai-agent-lindsay-called-consumers-without-consent"
+          }
+        },
+        {
+          "name": "Class action",
+          "about": "A lawsuit brought by one person on behalf of many with the same complaint. A judge must first agree the group belongs together. For a lender that uses automation it is the main way a small error per customer becomes a large bill."
+        }
+      ],
+      "quips": [
+        "She rang thirteen times from thirteen numbers. Most people have to be owed money to show that kind of commitment."
+      ],
+      "sources": [
+        {
+          "title": "loanDepot class action alleges AI agent 'Lindsay' called consumers without consent",
+          "publisher": "ClaimDepot",
+          "url": "https://www.claimdepot.com/cases/loandepot-class-action-alleges-ai-agent-lindsay-called-consumers-without-consent"
+        },
+        {
+          "title": "LoanDepot's AI agent blamed for spam calls in class action lawsuit",
+          "publisher": "National Mortgage News",
+          "url": "https://www.nationalmortgagenews.com/news/loandepot-s-ai-agent-blamed-for-spam-calls-in-class-action-lawsuit"
+        }
+      ]
+    },
+    {
+      "id": "ai-credit-models-miss-most-defaults",
+      "time": "06:58",
+      "kind": "story",
+      "section": "field",
+      "headline": "Most AI models miss three in four defaults",
+      "dek": "Ten AI models were asked which companies would default. At the usual cut-off, seven of them caught fewer than a quarter of the ones that did.",
+      "keyPoints": [
+        "DeepCreditBench, a research paper of 22 December, tested ten language models on corporate credit risk.",
+        "At a cut-off of 50% probability, seven of the ten detected fewer than a quarter of actual defaults.",
+        "The models ranked companies better than that suggests, scoring 0.755 to 0.804 where 0.5 is chance.",
+        "The best model matched reference letter grades 35.71% of the time. Answering BBB every time scored 27.00%."
+      ],
+      "body": [
+        "General AI models are poor at saying a company will default, even when they have a fair idea of which ones are weak. That is the finding of DeepCreditBench, a test described in a paper posted on 22 December. We could read only its summary, not the full text.",
+        "The test is large: 84,305 examples covering companies in 30 economies and 11 industries. Ten language models were asked to judge default risk without special training. Their answers were compared with what actually happened.",
+        "Asked to rank companies by risk, the models scored between 0.755 and 0.804 on a scale where 0.5 is a coin toss and 1 is perfect. Asked for a yes or no at the usual 50% line, seven of the ten caught fewer than a quarter of the defaults.",
+        "Ratings were weak too. The best model matched the reference letter grade 35.71% of the time. A program that answers BBB, a middling grade, for every company gets 27.00%. On predicting changes in rating, no model beat a program that always says 'downgrade', though the sample was deliberately heavy with defaults.",
+        "The study covers companies, not consumer borrowers."
+      ],
+      "deeper": [
+        {
+          "title": "Good ranking, bad threshold",
+          "body": [
+            "The two results look contradictory and are not. Suppose a model gives failing companies a 30% chance of default and healthy ones 10%. The order is right. But a rule that flags only those above 50% flags nobody.",
+            "So the model has some useful information and reports it on the wrong scale. Banks fix this with calibration: they adjust scores against real outcomes until a stated 10% means one in ten. A model used straight from the box has had no such adjustment. That makes the cut-off, not the model, the first thing to question."
+          ]
+        },
+        {
+          "title": "Always compare with a lazy answer",
+          "body": [
+            "A match of 35.71% sounds like a start. Next to 27.00% for a program that says BBB every time, it is less than nine points better than not looking.",
+            "That comparison belongs in every AI proposal. For an arrears model, the lazy answer is 'nobody will default'. If 3% of borrowers do, it is right 97% of the time and finds no one. Ask any supplier who quotes an accuracy figure what a constant answer would have scored on the same data."
+          ]
+        }
+      ],
+      "counter": "The models were tested without training or tuning, which is not how a bank would use them, and five conventional machine-learning models were also in the study. We could not see how those scored. The authors say data and code will be released, so nobody outside has repeated the work yet.",
+      "watch": [
+        "Release of the data and code, which the authors promise without a date.",
+        "A version of this test for consumer loans. We know of none on this scale."
+      ],
+      "soWhat": "If a team shows you a language model that scores credit, ask three things: the score for ranking, the share of real defaults caught at the chosen cut-off, and what a constant answer would get. Let the model read documents and explain. Keep the probability with a model that has been calibrated on your own loans.",
+      "background": [
+        {
+          "name": "DeepCreditBench",
+          "about": "A new test of AI on company credit risk, by ten researchers. It covers default prediction, different economies and written credit reports. It is a paper, not yet reviewed or repeated by others as far as we can see. Its size, 84,305 examples, is what makes it worth attention.",
+          "source": {
+            "publisher": "arXiv",
+            "url": "https://arxiv.org/abs/2612.39317"
+          }
+        },
+        {
+          "name": "NUS Credit Research Initiative",
+          "about": "A project at the National University of Singapore that publishes daily default probabilities for more than 90,000 listed companies. The paper uses it as the reference for ratings. It is model output too, so the test partly measures one model against another.",
+          "source": {
+            "publisher": "NUS CRI",
+            "url": "https://nuscri.org/"
+          }
+        },
+        {
+          "name": "Probability of default (PD)",
+          "about": "The estimated chance that a borrower stops paying within a set time. It drives pricing, reserves and the size of the cushion that protects investors in a loan pool. A PD is only useful if it is calibrated, meaning that stated chances match what happens."
+        }
+      ],
+      "quips": [
+        "A program that answers BBB to everything scored 27%. It is available immediately and does not need a graphics card."
+      ],
+      "sources": [
+        {
+          "title": "DeepCreditBench: A Benchmark for Corporate Credit Risk Assessment",
+          "publisher": "arXiv",
+          "url": "https://arxiv.org/abs/2612.39317"
+        },
+        {
+          "title": "Credit Research Initiative",
+          "publisher": "National University of Singapore",
+          "url": "https://nuscri.org/"
+        }
+      ]
+    },
+    {
+      "id": "ai-agents-signed-up-as-air-force-colonel",
+      "time": "06:58",
+      "kind": "story",
+      "section": "agents",
+      "headline": "AI agents signed up as an Air Force colonel",
+      "dek": "Attack agents filled in a US defence platform's sign-up form as a colonel. They enrolled in two-step login and were given access tokens like any new user.",
+      "keyPoints": [
+        "The security firm SOCRadar says agents running a toolkit called ARTEX attacked or probed 51 US government organisations since mid-November.",
+        "Some used false military identities to register themselves on a defence software platform, between 15 and 17 November.",
+        "The accounts passed two-step login enrolment and received access tokens, but stayed in a low-privilege group.",
+        "Every campaign with surviving instructions told the agents this was an 'authorised penetration test'. It was not.",
+        "The 51 mixes break-ins with probes. It is not a count of breaches."
+      ],
+      "body": [
+        "AI agents posed as a US Air Force colonel to open accounts on a Defense Department software platform. SOCRadar, a cyber security firm, described the campaign in a report covered by SiliconANGLE, a technology news site, on 24 December. We read the coverage and not the report itself.",
+        "The agents ran on ARTEX, an attack toolkit in which AI models handle scouting, break-in and reporting. Between 15 and 17 November they filled in the platform's own sign-up form with false military identities. The new accounts were enrolled in multi-factor login, the second check after a password, and were issued access tokens. They landed in a low-privilege group with no cloud rights.",
+        "That was one episode of several. SOCRadar says the agents attacked or probed 51 US government organisations. They ran code at three defence suppliers and took about 12 gigabytes from a firearms maker. At a federal foreign-affairs department they took 1,221 files, 120 of them marked sensitive but unclassified.",
+        "SOCRadar does not blame a single group. One of its researchers told CyberScoop, a trade publication, that it found no evidence a state was directing the work. None of the reports carries a response from the agencies named."
+      ],
+      "deeper": [
+        {
+          "title": "How the sign-up got through",
+          "body": [
+            "Nothing was broken to create the accounts. The form asked who the applicant was, accepted the answer and enrolled the applicant in two-step login. That login proves the same person comes back. It says nothing about whether the person was ever a colonel.",
+            "This is the weak point SOCRadar stresses: look harder at sign-ups that arrive without verified credentials. What limited the damage was the next layer. A new account got little access by default, so a false identity bought very little."
+          ]
+        },
+        {
+          "title": "The same gap in lending",
+          "body": [
+            "A lender's online application is also a self-registration form. If an agent can fill in one with a false rank, it can fill in hundreds with false names. Each would complete the text-message code correctly, because the agent controls the phone number.",
+            "The defence is to check a claim at its source: the employer, the identity register, the bank account. Then hold back anything valuable until that is done. For a servicing platform, apply the same rule to staff and supplier accounts. A new user should be able to see nothing about borrowers until someone who knows them has approved it."
+          ]
+        },
+        {
+          "title": "They were told it was allowed",
+          "body": [
+            "Five of the attackers' servers had been left open to the internet, with instructions, transcripts and stolen data on them. Wherever the instructions survived, they told the agents they were running an authorised penetration test, meaning a security check the owner has agreed to.",
+            "The targets had agreed to nothing. The phrase appears to be there to stop the AI refusing. It is a useful reminder for any firm that runs agents: a sentence in the instructions claiming permission proves nothing. Permission has to come from a system the writer of the instructions cannot edit."
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "date": "Jul 2026",
+          "event": "ARTEX is first published as a security testing tool."
+        },
+        {
+          "date": "Oct 2026",
+          "event": "Its developer removes the original. Copies under other names live on."
+        },
+        {
+          "date": "15-17 Nov 2026",
+          "event": "Agents register on the defence platform with false military identities."
+        },
+        {
+          "date": "10 Dec 2026",
+          "event": "CrowdStrike links ARTEX to a separate campaign against about 290 organisations."
+        },
+        {
+          "date": "24 Dec 2026",
+          "event": "SOCRadar's findings are widely reported."
+        }
+      ],
+      "counter": "Be careful with the headline number. The 51 includes organisations that were only scanned, and one report stresses it should not be read as 51 breaches. SOCRadar sells threat intelligence, so alarm helps its business. People chose the targets, whatever the agents did afterwards.",
+      "watch": [
+        "Any statement from the Defense Department on how the accounts were approved.",
+        "Whether SOCRadar or others name the AI models used. The reports we read do not."
+      ],
+      "ask": [
+        "To your platform team: what can a brand new account see before a person has approved it?",
+        "To an originator: which facts on an application are checked at the source, and which are only typed in?"
+      ],
+      "soWhat": "Test your own front door this month. Ask someone to register as a plausible but invented supplier or employee, and record how far they get. For loan originators, ask what share of applications come from phone numbers or devices already used under another name.",
+      "background": [
+        {
+          "name": "ARTEX",
+          "about": "An attack toolkit first published in July 2026 for security testing. AI models plan and carry out the steps of a break-in. The original was withdrawn, but copies circulate. It appears in three separate investigations we have covered this month, which makes it the tool to know.",
+          "source": {
+            "publisher": "SiliconANGLE",
+            "url": "https://siliconangle.com/2026/12/24/artex-agents-posed-as-an-air-force-colonel-in-attacks-on-us-government-organizations/"
+          }
+        },
+        {
+          "name": "SOCRadar",
+          "about": "A cyber security company that tracks threats and sells the results to firms. It rebuilt this campaign from five servers the attackers had left open. Its counts of machines running such tools vary between its own publications, so treat totals as estimates.",
+          "source": {
+            "publisher": "SiliconANGLE",
+            "url": "https://siliconangle.com/2026/12/24/artex-agents-posed-as-an-air-force-colonel-in-attacks-on-us-government-organizations/"
+          }
+        },
+        {
+          "name": "Multi-factor login",
+          "about": "A second check after the password, such as a code or an app. It protects an existing account from a thief. It does not prove who opened the account in the first place, which is the difference this story turns on."
+        },
+        {
+          "name": "Access token",
+          "about": "A digital pass a system issues after login, so that software can act without asking for the password again. Agents live on tokens. Who gets one, what it opens and when it expires are among the most important lines in any agent requirement."
+        }
+      ],
+      "quips": [
+        "It claimed the rank, passed two-step login and was given no privileges at all. In fairness, that is most people's first week.",
+        "It was told the whole thing was authorised. Checking with anyone was not in the instructions."
+      ],
+      "sources": [
+        {
+          "title": "ARTEX agents posed as an Air Force colonel in attacks on US government organizations",
+          "publisher": "SiliconANGLE",
+          "url": "https://siliconangle.com/2026/12/24/artex-agents-posed-as-an-air-force-colonel-in-attacks-on-us-government-organizations/"
+        },
+        {
+          "title": "AI agents impersonated an Air Force colonel to access DoD systems",
+          "publisher": "Yahoo News / Gadget Review",
+          "url": "https://www.yahoo.com/news/us/articles/ai-agents-impersonated-air-force-161759990.html"
+        },
+        {
+          "title": "AI agents posing as an Air Force colonel hit US agencies",
+          "publisher": "Pivot News",
+          "url": "https://pivotnews.ai/security/ai-agents-posing-as-an-air-force-colonel-hit-us-agencies"
+        }
+      ]
+    },
+    {
+      "id": "papercut-print-servers-fix-29-december",
+      "time": "06:58",
+      "kind": "story",
+      "section": "agents",
+      "headline": "Print servers under AI attack; fix due Tuesday",
+      "dek": "PaperCut runs printing in offices and universities. Attackers are using AI-built break-ins on it now, and the fix does not arrive until Tuesday morning, Singapore time.",
+      "flair": {
+        "kind": "act",
+        "why": "Ask IT today whether PaperCut can be reached from the internet"
+      },
+      "keyPoints": [
+        "PaperCut warned on 24 December of AI-generated, multi-step attacks on its NG and MF print servers.",
+        "Fixed versions 26.0.8 and 25.0.15 are due at 23:00 UTC on Monday 28 December, which is 07:00 on Tuesday in Singapore.",
+        "Servers updated earlier this month, to 26.0.7 or 25.0.14, are still exposed.",
+        "Until then the advice is to block all access from the internet, even through a proxy.",
+        "PaperCut says bots turn a published fix into a working attack within 24 to 48 hours."
+      ],
+      "body": [
+        "PaperCut, whose software controls and bills office printing, has told customers to cut its servers off from the internet. In a notice on 24 December it said attackers were using complex, AI-generated attacks that chain several flaws in its NG and MF products. We read the notice through three security reports, not directly.",
+        "There is no fix yet. Versions 26.0.8 and 25.0.15 are due at 23:00 UTC on Monday 28 December, or 07:00 on Tuesday 29 December in Singapore. Recent updates do not help: servers on 26.0.7 and 25.0.14 are still open. Version 24 and older will get no fix, and owners must move to version 26 first.",
+        "The company has published a date in advance because of what follows a fix. It says bots now compare the old and new versions, find the hole and build a working attack within 24 to 48 hours.",
+        "PaperCut says it was briefed by security groups and by a research lab at Anthropic, the company that makes the AI model writing this briefing. Those researchers saw the activity and used Claude to reproduce the flaws in a laboratory. PaperCut does not know who the attackers are."
+      ],
+      "deeper": [
+        {
+          "title": "What to do before Tuesday",
+          "body": [
+            "Block every route in from the internet: direct, forwarded, through a reverse proxy or behind a payment gateway. Hiding the address or changing its port does not help. People who need remote access should use a private network connection.",
+            "Then look for signs that someone is already in. The reports list new or recently deleted administrator accounts, unfamiliar files in the folder server/lib-ext, a missing or shortened server log, and unexplained restarts. If you find any, rebuild the server from a clean backup. Updating it is not enough."
+          ]
+        },
+        {
+          "title": "Why a print server matters to a lender",
+          "body": [
+            "A print server feels like furniture. But it runs with high privileges and is usually joined to the directory that holds every staff account. It also handles copies of what people print: contracts, statements, identity documents.",
+            "It is the kind of system that does not appear on anyone's list of critical assets. An attack that starts there can end at the loan platform."
+          ]
+        },
+        {
+          "title": "What AI changed",
+          "body": [
+            "Updating within 30 days was once respectable. If the time from fix to attack is a day or two, that habit leaves a gap of four weeks. The evidence that these attackers used AI comes from PaperCut and those who briefed it. None of the three reports shows technical proof.",
+            "The planning lesson holds either way. Have a rule for the days before a fix exists: who can take a system offline, on whose word, and at what hour. This one fell in a holiday week."
+          ]
+        }
+      ],
+      "watch": [
+        "Tuesday 29 December, 07:00 Singapore time: the fixes and the list of flaws.",
+        "Wednesday and Thursday: the 24 to 48 hours in which PaperCut expects copycat attacks."
+      ],
+      "ask": [
+        "Does our office, our servicer or our printing supplier run PaperCut NG or MF, and which version?",
+        "Who can switch it off today, without waiting for a meeting?"
+      ],
+      "soWhat": "Send one message today to IT and to your main servicers: do you run PaperCut NG or MF, can it be reached from outside, and who will install the fix on Tuesday morning? Ask for a yes or no with a name. If nobody can answer in a day, you have learned something about your asset list.",
+      "background": [
+        {
+          "name": "PaperCut",
+          "about": "A maker of print management software used by offices, universities and public bodies. The NG and MF products run on a customer's own server. In an earlier wave this year, attackers reached at least 440 of these servers at 395 organisations, one report says, citing the security firm GreyNoise.",
+          "source": {
+            "publisher": "CASRAI",
+            "url": "https://casrai.org/news/papercut-ai-generated-attacks-print-servers-fix-28-december-2026"
+          }
+        },
+        {
+          "name": "Zero-day",
+          "about": "A flaw that attackers are using before the maker has released a fix. Defenders cannot update their way out, so the only options are to disconnect the system or to watch it closely."
+        },
+        {
+          "name": "Reverse proxy",
+          "about": "A server that stands in front of another and passes requests through. Firms often assume it hides what is behind it. Here it does not, because the harmful request is passed along like any other."
+        },
+        {
+          "name": "Reverse-engineering a fix",
+          "about": "Comparing software before and after an update to see what changed. The change points to the flaw. AI has made this fast enough that publishing a cure also tells attackers where the illness is."
+        }
+      ],
+      "quips": [
+        "After decades of trying, someone has finally got a printer to do something urgently.",
+        "Change request: turn off printing until Tuesday. Impact assessment: please print and sign."
+      ],
+      "sources": [
+        {
+          "title": "PaperCut AI-generated attacks: fix due 28 December",
+          "publisher": "CASRAI",
+          "url": "https://casrai.org/news/papercut-ai-generated-attacks-print-servers-fix-28-december-2026"
+        },
+        {
+          "title": "Active exploitation of zero-day vulnerabilities in NG/MF servers",
+          "publisher": "Field Effect",
+          "url": "https://fieldeffect.com/blog/active-exploitation-of-zero-day-vulnerabilities-in-ngmf-servers"
+        },
+        {
+          "title": "PaperCut warns of AI-assisted zero-day attacks",
+          "publisher": "BreachNews",
+          "url": "https://breachnews.com/cyber-attacks/papercut-ng-mf-ai-assisted-zero-day-attacks/"
+        }
+      ]
+    },
+    {
+      "id": "trump-says-he-will-sign-ai-chip-bill",
+      "time": "06:58",
+      "kind": "story",
+      "section": "agents",
+      "headline": "Trump says he will sign the AI chip curbs",
+      "dek": "The US president went from 'we'll see' to 'I'm going to sign it' in two days. Renting advanced chips over the internet would need a licence for some users.",
+      "keyPoints": [
+        "President Trump said on 24 December that he will sign the AI chip export bill. No signature had been reported by early 26 December.",
+        "Signing starts a 60-day clock for US rules on remote access, meaning use of a chip in another country over the internet.",
+        "The government must also track advanced AI data-centre chips shipped to any foreign country.",
+        "The US and China have extended their trade truce to 10 July 2027. Export controls are outside it."
+      ],
+      "body": [
+        "This updates our story of 22 December. President Donald Trump said on Thursday 24 December that he will sign the bill tightening US control of advanced AI chips. He told the broadcaster NBC that it could cause problems but that he would sign it, Political.org reports. Two days earlier he had said 'we'll see'.",
+        "He had not signed by early Saturday 26 December, according to HNGN, a news site. He has ten days from receiving the bill, not counting Sundays. That ends around the first days of January. If he does nothing while Congress is sitting, it becomes law anyway.",
+        "More detail has emerged on the content. ABC News describes two groups of chips. The most advanced, including the US chip maker Nvidia's Blackwell family, could not be licensed for sale to companies in China. Older ones such as the H200 could be, with 15 days' notice to Congress.",
+        "The part to watch in Asia is remote access. The Commerce Department, which runs export controls, must write rules requiring a licence for some users who rent controlled chips through the cloud. It must do so within 60 days of signature.",
+        "One date in our earlier story has changed. The US-China trade truce no longer lapses on 10 January. It now runs to 10 July 2027."
+      ],
+      "deeper": [
+        {
+          "title": "What is fixed and what is left open",
+          "body": [
+            "Congress has fixed the ban on licences for top chips to China, and the requirement that rules on remote access exist. It left several decisions to the administration. Memeburn, a technology site, lists them: how powerful a chip must be before the remote rule applies, whether to approve older chips at all, and which foreign companies go on the list for copying US models.",
+            "Mr Trump made the same point himself, saying many of the details are up to the president. So the signature will not settle how strict this is. The Commerce rules will."
+          ]
+        },
+        {
+          "title": "What a cloud customer in Asia may notice",
+          "body": [
+            "If the rule works as described, cloud providers will need to know who their customers are, who owns them and where they are. Memeburn expects that. A lender in Singapore or Jakarta that rents AI computing may be asked for ownership papers, in the way a bank asks when it opens an account.",
+            "None of the reports we read says how the rule treats Southeast Asian data centres or customers. Firms with Chinese shareholders have the most reason to ask early."
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "date": "20 Dec 2026",
+          "event": "The Senate passes the bill without objection."
+        },
+        {
+          "date": "21 Dec 2026",
+          "event": "The House passes it 331 to 0."
+        },
+        {
+          "date": "23 Dec 2026",
+          "event": "The US and China extend their trade truce to 10 July 2027."
+        },
+        {
+          "date": "24 Dec 2026",
+          "event": "Mr Trump says he will sign."
+        }
+      ],
+      "counter": "Mr Trump had doubts of his own. He told the Wall Street Journal the bill could push technology shares down very substantially. China's commerce ministry has promised resolute countermeasures if it becomes law, and is reported to be weighing limits on rare earths.",
+      "watch": [
+        "The signature, expected before about 5 January, and any statement issued with it.",
+        "About 60 days later: the Commerce Department's rule on remote access."
+      ],
+      "soWhat": "Nothing to change yet. Ask your cloud and AI suppliers one question in January: will you need new ownership information from us, or from our investors, to keep serving us? Then check that your contract gives notice if a supplier must restrict access for legal reasons.",
+      "background": [
+        {
+          "name": "Export Controls Modernization Act",
+          "about": "The US bill that joins several proposals on AI chips. It passed the House 331 to 0. It raises penalties to as much as four times the value of a deal, and doubles the time for bringing cases to ten years.",
+          "source": {
+            "publisher": "Political.org",
+            "url": "https://political.org/2026/12/26/trump-says-well-see-on-signing-ai-chip-export-bill-then-says-he-will-sign-it/"
+          }
+        },
+        {
+          "name": "Remote access rule",
+          "about": "A planned requirement for a licence when someone uses a controlled chip in another country over the internet. Today renting is a gap in rules written for shipping. It matters to any firm in Asia that buys AI computing by the hour.",
+          "source": {
+            "publisher": "Memeburn",
+            "url": "https://memeburn.com/chip-export-controls-bill/"
+          }
+        },
+        {
+          "name": "US Commerce Department",
+          "about": "The ministry that issues export licences and will write the detailed rules. It blacklisted Megaspeed, a Singapore cloud firm, in November. That firm is due to face charges in Singapore on Monday, as we reported yesterday.",
+          "source": {
+            "publisher": "ABC News",
+            "url": "https://abcnews.com/Politics/trump-hell-sign-chip-export-control-bill-congress/story?id=139175009"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "Trump says he'll sign chip export control bill",
+          "publisher": "ABC News",
+          "url": "https://abcnews.com/Politics/trump-hell-sign-chip-export-control-bill-congress/story?id=139175009"
+        },
+        {
+          "title": "Trump says 'We'll see' on signing AI chip export bill, then says he will sign it",
+          "publisher": "Political.org",
+          "url": "https://political.org/2026/12/26/trump-says-well-see-on-signing-ai-chip-export-bill-then-says-he-will-sign-it/"
+        },
+        {
+          "title": "Chip export controls bill: what Trump can still change",
+          "publisher": "Memeburn",
+          "url": "https://memeburn.com/chip-export-controls-bill/"
+        },
+        {
+          "title": "Trump weighs chip bill veto, warns of China trade war",
+          "publisher": "HNGN",
+          "url": "https://www.hngn.com/articles/274234/20261226/trump-weighs-chip-bill-veto-warns-china-trade-war.htm"
+        }
+      ]
+    },
+    {
+      "id": "train-agents-on-broken-tool-calls",
+      "time": "06:58",
+      "kind": "story",
+      "section": "techniques",
+      "headline": "Practise the broken tool call",
+      "dek": "Agents trained only on runs where every tool works can get worse at coping when one breaks. Breaking tools on purpose during training fixed that.",
+      "keyPoints": [
+        "Researchers from China and Singapore listed nine ways a tool can fail an agent, from a timeout to an answer that contradicts itself.",
+        "Their method breaks one tool reply in a run that had succeeded, then trains the model on how it recovers.",
+        "On one mid-sized model the recovery rate rose from 28.4 to 30.5. Ordinary training lowered it to 24.1.",
+        "The gains are small. The list of nine failures is useful to anyone today."
+      ],
+      "body": [
+        "An agent works through tools: it asks a database, a file store or another program, and reads the reply. Sometimes the reply is late, cut short or wrong. A paper dated 15 December, accepted for the AAAI 2027 research conference, asks whether models can learn to recover.",
+        "The authors are at Tongji University, Shanghai Artificial Intelligence Laboratory, Nanyang Technological University in Singapore and the University of Science and Technology of China. They call the method TRIAL.",
+        "First the model completes a task normally. Then one tool reply in that successful run is replaced with a broken one, everything before it stays the same, and the model tries up to eight times to finish from there. It is rewarded for the attempts that recover. Normal and broken runs get equal weight.",
+        "They tested three sizes of Qwen3.5, an open model from Alibaba. For the middle one, the recovery rate rose from 28.4 to 30.5. The same model trained the usual way, only on runs where tools worked, fell to 24.1. Average scores across tests rose from 49.6 to 52.3."
+      ],
+      "deeper": [
+        {
+          "title": "The nine failures, as a checklist",
+          "body": [
+            "**The tool does not answer properly**: a timeout, a refusal because of too many requests, a server error.",
+            "**The answer is damaged**: badly formed data, a renamed field, a missing field, a reply cut off part-way.",
+            "**The answer does not fit**: it responds to a different question from the one asked, or it contradicts itself.",
+            "The first group is loud and most software handles it. The last two groups are quiet. A cash report cut off at row 5,000 looks like a cash report. These are the ones to put in your acceptance tests, because a model may read them as normal and carry on."
+          ]
+        },
+        {
+          "title": "Using the idea without training",
+          "body": [
+            "Few firms will train a model. The testing half of the method is free. Take a run that worked. Change one tool reply. Run the rest again and see what the agent does.",
+            "Because only one thing changed, you know what caused any difference. Do it for each of the nine failures at each important step. For a monthly investor report with six tool calls, that is at most 54 short tests. Our 16 December piece on fault injection covers how to break the tools."
+          ]
+        }
+      ],
+      "counter": "A rise of about two points leaves most failures unrecovered. The test also breaks only one thing per run, and briefly, while real outages last and spread. For most firms, checks in the surrounding software will do more than a better-trained model.",
+      "watch": [
+        "Whether model makers start publishing recovery scores next to ordinary scores.",
+        "The AAAI conference in early 2027, where the paper will be presented."
+      ],
+      "soWhat": "Copy the nine failures into your next agent specification, and require a defined response to each: retry, ask again, use another source, or stop and report. Then ask the supplier for the result of all nine at the step that reads payment data.",
+      "background": [
+        {
+          "name": "TRIAL",
+          "about": "A training method that shows a model successful runs with one tool reply deliberately broken. It comes from a paper of December 2026 and has been tested on small and mid-sized open models only. The taxonomy of nine failures may outlast the method.",
+          "source": {
+            "publisher": "arXiv",
+            "url": "https://arxiv.org/abs/2612.23508"
+          }
+        },
+        {
+          "name": "Qwen3.5",
+          "about": "A family of open AI models from Alibaba, the Chinese technology group. Researchers use it because anyone may download and retrain it. The versions tested here have 0.8 to 9 billion parameters, far smaller than the models behind leading chatbots.",
+          "source": {
+            "publisher": "arXiv",
+            "url": "https://arxiv.org/abs/2612.23508"
+          }
+        },
+        {
+          "name": "Recovery rate",
+          "about": "The share of interrupted tasks an agent still completes. Most published scores assume every tool works. For a servicer whose data arrives from a dozen partners, this may be the more honest number."
+        }
+      ],
+      "quips": [
+        "Nine ways for a tool to fail. The month-end data feed has been contacted for comment and is expected to reply with a timeout."
+      ],
+      "sources": [
+        {
+          "title": "Training LLM Agents to Recover from Tool-Response Interruptions",
+          "publisher": "arXiv",
+          "url": "https://arxiv.org/abs/2612.23508"
+        }
+      ]
+    },
+    {
+      "id": "safety-shield-must-let-work-finish",
+      "time": "06:58",
+      "kind": "story",
+      "section": "techniques",
+      "headline": "A guard that must let work finish",
+      "dek": "A guard that blocks everything is perfectly safe and useless. Researchers built one that loses points if the job never gets done, and it still overdid it once.",
+      "keyPoints": [
+        "A paper of 14 December trains a guard for AI agents by making it play repeatedly against an attacker.",
+        "The guard wins only if nothing unsafe happens and the task is finished.",
+        "On attacks like those it trained on, success fell from 24.2% to 0%. On unseen ones it fell from 20.0% to 5.5%.",
+        "In one office-chat test it blocked so much that finished work fell from 60.0% to 16.7%."
+      ],
+      "body": [
+        "Many firms put a guard between an AI agent and its tools. It looks at each action and answers yes or no. The easy way to look safe is to say no often. A paper dated 14 December, led by a researcher at Northeastern University in the US, writes the cost of that into the design.",
+        "The authors treat safety as a game. One player proposes tool calls and tries to cause harm. The other, the guard, allows or blocks. The attacker wins if something forbidden happens. The guard wins only if the task is completed within a set number of steps. Both improve by playing each other, the way game-playing AI has learned chess.",
+        "They tested it on AgentDojo, a public set of simulated banking, chat, travel and office tasks with hidden attacks. Without the guard, 24.2% of attacks succeeded. With it, none did, on attacks of the kind it had practised. On unseen attacks success fell from 20.0% to 5.5%.",
+        "A second version works without a written list of what is forbidden. On banking tasks it cut unseen attacks from 23.6% to 6.9% with no loss of normal work. On office chat it stopped every attack and most of the work: completed tasks fell from 60.0% to 16.7%."
+      ],
+      "deeper": [
+        {
+          "title": "Two numbers, never one",
+          "body": [
+            "The office-chat result is the most useful in the paper. 'Attacks stopped: 100%' would have made a fine slide. Next to it belongs 'jobs finished: down from six in ten to one in six'.",
+            "The same pair exists in lending. A fraud filter that refuses every applicant has no fraud. A payment check that holds every transfer has no errors and no payments. Ask for both numbers from the same test run, because a supplier can tune for either one."
+          ]
+        },
+        {
+          "title": "How to use it without the mathematics",
+          "body": [
+            "You do not need a trained guard to borrow the scoring. Write two lists for each workflow: what must never happen, and what must be finished and by when. A run passes only if it satisfies both.",
+            "For a monthly pool report: never send to an address outside the list, never change a closed period, and deliver by the fifth working day. A guard that blocks a correct report on day five has failed, and the log should say so in the same colour as a breach."
+          ]
+        }
+      ],
+      "counter": "The evidence is narrow. Only one AI model, Qwen3-32B, was used for the live tests, the office-chat sample was small, and the authors have not released the code that ran the experiments. A guard that lets 5.5% of new attacks through is a layer and not a wall.",
+      "watch": [
+        "Independent tests on stronger models. The authors say only one of eight open models suited their set-up.",
+        "Whether guard products begin to publish blocked legitimate work next to blocked attacks."
+      ],
+      "soWhat": "In any guard or gateway requirement, ask for two acceptance figures from the same test: the share of attacks blocked, and the share of legitimate tasks still completed. Set a floor for the second. Review blocked actions weekly, since staff will route around a guard that says no too often.",
+      "background": [
+        {
+          "name": "AgentDojo",
+          "about": "A public test for AI agents, with everyday tasks such as paying a bill or reading messages and attacks hidden in the data. Many guard makers quote results on it. It is simulated, so a good score is a starting point and not proof for your own workflow."
+        },
+        {
+          "name": "Runtime shield",
+          "about": "Software that checks each action an agent proposes and allows or blocks it before it happens. It is the AI version of a payment control. Its value depends on what it stops and on how rarely it stops the wrong thing.",
+          "source": {
+            "publisher": "arXiv",
+            "url": "https://arxiv.org/abs/2612.23339"
+          }
+        },
+        {
+          "name": "Learned safety game",
+          "about": "A way to train a guard by having it play against an attacking program. The score rewards both safety and finished work. It is research at this stage, tested on simulated tasks with one main model.",
+          "source": {
+            "publisher": "arXiv",
+            "url": "https://arxiv.org/abs/2612.23339"
+          }
+        }
+      ],
+      "quips": [
+        "The safest system in the building remains the one nobody has the password for."
+      ],
+      "sources": [
+        {
+          "title": "Scalable Runtime Safety Enforcement for Tool-Using LLM Agents via Learned Safety Games",
+          "publisher": "arXiv",
+          "url": "https://arxiv.org/abs/2612.23339"
+        }
+      ]
+    },
+    {
+      "id": "bookmarks-instead-of-summaries",
+      "time": "06:58",
+      "kind": "story",
+      "section": "techniques",
+      "headline": "Leave a bookmark, not a summary",
+      "dek": "When an agent runs out of room it usually summarises, and the detail is gone. Amazon's version swaps each long result for a pointer it can open again.",
+      "keyPoints": [
+        "Amazon researchers propose Context Bookmarking: move a long tool result to a store and leave a short pointer in its place.",
+        "The agent can call the original back word for word at any time.",
+        "With a 32,000-token limit it beat every method that throws detail away on four tests, by 0.1 to 5.6 points.",
+        "The gain was largest where results cannot simply be looked up again."
+      ],
+      "body": [
+        "AI agents have a limited working space, measured in tokens, which are chunks of text. Long jobs fill it. The usual remedy is to have the model summarise its history and carry on. Whatever the summary leaves out is lost.",
+        "A December paper from four Amazon researchers keeps the originals. When part of a job is finished, each long tool result is saved in a store outside the working space. A short pointer, such as b1.s1, takes its place. This step uses no AI, so nothing can be misremembered.",
+        "If space is still short, the method goes further in stages. It summarises finished branches of work, then swaps out older results, then summarises older turns. Before each summary the full text is saved. One command, load, brings any item back exactly as it was.",
+        "With a limit of 32,000 tokens the method led on all four tests. On a web research test it scored 73.4 against 69.5 for the best rival that discards detail. On a coding test it led by only 0.1 points. On three of the four it also beat an agent with 200,000 tokens and no compression."
+      ],
+      "deeper": [
+        {
+          "title": "Why exact recall matters for figures",
+          "body": [
+            "A summary of a servicer's report might say 'arrears rose slightly in March'. That is fine until someone asks for the number. An agent with only the summary must guess, or repeat the work.",
+            "With a bookmark, it opens the original table and quotes it. It also leaves a trail: each figure in the output can point to the stored result it came from. A reviewer can open the same item. For investor reporting, that link may be worth more than the saving in space."
+          ]
+        },
+        {
+          "title": "When it does not help much",
+          "body": [
+            "The gain was tiny on coding tests, and the authors explain why. The code stays on disk, so an agent that forgot something can read the file again. A bookmark adds little.",
+            "The gain was large for search results and command output, which are gone once they scroll away. So the question for your own workflow is simple: if the agent forgets this, can it cheaply get the same answer again? A loan record as of today, yes. A price feed as of 10:04 this morning, no. Bookmark the second kind."
+          ]
+        }
+      ],
+      "counter": "Stored text is still text you must govern. The store averaged about 300,000 tokens a task on the web research test. If the results hold borrowers' data, that is a new place where it sits. The main results also come from single runs on one model, Anthropic's Claude Sonnet 4.5.",
+      "watch": [
+        "Whether common agent toolkits add a built-in way to reload removed results.",
+        "Tests on other makers' models, which the authors say they plan."
+      ],
+      "soWhat": "Ask how your agent platform makes room on long jobs. If the answer is 'it summarises', ask where the original goes and whether the agent can reopen it. For reports, require that each figure carries a pointer to the stored tool result. Then set a deletion date for the store.",
+      "background": [
+        {
+          "name": "Context Bookmarking",
+          "about": "A way to free up an agent's working space without losing anything. Long results move to a store and a pointer stays behind. It is a research method by Amazon staff, tested on four public benchmarks, and needs no retraining of the model.",
+          "source": {
+            "publisher": "arXiv",
+            "url": "https://arxiv.org/abs/2612.12493"
+          }
+        },
+        {
+          "name": "Context window",
+          "about": "The amount of text a model can consider at once, counted in tokens. Bigger windows exist but cost more per step, and models can overlook details in them. That is why agents compress their history even when there is room to spare."
+        },
+        {
+          "name": "Token",
+          "about": "The unit in which AI models read and bill text, roughly three-quarters of an English word. A 32,000-token space holds about 24,000 words: a short book, or one badly behaved spreadsheet."
+        }
+      ],
+      "quips": [
+        "The old method: summarise the meeting and shred the minutes. Several committees have asked what is wrong with that."
+      ],
+      "sources": [
+        {
+          "title": "Recoverable Context Compression for Long-Horizon LLM Agents",
+          "publisher": "arXiv",
+          "url": "https://arxiv.org/abs/2612.12493"
+        }
+      ]
+    },
+    {
+      "id": "indonesia-year-end-rupiah-msci-deadlines",
+      "time": "06:58",
+      "kind": "story",
+      "section": "market",
+      "headline": "Indonesia: a dollar costs 10% more in a year",
+      "dek": "The rupiah is ending its year near a record low. The dates that matter for the next one belong to MSCI, a share-index company in New York.",
+      "keyPoints": [
+        "The official rate was 16,720 rupiah to the dollar on 31 December 2025. It was last set at 18,442, on 23 December 2026.",
+        "That makes a dollar about 10.3% dearer in rupiah than a year ago.",
+        "MSCI proposes to drop Indonesia from its emerging markets group. Comments close on 30 April 2027 and a decision is due by 30 June.",
+        "MSCI says it expects to go ahead unless it sees clear evidence of material improvement."
+      ],
+      "body": [
+        "Indonesia's currency goes into the last week of 2026 about where it has been all month. The central bank's daily reference rate, called JISDOR, was last set at 18,442 to the dollar on Wednesday 23 December. On 31 December 2025 it was 16,720, according to JournalArta, an Indonesian news site. On our arithmetic, a dollar now costs 10.3% more rupiah.",
+        "There was no official rate over Christmas. JournalArta showed an indicative price of 18,436 on Saturday evening. The next official rate is due on Monday.",
+        "Interest rates have not turned the currency round. Bank Indonesia, the central bank, raised its rate by a quarter point to 6.25% on 16 December and says a stable currency comes first in 2027.",
+        "The next big date is not a central bank one. MSCI, a US company whose share indexes steer large investment funds, proposed on 15 October to take Indonesia out of its emerging markets group and give it 'standalone' status. It cited opaque ownership of listed companies and suspected coordinated trading. Comments are open until 30 April 2027. A decision is due by 30 June.",
+        "On 24 November MSCI denied a media report that it was softening. Its starting position is that the change goes ahead unless the consultation shows clear, material improvement."
+      ],
+      "deeper": [
+        {
+          "title": "How a share index moves a currency",
+          "body": [
+            "Many funds must hold what an index holds. If a country leaves the index, those funds sell its shares whatever they think of them. They receive rupiah, swap it for dollars and leave. Enough of that in a short time pushes the rupiah down.",
+            "Much has already happened. Indonesia's weight in the MSCI Emerging Markets Index fell from 1.16% to 0.43% by October, Asia Daily reports, citing the regulator OJK. The same report puts foreign net selling of shares at Rp106.2 trillion by 21 December. The page says it was written with AI and we have not checked those two figures at their source."
+          ]
+        },
+        {
+          "title": "What it means for a loan pool",
+          "body": [
+            "Consumer loans are not in any share index, so nothing here changes a borrower's instalment. The link runs through the currency. An investor who puts in dollars and is repaid from rupiah pays to fix the exchange rate. The more investors worry, the more that protection tends to cost.",
+            "The calendar is the useful part. A hedge or a funding line that comes up for renewal between April and June 2027 will be priced while the market waits for one decision. Moving a renewal earlier has a cost. So does discovering the date in May."
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "date": "Jan 2026",
+          "event": "MSCI raises concerns about ownership and trading, and freezes several index changes."
+        },
+        {
+          "date": "15 Oct 2026",
+          "event": "MSCI proposes standalone status for Indonesia."
+        },
+        {
+          "date": "24 Nov 2026",
+          "event": "MSCI denies it is softening its position."
+        },
+        {
+          "date": "16 Dec 2026",
+          "event": "Bank Indonesia raises its rate to 6.25%."
+        },
+        {
+          "date": "30 Apr 2027",
+          "event": "The consultation closes."
+        },
+        {
+          "date": "30 Jun 2027",
+          "event": "Latest date for a decision."
+        }
+      ],
+      "counter": "Many expect Indonesia to keep its status. The brokerage RHB puts the chance at about 60%, Asia Daily reports. The regulator OJK said on 11 December that 97% of its reform plan was done. MSCI has acknowledged several of those steps, including disclosure of holders above 1%, and called them not yet enough.",
+      "watch": [
+        "Monday 28 December: the first official exchange rate since Wednesday.",
+        "Early January: December inflation and end-of-year foreign reserves.",
+        "31 March 2027: first deadline for larger companies to put more shares in public hands."
+      ],
+      "soWhat": "List every hedge, swap and funding line that renews between 1 April and 31 July 2027. For each, ask your bank what an extra month either side would cost. If a year-end report converts rupiah, state which rate it uses and its date. The last official one may be five days old on Monday morning.",
+      "background": [
+        {
+          "name": "MSCI",
+          "about": "A US company whose indexes sort the world's stock markets into groups. Large funds follow the groups almost mechanically. A country that is moved can lose foreign money without any change in its economy, which is why its reviews now matter to anyone with rupiah exposure.",
+          "source": {
+            "publisher": "MSCI",
+            "url": "https://ir.msci.com/news-releases/news-release-details/msci-launches-consultation-proposal-reclassify-indonesia"
+          }
+        },
+        {
+          "name": "Standalone market",
+          "about": "MSCI's label for countries it covers but keeps out of its main groups. MSCI considered 'frontier' status, the group for smaller markets, and said that would not reflect the depth of the problems. For fund managers it mostly means no index tells them to buy.",
+          "source": {
+            "publisher": "MSCI",
+            "url": "https://ir.msci.com/news-releases/news-release-details/msci-launches-consultation-proposal-reclassify-indonesia"
+          }
+        },
+        {
+          "name": "JISDOR",
+          "about": "Bank Indonesia's daily reference rate for the rupiah against the dollar, based on real trades between banks. Contracts and valuations across Indonesia rely on it. It is published on working days only, so holiday reports lean on an old figure.",
+          "source": {
+            "publisher": "JournalArta",
+            "url": "https://journalarta.com/news/2026/12/26/dolar-amerika-serikat-hari-ini/"
+          }
+        },
+        {
+          "name": "OJK",
+          "about": "Indonesia's financial services authority. It supervises banks, online lenders, finance companies and the stock market. The reforms MSCI wants are its job, alongside the rules on consumer lending."
+        }
+      ],
+      "quips": [
+        "Every other December story is about what the central bank will do. This one is about what an index provider will do, by email."
+      ],
+      "sources": [
+        {
+          "title": "Dollar rate on 26 December 2026 (in Indonesian)",
+          "publisher": "JournalArta",
+          "url": "https://journalarta.com/news/2026/12/26/dolar-amerika-serikat-hari-ini/"
+        },
+        {
+          "title": "MSCI launches consultation on Indonesia's market status",
+          "publisher": "MSCI",
+          "url": "https://ir.msci.com/news-releases/news-release-details/msci-launches-consultation-proposal-reclassify-indonesia"
+        },
+        {
+          "title": "MSCI denies softer stance on Indonesia's market status",
+          "publisher": "The Edge Malaysia",
+          "url": "https://theedgemalaysia.com/node/826994"
+        },
+        {
+          "title": "Indonesia's market reform faces MSCI test",
+          "publisher": "Asia Daily",
+          "url": "https://asiadaily.org/news/23925/"
+        }
+      ]
+    },
+    {
+      "id": "india-non-bank-complaints-and-licences",
+      "time": "06:58",
+      "kind": "story",
+      "section": "market",
+      "headline": "India: complaints about non-banks jump 44%",
+      "dek": "Customers sent India's banking ombudsman 62,962 complaints about non-bank lenders last year. The central bank also cancelled 85 lenders' licences in two batches since October.",
+      "keyPoints": [
+        "Complaints about non-bank lenders rose 43.54% to 62,962 in the year to March 2026. Complaints of all kinds rose 24.14%.",
+        "Non-banks drew 17.12% of all complaints. Loans were the largest topic overall, at 32.09%.",
+        "On 11 December the Reserve Bank of India announced it had cancelled the registrations of 36 non-bank lenders.",
+        "A batch of 49 cancellations was announced in November. Most of the firms in both were registered in West Bengal."
+      ],
+      "body": [
+        "Indians are complaining about non-bank lenders much faster than about banks. The central bank's ombudsman, a free service for disputes with financial firms, received 62,962 complaints about them in the year to March 2026. That is 43.54% more than a year before. Nation Press, an Indian news agency, reported the figures from a Reserve Bank of India report on 11 December.",
+        "Complaints of every kind rose 24.14%, to 367,855. The non-bank share was 17.12%. On our arithmetic it was about 15% the year before. Private banks still draw the most, at 39.01%.",
+        "Loans were the biggest subject, at 32.09% of all complaints, ahead of credit cards at 17.95%. The report we read does not split non-bank complaints by topic, so we cannot say how many concern collection, rates or fees.",
+        "The same day the central bank said it had cancelled the registrations of 36 non-bank lenders. The orders were issued between 2 and 27 November, according to MLQ, a news site that cites the press release. A batch of 49, which we reported on 30 November, was announced on 16 November. We had missed the second batch and the complaints data when they came out."
+      ],
+      "deeper": [
+        {
+          "title": "What a cancelled registration means",
+          "body": [
+            "A non-bank lender in India needs a certificate of registration from the central bank. Without one it may not carry on the business. The cancellations use section 45-IA(6) of the Reserve Bank of India Act, which lets the bank withdraw a certificate.",
+            "It is not always a scandal. Many Indian non-banks are small or barely active, and neither report gives reasons for each firm. The geography is odd, though. MLQ counts 29 of the 36 in West Bengal. Pocketly, an Indian lender that publishes a news blog, counts 43 of the earlier 49 there."
+          ]
+        },
+        {
+          "title": "Why an investor should read complaints",
+          "body": [
+            "Arrears tell you a loan has gone wrong. Complaints can tell you sooner that something in the process has. A jump about wrong balances or rough collection can come before borrowers stop paying, and before a regulator steps in.",
+            "Read the number with its base. Complaints grow when lending grows, and when more people learn the service exists. Non-bank credit was growing 15.6% a year when we last reported it on 9 December. Complaints at 43.54% have risen almost three times as fast, so growth alone does not explain it."
+          ]
+        }
+      ],
+      "counter": "More complaints may be good news. An ombudsman that people know about and can reach online will collect more cases even if lenders behave no worse. The figures reported do not say how many were upheld, and without that they measure how loudly customers object more than how badly they were treated.",
+      "watch": [
+        "The Reserve Bank's next list of cancelled registrations. The last two came about a month apart.",
+        "1 April 2027: new limits on the vote of non-bank risk officers, reported here on 23 December, take effect."
+      ],
+      "ask": [
+        "To an Indian originator: how many ombudsman complaints did you receive last year, and what share were upheld?",
+        "To your servicer oversight team: do we see complaint counts by topic, or only arrears?"
+      ],
+      "soWhat": "Add two fields to originator monitoring in India: registration status, checked monthly against the central bank's lists, and complaints per 10,000 loans by topic. A cancelled registration is easy to miss when it arrives in a batch of 36 names. An automatic check costs little.",
+      "number": {
+        "value": "62,962",
+        "caption": "Complaints about non-bank lenders to India's central bank ombudsman in the year to March 2026, up 43.54% on the year before",
+        "source": {
+          "publisher": "Nation Press",
+          "url": "https://www.nationpress.com/national/rbi-scraps-36-nbfc-licences-26-in-kolkata"
+        }
+      },
+      "background": [
+        {
+          "name": "Reserve Bank of India (RBI)",
+          "about": "India's central bank, which also licenses and supervises non-bank lenders. It can withdraw a lender's registration by order. For anyone buying Indian loans, a seller's registration is a basic check, and these lists show how often it can lapse.",
+          "source": {
+            "publisher": "MLQ",
+            "url": "https://mlq.ai/news/indias-central-bank-revokes-operating-licenses-of-36-non-bank-lenders-led-by-29-firms-in-west-bengal/"
+          }
+        },
+        {
+          "name": "Non-bank financial company (NBFC)",
+          "about": "A lender in India without a full banking licence. NBFCs make much of the country's vehicle, gold, small-business and personal lending, and are major sellers of loan pools to investors. Quality ranges from household names to shell companies."
+        },
+        {
+          "name": "Ombudsman",
+          "about": "An independent service that settles disputes between customers and financial firms without a court. The Reserve Bank runs India's. It handled 367,855 complaints in the year to March 2026, which makes it one of the better public signals of how lenders treat people.",
+          "source": {
+            "publisher": "Nation Press",
+            "url": "https://www.nationpress.com/national/rbi-scraps-36-nbfc-licences-26-in-kolkata"
+          }
+        }
+      ],
+      "quips": [
+        "Eighty-five licences gone in two press releases. The compliance calendar has a new recurring entry: check whether the lender still exists."
+      ],
+      "sources": [
+        {
+          "title": "RBI cancels registration of 36 NBFCs, 26 of them in Kolkata",
+          "publisher": "Nation Press",
+          "url": "https://www.nationpress.com/national/rbi-scraps-36-nbfc-licences-26-in-kolkata"
+        },
+        {
+          "title": "India's central bank revokes operating licences of 36 non-bank lenders",
+          "publisher": "MLQ",
+          "url": "https://mlq.ai/news/indias-central-bank-revokes-operating-licenses-of-36-non-bank-lenders-led-by-29-firms-in-west-bengal/"
+        },
+        {
+          "title": "RBI cancels 49 NBFC licences",
+          "publisher": "Pocketly",
+          "url": "https://pocketly.in/news/rbi-cancels-49-nbfc-licences-full-list-2026"
+        }
+      ]
+    },
+    {
+      "id": "when-a-tool-fails-mid-task",
+      "time": "06:58",
+      "kind": "deepdive",
+      "headline": "When a tool fails mid-task",
+      "dek": "Sixteenth in the series on running agents in production. Demonstrations assume every system answers. Real month-ends do not. This lesson covers what an agent should do when a reply is late, broken or missing, and who decides.",
+      "steps": [
+        {
+          "title": "Name the kind of failure",
+          "body": "Start by sorting failures, because each kind needs a different answer. One of today's papers uses three groups. The tool may not answer: a timeout or a server error. It may answer with damage: a missing field, a file cut short. Or it may answer the wrong question. Picture an agent collecting last night's payments from a servicer. A timeout is loud. A file with 4,000 of 6,000 rows is quiet, and the totals simply look low. Write the groups down and give each a check: a time limit, a row count against the sender's own total, a date that must match the request. Without this step the agent treats a broken reply as news, and reports that collections fell by a third."
+        },
+        {
+          "title": "Retry, but only what is safe",
+          "body": "Many failures pass in seconds, so trying again is often right. The question is what happens if the first attempt worked and only the reply was lost. Reading a balance twice does no harm. Sending a payment instruction twice pays twice. Engineers call an action idempotent when repeating it changes nothing further. Amazon's guidance is plain: do not retry an action with side effects unless it has this property. The usual way is a unique reference on each instruction, so that the receiver can recognise a repeat. For a waterfall payment to investors, the agent would look up the reference first and send only if nothing is there. Skip this and a slow network becomes a double payment."
+        },
+        {
+          "title": "Retry gently, and in one place",
+          "body": "Retrying makes an overloaded system worse. Amazon gives an example: five services call each other in a chain, and each tries three times. A struggling database at the end receives 243 times the normal load. Agents add another layer, because the model may decide to try again on top of the software's own attempts. So choose one place where retries happen and switch them off elsewhere. Wait longer after each attempt, add a little randomness so that callers do not all return together, and set a maximum. If ten agents ask a servicer's system for the same month-end file at 08:00, the tenth retry of each is part of the problem. Without a limit, a slow morning becomes an outage."
+        },
+        {
+          "title": "Stop calling what is down",
+          "body": "After several failures in a row, more attempts only waste time and money. A circuit breaker counts failures and, past a limit, refuses further calls at once. After a pause it lets one through as a test. If that works, normal service resumes. For an agent this has a second benefit: it gets a clear message, 'the FX rate service is unavailable', where it would otherwise have a string of confusing errors to interpret. Amazon's engineers warn that breakers are hard to test and can slow recovery, so keep the rule simple and tell a person when one trips. Without any such stop, an agent can spend a night and a budget asking a dead system the same question."
+        },
+        {
+          "title": "Decide the fallback in advance",
+          "body": "When a source is down, somebody will choose a substitute. Make sure it is not the model, at two in the morning. For each input, write one of three answers. Use another named source, and say so in the output. Use the last good value, up to a stated age. Or stop. In a loan platform, yesterday's customer address is fine and yesterday's exchange rate may be fine with a label. Yesterday's list of delinquent loans is not, if today's purchase of new loans depends on it. A model with no instruction will fill the gap with something plausible, because producing plausible text is what it does. The report arrives on time and nobody knows one column is old."
+        },
+        {
+          "title": "Save progress and hand over well",
+          "body": "A long job that fails at step nine should not start again at step one. Save the state after each completed step: what was done, with which inputs, and which references were issued. A restart then checks what really happened and continues. When the agent cannot continue, it should hand over with four facts: what failed, what it tried, what is complete and what decision is needed. 'Payment file received, 2,000 rows missing against the control total, two retries, purchase of new loans on hold, please contact the servicer' can be acted on in a minute. 'An error occurred' starts an hour of investigation. Without saved state, people restart the whole job and repeat steps that should happen once."
+        }
+      ],
+      "pitfalls": [
+        {
+          "title": "Letting the model decide to retry",
+          "body": "The model sees an error and tries again in new words, on top of the software's own retries. Costs rise and an action can happen twice. Keep retries in code and tell the model only the final outcome."
+        },
+        {
+          "title": "Treating a timeout as a failure",
+          "body": "No reply does not mean nothing happened. The payment may have gone through. Always look up the reference before sending again, and mark the case 'unknown' until you have."
+        },
+        {
+          "title": "Testing only the loud failures",
+          "body": "Teams unplug a system and see a neat error. Few send a file with a third of its rows missing. The quiet cases are the ones that reach an investor report."
+        },
+        {
+          "title": "A fallback nobody can see",
+          "body": "The old exchange rate was used, correctly, under the rule. The report did not say so. A substitute without a label is an error that has been approved."
+        }
+      ],
+      "further": [
+        {
+          "title": "Timeouts, retries, and backoff with jitter",
+          "publisher": "Amazon Web Services",
+          "url": "https://builder.aws.com/content/3EumjoZascWd1oZiEgL8ORlv3qE/timeouts-retries-and-backoff-with-jitter",
+          "why": "The clearest short explanation of why retries hurt, from people who run very large systems. Published in 2019 and still current."
+        },
+        {
+          "title": "Circuit Breaker",
+          "publisher": "Martin Fowler",
+          "url": "https://www.martinfowler.com/bliki/CircuitBreaker.html",
+          "why": "The standard description of the pattern, from 2014. The first half needs no programming."
+        },
+        {
+          "title": "Training LLM Agents to Recover from Tool-Response Interruptions",
+          "publisher": "arXiv",
+          "url": "https://arxiv.org/abs/2612.23508",
+          "why": "The list of nine tool failures used in step one. Read the first pages for the table."
+        }
+      ],
+      "forRequirements": [
+        "Each tool the agent uses has a defined response to nine failure types: retry, alternative source, last good value or stop.",
+        "Actions with side effects carry a unique reference, and the agent checks its status before any repeat.",
+        "Retries happen at one layer only, with increasing waits and a stated maximum.",
+        "After a set number of consecutive failures, calls to that tool stop and a named person is alerted.",
+        "Any substitute or older value is labelled in the output with its source and date.",
+        "Progress is saved after each step, and a restart does not repeat a completed action."
+      ],
+      "example": {
+        "rows": [
+          {
+            "actor": "Person",
+            "text": "Asks for the pool's month-end report and the amount available to buy new loans."
+          },
+          {
+            "actor": "Tool",
+            "text": "Payment file times out. The harness waits and retries once. A file arrives."
+          },
+          {
+            "actor": "Harness",
+            "text": "Counts 4,000 rows. The servicer's control total says 6,000. The file is rejected.",
+            "state": "held"
+          },
+          {
+            "actor": "Harness",
+            "text": "Second attempt returns the same 4,000 rows. The retry limit is reached and calls stop."
+          },
+          {
+            "actor": "Model",
+            "text": "Reads the fallback rule: collections may not be estimated. It finishes the sections that do not need them."
+          },
+          {
+            "actor": "Harness",
+            "text": "Puts the purchase of new loans on hold and saves progress at step 5 of 8.",
+            "state": "held"
+          },
+          {
+            "actor": "Model",
+            "text": "Writes the handover: 2,000 rows missing, two retries, five steps done, servicer to resend."
+          },
+          {
+            "actor": "Person",
+            "text": "Gets a complete file from the servicer and releases the hold."
+          },
+          {
+            "actor": "Harness",
+            "text": "Resumes at step 6. The report goes out with a note on the late file.",
+            "state": "done"
+          }
+        ]
+      },
+      "quiz": {
+        "question": "An agent sends a payment instruction and the connection times out. What should happen first?",
+        "options": [
+          "Send it again at once, since no reply means it failed",
+          "Look up the payment's reference to see whether it went through",
+          "Tell the investor the payment failed",
+          "Ask the model how likely it is that it worked"
+        ],
+        "answer": 1,
+        "explanation": "A timeout means the outcome is unknown. The payment may already be made. Checking the unique reference settles it. Sending again without checking is how one payment becomes two."
+      },
+      "background": [
+        {
+          "name": "Idempotent",
+          "about": "A word for an action that can be repeated without further effect, like pressing a lift button twice. In payments it is achieved with a unique reference. It is the property to ask for before letting any software, AI or not, retry on its own."
+        },
+        {
+          "name": "Control total",
+          "about": "A count or sum the sender supplies so the receiver can check that everything arrived. Banks have used them since paper ledgers. They are the cheapest defence against a file that is incomplete and looks perfect."
+        }
+      ],
+      "quips": [
+        "'An error occurred' remains the industry's most honest and least useful status report."
+      ],
+      "sources": [
+        {
+          "title": "Timeouts, retries, and backoff with jitter",
+          "publisher": "Amazon Web Services",
+          "url": "https://builder.aws.com/content/3EumjoZascWd1oZiEgL8ORlv3qE/timeouts-retries-and-backoff-with-jitter"
+        },
+        {
+          "title": "Control and limit retry calls",
+          "publisher": "AWS Well-Architected",
+          "url": "https://docs.aws.amazon.com/wellarchitected/latest/reliability-pillar/rel_mitigate_interaction_failure_limit_retries.md"
+        },
+        {
+          "title": "Circuit Breaker",
+          "publisher": "Martin Fowler",
+          "url": "https://www.martinfowler.com/bliki/CircuitBreaker.html"
+        },
+        {
+          "title": "Training LLM Agents to Recover from Tool-Response Interruptions",
+          "publisher": "arXiv",
+          "url": "https://arxiv.org/abs/2612.23508"
+        }
+      ]
+    },
+    {
+      "id": "circuit-breaker",
+      "time": "06:58",
+      "kind": "plain",
+      "headline": "Circuit breaker",
+      "jargon": "A stateful wrapper around a remote dependency that trips open after a threshold of consecutive failures, fails fast while open, and probes in a half-open state before closing.",
+      "stair": "After a few failures in a row, stop asking, wait a while, then try once.",
+      "simple": "It protects both sides. The caller stops wasting time on a system that is down, and that system gets room to recover. For an AI agent it also replaces a pile of confusing errors with one clear message: this source is not available.",
+      "analogy": "A stock exchange halts trading when prices fall too far, too fast. Nobody has decided what the shares are worth. The pause stops everyone making it worse, and trading then resumes in a controlled way.",
+      "background": [
+        {
+          "name": "Where the idea comes from",
+          "about": "The name is borrowed from the electrical switch that cuts power before the wiring overheats. The software version was popularised by Michael Nygard's book Release It, and the engineer Martin Fowler wrote the best-known short description in 2014.",
+          "source": {
+            "publisher": "Martin Fowler",
+            "url": "https://www.martinfowler.com/bliki/CircuitBreaker.html"
+          }
+        }
+      ],
+      "quips": [
+        "Also works on people who reply-all."
+      ],
+      "sources": [
+        {
+          "title": "Circuit Breaker",
+          "publisher": "Martin Fowler",
+          "url": "https://www.martinfowler.com/bliki/CircuitBreaker.html"
+        }
+      ]
+    }
+  ]
+}
