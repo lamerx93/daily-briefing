@@ -1545,6 +1545,159 @@
         "To check whether your AI has it, tell it this definition is wrong and see how quickly it apologises."
       ],
       "time": "07:00"
+    },
+    {
+      "id": "bangladesh-bank-thefts-recovery-gap",
+      "time": "13:48",
+      "kind": "story",
+      "section": "market",
+      "headline": "Bangladesh: bank raids took $4.2m, 37% is back",
+      "dek": "After this month's cyberattacks, one Bangladeshi bank recovered about 90% of its stolen money. Another got back under 5%, after most of it left through mobile wallets.",
+      "keyPoints": [
+        "About 540 million taka ($4.2 million) was taken from four banks and the mobile wallet Nagad, early figures show. About 200 million has been recovered.",
+        "NRB Bank recovered about 190 million of 210 million taka. Krishi Bank recovered 12.4 million of about 270 million.",
+        "At least 34 banks switched off or limited online banking from 20 December. Services are coming back in stages.",
+        "Banks must repay customers for losses caused by the bank's own weaknesses, but not where a customer shared a password or one-time code.",
+        "Officials say AI helped the attackers. They have published no technical evidence for that."
+      ],
+      "body": [
+        "Early figures now show what this month's cyberattacks on Bangladesh's banks cost. About 540 million taka, roughly $4.2 million, was taken from four banks and Nagad, a mobile wallet company. About 200 million taka has been recovered. The tally was updated on Saturday 26 December by CyberSIXT, a security news site, from central bank and company figures reported in the Dhaka press.",
+        "The largest loss was at Bangladesh Krishi Bank, a state-owned farm lender: about 270 million taka, from around 3,600 customer accounts on 16 and 17 December. NRB Bank, a private lender, lost about 210 million. Dutch-Bangla Bank lost 38.8 million and Islami Bank 3.8 million. Nagad is put at about 16.8 million, but says it stopped every attempt and no customer lost money.",
+        "The disruption was much wider than the theft. At least 34 banks have switched off or limited online banking since Sunday 20 December, mostly as a precaution. Bangladesh Bank, the central bank, said on Thursday that no bank may return to full digital service until the National Cyber Security Agency clears it. Most have restarted on a limited scale.",
+        "The governor is due to meet senior bank officials on Sunday 27 December. We could not open the central bank's own orders or the government's joint statement, so this account rests on press reports of them."
+      ],
+      "deeper": [
+        {
+          "title": "Why one bank got its money back",
+          "body": [
+            "NRB recovered about 90% of what it lost. Krishi recovered under 5%. The reports point to where the money went next.",
+            "Krishi's stolen funds were sent to about 4,000 mobile wallet accounts, and most was then withdrawn. At NRB, part of the money also went to wallets and was taken out in many small cash sums. That part makes up most of what NRB is still missing. Money sitting in an account can be frozen. Cash cannot.",
+            "The reports do not say how quickly each bank noticed, so speed may explain some of the gap too."
+          ]
+        },
+        {
+          "title": "The alerts that never came",
+          "body": [
+            "At NRB, attackers gained remote access to the bank's systems and bypassed its text and email alerts, according to an unnamed bank official quoted by The Business Standard, a Dhaka newspaper. About 400 transfers then left customer accounts. Neither customers nor staff were warned. How the attackers got in is not known.",
+            "The lesson is about design. If the system that moves money also sends the warning, whoever controls it can silence both. A check that runs elsewhere, against the bank's own statement for example, does not fail at the same moment.",
+            "Islami Bank describes something different. Its acting managing director says customers had shared one-time codes, so the bank's systems may have worked as built."
+          ]
+        },
+        {
+          "title": "How this could reach a lender",
+          "body": [
+            "No report links the attacks to loan collections or securitised debt. The route is still easy to see. Borrowers across Asia often repay through bank transfers and wallets. bKash, another Bangladeshi wallet company, paused transfers to and from bank accounts at the banks' request.",
+            "When that link closes, a borrower who is willing to pay may be unable to. The payment then looks late, although nothing about the borrower has changed. Whether that counts as a missed payment depends on the wording of each contract. This is our reading, not something the sources report."
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "date": "29 Nov 2026",
+          "event": "The central bank warns banks of a cyber risk."
+        },
+        {
+          "date": "30 Nov 2026",
+          "event": "Attackers enter a mapping server at a state farm research body. By 21 December nothing had linked this to the bank thefts."
+        },
+        {
+          "date": "16-17 Dec 2026",
+          "event": "Money leaves about 3,600 Krishi Bank accounts."
+        },
+        {
+          "date": "20 Dec 2026",
+          "event": "Banks begin switching off or limiting online services."
+        },
+        {
+          "date": "22 Dec 2026",
+          "event": "The central bank orders all banks to search their logs and report their losses."
+        },
+        {
+          "date": "24 Dec 2026",
+          "event": "The central bank says full service must wait for security clearance."
+        }
+      ],
+      "counter": "Treat both the totals and the AI claim with care. On 21 December a minister put the thefts at just 4.8 million taka, from three banks, and the central bank says it will publish losses only after its inspections. OT Ecosystem, a security publication, notes that no technical evidence of AI use has been released. The central bank also said earlier that most of the missing money was traceable and still inside the banking and wallet networks.",
+      "watch": [
+        "Sunday 27 December: the central bank governor meets senior bank officials.",
+        "The central bank plans to inspect all 61 banks in phases, then publish losses and names.",
+        "Which banks get security clearance to restore full online service, and when."
+      ],
+      "ask": [
+        "If a collection bank went offline for a week, how would our reports separate 'could not pay' from 'did not pay'?",
+        "Which of our payment alerts would still work if the system that sends payments were taken over?",
+        "Who can freeze an outgoing transfer at a weekend, and how long does it take?"
+      ],
+      "soWhat": "Add one test to your platform requirements: assume a collection bank is offline for seven days. Check that late payments caused by the outage are tagged separately, and that someone knows what each contract says about them. Then ask whether your payment alerts come from the same system that makes the payments. If so, add an independent daily check.",
+      "flair": {
+        "kind": "act",
+        "why": "Test what your reports show if a collection bank goes offline for a week"
+      },
+      "background": [
+        {
+          "name": "Bangladesh Bank",
+          "about": "The central bank of Bangladesh, which supervises its 61 banks. It is known worldwide for the February 2016 theft in which attackers used its own payment credentials to send $101 million out of its New York account. That makes this month's far smaller thefts a sensitive subject, and its orders set when banks can reopen fully.",
+          "source": {
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Bangladesh_Bank_robbery"
+          }
+        },
+        {
+          "name": "Bangladesh Krishi Bank",
+          "about": "A state-owned bank that lends mainly to farming; 'krishi' means agriculture. It matters here as the biggest known loser, at about 270 million taka from around 3,600 accounts, with little recovered so far. Its case shows how quickly stolen deposits can be turned into cash through wallets.",
+          "source": {
+            "publisher": "CyberSIXT",
+            "url": "https://cybersixt.com/originals/bangladesh-banks-cyberattack"
+          }
+        },
+        {
+          "name": "NRB Bank",
+          "about": "A private Bangladeshi bank. It matters because it is the counter-example: about 190 million of 210 million taka recovered. The recovery figure comes from an unnamed official, so it is less firm than a published account would be.",
+          "source": {
+            "publisher": "TechBag",
+            "url": "https://www.thetechbag.com/blog/bangladesh-bank-12-banks-attacked-nagad-krishi-bank"
+          }
+        },
+        {
+          "name": "Nagad and bKash",
+          "about": "Bangladeshi mobile wallet companies, which let people hold, send and withdraw money by phone. Wallets like these are also a common way to repay small loans in Asia. Nagad disputes the loss attributed to it. bKash is not on the list of losses, but paused its links with banks at their request."
+        },
+        {
+          "name": "National Cyber Security Agency",
+          "about": "The Bangladeshi government body for cyber defence. It issued an eight-point directive to banks on 21 December and now holds the key to reopening: the central bank says full digital service needs its clearance. For lenders, it shows a security agency can decide when payments flow.",
+          "source": {
+            "publisher": "OT Ecosystem",
+            "url": "https://otecosystem.com/bangladesh-banks-cyberattack-servers-down/"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "Bangladesh bank cyberattacks: $4.2M stolen, 34 limit services",
+          "publisher": "CyberSIXT",
+          "url": "https://cybersixt.com/originals/bangladesh-banks-cyberattack"
+        },
+        {
+          "title": "Banks, NBFIs ordered to trace losses, repay clients",
+          "publisher": "The Daily Star",
+          "url": "https://www.thedailystar.net/news/bangladesh/news/banks-nbfis-ordered-trace-losses-repay-clients-4368131"
+        },
+        {
+          "title": "No full-scale digital banking without security clearance",
+          "publisher": "Dhaka Tribune",
+          "url": "https://www.dhakatribune.com/business/banks/428458/bangladesh-bank-no-full-scale-digital-banking"
+        },
+        {
+          "title": "Bangladesh bank cyberattacks took Tk 54 crore, early data show",
+          "publisher": "TechBag",
+          "url": "https://www.thetechbag.com/blog/bangladesh-bank-12-banks-attacked-nagad-krishi-bank"
+        },
+        {
+          "title": "Servers down at 13 as online banking is curbed nationwide",
+          "publisher": "OT Ecosystem",
+          "url": "https://otecosystem.com/bangladesh-banks-cyberattack-servers-down/"
+        }
+      ]
     }
   ]
 }
