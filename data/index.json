@@ -21,7 +21,8 @@
         "indonesia-year-end-rupiah-msci-deadlines",
         "india-non-bank-complaints-and-licences",
         "when-a-tool-fails-mid-task",
-        "circuit-breaker"
+        "circuit-breaker",
+        "indonesia-bank-consumer-credit-slows-4-pct"
       ],
       "kinds": [
         "market",
@@ -37,7 +38,8 @@
         "market",
         "market",
         "deepdive",
-        "plain"
+        "plain",
+        "market"
       ],
       "flair": [
         "thailand-pay-later-final-limits-20-percent",

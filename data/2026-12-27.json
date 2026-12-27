@@ -1436,6 +1436,169 @@
           "url": "https://www.martinfowler.com/bliki/CircuitBreaker.html"
         }
       ]
+    },
+    {
+      "id": "indonesia-bank-consumer-credit-slows-4-pct",
+      "time": "13:47",
+      "kind": "story",
+      "section": "market",
+      "headline": "Indonesia: bank consumer lending slows to 4.4%",
+      "dek": "Vehicle loans at Indonesia's banks are down 9% in a year. But the newest loss of pace is in multipurpose loans, the cash loans that make up most consumer credit.",
+      "keyPoints": [
+        "Bank consumer credit in Indonesia grew 4.4% in the year to November 2026, against 4.73% a month earlier and 10.61% at the end of 2024.",
+        "Vehicle loans fell 9% to Rp124.9 trillion. Home loans rose 4.2% to Rp869.7 trillion.",
+        "Multipurpose loans grew 5.6%, down from 6.1% in October.",
+        "All bank lending grew 13.3%, led by companies at 20.8%.",
+        "BCA and BTN, two large lenders, gave no growth target for consumer credit in 2027."
+      ],
+      "body": [
+        "Indonesia's banks are lending freely, but not to households. Consumer credit grew 4.4% in the year to November 2026, Kontan, an Indonesian business daily, reported today from data by Bank Indonesia, the central bank. The month before it grew 4.73%. At the end of 2025 the rate was 6.58%, and at the end of 2024 it was 10.61%.",
+        "Vehicle loans were the weakest part, down 9% on the year to Rp124.9 trillion. Home loans grew 4.2% to Rp869.7 trillion. Multipurpose loans, general cash loans known locally as multiguna, grew 5.6%, down from 6.1% in October.",
+        "The central bank published its November money and credit report on 23 December. It counts slightly differently: other reports of it put consumption credit growth at 4.3%, down from 4.5%. The direction is the same.",
+        "Some big banks are already shrinking. At Bank Central Asia (BCA), a large private bank, consumer credit was down 2.2% on the year in September, to Rp218.7 trillion, and vehicle loans were down 20.6%. At Bank Mandiri, a large state-owned bank, vehicle loans fell 21.4%, though its consumer book still grew 3.37%, not counting payroll loans. Two other state-owned banks, BRI and BNI, each grew consumer credit by 9%.",
+        "BCA and Bank Tabungan Negara (BTN), the main home-loan bank, told Kontan they still see room to lend to consumers in 2027. Neither would give a target."
+      ],
+      "deeper": [
+        {
+          "title": "The bigger brake is cash loans",
+          "body": [
+            "Vehicle loans make the headline because they are falling. They are also small, and their fall has eased slightly: 9.0% in November against 9.4% in October, according to Efektif, an Indonesian finance site working from the central bank's data.",
+            "Multipurpose loans are far larger. They stood at Rp1,438.1 trillion in October, in Kontan's report of 27 November. That is more than ten times the vehicle book and well above home loans. Their growth has gone from 6.5% in September to about 6% in October to 5.6% in November.",
+            "So the change in November came from the cash and home loans, not from cars and motorcycles. The central bank said the same, according to Periskop, a business news site."
+          ]
+        },
+        {
+          "title": "Weak demand or wary banks?",
+          "body": [
+            "Probably both, and the data cannot separate them. OJK, the financial regulator, blamed demand in November. Its head of banking supervision, Dian Ediana Rae, pointed to purchasing power, income expectations and households being careful about new commitments.",
+            "Trioksa Siahaan of LPPI, an Indonesian banking training institute, saw supply at work too. He told Kontan that banks had become choosier, on top of weak purchasing power and higher rates. He thought slow growth could last into the first half of 2027.",
+            "The November figures do not yet include the latest rate rise. The central bank went to 6.25% on 16 December. If banks pass it on, instalments rise and some borrowers will qualify for less."
+          ]
+        },
+        {
+          "title": "Where the small loans went",
+          "body": [
+            "Bank pay-later credit was growing about five times as fast in October: up 24.92% to Rp32.13 trillion, as we reported on 9 December. That is a tiny sum beside Rp1,438 trillion of multipurpose loans, so it cannot by itself explain the slowdown.",
+            "It does change the mix. Longer, larger bank loans are slowing while small, short ones grow quickly. Today's reports do not say whether the same households are behind both. They give no bad-loan ratio for any type of consumer loan either, so whether the slowdown is protecting credit quality is not disclosed."
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "date": "Dec 2024",
+          "event": "Bank consumer credit is growing 10.61% a year."
+        },
+        {
+          "date": "Dec 2025",
+          "event": "Growth has slowed to 6.58%."
+        },
+        {
+          "date": "Oct 2026",
+          "event": "Growth is 4.73%. Vehicle loans are down 9.4%."
+        },
+        {
+          "date": "Nov 2026",
+          "event": "Growth is 4.4%. Vehicle loans are down 9.0%, and multipurpose loan growth slips to 5.6%."
+        },
+        {
+          "date": "16 Dec 2026",
+          "event": "Bank Indonesia raises its policy rate to 6.25%, the fifth rise of the year."
+        }
+      ],
+      "counter": "Slower may be safer. Trioksa Siahaan of LPPI warned that banks which loosen standards to chase growth could face more bad loans and higher provisions in 2027. OJK also says credit momentum overall is still good: banks' total bad-loan ratio was 2.07% in September.",
+      "watch": [
+        "OJK's next monthly press conference, expected in early January, for its own November figures on consumer credit.",
+        "Bank Indonesia's December credit data, due in January, the first to cover the 6.25% rate.",
+        "Full-year results from BCA and Mandiri, for vehicle lending and any 2027 consumer target."
+      ],
+      "ask": [
+        "How much of an originator's recent growth comes from borrowers whom banks have turned down?",
+        "Do our cash-flow cases assume borrowers can refinance with a bank, and what happens if fewer can?"
+      ],
+      "soWhat": "If banks are getting choosier, some borrowers will turn to pay-later and online lenders. That can lift an originator's volumes while weakening its new loans. For any Indonesian pool, compare the latest monthly vintages (loans grouped by the month they were made) with those from early 2026 on approval rate, income and early missed payments.",
+      "quips": [
+        "Bank lending is up 13% and households are up 4%. The economy is a group dinner where the companies ordered and everyone else is having water.",
+        "Asked for a 2027 target, two banks replied that they are optimistic. Optimistic is not usually a unit of measurement."
+      ],
+      "sources": [
+        {
+          "title": "Kredit Konsumer Kian Kehilangan Momentum, Kredit Kendaraan Paling Tertekan",
+          "publisher": "Kontan",
+          "url": "https://keuangan.kontan.co.id/news/kredit-konsumer-kian-kehilangan-momentum-kredit-kendaraan-paling-tertekan"
+        },
+        {
+          "title": "Kredit Konsumsi Tumbuh 4,3% pada November 2026, KPR dan Multiguna Melambat",
+          "publisher": "Periskop",
+          "url": "https://periskop.id/pembiayaan/20261224/kredit-konsumsi-tumbuh-43-pada-november-2026-kpr-dan-multiguna-melambat"
+        },
+        {
+          "title": "Kredit Multiguna Perbankan Melambat, Daya Beli dan Kenaikan Suku Bunga Jadi Tantangan",
+          "publisher": "Kontan",
+          "url": "https://keuangan.kontan.co.id/news/kredit-multiguna-perbankan-melambat-daya-beli-dan-kenaikan-suku-bunga-jadi-tantangan"
+        },
+        {
+          "title": "Uang Beredar RI Naik Rp33 Triliun Sebulan, Kok Pertumbuhan Kredit Konsumsi Malah Melambat?",
+          "publisher": "Efektif",
+          "url": "https://www.efektif.id/artikel/keuangan/uang-beredar-m2-november-2026-kredit-konsumsi-kpr-bi-rate/"
+        },
+        {
+          "title": "Kredit Bank Melaju 13,26%, Kredit Konsumsi Loyo! OJK Soroti Daya Beli Masyarakat",
+          "publisher": "Pasardana",
+          "url": "https://pasardana.id/news/2026/11/16/kredit-bank-melaju-13-26-kredit-konsumsi-loyo-ojk-soroti-daya-beli-masyarakat"
+        },
+        {
+          "title": "BI Mencatat Kredit Tumbuh 13,3% pada November 2026 ke Rp9.287,3 Triliun",
+          "publisher": "JournalArta",
+          "url": "https://journalarta.com/news/2026/12/24/bi-mencatat-kredit-tumbuh-133-pada-november-2026-ke-rp9-2873-triliun/"
+        },
+        {
+          "title": "Kredit Paylater Tembus Rp32,13 Triliun per Oktober 2026",
+          "publisher": "Bloomberg Technoz",
+          "url": "https://www.bloombergtechnoz.com/detail-news/130079/kredit-paylater-tembus-rp32-13-triliun-per-oktober-2026"
+        }
+      ],
+      "background": [
+        {
+          "name": "Multipurpose loans (multiguna)",
+          "about": "General cash loans from banks to individuals, not tied to buying a home or a vehicle. They are the largest part of Indonesian bank consumer credit, at Rp1,438.1 trillion in October 2026, and the bank product closest to the cash loans made by finance companies and online lenders.",
+          "source": {
+            "publisher": "Kontan",
+            "url": "https://keuangan.kontan.co.id/news/kredit-multiguna-perbankan-melambat-daya-beli-dan-kenaikan-suku-bunga-jadi-tantangan"
+          }
+        },
+        {
+          "name": "Bank Indonesia",
+          "about": "Indonesia's central bank. It sets the policy rate, 6.25% since 16 December 2026, manages the rupiah and publishes monthly money and credit data. Its rate feeds into what local lenders pay for funds and what foreign investors pay to hedge rupiah.",
+          "source": {
+            "publisher": "Kontan",
+            "url": "https://keuangan.kontan.co.id/news/kredit-konsumer-kian-kehilangan-momentum-kredit-kendaraan-paling-tertekan"
+          }
+        },
+        {
+          "name": "OJK",
+          "about": "Otoritas Jasa Keuangan, Indonesia's financial services regulator. It supervises banks, finance companies, online lenders and capital markets, so its rules reach nearly every originator of consumer loans in the country. Its monthly figures can differ slightly from the central bank's."
+        },
+        {
+          "name": "Bank Central Asia (BCA)",
+          "about": "A large privately owned Indonesian bank and a major consumer and vehicle lender. It had Rp1,063 trillion of loans in September 2026, up 12.6% in a year, so its shrinking consumer book stands out against strong growth elsewhere in the same bank.",
+          "source": {
+            "publisher": "Katadata",
+            "url": "https://katadata.co.id/finansial/bursa/6ae073b1622d7/laba-bbca-tumbuh-4-2-jadi-rp-45-2-triliun-kredit-tembus-rp-1063-triliun"
+          }
+        },
+        {
+          "name": "Bank Tabungan Negara (BTN)",
+          "about": "Indonesia's state-owned housing bank. By its own figures it had 39% of housing finance in June 2026 and 69% of subsidised home loans to September. It is now pushing into other consumer loans, which makes it a new competitor for cash-loan lenders.",
+          "source": {
+            "publisher": "Kontan",
+            "url": "https://keuangan.kontan.co.id/news/btn-salurkan-kpr-rp-552-triliun-kuasai-69-pasar-kpr-subsidi"
+          }
+        },
+        {
+          "name": "LPPI",
+          "about": "Lembaga Pengembangan Perbankan Indonesia, an institute that trains Indonesian bankers and comments on the industry. Its senior vice president, Trioksa Siahaan, is quoted here. His is an informed outside view, not a regulator's, and carries no official weight."
+        }
+      ]
     }
   ]
 }
