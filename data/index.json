@@ -23,7 +23,8 @@
         "when-a-tool-fails-mid-task",
         "circuit-breaker",
         "indonesia-bank-consumer-credit-slows-4-pct",
-        "hackers-sent-banks-fake-payment-orders"
+        "hackers-sent-banks-fake-payment-orders",
+        "singapore-says-ai-agents-drove-breaches"
       ],
       "kinds": [
         "market",
@@ -41,6 +42,7 @@
         "deepdive",
         "plain",
         "market",
+        "agents",
         "agents"
       ],
       "flair": [

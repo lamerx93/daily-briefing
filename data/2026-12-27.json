@@ -1739,6 +1739,154 @@
           "url": "https://www.group-ib.com/media-center/press-releases/ai-agent-financial-data-breach/"
         }
       ]
+    },
+    {
+      "id": "singapore-says-ai-agents-drove-breaches",
+      "time": "17:47",
+      "kind": "story",
+      "section": "agents",
+      "headline": "Singapore says AI agents drove data breaches",
+      "dek": "Police and the cyber agency say overseas criminals used AI attack toolkits in the recent run of breaches in Singapore, and that they have identified some of the people involved.",
+      "keyPoints": [
+        "Singapore's police and Cyber Security Agency said on 27 December that AI toolkits were used in the recent run of data breaches.",
+        "They named three examples, ARTEX, CyberStrikeAI and Cairn, and said ARTEX in particular was used in these attacks.",
+        "They blame criminals based overseas, have identified some individuals and have asked foreign police for help. No names or arrests were announced.",
+        "Companies are told to patch as soon as possible, not at the next routine cycle, and to restrict or switch off what they cannot patch.",
+        "The authorities did not say which breach involved which tool, or how many breaches they mean."
+      ],
+      "body": [
+        "Singapore has officially tied its recent run of data breaches to AI attack agents. The police and the Cyber Security Agency of Singapore (CSA), the national cyber security authority, said so in a joint statement on Sunday 27 December. We read it through AsiaOne and Malay Mail, two news sites, because we could not find the original text online.",
+        "The statement says criminals based overseas used what it calls agentic offensive frameworks. These are software kits that connect an AI model to hacking tools. It names three as examples: ARTEX, CyberStrikeAI and Cairn. ARTEX in particular was used to exploit security weaknesses in these attacks.",
+        "Investigators have established the identity of some individuals linked to specific attacks. The police have asked foreign law enforcement for help. They gave no names, nationalities or arrests, and said they could not disclose more while the investigation continues.",
+        "The news reports place the statement beside several recent cases. The largest is at NHG Health, a public healthcare group, where personal information of about 1.1 million people was accessed. Others that reported breaches in the past month include MoneyMax, a listed pawnbroker and secured lender; Aspial Lifestyle, a jewellery and pawnbroking group; and Koufu, a food-court operator."
+      ],
+      "deeper": [
+        {
+          "title": "What the toolkits do",
+          "body": [
+            "The statement describes ordinary break-in steps, done by software. The kits look for default or stolen passwords, scan for systems exposed to the internet, and exploit known flaws and poor set-up.",
+            "Two things change. The steps are automated, so one criminal can work on many organisations at the same time. And the kits review earlier attempts and adjust the next one. A small firm that was once not worth an attacker's afternoon now costs very little to try."
+          ]
+        },
+        {
+          "title": "Lenders are on the list",
+          "body": [
+            "MoneyMax told the Singapore Exchange on 18 December that someone had gained unauthorised access to some of its servers. It isolated them and called in forensic specialists. It did not yet know whether personal data was reached, and reported no material effect on its business.",
+            "Finance firms appear elsewhere in the December cases. A tracker kept by CyberG7, a Singapore security firm, lists UOB Kay Hian, a stockbroker, at about 95,000 people, and Azalea Investment Management, which sells bonds backed by private equity funds, at about 87,000 investors and bondholders.",
+            "That last case matters for anyone who issues notes. The investor register is personal data too. The authorities have not said that AI was used at any of these firms by name."
+          ]
+        },
+        {
+          "title": "Why routine patching is too slow",
+          "body": [
+            "The most practical line in the advice concerns timing. Many firms install security fixes in a fixed monthly or quarterly window. The authorities now say to patch as soon as possible instead of waiting for that cycle.",
+            "If a system cannot be patched at once, they list three fallbacks: restrict who can reach it, disable the affected service if it is not critical, or take it offline until it is fixed. Someone has to be allowed to make that call at a weekend. The rest is familiar: multi-factor login, no internet access for systems that do not need it, and offline backups of critical data."
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1 Dec 2026",
+          "event": "Azalea's breach becomes public, the first of more than 20 Singapore cases CyberG7 lists for December."
+        },
+        {
+          "date": "10 Dec 2026",
+          "event": "Changi Airport Group discloses a breach affecting about 1.7 million people."
+        },
+        {
+          "date": "18 Dec 2026",
+          "event": "MoneyMax reports unauthorised access to some of its servers."
+        },
+        {
+          "date": "23 Dec 2026",
+          "event": "CSA announces a heightened national cyber threat alert level, according to MLQ, an AI news site."
+        },
+        {
+          "date": "24 Dec 2026",
+          "event": "The NHG Health breach, about 1.1 million people, becomes public."
+        },
+        {
+          "date": "27 Dec 2026",
+          "event": "Police and CSA link the recent breaches to AI attack toolkits."
+        }
+      ],
+      "counter": "The statement names a class of tool, not a cause for each case. Not every recent breach fits. Koufu's data came from a backup held by a former supplier, and dates from an approach in May. Blaming AI can also distract from the weaknesses it exploited, which better routine security would have closed.",
+      "watch": [
+        "The full joint statement, and any technical notice from CSA listing signs of ARTEX to look for.",
+        "MoneyMax's next stock exchange filing, on whether customers' personal data was reached.",
+        "Arrests or charges abroad, which would show how the toolkits were really used."
+      ],
+      "ask": [
+        "To IT: how many days pass between a critical fix being released and it running on our internet-facing systems?",
+        "Who may take a system offline on a Sunday if it cannot be patched?",
+        "To each supplier: do you still hold any backup of our data, and from when?"
+      ],
+      "soWhat": "Expect this statement in client and auditor questions in January. Prepare three answers now: your actual time to patch, the list of systems reachable from the internet, and which former suppliers still hold borrower or investor data. In requirements, replace 'patched in the regular cycle' with a number of days and a named person who can switch a system off.",
+      "background": [
+        {
+          "name": "Cyber Security Agency of Singapore (CSA)",
+          "about": "The government agency responsible for national cyber security. It issues the alerts and advice that Singapore companies, auditors and insurers tend to treat as the benchmark. Financial firms also answer to the Monetary Authority of Singapore, the financial regulator, so CSA's advice comes on top of its rules."
+        },
+        {
+          "name": "ARTEX",
+          "about": "A toolkit in which AI agents carry out the steps of a break-in. It was published in 2026 for authorised security testing and has since been widely misused. CrowdStrike, a large US security company, links it to a campaign against about 290 organisations, and it appears in several investigations this month.",
+          "source": {
+            "publisher": "CrowdStrike",
+            "url": "https://www.crowdstrike.com/en-us/blog/new-details-vapor-panda-global-artex-campaign/"
+          }
+        },
+        {
+          "name": "CyberStrikeAI and Cairn",
+          "about": "Two more kits that set AI agents to work on break-ins. Microsoft recently described CyberStrikeAI aimed at 25 financial web addresses, without finding a breach there. Perplexity, an AI search company, says an agent running on Cairn probed it for two weeks and was blocked. Both matter as signs that finance and technology firms are targets.",
+          "source": {
+            "publisher": "Sulat",
+            "url": "https://news.sulat.com/2026/12/24/attacker-ai-agent-chats/"
+          }
+        },
+        {
+          "name": "MoneyMax Financial Services",
+          "about": "A pawnbroker, secured lender and luxury goods retailer based in Singapore and listed on its stock exchange. It matters here as a consumer lender: such firms hold identity documents and loan records. The report we read gives no figure for its size or for the people affected.",
+          "source": {
+            "publisher": "AsiaOne",
+            "url": "https://www.asiaone.com/singapore/moneymax-cybersecurity-incident"
+          }
+        },
+        {
+          "name": "NHG Health",
+          "about": "One of Singapore's public healthcare groups. The breach, of about 1.1 million people's personal information, was in a customer management system and not in medical records, according to CyberG7. It is the second largest December case in that firm's list, after Changi Airport Group.",
+          "source": {
+            "publisher": "CyberG7",
+            "url": "https://www.cyberg7.com.sg/blog/singapore-data-breaches"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "AI tools used in recent data breaches; police identify linked suspects",
+          "publisher": "AsiaOne",
+          "url": "https://www.asiaone.com/singapore/csa-police-ai-data-breaches"
+        },
+        {
+          "title": "AI tools used in recent Singapore data breaches; police identify linked suspects",
+          "publisher": "Malay Mail",
+          "url": "https://www.malaymail.com/news/singapore/2026/12/27/ai-tools-used-in-recent-singapore-data-breaches-police-identify-linked-suspects/248657"
+        },
+        {
+          "title": "MoneyMax reports cybersecurity incident involving unauthorised access of servers",
+          "publisher": "AsiaOne",
+          "url": "https://www.asiaone.com/singapore/moneymax-cybersecurity-incident"
+        },
+        {
+          "title": "Singapore data breaches 2026: every case and how it happened",
+          "publisher": "CyberG7",
+          "url": "https://www.cyberg7.com.sg/blog/singapore-data-breaches"
+        },
+        {
+          "title": "Singapore says overseas hackers used ARTEX AI agents in recent breaches",
+          "publisher": "MLQ",
+          "url": "https://mlq.ai/news/singapore-says-overseas-hackers-used-artex-ai-agents-in-recent-breaches/"
+        }
+      ]
     }
   ]
 }
