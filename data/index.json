@@ -1,6 +1,50 @@
 {
   "days": [
     {
+      "date": "2026-12-28",
+      "poster": [
+        "One loan,",
+        "six lenders"
+      ],
+      "headline": "South Korea: one loan pledged to six lenders",
+      "ids": [
+        "south-korea-one-loan-pledged-to-six-lenders",
+        "deepmind-multiverse-agents-guess-not-ask",
+        "autohoney-narrow-tasks-cut-agent-sabotage",
+        "audit-starvation-sample-every-violation-type",
+        "try-without-memory-first",
+        "one-line-gets-the-bad-news",
+        "happen-ai-26-percent-more-loans",
+        "lloyds-fraud-agents-10600-cases",
+        "malaysia-flat-rate-personal-loans-end-1-january",
+        "india-digital-lenders-bigger-loans-39-percent",
+        "indonesia-finance-firms-bond-wall-2027",
+        "getting-an-agent-to-ask-first",
+        "double-pledge"
+      ],
+      "kinds": [
+        "market",
+        "agents",
+        "agents",
+        "techniques",
+        "techniques",
+        "techniques",
+        "field",
+        "field",
+        "market",
+        "market",
+        "market",
+        "deepdive",
+        "plain"
+      ],
+      "flair": [
+        "south-korea-one-loan-pledged-to-six-lenders",
+        "deepmind-multiverse-agents-guess-not-ask",
+        "happen-ai-26-percent-more-loans",
+        "malaysia-flat-rate-personal-loans-end-1-january"
+      ]
+    },
+    {
       "date": "2026-12-27",
       "poster": [
         "Pay later",
