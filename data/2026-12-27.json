@@ -1599,6 +1599,146 @@
           "about": "Lembaga Pengembangan Perbankan Indonesia, an institute that trains Indonesian bankers and comments on the industry. Its senior vice president, Trioksa Siahaan, is quoted here. His is an informed outside view, not a regulator's, and carries no official weight."
         }
       ]
+    },
+    {
+      "id": "hackers-sent-banks-fake-payment-orders",
+      "time": "15:49",
+      "kind": "story",
+      "section": "agents",
+      "headline": "Hackers made firms' own software pay them",
+      "dek": "No bank was reported broken into. Attackers using AI tools changed code in companies' finance software in China, and it sent the banks transfer orders nobody had approved.",
+      "flair": {
+        "kind": "act",
+        "why": "Check which bank payments can leave your systems without a person approving them"
+      },
+      "keyPoints": [
+        "Caixin, a Chinese financial news outlet, reports that attackers using AI tools hit accounts at more than 50 payment firms in China.",
+        "They entered companies' finance and office software, changed the code and sent unauthorised transfer orders straight to banks.",
+        "Some company accounts lost several million yuan. No total has been published, and no victim is named.",
+        "Kingdee, a big Chinese finance-software maker, told customers to suspend direct bank payments until they add extra checks, Bloomberg reports.",
+        "The reports do not say what the AI did. That part rests on unnamed industry sources."
+      ],
+      "body": [
+        "Attackers using AI tools have hit settlement accounts at more than 50 payment firms in China, the financial news outlet Caixin reported on 26 December. The latest wave came on the night of 24 December. Some company accounts lost several million yuan each. Caixin relies on unnamed people in the payments industry, and gives no total.",
+        "The target was a link called a bank-enterprise direct connection. It joins a company's own software to its bank, so payments can go out without anyone logging in to online banking.",
+        "The attackers got in through weaknesses in two kinds of company software: ERP, the system that runs a firm's accounts and payments, and office automation, which handles documents and approvals. They then altered the code and sent transfer orders to the banks.",
+        "Most of the affected firms used ERP software from Kingdee or Yonyou, two of China's main suppliers, according to Bloomberg's account of the Caixin report. Both sent urgent warnings to customers on 25 December. Kingdee advised them to suspend direct bank payments until they had added verification steps.",
+        "Bloomberg also says banks reportedly received a risk alert from the People's Bank of China, the central bank, and told business customers to add review steps for online transfers. We found no published text of that alert."
+      ],
+      "deeper": [
+        {
+          "title": "Why the bank said yes",
+          "body": [
+            "A direct connection moves the approval. In online banking, a person logs in and confirms. With a direct link, the bank receives an order from the company's system and treats the system as the customer. The checking is meant to have happened earlier, inside the company.",
+            "Changing the code attacks that assumption. If the software that records the approval is also the software that sends the payment, whoever controls it controls both. A two-person rule that exists only as a screen in that system can be stepped around.",
+            "This is our reading of the reported method. The published accounts do not say which checks were in place at the firms that lost money, or which weakness let the attackers in."
+          ]
+        },
+        {
+          "title": "The supplier behind the supplier",
+          "body": [
+            "One company that lost money did not get its bank link from its bank, or directly from a licensed payment firm. Two insiders told Caixin that it came from an agent of a payment firm in Shanghai. In China such agents are known as fourth-party institutions.",
+            "A person at UnionPay, the national card network, confirmed to Caixin that a fourth-party interface had been breached. The same person said payment firms must meet the same security level as banks, but could not say the same with confidence about the fourth parties.",
+            "That is the gap to look for in any chain of collections or payment partners. The licensed firm is supervised. The small company that built its connection may not be, and may not appear in the contract at all."
+          ]
+        },
+        {
+          "title": "Checks that sit outside the system",
+          "body": [
+            "The advice reported so far is simple: add a second approval, limit who can be paid and cap the amount. Each works only if it is enforced somewhere the attacker has not reached.",
+            "For a lender or servicer, that points to the bank's side of the link. Ask the bank to hold the list of permitted payees and the daily limit, and to refuse anything outside them. A new payee should need a second person, on a separate device.",
+            "Then compare. Match what the bank actually paid against what was approved, from two separate records, during the day and not at month-end. In a securitisation the payees are few and known in advance, such as the trustee, the hedge bank and the investors' paying agent, so a short list is practical."
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "date": "10 Dec 2026",
+          "event": "Group-IB, a Singapore security company, counts 54 financial organisations reached by AI-driven intrusions since August."
+        },
+        {
+          "date": "24 Dec 2026",
+          "event": "The latest wave of transfers hits accounts in China overnight."
+        },
+        {
+          "date": "25 Dec 2026",
+          "event": "Kingdee and Yonyou send urgent warnings to their customers."
+        },
+        {
+          "date": "26 Dec 2026",
+          "event": "Caixin publishes its report, citing industry insiders."
+        }
+      ],
+      "counter": "The AI part is unproven. A review by explainX, an AI news and training site, marks it as unverified, because no report says which tools were used or what they did. The method described, entering through weak software and changing code, does not need AI. The count of 50 firms also comes from unnamed sources.",
+      "ask": [
+        "Which of our bank payments leave a system without a person confirming them at the bank?",
+        "Does the bank itself hold our list of permitted payees and our daily limit, or does only our software?",
+        "Who built each connection between our partners and their banks, and who checks that company's security?",
+        "If someone changed the payment code tonight, what would tell us before the money left?"
+      ],
+      "watch": [
+        "A public statement from the People's Bank of China or the payments industry body confirming the number of firms and the losses.",
+        "A security notice from Kingdee or Yonyou naming the weakness and the affected versions.",
+        "Whether regulators elsewhere in Asia ask banks to review system-to-system payment links."
+      ],
+      "soWhat": "Ask for a list of every payment that goes from a system to a bank with no person confirming it on the bank's side. For each, get the payee list and limit set at the bank. In your requirements, state that the system that prepares a payment must not be the only record of who approved it, and that any change to payment code stops payments until it is reviewed.",
+      "background": [
+        {
+          "name": "Caixin",
+          "about": "A Beijing-based financial news group known for its own investigations into Chinese banks and companies. Other outlets, Bloomberg included, are repeating its report here, so they do not count as separate confirmation. We read the text on Caixin's official Weibo account, not the version on its website."
+        },
+        {
+          "name": "Bank-enterprise direct connection",
+          "about": "A link that lets a company's finance software send payments to its bank and receive balances back, with no one logging in. Elsewhere it is often called host-to-host or a corporate banking API. Lenders and servicers use such links to pay out loans and collect repayments in volume, so its controls matter as much as the bank's own."
+        },
+        {
+          "name": "Kingdee",
+          "about": "A Shenzhen company that makes finance and business-management software. It reports revenue of RMB 3.6 billion for the first half of 2026 and says it has served more than 7.4 million enterprises and government bodies over 30 years. A weakness in how such software is set up can therefore reach many firms at once.",
+          "source": {
+            "publisher": "Kingdee",
+            "url": "https://investor.kingdee.com/static/temp/KingdeeInternationalAnnounces2026_1786444287826.pdf"
+          }
+        },
+        {
+          "name": "Yonyou",
+          "about": "A large Chinese maker of business-management software and a main rival to Kingdee. Bloomberg's account says most of the affected firms used one of the two. That does not show that either product was at fault: an old version or a poor set-up could be the cause, and no weakness has been named."
+        },
+        {
+          "name": "ERP software",
+          "about": "Enterprise resource planning: the central system in which a company keeps its accounts, suppliers and payments. It matters here because it often both records the approval and sends the money. A loan servicing or cashflow platform that instructs a bank plays the same role and carries the same risk."
+        },
+        {
+          "name": "UnionPay",
+          "about": "China's national bank card network, the country's counterpart to Visa or Mastercard. An insider there told Caixin that direct bank links do not pass through its network, so its own fraud checks would not have seen these transfers. They run between the company and its bank."
+        }
+      ],
+      "sources": [
+        {
+          "title": "AI hackers breach bank-enterprise direct links (in Chinese)",
+          "publisher": "Caixin via Sina",
+          "url": "https://3g.sina.com.cn/news/detail/5380483986752176.html"
+        },
+        {
+          "title": "China Payment Accounts Hit in Christmas Eve Cyberattacks: Caixin (in Chinese)",
+          "publisher": "Bloomberg via Yahoo Finance",
+          "url": "https://hk.finance.yahoo.com/news/%E8%B2%A1%E6%96%B0-%E9%A7%AD%E5%AE%A2%E5%80%9F%E5%8A%A9ai%E6%94%BB%E6%93%8A%E4%B8%AD%E5%9C%8B%E5%A4%9A%E5%AE%B6%E9%8A%80%E4%BC%81%E7%9B%B4%E8%81%AF%E6%94%AF%E4%BB%98%E8%B3%AC%E6%88%B6-033311990.html"
+        },
+        {
+          "title": "AI Attack on 50+ Chinese Payment Firms: Claimed vs Verified",
+          "publisher": "explainX",
+          "url": "https://explainx.ai/blog/ai-assisted-attack-50-chinese-payment-firms-caixin-settlement-accounts-claimed-vs-verified-december-2026"
+        },
+        {
+          "title": "Caixin Reports AI-Assisted Attacks on Bank Links of 50+ Chinese Payment Firms",
+          "publisher": "BreachNews",
+          "url": "https://breachnews.com/cyber-attacks/caixin-ai-assisted-attacks-chinese-payment-firms-bank-links/"
+        },
+        {
+          "title": "Group-IB recovers logs of an AI agent that spent 54 hours inside a financial company",
+          "publisher": "Group-IB",
+          "url": "https://www.group-ib.com/media-center/press-releases/ai-agent-financial-data-breach/"
+        }
+      ]
     }
   ]
 }

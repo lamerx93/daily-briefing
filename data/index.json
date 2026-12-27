@@ -22,7 +22,8 @@
         "india-non-bank-complaints-and-licences",
         "when-a-tool-fails-mid-task",
         "circuit-breaker",
-        "indonesia-bank-consumer-credit-slows-4-pct"
+        "indonesia-bank-consumer-credit-slows-4-pct",
+        "hackers-sent-banks-fake-payment-orders"
       ],
       "kinds": [
         "market",
@@ -39,12 +40,14 @@
         "market",
         "deepdive",
         "plain",
-        "market"
+        "market",
+        "agents"
       ],
       "flair": [
         "thailand-pay-later-final-limits-20-percent",
         "lenders-want-ai-chip-loans-repaid-in-three-years",
-        "papercut-print-servers-fix-29-december"
+        "papercut-print-servers-fix-29-december",
+        "hackers-sent-banks-fake-payment-orders"
       ]
     },
     {
