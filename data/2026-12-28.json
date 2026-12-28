@@ -1949,6 +1949,277 @@
           "about": "India's finance minister, who answers to parliament for financial policy. Her replies there are formal government statements, which gives these figures weight. The central bank, which she does not run, takes the action against individual lenders."
         }
       ]
+    },
+    {
+      "id": "indonesia-exporters-swap-all-dollars",
+      "time": "17:43",
+      "kind": "story",
+      "section": "market",
+      "headline": "Indonesia: exporters may swap all their dollars",
+      "dek": "Indonesia made exporters bring their dollars home, then stopped them turning more than half into rupiah. That limit is gone. The rupiah still fell to 18,457 on Monday.",
+      "keyPoints": [
+        "Exporters of natural resources may now convert up to 100% of the dollars in their special accounts into rupiah. The limit was 50%.",
+        "The rule was signed on 30 November and applies from 1 December, but was reported only this weekend.",
+        "Converting is optional, and must go through a state-owned bank.",
+        "The rupiah closed at 18,457 to the dollar on Monday, down 37 points."
+      ],
+      "body": [
+        "Indonesia has lifted a limit that held back the supply of dollars to its own currency market. Companies that export natural resources, such as minerals and palm oil, may now convert everything in their special export accounts into rupiah. Until now they could convert half.",
+        "The change is in Government Regulation 44 of 2026. It was signed on 30 November and took effect on 1 December. The Indonesian press reported the text on Sunday and Monday, 27 and 28 December.",
+        "Airlangga Hartarto, the coordinating minister for the economy, said on Monday that he hoped it would strengthen the rupiah in the medium term. He said the change followed a three-month review. The government gave no estimate of how many dollars it expects.",
+        "The market did not celebrate. The rupiah closed at 18,457 to the dollar on Monday, 0.2% weaker, according to IDN Times, an Indonesian news site quoting Bloomberg. An analyst it quoted blamed tension between the US and Iran, and worry about Indonesian government borrowing."
+      ],
+      "deeper": [
+        {
+          "title": "How the export-dollar rule works",
+          "body": [
+            "Exporters outside oil and gas must bring all their natural-resource earnings home. They keep the money in a special account at a state-owned bank for at least 12 months. Oil and gas exporters must keep at least 30% there for three months. Some mining exporters can use a lighter version under trade agreements.",
+            "The new rule leaves those holding periods alone. It changes what a company may do with the money meanwhile. Whatever is not converted can pay taxes, foreign-currency dividends, suppliers and certain foreign-currency loans, with proof.",
+            "Exporters who were punished for breaking the old 50% limit have that penalty cancelled."
+          ]
+        },
+        {
+          "title": "What happened under the old limit",
+          "body": [
+            "The government announced the 50% limit on 31 May, saying it would help manage export earnings well. It meant that dollars came home but could not all be sold for rupiah.",
+            "Central bank data reported by the daily Kontan shows less selling. From June to August, the amount of these earnings converted to rupiah fell 37.4% from a year earlier. The amount kept in foreign currency rose 273.1%, from a small base. The report does not prove the limit was the cause. We leave out the dollar amounts, because the totals printed look too small for a national figure."
+          ]
+        },
+        {
+          "title": "The next step is a way back to dollars",
+          "body": [
+            "Exporters hesitate to sell dollars if they may struggle to buy them back. So Bank Indonesia, the central bank, plans to let some exporters who have sold dollars buy some back without showing paperwork for an underlying deal. The rules are due in February 2027, Kontan reports.",
+            "This could undo part of the gain. Yusuf Rendy Manilet, an economist at the research group CORE Indonesia, gives an example. A company sells $4 million. If it can buy back at most half, $2 million of new supply stays in the market. If it can buy back everything, the help may be only temporary."
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1 Jun 2026",
+          "event": "Exporters must place earnings at state-owned banks, with conversion to rupiah limited to 50%."
+        },
+        {
+          "date": "6 Nov 2026",
+          "event": "Airlangga Hartarto says the limit will rise to 100%."
+        },
+        {
+          "date": "1 Dec 2026",
+          "event": "Regulation 44 takes effect, a day after it was signed."
+        },
+        {
+          "date": "27 Dec 2026",
+          "event": "Indonesian media report the published text."
+        }
+      ],
+      "counter": "Being allowed to sell dollars is not a reason to sell them. An exporter who expects the rupiah to keep falling can still hold on. The rule had already been in force for four weeks by Monday, and the currency still ended the day weaker.",
+      "watch": [
+        "Early January: Indonesia's foreign reserves for the end of December.",
+        "February 2027: the central bank's buy-back rules, and above all the limit on how much can be bought back."
+      ],
+      "ask": [
+        "To your hedging bank: have you seen more exporter dollar sales in December, and has it changed your price for rupiah hedges?",
+        "To your hedging bank: what buy-back limit would make you change your 2027 view of the rupiah?"
+      ],
+      "soWhat": "Do not change a hedge because of this rule alone. It could add dollar supply, which would help anyone turning rupiah loan repayments into dollars or euros, but nobody has put a figure on it. Put the February buy-back limit in your calendar. It will decide how much of the new supply stays.",
+      "background": [
+        {
+          "name": "Export-dollar rule (DHE SDA)",
+          "about": "Indonesia's requirement that exporters of natural resources bring their foreign-currency earnings home and keep them there for a time. It exists to give local banks and the central bank more dollars. It matters to anyone hedging rupiah loans, because dollar supply affects both the exchange rate and the cost of protection.",
+          "source": {
+            "publisher": "Ministry of Finance",
+            "url": "https://fiskal.kemenkeu.go.id/publikasi/siaran-pers-detil/632"
+          }
+        },
+        {
+          "name": "Bank Indonesia",
+          "about": "Indonesia's central bank. It sets the policy rate, manages the rupiah and oversees whether exporters follow these rules. Its senior deputy governor said in November that it was too early to judge the effect of the export-dollar rules on reserves.",
+          "source": {
+            "publisher": "Kontan",
+            "url": "https://nasional.kontan.co.id/news/bi-beberkan-dampak-aturan-baru-dhe-sda-terhadap-cadangan-devisa"
+          }
+        },
+        {
+          "name": "Airlangga Hartarto",
+          "about": "Indonesia's coordinating minister for the economy, whose office brings the economic ministries together. He announced the plan in November and defended it on Monday. His comments show what the government intends, and they are not a forecast."
+        },
+        {
+          "name": "CORE Indonesia",
+          "about": "The Center of Reform on Economics, a Jakarta research group often quoted by the Indonesian business press. Its economist Yusuf Rendy Manilet is one of the people arguing for a limit on dollar buy-backs. It has no role in writing the rules."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Rule issued: limit on converting export dollars raised to 100% (in Indonesian)",
+          "publisher": "DDTC News",
+          "url": "https://news.ddtc.co.id/berita/nasional/1825195/aturan-terbit-batas-konversi-dhe-sda-ke-rupiah-dilonggarkan-jadi-100"
+        },
+        {
+          "title": "New export-dollar rule issued, government confident on rupiah (in Indonesian)",
+          "publisher": "CNBC Indonesia",
+          "url": "https://www.cnbcindonesia.com/news/20261228150425-4-797772/aturan-baru-dhe-sda-terbit-pemerintah-pede-rupiah-bakal-perkasa"
+        },
+        {
+          "title": "Economist proposes 50% limit on exporters' dollar buy-backs (in Indonesian)",
+          "publisher": "Kontan",
+          "url": "https://nasional.kontan.co.id/news/ekonom-usul-bi-batasi-pembelian-kembali-valas-eksportir-maksimal-50"
+        },
+        {
+          "title": "Central bank prepares easier dollar purchases for exporters (in Indonesian)",
+          "publisher": "Kontan",
+          "url": "https://nasional.kontan.co.id/news/bi-siapkan-kemudahan-beli-valas-tanpa-underlying-ekonom-perlu-dibedakan-per-sektor"
+        },
+        {
+          "title": "Central bank on the export-dollar rule and reserves (in Indonesian)",
+          "publisher": "Kontan",
+          "url": "https://nasional.kontan.co.id/news/bi-beberkan-dampak-aturan-baru-dhe-sda-terhadap-cadangan-devisa"
+        },
+        {
+          "title": "New export-dollar policy and tax incentives, 31 May 2026 (in Indonesian)",
+          "publisher": "Ministry of Finance",
+          "url": "https://fiskal.kemenkeu.go.id/publikasi/siaran-pers-detil/632"
+        },
+        {
+          "title": "Rupiah falls to 18,457 on last Monday of 2026 (in Indonesian)",
+          "publisher": "IDN Times",
+          "url": "https://www.idntimes.com/business/economy/senin-terakhir-di-2026-rupiah-babak-belur-ke-rp18-457-00-3m8tp-p0q870"
+        }
+      ],
+      "quips": [
+        "The rule took effect on 1 December and made the news on the 27th. Every compliance team has a shared drive that works exactly like this."
+      ]
+    },
+    {
+      "id": "china-draft-ai-law-first-reading",
+      "time": "17:43",
+      "kind": "story",
+      "section": "agents",
+      "headline": "China's draft AI law goes to its lawmakers",
+      "dek": "China's first single law for AI has 81 articles and a special category called 'critical AI'. What counts as critical has not been made public.",
+      "keyPoints": [
+        "China's top lawmaking body began its first review of a draft AI law on Monday 28 December.",
+        "The draft has six chapters and 81 articles, and sorts AI into levels with different rules.",
+        "It sets special rules for 'critical AI', and makes firms legally liable if they fail in their safety duties.",
+        "The definition of critical AI, the penalties and the start date have not been reported."
+      ],
+      "body": [
+        "China has taken the first formal step towards one national law for artificial intelligence. A draft went to the Standing Committee of the National People's Congress on Monday 28 December. That is the group of senior lawmakers who pass most of China's laws between the yearly full sessions of parliament. Their meeting runs until Thursday.",
+        "China already has separate rules for parts of AI, such as public chatbots and the labelling of AI-made content. This would be the first law to cover the whole field. It has six chapters and 81 articles.",
+        "According to state media summaries, the draft sorts AI into types and levels, with different rules for each. It adds special provisions for what it calls critical AI. Safety duties would run through the whole life of a system, from building it to using it.",
+        "Firms would face legal liability if they ignore those duties, or if they cause safety risks or serious harm. The draft also sets up a national body to coordinate AI policy, and supports the use of AI across industry."
+      ],
+      "deeper": [
+        {
+          "title": "What has not been said",
+          "body": [
+            "We found summaries of the draft, but not the text. Startup Fortune, a technology news site, says the full text was not public at this first reading.",
+            "So the questions that matter to a user of AI are open. What makes a system critical? What must each level do? How is blame split between the company that builds a model and the company that uses it? How large are the penalties? Do the rules reach foreign suppliers? None of the reports we read answers these."
+          ]
+        },
+        {
+          "title": "How it compares with Europe",
+          "body": [
+            "Sorting AI by risk will sound familiar. The European Union's AI Act does the same, and puts its heaviest duties on uses it calls high-risk. Those duties have been delayed to December 2027 and August 2028, according to Startup Fortune.",
+            "The US has no national AI law of this kind. If China passes its draft, both China and the EU would sort AI systems by law. The levels need not match, so one system could be high-risk in one place and ordinary in another."
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2023",
+          "event": "China issues interim rules for generative AI, the kind that writes text and makes images."
+        },
+        {
+          "date": "2025",
+          "event": "Rules on labelling AI-made content follow."
+        },
+        {
+          "date": "May 2026",
+          "event": "The government's yearly law-making plan calls for faster work on one broad AI law."
+        },
+        {
+          "date": "21 Dec 2026",
+          "event": "Senior lawmakers agree to put the draft on this week's agenda."
+        },
+        {
+          "date": "28 Dec 2026",
+          "event": "The draft gets its first reading."
+        }
+      ],
+      "counter": "A first reading is not a law. Chinese bills usually go through three readings, and the text can change each time. Shen Weixing, a law professor at Tsinghua University in Beijing, has written that scholars still disagree over whether China needs such a law, when, and in what form.",
+      "watch": [
+        "Thursday 31 December: the lawmakers' meeting ends.",
+        "Whether the full text is then released for public comment, which is the usual practice."
+      ],
+      "ask": [
+        "To a supplier using a Chinese AI model: who will tell us if that model is classed as critical, and what would change for us?",
+        "To your own team: does our list of AI systems record a risk level and the reason for it?"
+      ],
+      "soWhat": "There is nothing to comply with yet. The useful part is the shape: levels of risk, duties across a system's life, and liability for neglecting them. In your requirements, give each AI system a risk level, a named owner and a record of safety checks. That prepares you for several countries' rules at once.",
+      "background": [
+        {
+          "name": "NPC Standing Committee",
+          "about": "The Standing Committee of the National People's Congress, China's parliament. It meets through the year and passes most national laws. This draft came from the State Council, the government's cabinet, which gives it weight. The first review still does not make it law.",
+          "source": {
+            "publisher": "TNGlobal",
+            "url": "https://technode.global/2026/12/28/china-draft-ai-law-first-review/"
+          }
+        },
+        {
+          "name": "Critical AI",
+          "about": "A category in the draft that would get its own special rules. The public summaries do not define it. That matters to any lender or supplier using a Chinese model, because nobody can yet tell from the published material which models or uses would fall inside."
+        },
+        {
+          "name": "EU AI Act",
+          "about": "The European Union's law on AI, in force since 2024. It sorts uses of AI by risk and puts the strictest duties on the high-risk group. It is the obvious comparison for any new AI law, and it matters to firms with European investors.",
+          "source": {
+            "publisher": "Startup Fortune",
+            "url": "https://startupfortune.com/chinas-draft-ai-law-reaches-top-lawmakers-with-special-rules-for-critical-ai/"
+          }
+        },
+        {
+          "name": "Shen Weixing",
+          "about": "A professor at Tsinghua University's law school in Beijing who writes on how China should make AI law. He has argued for moving away from a focus on controlling risk alone. He is an academic voice in the debate and does not speak for the government.",
+          "source": {
+            "publisher": "Jiemian News",
+            "url": "https://finance.sina.com.cn/jjxw/2026-12-28/doc-inkfrzym5248536.shtml"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "China submits draft AI law for first review",
+          "publisher": "TNGlobal",
+          "url": "https://technode.global/2026/12/28/china-draft-ai-law-first-review/"
+        },
+        {
+          "title": "AI law draft submitted for first review (Xinhua, in Chinese)",
+          "publisher": "Guangming Online",
+          "url": "https://legal.gmw.cn/2026-12/28/content_39178387.htm"
+        },
+        {
+          "title": "Draft AI law: six chapters, 81 articles (CCTV, in Chinese)",
+          "publisher": "Sina Tech",
+          "url": "https://finance.sina.com.cn/tech/roll/2026-12-28/doc-inkfrzyp0302874.shtml"
+        },
+        {
+          "title": "Building a safety system: China's draft AI law (in Chinese)",
+          "publisher": "Jiemian News",
+          "url": "https://finance.sina.com.cn/jjxw/2026-12-28/doc-inkfrzym5248536.shtml"
+        },
+        {
+          "title": "China's draft AI law reaches top lawmakers",
+          "publisher": "Startup Fortune",
+          "url": "https://startupfortune.com/chinas-draft-ai-law-reaches-top-lawmakers-with-special-rules-for-critical-ai/"
+        },
+        {
+          "title": "China sends draft AI law to legislature for first review",
+          "publisher": "AI.info",
+          "url": "https://ai.info/news/china-draft-ai-law-first-legislative-review"
+        }
+      ],
+      "quips": [
+        "The law has a special category for critical AI and has not said what is in it. Every vendor's sales team has already decided it is them."
+      ]
     }
   ]
 }
