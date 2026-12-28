@@ -1437,6 +1437,137 @@
           "about": "Two generations of AI chips from Nvidia, the US company whose chips run most large AI systems. Blackwell is the more advanced and falls in the law's restricted group. The H200 is older and falls in a looser one. The AI tools a finance firm rents often run on chips like these."
         }
       ]
+    },
+    {
+      "id": "south-korea-firm-answers-for-its-ai-agent",
+      "time": "11:48",
+      "kind": "story",
+      "section": "agents",
+      "headline": "South Korea: the firm answers for its AI agent",
+      "dek": "Approving an AI agent's list in bulk, without reading its reasons, can count as no human decision at all. So says new guidance from South Korea's privacy regulator.",
+      "keyPoints": [
+        "South Korea's privacy regulator published a guide on 28 December on how AI agents may handle personal data.",
+        "A business that processes personal data stays responsible, even when its agent acted alone or a user approved the action first.",
+        "Payments, large deletions and transfers to outsiders need a person's control before they happen. Lookups, summaries and drafts can run alone within set limits.",
+        "Records should show what data the agent opened, which permissions it used and why.",
+        "The guide explains existing law and creates no new duties. Officials say the law may still need changing."
+      ],
+      "body": [
+        "South Korea's privacy regulator, the Personal Information Protection Commission, published a guide today, 28 December, to how AI agents may use personal data. An agent here means software that uses an AI model to carry out tasks, such as making a booking, and does not only answer questions.",
+        "The central message is about blame. When an agent handles personal data by itself, legal responsibility stays in principle with the business processing that data, report ZDNet Korea, a technology news site, and the Seoul Economic Daily, a business newspaper. If the agent malfunctions, the business cannot pass the blame to a user who had approved the action.",
+        "The guide sorts actions by risk. CASRAI, a research-standards organisation that published the most detailed English summary we found, says lookups, summaries and drafts may run alone within preset limits. Payments, large deletions, transfers to outsiders and staffing decisions need human control first.",
+        "It also gives companies something they had asked for. An agent told to find a hotel under 150,000 won a night may send the customer's name and phone number to several hotels without asking each time, if legal conditions are met.",
+        "The guide interprets the existing Personal Information Protection Act. It was prepared with a council of 36 experts, and officials interviewed 16 companies and institutions. We could not open the official text, so this account rests on press reports and CASRAI's summary."
+      ],
+      "deeper": [
+        {
+          "title": "When a signature does not count",
+          "body": [
+            "This part comes from CASRAI's summary alone. Korean law lets people ask for an explanation of a fully automated decision, and in some cases refuse it. So it matters whether a person really decided.",
+            "The guide's example is hiring. Suppose an agent drafts assessments, and a staff member reviews the evidence and can change the result. That is hard to call fully automated. Now suppose the agent picks whom to reject and staff approve the whole list without looking at the reasons. That can be treated as fully automated, even though someone signed.",
+            "None of the reports we read mentions a lending example. But a list of loan applications to decline, approved in one click, has the same shape. That comparison is ours, not the regulator's."
+          ]
+        },
+        {
+          "title": "What the records must show",
+          "body": [
+            "The Korean reports agree on three things to record: what information the agent opened, which permissions it used, and why it processed the data. The Asia Business Daily, a Seoul newspaper, adds a fourth. Each agent should have its own identifier, so that a reader of the log can tell a machine's action from a person's.",
+            "None of the reports gives a period for keeping these records. That is a gap to fill in your own rules.",
+            "Access should also be narrow. An agent hunting for the lowest price needs data for comparing prices. It does not need the customer's detailed address, ZDNet Korea reports. Being able to log in to an account does not give permission to use everything inside it."
+          ]
+        },
+        {
+          "title": "Memory and suppliers",
+          "body": [
+            "Users should be able to see, correct and delete what an agent remembers about them. CASRAI adds a point that many designs miss: switching memory off is not deletion. A request to erase must also reach summaries, original conversations, search indexes and temporary copies.",
+            "Suppliers matter too. Sending data to an outside AI model can count as ordinary outsourcing. If the supplier then trains its own models on that data, it can become disclosure to a third party, which needs its own legal basis. Rules on sending data overseas apply as well.",
+            "CASRAI counts 35 checklist items. Ten restate legal duties and 25 are recommendations, such as keeping a way to stop the agent."
+          ]
+        }
+      ],
+      "counter": "Existing law may not stretch this far. Lee Sang-min, who heads the regulator's privacy policy bureau, told reporters the current law was built around older systems and does not fully explain some situations. Platform companies had earlier complained that asking consent for every step is unworkable, and wanted broader consent. The hotel example meets them only part of the way.",
+      "timeline": [
+        {
+          "date": "Feb 2026",
+          "event": "A council of 36 public and private experts starts work on agents and privacy."
+        },
+        {
+          "date": "14 Dec 2026",
+          "event": "Heads of large Korean platforms ask the regulator for clear rules on consent and AI agents."
+        },
+        {
+          "date": "28 Dec 2026",
+          "event": "The regulator publishes the guide and an updated model for assessing AI privacy risk."
+        }
+      ],
+      "watch": [
+        "2027: the regulator says it will watch how firms apply the guide and inspect if needed, CASRAI reports.",
+        "Any proposal to amend the Personal Information Protection Act for agents.",
+        "January 2027: South Korea's supervised trial of agents making transfers, where the customer approves each one."
+      ],
+      "ask": [
+        "When someone approves a batch our agent prepared, what evidence shows they looked at the reasons?",
+        "Can our logs separate an agent's action from a person's, and show which permission it used?",
+        "To an AI supplier: do you train on our data, and does deletion reach summaries, indexes and caches?"
+      ],
+      "soWhat": "Use this as a checklist even if you have no Korean borrowers. Test your approval screens first: a two-person check on an agent's work is weak if the second person can approve a batch unread. Require the reasons on screen, the power to change single items, and a log that names the agent, the data, the permission and the purpose.",
+      "quips": [
+        "Approving the whole list without reading it may not count as a decision. Several standing committees have gone very quiet."
+      ],
+      "sources": [
+        {
+          "title": "Operators responsible for agentic AI incidents, says privacy commission guide (in Korean)",
+          "publisher": "ZDNet Korea",
+          "url": "https://zdnet.co.kr/view/?no=20261228110003"
+        },
+        {
+          "title": "Companies to answer for AI assistant malfunctions (in Korean)",
+          "publisher": "Seoul Economic Daily",
+          "url": "https://m.sedaily.com/article/20131572"
+        },
+        {
+          "title": "Companies responsible for AI agent incidents; repeat consent waived (in Korean)",
+          "publisher": "Asia Business Daily",
+          "url": "https://view.asiae.co.kr/article/2026122809433410159"
+        },
+        {
+          "title": "South Korea says operators answer for AI agents' use of personal data",
+          "publisher": "CASRAI",
+          "url": "https://casrai.org/news/south-korea-agentic-ai-personal-data-guide-2026"
+        },
+        {
+          "title": "PIPC presses platform CEOs, with AI agents next on the agenda",
+          "publisher": "Captain Compliance",
+          "url": "https://captaincompliance.com/education/south-korea-pipc-platform-ceos-ai-agents-cyber-response/"
+        },
+        {
+          "title": "Korea to Test AI Agents That Move Money on Command",
+          "publisher": "Seoul Economic Daily",
+          "url": "https://en.sedaily.com/finance/2026/12/02/korea-to-test-ai-agents-that-move-money-on-voice-command"
+        }
+      ],
+      "background": [
+        {
+          "name": "PIPC, South Korea's privacy regulator",
+          "about": "The Personal Information Protection Commission, South Korea's independent privacy regulator, a full government agency since 2020. It can investigate and fine companies, and it fined Meta, the owner of Facebook, about $22 million in 2022. It matters to lenders because loan applications, repayment records and collection calls are all personal data. Its guide is one of the more detailed attempts to fit agents into an existing privacy law.",
+          "source": {
+            "publisher": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Personal_Information_Protection_Commission_(South_Korea)"
+          }
+        },
+        {
+          "name": "Personal Information Protection Act",
+          "about": "South Korea's main privacy law. It covers why data may be collected, who may receive it and when it must be deleted. It also gives people rights over fully automated decisions, which is why a real human check matters. For anyone buying Korean consumer loans, it governs the borrower data that comes with them."
+        },
+        {
+          "name": "CASRAI",
+          "about": "An organisation known for research-administration standards, which also publishes news on AI rules. It is a secondary source, not a regulator or a wire service. We rely on it for the bulk-approval example, the 35-item checklist and the point about deleting memory, because the Korean reports we read do not cover them.",
+          "source": {
+            "publisher": "CASRAI",
+            "url": "https://casrai.org/news/south-korea-agentic-ai-personal-data-guide-2026"
+          }
+        }
+      ]
     }
   ]
 }
