@@ -1300,6 +1300,143 @@
           "url": "https://www.womaneconomy.co.kr/news/articleView.html?idxno=262794"
         }
       ]
+    },
+    {
+      "id": "trump-wont-sign-chip-bill-still-law",
+      "time": "09:43",
+      "kind": "story",
+      "section": "agents",
+      "headline": "Trump won't sign chip curbs; they pass anyway",
+      "dek": "Three days after promising to sign the AI chip bill, the US president refused. He is letting it become law regardless, around 1 January, and cloud rental rules follow.",
+      "keyPoints": [
+        "President Trump said on Sunday 27 December that he will not sign the AI chip export bill, but will let it become law.",
+        "The Associated Press says it becomes law on 1 January. He did not veto it.",
+        "The US Commerce Department then has 60 days to write rules on renting advanced chips through the cloud.",
+        "The rules cover users based in China, or with a parent company there, wherever the chips are.",
+        "The maximum civil fine rises from $300,000 to $1.2 million per violation, or four times the value of the deal."
+      ],
+      "body": [
+        "This updates and corrects the picture in our story of 27 December, which reported that President Donald Trump would sign the bill tightening US control of advanced AI chips. On Sunday 27 December he said on his social media platform, Truth Social, that he will not. He will let it become law without his signature.",
+        "The result is the same law. The Associated Press, a news agency, says it takes effect as law on 1 January. A US bill can pass this way if the president neither signs nor vetoes it in the time allowed. The House of Representatives had backed it 331 to 0, and the Senate passed it without objection.",
+        "Mr Trump called the bill unnecessary, saying his government already has the powers it needs. He said it seriously damages relations with China and hurts American farmers. Yahoo Finance reports that he also described a trade deal with China as dead.",
+        "The bill, the Export Controls Modernization Act, bars licences to sell the most advanced chips, such as Nvidia's Blackwell family, to Chinese companies. Nvidia is the US firm whose chips run most large AI systems. Older chips such as its H200 can be licensed, after 15 days' notice to Congress, ABC News reports.",
+        "For anyone buying AI in Asia, the part that matters is cloud rental. The US Commerce Department, which runs export controls, must issue rules within 60 days of the bill becoming law. If that is 1 January, the rules are due around the start of March."
+      ],
+      "deeper": [
+        {
+          "title": "Whom the cloud rules catch",
+          "body": [
+            "The test is who the customer is, not where the computer sits. Baker McKenzie, an international law firm, says the rules must cover people or companies that are located in, or headquartered in, a country of concern such as China. They also cover companies whose parent is headquartered there. So a Singapore subsidiary of a Chinese group could be caught.",
+            "The size threshold is still open. A temporary US rule from November uses 12 million units of total processing performance, a US measure of computing power. The law lets Commerce keep that figure or choose another. A firm that only sends requests to a hosted AI model is a long way from running a data centre. How far the checks reach down to such customers has not been settled."
+          ]
+        },
+        {
+          "title": "Carelessness now counts",
+          "body": [
+            "The November rule applies when a provider knows it is supplying a restricted customer. The new law goes further. Baker McKenzie says it also covers access given recklessly or negligently.",
+            "That changes what a cloud provider needs on file. Under a knowledge test, not having asked can be a defence. Under a negligence test, not having asked can be the offence. Eversheds Sutherland, another law firm, notes that nobody has yet defined how much checking is enough. Until someone does, expect providers to ask for more ownership papers than the law strictly needs."
+          ]
+        },
+        {
+          "title": "South-East Asia already has a rule",
+          "body": [
+            "The November rule names Singapore, Malaysia, Indonesia and Thailand, along with Brazil. Shipping advanced AI chips to them needs a licence. There is an exemption where the user, or its ultimate parent, is headquartered in the US and monthly reports are filed, says Kharon, a US sanctions-research firm.",
+            "The new law adds to that rule and does not replace it outright. We reported on 6 December that banks could not sell on a $3.1 billion loan to an Indonesian AI cloud venture after the November rule began."
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "date": "16 Nov 2026",
+          "event": "The US releases a temporary rule on chip shipments and remote access, naming four South-East Asian countries and Brazil."
+        },
+        {
+          "date": "20 Dec 2026",
+          "event": "The Senate passes the bill without objection."
+        },
+        {
+          "date": "21 Dec 2026",
+          "event": "The House passes it 331 to 0."
+        },
+        {
+          "date": "24 Dec 2026",
+          "event": "Mr Trump says he will sign."
+        },
+        {
+          "date": "27 Dec 2026",
+          "event": "Mr Trump says he will not sign, but will let it become law."
+        }
+      ],
+      "counter": "Mr Trump's own objection is that the law adds nothing his officials could not already do, and costs him goodwill in Beijing. China's commerce ministry has promised to 'resolutely take countermeasures' if the US goes ahead. Supporters disagree: Senator Elizabeth Warren, a Democrat, called the bill a step forward, and Senator Tim Scott, a Republican, said it helps keep technology from adversaries.",
+      "watch": [
+        "Around 1 January: the bill becomes law, unless Mr Trump changes his mind again.",
+        "China's response, including the limits on rare-earth exports it is reported to be weighing.",
+        "Around the start of March: the Commerce Department's cloud rental rules, and whether the 12 million threshold survives."
+      ],
+      "ask": [
+        "Which of our AI and cloud suppliers run on computers in Singapore, Malaysia, Indonesia or Thailand?",
+        "Will you need new ownership details from us or our investors before March?",
+        "If you must suspend a customer to comply, how much notice does our contract give us?"
+      ],
+      "soWhat": "The date is now firmer, so treat early March as the point when cloud suppliers may start asking who owns you. List which suppliers host in South-East Asia and have ownership papers ready. If you write AI requirements, add one line: the supplier must give notice before restricting access for export-control reasons, and must support moving to another region.",
+      "sources": [
+        {
+          "title": "Trump says he won't sign chip export control bill but will let it become law",
+          "publisher": "ABC News",
+          "url": "https://abcnews.com/Politics/trump-sign-chip-export-control-bill-become-law/story?id=139199507"
+        },
+        {
+          "title": "Trump says he won't sign chips export control bill but it will become law without him",
+          "publisher": "Associated Press via KSAT",
+          "url": "https://www.ksat.com/news/politics/2026/12/27/trump-says-he-wont-sign-chips-export-control-bill-but-it-can-become-law-without-him/"
+        },
+        {
+          "title": "Trump won't sign chip export control bill",
+          "publisher": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/article/trump-wont-sign-chip-export-control-bill-saying-it-does-serious-damage-to-us-china-relations-221512574.html"
+        },
+        {
+          "title": "The Export Controls Modernization Act passes Congress",
+          "publisher": "Baker McKenzie",
+          "url": "https://sanctionsnews.bakermckenzie.com/the-export-controls-modernization-act-passes-congress-tighter-ai-chip-controls-chip-security-requirements-and-more/"
+        },
+        {
+          "title": "Congress codifies AI chip export controls",
+          "publisher": "Eversheds Sutherland",
+          "url": "https://www.eversheds-sutherland.com/en/romania/insights/congress-codifies-ai-chip-export-controls-what-the-export-controls-modernization-act-of"
+        },
+        {
+          "title": "Understanding remote access controls",
+          "publisher": "Kharon",
+          "url": "https://www.kharon.com/resources/guide/export-controls/understanding-remote-access-controls-the-ai-remote-access-rule-and-the-remote-access-security-act"
+        }
+      ],
+      "background": [
+        {
+          "name": "Donald Trump",
+          "about": "The US president. His signature is not needed for a bill to become law, but his officials write and enforce the detailed rules. That makes his public dislike of this law important for how strictly it is applied to cloud providers in Asia. He has given no sign that it will go unenforced in the reports we read."
+        },
+        {
+          "name": "Export Controls Modernization Act",
+          "about": "The US law on advanced chips, joining several earlier proposals. It matters in Asia because it reaches chips rented over the internet as well as chips shipped. It raises the top civil fine to $1.2 million per violation, or four times the deal's value, and gives officials ten years to bring a case.",
+          "source": {
+            "publisher": "Baker McKenzie",
+            "url": "https://sanctionsnews.bakermckenzie.com/the-export-controls-modernization-act-passes-congress-tighter-ai-chip-controls-chip-security-requirements-and-more/"
+          }
+        },
+        {
+          "name": "US Commerce Department",
+          "about": "The ministry that issues US export licences and will write the cloud rules. It matters to any lender or servicer using AI hosted in Asia, because its threshold decides which providers must check their customers. Its November rule set that threshold at 12 million units of total processing performance.",
+          "source": {
+            "publisher": "Kharon",
+            "url": "https://www.kharon.com/resources/guide/export-controls/understanding-remote-access-controls-the-ai-remote-access-rule-and-the-remote-access-security-act"
+          }
+        },
+        {
+          "name": "Nvidia Blackwell and H200",
+          "about": "Two generations of AI chips from Nvidia, the US company whose chips run most large AI systems. Blackwell is the more advanced and falls in the law's restricted group. The H200 is older and falls in a looser one. The AI tools a finance firm rents often run on chips like these."
+        }
+      ]
     }
   ]
 }
