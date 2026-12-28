@@ -1568,6 +1568,265 @@
           }
         }
       ]
+    },
+    {
+      "id": "megaspeed-charged-over-576-servers",
+      "time": "13:43",
+      "kind": "story",
+      "section": "agents",
+      "headline": "Megaspeed charged over $162m of AI servers",
+      "dek": "Singapore's case is about 576 servers that allegedly changed hands in early 2024. Five people and seven companies have now been charged in the wider investigation.",
+      "keyPoints": [
+        "Megaspeed, a Singapore cloud company, was charged in court on 28 December with two offences under the country's criminal-proceeds law.",
+        "Prosecutors allege it conspired with a second firm, Aperia International, to pass 576 servers holding Nvidia chips to a third, Superphi.",
+        "The servers were worth US$161.84 million. The alleged conduct ran from January to May 2024.",
+        "Each charge carries a fine of up to S$1 million or twice the value of the criminal benefits, whichever is higher.",
+        "The case returns to court on 22 February 2027. The allegations are unproven."
+      ],
+      "body": [
+        "Singapore charged Megaspeed International in court today, 28 December. Megaspeed is a local cloud computing company that the United States accuses of diverting restricted AI chips to China, which it denies. We reported on Saturday that the charges were coming. Now the details are public.",
+        "There are two charges. Both allege that Megaspeed conspired with Aperia International, another Singapore technology firm, to transfer servers that were the proceeds of crime. The first covers 512 servers made by Dell, worth US$142.8 million. The second covers 64 made by Asus, worth US$19.04 million. All held Nvidia's H800 chip, report the news agencies AFP and Reuters.",
+        "The servers allegedly went to Superphi, a third company. The conduct is dated between about 11 January and 24 May 2024, according to charge sheets seen by Mothership, a Singapore news site.",
+        "Police say five people and seven companies have been charged so far, and that they are still investigating. The reports we read do not name the five.",
+        "Megaspeed's lawyer, Sreenivasan Narayanan, told the court the summons had arrived without the charges attached, AFP reports. He asked for eight weeks. He declined to comment to Reuters."
+      ],
+      "deeper": [
+        {
+          "title": "What the case says, step by step",
+          "body": [
+            "The first step is the purchase. Aperia International and a related firm, Aperia Cloud Services, were charged earlier this year with fraud. The allegation is that they made false declarations when buying the servers.",
+            "The second step follows from it. If the servers were obtained by fraud, they count as benefits of crime. Moving them on can then be an offence for others too. That is what Megaspeed is accused of. Superphi was charged on 13 November over acquiring them.",
+            "So the charge is not chip smuggling. It is about handling goods that prosecutors say were tainted from the start. If the original fraud fails in court, the later charges could be harder to sustain. That last point is our reading."
+          ]
+        },
+        {
+          "title": "How large the fine could be",
+          "body": [
+            "The headline figure of S$1 million per charge understates the exposure. The law allows twice the value of the criminal benefits if that is higher. For servers worth US$161.84 million, twice the value would be about US$324 million across the two charges. That sum is our arithmetic, and it assumes a court accepts the full server value as the benefit.",
+            "No report we read says what fine prosecutors will seek."
+          ]
+        },
+        {
+          "title": "Why this reaches beyond chips",
+          "body": [
+            "The same law covers any property, not only computers. The second charge, as AsiaOne describes it, uses a provision that reaches someone who had 'reasonable grounds to believe' that property was another person's criminal benefit. Certain knowledge is not required.",
+            "That matters to anyone who buys assets through a chain of companies, including pools of loans. The question is whether you asked how the seller came to own them, and kept the answer. None of the reports mentions a bank or a lender in this case. The comparison is ours."
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "date": "Jan-May 2024",
+          "event": "Megaspeed and Aperia allegedly conspire to transfer 576 servers to Superphi."
+        },
+        {
+          "date": "Feb 2025",
+          "event": "Singapore police and customs begin looking into Megaspeed over possible false declarations in server purchases."
+        },
+        {
+          "date": "13 Nov 2026",
+          "event": "Superphi is charged over acquiring servers from Aperia."
+        },
+        {
+          "date": "20 Dec 2026",
+          "event": "The government appoints an inspector to examine Megaspeed and three other companies."
+        },
+        {
+          "date": "28 Dec 2026",
+          "event": "Megaspeed is charged with two offences."
+        }
+      ],
+      "counter": "A charge is not a finding of guilt, and Megaspeed has denied wrongdoing. The public record also has gaps. The reports do not say who was deceived when the servers were bought, or what exactly was falsely declared. Some of that may come out only at trial. Police call the cases complex and transnational.",
+      "watch": [
+        "22 February 2027: the next court date for Megaspeed.",
+        "The inspector's report on Megaspeed and three other companies. No date has been given.",
+        "Whether the five charged people are named, and what their roles were."
+      ],
+      "ask": [
+        "For assets we buy through an intermediary, what proof do we hold of how the seller obtained them?",
+        "To a cloud supplier: who owns the AI servers we rent, and where did you buy them?"
+      ],
+      "soWhat": "If this comes up, the accurate line is that Singapore is prosecuting the handling of criminal proceeds, not export-rule breaches. Then use it as a prompt: ask your cloud supplier who owns the hardware you rent, and check that your own asset purchases record how each seller got title.",
+      "quips": [
+        "The summons turned up without the charges attached. Every inbox has one of those, though usually it is about the quarterly newsletter."
+      ],
+      "sources": [
+        {
+          "title": "Singapore charges Megaspeed with financial crimes",
+          "publisher": "AFP via Yahoo Finance",
+          "url": "https://finance.yahoo.com/technology/ai/articles/singapore-charges-megaspeed-financial-crimes-042801553.html"
+        },
+        {
+          "title": "Singapore prosecutors charge Megaspeed in case linked to Nvidia chips",
+          "publisher": "Reuters via Business Standard",
+          "url": "https://www.business-standard.com/amp/world-news/singapore-prosecutors-charge-megaspeed-in-case-linked-to-nvidia-chips-126122800150_1.html"
+        },
+        {
+          "title": "Megaspeed allegedly conspired to transfer servers containing Nvidia chips",
+          "publisher": "Mothership",
+          "url": "https://mothership.sg/2026/12/megaspeed-allegedly-conspired-aperia-transfer-servers-nvidia-chips/"
+        },
+        {
+          "title": "Megaspeed charged over role in transferring servers",
+          "publisher": "AsiaOne",
+          "url": "https://www.asiaone.com/singapore/megaspeed-international-nvidia-charged"
+        },
+        {
+          "title": "Singapore charges Megaspeed over alleged transfer of 576 servers",
+          "publisher": "Superpower Daily",
+          "url": "https://superpowerdaily.com/posts/singapore-charges-megaspeed-over-alleged-transfer-of-576-nvidia-chip-servers"
+        }
+      ],
+      "background": [
+        {
+          "name": "Megaspeed International",
+          "about": "A Singapore-registered cloud and data-centre company, and a former Nvidia customer. US authorities have looked into it since 2024 over export controls, Reuters reports, and it denies wrongdoing. Its filings showed a substantial rise in revenue and assets for 2025. It matters because it has become the test of how Singapore polices companies used in the AI chip trade.",
+          "source": {
+            "publisher": "Reuters via Business Standard",
+            "url": "https://www.business-standard.com/amp/world-news/singapore-prosecutors-charge-megaspeed-in-case-linked-to-nvidia-chips-126122800150_1.html"
+          }
+        },
+        {
+          "name": "Aperia and Superphi",
+          "about": "Two other Singapore companies in the case. Aperia International and its related firm are accused of making false declarations to buy the servers. Superphi allegedly received them. Neither replied at once to Reuters. Both are little known outside this affair, and the reports give no figures for their size.",
+          "source": {
+            "publisher": "Reuters via Business Standard",
+            "url": "https://www.business-standard.com/amp/world-news/singapore-prosecutors-charge-megaspeed-in-case-linked-to-nvidia-chips-126122800150_1.html"
+          }
+        },
+        {
+          "name": "Nvidia and the H800",
+          "about": "Nvidia is the US company whose chips run most advanced AI models. The H800 is a reduced version of its H100, and it was later placed under US export controls too. Lenders and servicers mostly meet these chips indirectly, as computing rented from a cloud supplier.",
+          "source": {
+            "publisher": "Reuters via Business Standard",
+            "url": "https://www.business-standard.com/amp/world-news/singapore-prosecutors-charge-megaspeed-in-case-linked-to-nvidia-chips-126122800150_1.html"
+          }
+        },
+        {
+          "name": "Singapore's criminal-proceeds law",
+          "about": "The Corruption, Drug Trafficking and Other Serious Crimes (Confiscation of Benefits) Act, usually shortened to CDSA. It lets the state confiscate the gains of serious crime and punish those who move them. It matters to finance because it is one of Singapore's main laws against money laundering, and it applies to companies as well as people."
+        }
+      ]
+    },
+    {
+      "id": "mistral-coding-agent-sandboxes-breached",
+      "time": "13:43",
+      "kind": "story",
+      "section": "agents",
+      "headline": "Mistral: intruder got into agent workspaces",
+      "dek": "The break-in was on 3 and 4 November. Customers heard on Christmas Eve, and Mistral says it cannot tell exactly what was there or what was copied.",
+      "keyPoints": [
+        "Mistral, a French AI company, says an outsider got into cloud workspaces where its Vibe agents run code and handle files.",
+        "Only workspaces created on 3 and 4 November 2026 and active during the break-in were affected, it says.",
+        "Source code, uploaded files, session history and any stored passwords or keys may have been exposed.",
+        "Affected customers were emailed on 24 December, about 50 days later. Mistral has not said when it found out.",
+        "It has not disclosed how the intruder got in, or how many users were affected."
+      ],
+      "body": [
+        "Mistral, the French company behind the Mistral family of AI models, has told some customers that an unidentified outsider reached the workspaces its AI agents use. It emailed them on 24 December, and the story spread over the weekend after reports by the news agency AFP.",
+        "The workspaces belong to Vibe, Mistral's agent for coding and office tasks. Each is a sandbox: a temporary computer in the cloud, sealed off from others, where the agent runs code and opens files. Mistral says a limited number were reached, all created on 3 and 4 November. Nothing shared with Vibe after 4 November is affected.",
+        "What was inside may include source code from GitHub, the service where most companies store their code. It may also include uploaded files, session history, and passwords or keys left in the workspace. Mistral says it cannot confirm what each one held, or what was copied.",
+        "The company says it contained the intrusion within hours, shut the affected sandboxes and cancelled stolen system credentials. It advises affected customers to replace any secret that may have been stored there and to check their accounts for unusual activity.",
+        "We have not seen the email itself. This account rests on press reports that quote it."
+      ],
+      "deeper": [
+        {
+          "title": "Why a throwaway computer still leaks",
+          "body": [
+            "A sandbox protects you from the agent. If the agent runs something harmful, the damage stays inside and the sandbox is deleted afterwards. Mistral's documents say a coding session lasts 24 hours at most, CASRAI reports.",
+            "It does not protect you from someone who gets in through the supplier. While the sandbox is alive, it holds whatever the job needs. For Vibe's coding agent that includes a GitHub token, which is a temporary pass that lets it copy selected code stores, save changes and propose edits.",
+            "The pass cannot do more than the user could, or bypass protected branches. Nobody has established that any token was taken. The Hacker News, a security news site, found no public record of one being misused."
+          ]
+        },
+        {
+          "title": "What the delay costs",
+          "body": [
+            "Evidence expires. GitHub keeps its record of code-copying events for seven days, according to The Hacker News and Sulat, a technology news site. Customers were told about 50 days after the break-in. By then that record was long gone for anyone who had not exported it.",
+            "Other logs last longer. Sulat lists 90 days for a user's security log and 180 days for an organisation's audit log. So a customer told today can still check some things, but not the most useful one."
+          ]
+        },
+        {
+          "title": "What Mistral has not said",
+          "body": [
+            "It has not said how the intruder got in, when it noticed, how many customers are affected, or whose credentials were stolen. It says an independent investigation took place with the relevant authorities, without naming them.",
+            "As of 28 December, reports say the incident did not appear on its public security advisories page. The discovery date matters, because European privacy law generally gives a company 72 hours from becoming aware of a personal data breach to tell its regulator. No report says whether a regulator was told."
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "date": "3-4 Nov 2026",
+          "event": "The affected sandboxes are created, and an outsider gets in."
+        },
+        {
+          "date": "24 Dec 2026",
+          "event": "Mistral emails affected customers."
+        },
+        {
+          "date": "27 Dec 2026",
+          "event": "Mistral's account, given to AFP, is widely reported."
+        }
+      ],
+      "counter": "The harm may turn out to be small. Mistral says the number of sandboxes was limited, the window was two days and the intruder was out within hours. No misuse of customer code or keys has been reported. Versions of Vibe that run on a user's own computer do not use these sandboxes, Sulat reports.",
+      "watch": [
+        "A public advisory from Mistral that gives the entry route and the date of discovery.",
+        "Any statement from a European privacy regulator.",
+        "Reports of stolen keys being used, or of code changed without permission since 3 November."
+      ],
+      "ask": [
+        "Has anyone here, or at a supplier, run Mistral Vibe in the cloud since 3 November?",
+        "To an AI agent supplier: within how many hours of discovery must you tell us about a breach?",
+        "Which of our logs would still exist if we were told about a break-in 50 days late?"
+      ],
+      "soWhat": "Ask your developers and suppliers whether they used Vibe's cloud version on 3 or 4 November. If so, replace every key it touched. Then add three lines to your agent requirements: no live production secrets in an agent's workspace, a fixed deadline for breach notice, and access logs exported to your own storage and kept for at least 180 days.",
+      "quips": [
+        "The workspace is deleted after 24 hours. The announcement took 50 days."
+      ],
+      "sources": [
+        {
+          "title": "Intruder Breached Mistral AI's Vibe Sandboxes",
+          "publisher": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html"
+        },
+        {
+          "title": "Mistral AI reportedly alerts Vibe users to unauthorized access",
+          "publisher": "Data Phoenix",
+          "url": "https://dataphoenix.info/news/mistral-vibe-sandbox-customer-notice-2026-12-24"
+        },
+        {
+          "title": "Mistral AI Vibe Breach May Have Exposed Code",
+          "publisher": "CASRAI",
+          "url": "https://casrai.org/news/mistral-vibe-sandbox-intrusion-source-code-november-2026"
+        },
+        {
+          "title": "Mistral Vibe security incident: what to do",
+          "publisher": "Sulat",
+          "url": "https://news.sulat.com/2026/12/28/mistral-vibe-security-incident/"
+        },
+        {
+          "title": "Mistral Vibe Breach: Nov 3-4 Sandboxes Accessed",
+          "publisher": "explainx.ai",
+          "url": "https://explainx.ai/blog/mistral-vibe-sandboxes-unauthorized-access-november-3-4-notice-december-2026"
+        }
+      ],
+      "background": [
+        {
+          "name": "Mistral",
+          "about": "A French AI company and Europe's best-known maker of large AI models. A funding round in September 2026 valued it at about $24 billion. It matters to a requirements writer as a possible supplier outside the US and China. This incident concerns the cloud workspaces of one product, Vibe, and no report says its AI models were touched.",
+          "source": {
+            "publisher": "The Star",
+            "url": "https://www.thestar.com.my/tech/tech-news/2026/09/08/french-ai-company-mistral-hits-24-billion-valuation-in-funding-round"
+          }
+        },
+        {
+          "name": "Mistral Vibe",
+          "about": "Mistral's AI agent for writing code and doing office work. It competes with tools such as Claude Code and OpenAI's Codex. It can run on a user's own computer or in Mistral's cloud, and only the cloud workspaces were involved here. Mistral has not said how many people use it."
+        },
+        {
+          "name": "GitHub",
+          "about": "The Microsoft-owned service where most software teams store and review code. It matters here because coding agents are given access to it. For a lender, that code can include cash-flow calculations and the settings that connect to payment systems, so a stolen pass can reveal a lot about how the business runs."
+        }
+      ]
     }
   ]
 }
