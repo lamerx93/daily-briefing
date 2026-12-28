@@ -123,6 +123,8 @@ daily sections, and a story here needs no link to AI, lending or Asia.
 - It counts towards the two stories an update may add, and goes first when there is a choice.
 - Cover the event in the `body` first: what is confirmed, what each side claims, what is not
   known. Attribute claims by governments at war, and take no side.
+- The first `deeper` part is always "What each side wants": see "Motives" below. One of the
+  `keyPoints` says why it happened, both the stated reason and the likely wider aim.
 - One `deeper` part is always "How markets moved": shares, bonds, currencies, oil, gold and
   crypto, each with its figure, the time it was read, and what else was moving it. Say when a move
   was small or had another cause. Leave out any market with no reliable figure and say so.
@@ -294,6 +296,26 @@ more understanding, not more words, so:
 - Keep each part readable on its own: one idea, short paragraphs, the conclusion first.
 - The lead is the day's most thorough piece: full `body`, at least two `deeper` parts, a
   `timeline` where there is a history, and a `counter`.
+
+## Motives
+
+A story that says what happened but not why the parties did it is unfinished. The part is a
+`deeper` entry titled exactly "What each side wants". It is required on every `world` story, and
+expected in any other section when the story turns on a choice by parties with something to gain or
+lose: a new rule, a ban, a lawsuit, a merger, a price war, a dispute, a lender leaving a market.
+Skip it for papers, techniques, product notes and data releases.
+
+- Open with a paragraph of two or three sentences that sums it up: the app shows only the first
+  paragraph until the reader taps "Show more".
+- Then give each party its own short paragraph, opening with its name in bold. Include the ones who
+  acted, the ones acted upon, and outsiders with a real stake. Leave out those who only commented.
+- For each, separate three things and never blur them: the reason it **states**; the evidence for
+  and against that reason; and the motive others **suggest**, naming who suggests it.
+- A suggested motive is someone's reading, not a fact. Write "analysts say" or name the person,
+  give more than one reading when they differ, and never offer a motive of your own.
+- Look at money, security, politics at home, timing (why now) and what the party would lose by
+  doing nothing. Apply the same doubt to every side.
+- If nobody credible has explained a party's motive, say it is not known.
 
 ## Writing rules
 

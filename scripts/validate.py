@@ -181,6 +181,10 @@ def check_story(a, where, date=""):
         need(30 <= words(body) <= 600, f"{where}: body should be 30 to 600 words (it is {words(body)})")
     check_depth(a, where, required=deep)
     need(0 < words(text(a, "soWhat", where)) <= 70, f"{where}: soWhat is 70 words at most")
+    if a.get("section") == "world":
+        titles = [p.get("title") for p in a.get("deeper") or [] if isinstance(p, dict)]
+        for t in ("What each side wants", "How markets moved"):
+            need(t in titles, f"{where}: a world story needs a 'deeper' part titled \"{t}\"")
     check_sources(a, where)
     check_background(a, where, required=date >= BACKGROUND_FROM)
     if a.get("lead"):
