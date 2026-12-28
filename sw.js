@@ -2,7 +2,7 @@
    Shell files: served from the saved copy at once, refreshed in the background.
    Edition data: fetched fresh when online, served from the saved copy when not. */
 
-const VERSION = "v18";
+const VERSION = "v19";
 const SHELL = "briefing-shell-" + VERSION;
 const DATA = "briefing-data";
 
@@ -21,6 +21,7 @@ const SHELL_FILES = [
   "pictures/aoigaoka.webp",
   "pictures/roben.webp",
   "pictures/kiyotaki.webp",
+  "pictures/av-world.webp",
   "pictures/av-agents.webp",
   "pictures/av-techniques.webp",
   "pictures/av-field.webp",

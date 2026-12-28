@@ -20,6 +20,7 @@
   const toast = document.getElementById("toast");
 
   const SECTIONS = [
+    ["world", "Big world news"],
     ["agents", "AI and agents"],
     ["techniques", "For your requirements"],
     ["field", "In our field"],
@@ -30,7 +31,7 @@
   // The tags for the few stories that matter most. Each day's file says which, and why.
   const FLAIRS = { major: ["Big deal", "bolt"], act: ["Act on this", "flag"], asked: ["You'll be asked", "thread"] };
   const TABS = [
-    ["all", "For you"], ["flair", "Must read"], ["agents", "AI"], ["market", "Asia"], ["techniques", "Requirements"], ["field", "Our field"], ["lessons", "Lessons"]
+    ["all", "For you"], ["flair", "Must read"], ["world", "World"], ["agents", "AI"], ["market", "Asia"], ["techniques", "Requirements"], ["field", "Our field"], ["lessons", "Lessons"]
   ];
 
   /* ---------- small helpers ---------- */
@@ -1199,7 +1200,7 @@
   /* ---------- the timeline ---------- */
 
   // The order a day is read in. Anything published after the morning set comes first, then the
-  // lead, then the four sections taken in turn so no two neighbours look alike. The lesson, its
+  // lead, then the sections taken in turn so no two neighbours look alike. The lesson, its
   // question, the line for the room and the plain term are dealt in between.
   // `tuned` applies the votes, and a shuffle when one was asked for.
   function sequence(day, tuned) {

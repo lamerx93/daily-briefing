@@ -11,7 +11,8 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-SECTIONS = ("agents", "techniques", "field", "market")
+DAILY = ("agents", "techniques", "field", "market")  # every morning set has stories in each of these
+SECTIONS = DAILY + ("world",)  # world news appears only when something big enough happens
 problems = []
 
 
@@ -305,7 +306,7 @@ def main():
             text(g, "meaning", "terms")
 
     if full:
-        for sec in SECTIONS:
+        for sec in DAILY:
             n = sum(1 for a in arts if a.get("kind") == "story" and a.get("section") == sec)
             need(n >= 2, f"morning set: section '{sec}' needs at least 2 stories (it has {n})")
         need(any(a.get("kind") == "deepdive" for a in arts), "morning set: the deep dive is missing")

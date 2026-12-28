@@ -2220,6 +2220,155 @@
       "quips": [
         "The law has a special category for critical AI and has not said what is in it. Every vendor's sales team has already decided it is them."
       ]
+    },
+    {
+      "id": "us-strikes-cuba-markets-react",
+      "time": "20:53",
+      "kind": "story",
+      "section": "world",
+      "headline": "US strikes Cuba; dollar up, gold and shares down",
+      "dek": "Gold usually rises in a crisis. It fell about 1% on Monday, the day US jets hit Havana's port, while the dollar climbed close to a 21-month high.",
+      "keyPoints": [
+        "US jets hit military sites at Havana's port from 2am US Eastern time on Monday, which is 3pm in Singapore.",
+        "Cuba says one person was injured and that it holds no offensive weapons. The US says it destroyed attack drones.",
+        "Trump says he will not strike again unless Cuba retaliates.",
+        "The dollar rose. Gold, bitcoin and US share futures fell. Oil barely moved, because Cuba imports most of its fuel.",
+        "The Indian rupee fell 0.6% to a one-month low."
+      ],
+      "body": [
+        "The United States bombed military targets in Havana, Cuba's capital, early on Monday. The strikes began at 2am US Eastern time. US officials told CBS News, an American broadcaster, that they hit four warehouse units holding the Cuban military's aerial and underwater drones.",
+        "Donald Trump, the US president, said a military facility and a naval shipyard in the port were destroyed. He told Fox News that 32 guided bombs were dropped. Pete Hegseth, the US defence secretary, said F-35 stealth jets carried out the attack.",
+        "The two sides disagree on the reason. Trump says Cuba was building attack drones that could threaten the US. Miguel Díaz-Canel, Cuba's president, says the country has no offensive weapons and calls the attack unjustified. CBS did not confirm independently what the drones were for.",
+        "Cuba reported one person injured. Russia, China, Iran, Brazil and South Africa condemned the strikes. France said they broke international law and called for restraint.",
+        "It may stop here. Trump told the Wall Street Journal that he would not strike again unless Cuba retaliates. He has also threatened a much stronger attack if it does. Cuba's defence council has met to discuss its response, Reuters reports."
+      ],
+      "deeper": [
+        {
+          "title": "How markets moved",
+          "body": [
+            "**Dollar:** up 0.2% on the dollar index, which tracks it against major currencies, to 106.37. That is near a 21-month high.",
+            "**Gold:** down 1.1% to $3,601 an ounce. **Bitcoin:** down about 3.7% to $47,886.",
+            "**Oil:** Brent, the global benchmark, up 0.23% to $91.01 a barrel at 6.33pm Singapore time.",
+            "**Shares:** futures on the S&P 500, the main US index, down about 0.5%. Europe's Stoxx 600 was up 0.1%.",
+            "**Bonds:** the 10-year US government yield is above 5%. We found no reliable figure for how far it moved on the strike.",
+            "Except for oil, the reports give no exact time for these prices. They are from Monday, before US share trading opened."
+          ]
+        },
+        {
+          "title": "What Cuba did not cause",
+          "body": [
+            "Asia's biggest share falls came first. South Korea's Kospi lost 2.34% and Japan's Nikkei 0.55%, but both markets close at 2.30pm Singapore time, half an hour before the strikes began. The report we used blames new US limits on chip exports, and China's warning that it would respond.",
+            "Hong Kong's Hang Seng lost 1.38%. It had one hour of trading left when the bombs fell. India's Nifty 50 closed 0.44% higher.",
+            "So a headline that blames Cuba for all of Monday's losses is wrong. The chip limits were already pulling technology shares down."
+          ]
+        },
+        {
+          "title": "Why gold fell and oil hardly moved",
+          "body": [
+            "Investors wanted cash. Vijay Valecha, chief investment officer at the Dubai broker Century Financial, says the strike added to a retreat from risk that was already under way. In that mood people sell what they can, gold included, and hold dollars.",
+            "High interest rates also hurt gold, which pays no income. Markets see an 85% chance that the Federal Reserve, the US central bank, raises rates again in January.",
+            "Oil stayed calm because Cuba buys more energy than it sells. The larger risk is shipping in the Caribbean and the Gulf of Mexico, where over half of US refining capacity sits, according to Investing.com."
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "date": "3 Jan 2026",
+          "event": "US forces remove Venezuela's president, Nicolás Maduro. Venezuelan oil stops reaching Cuba."
+        },
+        {
+          "date": "30 Jan 2026",
+          "event": "A US order takes effect that allows tariffs on countries supplying oil to Cuba."
+        },
+        {
+          "date": "16 Mar 2026",
+          "event": "Cuba's national power grid collapses."
+        },
+        {
+          "date": "17 May 2026",
+          "event": "Axios, a US news site, reports US intelligence on Cuban attack drones."
+        },
+        {
+          "date": "26 Dec 2026",
+          "event": "US lawmakers from both parties warn against military action without approval from Congress."
+        },
+        {
+          "date": "28 Dec 2026",
+          "event": "The US strikes Havana's port."
+        }
+      ],
+      "counter": "This may matter little to markets by next week. Cuba is a small economy that sells little oil, and Trump says no more strikes are planned. Valecha expects any lasting effect on prices to be small and brief, unless shipping in the Caribbean or energy output on the US Gulf Coast is disrupted.",
+      "watch": [
+        "Whether Cuba retaliates. Trump has tied any further strikes to that.",
+        "Shipping in the Caribbean and the Gulf of Mexico, the main way this could reach oil prices.",
+        "January: the Federal Reserve's rate decision, a bigger force on the dollar than Cuba.",
+        "January: whether the new US Congress tries to limit further military action."
+      ],
+      "soWhat": "For Asian credit, watch the dollar rather than Cuba. The rupee fell 0.6% and the ringgit slipped to 4.1655. A stronger dollar makes local loan repayments worth less to investors paid in dollars, unless they are hedged. The strike added to a dollar rise that US interest rates were already driving. If asked, say the effect so far is small.",
+      "background": [
+        {
+          "name": "Miguel Díaz-Canel",
+          "about": "Cuba's president. US officials pressed him to leave power for much of 2026, and he had warned of severe consequences if Cuba were attacked. How he responds now decides whether this stays a single strike or becomes a longer conflict, which is what markets care about."
+        },
+        {
+          "name": "The dollar index",
+          "about": "A measure of the US dollar against a group of major currencies. It contains no Southeast Asian currency and no rupee, but when it rises they usually come under pressure too. It stood at 106.37 on Monday, near a 21-month high.",
+          "source": {
+            "publisher": "The National",
+            "url": "https://www.thenationalnews.com/business/markets/2026/12/28/dollar-gains-and-stocks-falter-as-us-strike-on-cuba-rattles-investor-sentiment/"
+          }
+        },
+        {
+          "name": "Safe haven",
+          "about": "Something investors buy when they are frightened, because they expect it to hold its value. Gold, the dollar and US government bonds are the usual ones. They do not always move together. On Monday money went to the dollar while gold fell."
+        },
+        {
+          "name": "US chip export limits",
+          "about": "New US restrictions on selling advanced AI chips abroad, which Trump says he will let become law without signing. They were the other large force on markets on Monday, and explain much of the fall in Asian technology shares. This briefing covered them at 09:43."
+        }
+      ],
+      "sources": [
+        {
+          "title": "US military launches strikes against Cuba",
+          "publisher": "CBS News",
+          "url": "https://www.cbsnews.com/news/cuba-us-military-strikes/"
+        },
+        {
+          "title": "Dollar gains and stocks falter as US strike on Cuba rattles investors",
+          "publisher": "The National",
+          "url": "https://www.thenationalnews.com/business/markets/2026/12/28/dollar-gains-and-stocks-falter-as-us-strike-on-cuba-rattles-investor-sentiment/"
+        },
+        {
+          "title": "US strikes Cuba: what comes next and what to watch",
+          "publisher": "Investing.com",
+          "url": "https://www.investing.com/news/economy-news/us-strikes-cuba-what-washington-wants-what-comes-next-and-what-to-watch-5104429"
+        },
+        {
+          "title": "Factbox: US strikes on Cuba, what we know so far",
+          "publisher": "Reuters via US News",
+          "url": "https://www.usnews.com/news/world/articles/2026-12-28/factbox-us-strikes-on-cuba-what-we-know-so-far"
+        },
+        {
+          "title": "World reaction to US strikes on the Cuban capital",
+          "publisher": "Dawn",
+          "url": "https://www.dawn.com/news/2054364/entirely-unprovoked-threat-to-peace-world-outraged-by-us-strikes-on-cuban-capital"
+        },
+        {
+          "title": "Post-market report, 28 December 2026",
+          "publisher": "Marketcalls",
+          "url": "https://www.marketcalls.in/futures-and-options/post-market-report-28-december-2026.html"
+        },
+        {
+          "title": "Ringgit ends lower after US military strike on Cuba",
+          "publisher": "The Star",
+          "url": "https://www.thestar.com.my/business/business-news/2026/12/28/ringgit-ends-lower-vs-greenback-on-safe-haven-demand-after-us-military-strike-on-cuba"
+        },
+        {
+          "title": "2026 Cuban crisis (dates in the timeline)",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2026_Cuban_crisis"
+        }
+      ]
     }
   ]
 }

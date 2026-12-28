@@ -27,7 +27,8 @@
         "mistral-coding-agent-sandboxes-breached",
         "india-loan-app-complaints-eight-lenders",
         "indonesia-exporters-swap-all-dollars",
-        "china-draft-ai-law-first-reading"
+        "china-draft-ai-law-first-reading",
+        "us-strikes-cuba-markets-react"
       ],
       "kinds": [
         "market",
@@ -49,7 +50,8 @@
         "agents",
         "market",
         "market",
-        "agents"
+        "agents",
+        "world"
       ],
       "flair": [
         "south-korea-one-loan-pledged-to-six-lenders",

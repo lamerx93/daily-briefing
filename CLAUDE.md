@@ -25,6 +25,9 @@ briefing exists so that they are the best-informed person in the room on four th
    rest of the region are covered as the news warrants. China is left out of the market
    coverage for now; AI news from Chinese labs still belongs in the AI sections.
 
+A fifth section, `world` ("Big world news"), appears only when something happens that is big
+enough to move markets everywhere. See "Big world news" below.
+
 Readability is the top priority. An article that is accurate but a chore to read has failed.
 Depth comes second and is never traded for it: every article goes past what happened into how
 it works, how it got here, who doubts it and what to do next, in short labelled parts the
@@ -79,7 +82,7 @@ phones then update themselves and show the new number at the foot of the Edition
 Creates the day's file with the full set, all with the same `time`:
 
 - one lead story (`"lead": true`, with `poster`);
-- 2 to 4 stories in each of the four sections;
+- 2 to 4 stories in each of the four daily sections, plus a `world` story only if one qualifies;
 - one deep dive and one plain-language term;
 - `line` (the line for the room) and `terms` (2 to 8 glossary terms used that day);
 - `number` on one market story when there is a good figure.
@@ -93,13 +96,41 @@ Adds only what is new and worth the reader's attention since the last article wa
 
 - Read today's file first. Check every candidate against the headlines and source links
   already there and in yesterday's file. If it is already covered, or it is not clearly
-  relevant to the reader, publish nothing. Publishing nothing is the normal result of most
+  relevant to the reader (or big world news, below), publish nothing. Publishing nothing is the normal result of most
   updates; never pad.
 - Add at most two stories per update. Append them to `articles` with the current time. Do not
   change, reorder or delete existing articles, and do not add a second lead, deep dive or term.
 - If something already published has materially changed, add a new story that says so and
   links the newer source; do not rewrite the old one.
 - If today's file does not exist yet, write the morning set instead.
+
+### Big world news
+
+Every run, morning set and update, checks the top world headlines: at least one search for the
+day's biggest world news and one for what is moving global markets. This is separate from the four
+daily sections, and a story here needs no link to AI, lending or Asia.
+
+- The test is reach across markets. A `world` story is an event that has moved, or could plainly
+  move, several of these at once: shares, government bonds and interest rates, currencies, oil and
+  other commodities, gold, crypto. Typical cases: a war, a military strike or a serious
+  escalation; a coup or a sudden change of leader in a major economy; a shock from a big central
+  bank; sweeping tariffs or sanctions; a large bank or country in trouble; a disaster or outbreak
+  that shuts trade routes or production.
+- A major military strike or a new war between states qualifies at once, even before markets have
+  reacted. Say then that the market reaction is not known yet.
+- What does not qualify: ordinary politics, elections going as expected, crime, sport, celebrity
+  news, a routine data release, or a market move with no event behind it. Most days have none.
+- It counts towards the two stories an update may add, and goes first when there is a choice.
+- Cover the event in the `body` first: what is confirmed, what each side claims, what is not
+  known. Attribute claims by governments at war, and take no side.
+- One `deeper` part is always "How markets moved": shares, bonds, currencies, oil, gold and
+  crypto, each with its figure, the time it was read, and what else was moving it. Say when a move
+  was small or had another cause. Leave out any market with no reliable figure and say so.
+- Say in `soWhat` how it reaches Asian currencies, funding costs or investors, if it does. If the
+  link is weak, say that plainly; never stretch it.
+- Follow a running story with a new article only when it materially changes: a retaliation, a
+  ceasefire, a new country drawn in, a large market move. Not for each statement.
+- No quips on a story with deaths, injuries or fighting.
 
 ## Articles
 
@@ -108,7 +139,7 @@ most, never changed once published), `time` ("HH:MM") and `kind`.
 
 **`kind: "story"`** is a news article.
 
-- `section`: `agents`, `techniques`, `field` or `market`.
+- `section`: `agents`, `techniques`, `field`, `market` or `world`.
 - `headline`: 48 characters at most, no full stop. In `techniques`, 36 at most,
   and it names the technique ("Replay tests for agents"). In `market`,
   start with the country when the story is about one market.
