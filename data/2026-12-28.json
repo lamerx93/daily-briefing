@@ -1827,6 +1827,128 @@
           "about": "The Microsoft-owned service where most software teams store and review code. It matters here because coding agents are given access to it. For a lender, that code can include cash-flow calculations and the settings that connect to payment systems, so a stolen pass can reveal a lot about how the business runs."
         }
       ]
+    },
+    {
+      "id": "india-loan-app-complaints-eight-lenders",
+      "time": "15:41",
+      "kind": "story",
+      "section": "market",
+      "headline": "India: loan app complaints almost quadruple",
+      "dek": "India logged 8,936 complaints about lending apps in eight months, against 2,298 in the whole year before. Eight lenders lost their licences over fraud by firms they had hired.",
+      "keyPoints": [
+        "India's finance minister gave parliament the figures on Monday: 8,936 lending app complaints from April to November 2026.",
+        "The full year before had 2,298, and the year before that 3,965.",
+        "The central bank revoked the registrations of eight non-bank lenders over fraud linked to their outsourced companies.",
+        "The reports do not name the eight, date the cancellations or say how many complaints were upheld."
+      ],
+      "body": [
+        "Complaints about India's lending apps have jumped. Nirmala Sitharaman, the finance minister, told the lower house of parliament on Monday that 8,936 arrived between April and November 2026. The whole of the previous financial year brought 2,298. The year before that brought 3,965.",
+        "The complaints came through Sachet, a website where the public can report financial firms to the authorities. It takes complaints about apps tied to regulated lenders and about apps with no licence behind them. Harassment of borrowers is one of the things people report there.",
+        "She also said the Reserve Bank of India, the central bank, had acted against eight non-bank lenders. Their registrations were revoked over fraud linked to companies they had outsourced work to. The two reports we read, from the news agency ANI and from Delhi News Live, give no names or dates. We could not find the official transcript.",
+        "The central bank is also preparing a list of authorised lending apps, she said. Action is under way against rented bank accounts and shell companies used by illegal lenders."
+      ],
+      "deeper": [
+        {
+          "title": "Who answers for the hired firm",
+          "body": [
+            "The eight cases matter more to an investor than the complaint count. As reported, the fraud involved outsourced companies, yet it was the licensed lender that lost its registration.",
+            "India's digital lending rules, issued in May 2025, point the same way. Lenders must check the service providers they use and protect borrowers' data. Apps are barred from a borrower's contact list and call log, apart from limited access the borrower has clearly agreed to.",
+            "For a loan pool, that makes a collection agency or app operator a risk to the seller itself. If the seller loses its registration, someone else may have to take over collecting the loans."
+          ]
+        },
+        {
+          "title": "Two complaint counts, two stories",
+          "body": [
+            "India has a second and much larger count. The home ministry's cybercrime website took 66,772 complaints about unauthorised loan apps from January to October 2026. That compares with 54,771 in all of 2025, so ten months already beat the full year by 22%.",
+            "The two systems should not be added together. One covers cybercrime reports. The other covers complaints about lending apps of every kind, licensed or not. They also use different years.",
+            "Both point upwards. The home ministry said 674 fraudulent lending apps had been blocked by 30 November."
+          ]
+        },
+        {
+          "title": "The official list has a gap",
+          "body": [
+            "Since 1 July 2025 the central bank has published a directory of apps used by the lenders it regulates. A borrower can look up whether an app really belongs to a licensed firm.",
+            "The entries come from the lenders. According to Apzo Media, a website that quotes the directory's own notice, the central bank publishes them as received and does not check them further. So a listing shows that a lender claims the app. It is not a seal of approval."
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "date": "May 2025",
+          "event": "The central bank issues its digital lending rules, covering outsourced providers and borrower data."
+        },
+        {
+          "date": "1 Jul 2025",
+          "event": "A public directory of apps used by regulated lenders opens."
+        },
+        {
+          "date": "23 Dec 2026",
+          "event": "The home ministry tells parliament that 674 fraudulent lending apps have been blocked."
+        },
+        {
+          "date": "28 Dec 2026",
+          "event": "The finance minister reports 8,936 complaints and eight revoked registrations."
+        }
+      ],
+      "counter": "More complaints do not prove more wrongdoing. The count fell from 3,965 to 2,298 before it jumped, which suggests it also moves with how many people know the website exists. The published figures mix licensed and illegal apps and do not say how many complaints were justified.",
+      "watch": [
+        "The central bank's list of authorised lending apps. No date was given.",
+        "Whether the central bank names the eight lenders, and what their outsourced firms did."
+      ],
+      "ask": [
+        "To an Indian originator: which outside firms find, contact or collect from your borrowers, and when did you last audit each one?",
+        "To your servicing team: if a seller lost its registration, who would collect its loans the next day?"
+      ],
+      "soWhat": "If you look at Indian pools, treat each seller's outsourced firms as part of the seller. Ask for a register of its apps, agents and collectors, and match the apps to the central bank's directory. Use that match as a first check only, since the entries are the lenders' own. Then ask for Sachet complaints by app.",
+      "sources": [
+        {
+          "title": "Digital lending app complaints rise to 8,936 till November",
+          "publisher": "The Tribune (ANI)",
+          "url": "https://www.tribuneindia.com/news/business/digital-lending-app-complaints-rise-to-8936-till-november-eight-nbfcs-lose-licences-fm"
+        },
+        {
+          "title": "RBI cancelled licences of eight NBFCs, Sitharaman tells Lok Sabha",
+          "publisher": "Delhi News Live",
+          "url": "https://www.delhinewslive.com/national/illegal-loan-apps-rbi-eight-nbfc-licences-sitharaman-lok-sabha/"
+        },
+        {
+          "title": "Illegal loan app fraud: 1.84 lakh complaints, 674 apps blocked",
+          "publisher": "The420",
+          "url": "https://the420.in/illegal-loan-app-fraud-india-184-lakh-complaints-674-apps-blocked/"
+        },
+        {
+          "title": "India blocks 674 illegal loan apps",
+          "publisher": "Elets BFSI",
+          "url": "https://bfsi.eletsonline.com/india-blocks-674-illegal-loan-apps/"
+        },
+        {
+          "title": "How to check if a loan app is genuine",
+          "publisher": "Apzo Media",
+          "url": "https://www.apzomedia.com/how-to-check-if-loan-app-is-genuine/"
+        }
+      ],
+      "background": [
+        {
+          "name": "Sachet",
+          "about": "A public website for reporting financial firms, whose complaint figures the finance minister quoted. It accepts reports about both regulated and unregulated lending apps. Its totals are small beside the cybercrime website's, so treat it as an early signal of trouble and not a measure of the whole market.",
+          "source": {
+            "publisher": "Delhi News Live",
+            "url": "https://www.delhinewslive.com/national/illegal-loan-apps-rbi-eight-nbfc-licences-sitharaman-lok-sabha/"
+          }
+        },
+        {
+          "name": "Non-bank lender (NBFC)",
+          "about": "A lender in India without a full banking licence; the letters stand for non-banking financial company. It needs a registration from the central bank to operate. Many of India's lending apps work for one, and these firms are major sellers of loan pools to investors, so losing a registration matters well beyond the lender."
+        },
+        {
+          "name": "Reserve Bank of India",
+          "about": "India's central bank, which licenses and supervises both banks and non-bank lenders. It writes the digital lending rules and can revoke a lender's registration. For anyone buying Indian consumer loans it is the regulator that matters most."
+        },
+        {
+          "name": "Nirmala Sitharaman",
+          "about": "India's finance minister, who answers to parliament for financial policy. Her replies there are formal government statements, which gives these figures weight. The central bank, which she does not run, takes the action against individual lenders."
+        }
+      ]
     }
   ]
 }
