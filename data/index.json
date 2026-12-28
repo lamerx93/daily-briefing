@@ -1,6 +1,55 @@
 {
   "days": [
     {
+      "date": "2026-12-29",
+      "poster": [
+        "Payouts need",
+        "a person"
+      ],
+      "headline": "India: banks put a person back on loan payouts",
+      "ids": [
+        "india-banks-put-a-person-back-on-payouts",
+        "cuba-cuts-us-ties-markets-stay-calm",
+        "philippines-one-month-to-register-foreign-loans",
+        "indonesia-ten-percent-line-for-finance-firms",
+        "indonesia-one-rupiah-two-closing-prices",
+        "ex-insiders-say-ai-labs-bent-safety-rules",
+        "google-bars-gemini-from-breaking-encryption",
+        "chinas-agent-builders-shut-their-doors",
+        "ask-before-the-agent-remembers",
+        "count-what-the-filter-lets-through",
+        "let-the-solver-do-the-planning",
+        "lenders-trust-ai-least-on-credit",
+        "colorado-ai-law-starts-enforcement-waits",
+        "jpmorgan-puts-25-agents-behind-one-tool",
+        "what-an-agent-should-forget",
+        "straight-through-processing"
+      ],
+      "kinds": [
+        "market",
+        "world",
+        "market",
+        "market",
+        "market",
+        "agents",
+        "agents",
+        "agents",
+        "techniques",
+        "techniques",
+        "techniques",
+        "field",
+        "field",
+        "field",
+        "deepdive",
+        "plain"
+      ],
+      "flair": [
+        "india-banks-put-a-person-back-on-payouts",
+        "cuba-cuts-us-ties-markets-stay-calm",
+        "philippines-one-month-to-register-foreign-loans"
+      ]
+    },
+    {
       "date": "2026-12-28",
       "poster": [
         "One loan,",
