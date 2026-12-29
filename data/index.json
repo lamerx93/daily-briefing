@@ -1,6 +1,48 @@
 {
   "days": [
     {
+      "date": "2026-12-30",
+      "poster": [
+        "One login,",
+        "two models"
+      ],
+      "headline": "Google: a thief copied code from two AI models",
+      "ids": [
+        "google-says-gemini-4-code-was-stolen",
+        "indonesia-official-rate-at-record-low",
+        "philippines-peso-ends-2026-at-64-28",
+        "singapore-maybank-shuts-web-banking",
+        "india-cyber-losses-up-five-times",
+        "minimax-ai-kept-breaking-into-its-network",
+        "clean-up-after-an-injection",
+        "correct-the-ai-judges-score",
+        "let-agents-pick-their-own-team",
+        "moneyview-bots-make-two-in-three-calls",
+        "cardo-ai-reads-deal-builds-waterfall",
+        "undoing-what-an-agent-did",
+        "model-weights"
+      ],
+      "kinds": [
+        "agents",
+        "market",
+        "market",
+        "market",
+        "market",
+        "agents",
+        "techniques",
+        "techniques",
+        "techniques",
+        "field",
+        "field",
+        "deepdive",
+        "plain"
+      ],
+      "flair": [
+        "google-says-gemini-4-code-was-stolen",
+        "singapore-maybank-shuts-web-banking"
+      ]
+    },
+    {
       "date": "2026-12-29",
       "poster": [
         "Payouts need",

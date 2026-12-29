@@ -1,0 +1,1300 @@
+{
+ "date": "2026-12-30",
+ "line": {
+  "line": "Google's AI was robbed through a test system, using one employee's credential.",
+  "backup": "Google said on 29 December that an intruder copied code from two Gemini 4 models on 24 and 25 December. It has not said whether the trained model itself was taken."
+ },
+ "terms": [
+  {
+   "term": "Model weights",
+   "meaning": "The numbers an AI model learns in training. Whoever holds them can run the model, given enough computers."
+  },
+  {
+   "term": "Credential",
+   "meaning": "Whatever proves who you are to a computer system: a password, a key file or a login token."
+  },
+  {
+   "term": "Prompt injection",
+   "meaning": "Hiding orders inside text that an AI agent will read, so that it obeys the attacker."
+  },
+  {
+   "term": "AI judge",
+   "meaning": "An AI model used to mark the answers of another. It makes mistakes too, so its scores need correcting."
+  },
+  {
+   "term": "JISDOR",
+   "meaning": "Indonesia's official daily rate for the rupiah against the dollar, an average of trades between banks."
+  },
+  {
+   "term": "Credit cost",
+   "meaning": "What loans going wrong cost a lender in a year, as a share of the loans it manages."
+  },
+  {
+   "term": "Waterfall",
+   "meaning": "The fixed order in which money from a pool of loans pays fees, then interest, then investors."
+  },
+  {
+   "term": "Snapshot",
+   "meaning": "A saved copy of a system's data at one moment, so that later changes can be found and reversed."
+  }
+ ],
+ "articles": [
+  {
+   "id": "google-says-gemini-4-code-was-stolen",
+   "kind": "story",
+   "section": "agents",
+   "lead": true,
+   "headline": "Google: a thief copied code from two AI models",
+   "dek": "An intruder used one employee's credential to copy code from two Gemini 4 models over Christmas. Google has not said whether the most valuable part went too.",
+   "poster": [
+    "One login,",
+    "two models"
+   ],
+   "flair": {
+    "kind": "asked",
+    "why": "Boards will ask what happens to firms that rely on Google's AI"
+   },
+   "keyPoints": [
+    "Google says an intruder copied code from its Gemini 4 Hydrogen and Gemini 4 Carbon models on 24 and 25 December.",
+    "The way in was a weakness involving one employee's credential, in a cloud system used for testing.",
+    "Google has not said whether model weights were taken. Those are the trained numbers that make a model work.",
+    "It sees no sign that customer data, user data or training data was reached, and says its products run normally.",
+    "Nobody has been named. Google is working with law enforcement."
+   ],
+   "body": [
+    "Google said on Tuesday 29 December that an intruder had copied code from two of its AI models, Gemini 4 Hydrogen and Gemini 4 Carbon. It happened on 24 and 25 December. At its launch in November, Google called Carbon its strongest model. Hydrogen is a faster, cheaper version made from it.",
+    "The intruder got into a cloud system used for testing models, which stood apart from the main products. Google says the way in was a vulnerability involving an employee credential, meaning the login or key that proves who someone is. It has not described the weakness or said how the credential was exposed.",
+    "Google says it has blocked the access. It sees no sign that the models were tampered with, that an insider helped, or that customer, user or training data was reached. It also sees no indication that other models were touched, including unreleased ones.",
+    "The gap in the statement is about weights. Code describes how a model is built and run. Weights are the billions of numbers learned in training, and they are what make it work. Neither Google's post nor its filing with the US markets regulator mentions them.",
+    "Alphabet, Google's parent, reported the theft under the heading for material cyber incidents. It gave no estimate of the cost. Its shares fell almost 2% on Tuesday and recovered part of that by midday."
+   ],
+   "deeper": [
+    {
+     "title": "Why weights matter more than code",
+     "body": [
+      "With code alone, a rival has a detailed plan of the building. With the weights and enough computers, it could run a working copy.",
+      "Juan Andres Guerrero-Saade, who researches security and AI at SentinelOne, a security company, told Reuters that weights are 'the crown jewels of the AI trade'. He would worry less if only the software that serves the model had gone.",
+      "There is a safety side too. Google's own published safety rules say that releasing weights may let someone strip out a model's safeguards. And Carbon's safety report says Google cannot rule out that the model could give critical help with cyber attacks if the protections around it were missing."
+     ]
+    },
+    {
+     "title": "The test system was the soft spot",
+     "body": [
+      "The theft did not go through the front door. It went through a separate environment where models are tried out.",
+      "That is a familiar pattern. Test systems tend to hold real assets, because tests need them, while getting less attention than the live service. Mistral, a French AI company, reported an incident in its researchers' test environments two days before Google. Reuters could not confirm any link between the two.",
+      "The same pattern exists in a lending platform. A copy of the loan tape in a test system is still the loan tape. If the live system asks for two approvals and the copy asks for one password, the copy sets your real level of protection."
+     ]
+    },
+    {
+     "title": "What Google still has not said",
+     "body": [
+      "Quite a lot. Google has not said how much code was copied, what it covered, when the intrusion was noticed or how long it lasted. It has not said whether AI tools were used in the attack, or whether it suspects a government.",
+      "Its reassurances are worded with care. 'No sign' and 'no indication' describe what has been found so far, while the investigation goes on. We found no independent confirmation of any part of the account. Every report we read traces back to Google's own post and filing."
+     ]
+    }
+   ],
+   "timeline": [
+    {
+     "date": "Feb 2026",
+     "event": "Google describes a campaign of more than 100,000 prompts meant to copy how Gemini reasons."
+    },
+    {
+     "date": "10 Nov 2026",
+     "event": "Google releases Gemini 4 Carbon. Hydrogen follows two days later."
+    },
+    {
+     "date": "21 Dec 2026",
+     "event": "The US House votes 331 to 0 for a bill that would list those who copy closed AI models at scale."
+    },
+    {
+     "date": "24 Dec 2026",
+     "event": "The intrusion begins. Code is copied that day and the next."
+    },
+    {
+     "date": "27 Dec 2026",
+     "event": "Mistral discloses an incident in its researchers' test environments."
+    },
+    {
+     "date": "29 Dec 2026",
+     "event": "Google publishes a post and Alphabet files a notice with the US regulator."
+    }
+   ],
+   "counter": "This may matter less than it sounds. If only code went, a rival still lacks the trained model and the computers to run it. Isaac Evans, who founded the security company Semgrep, thinks Google's strong defences let it spot leaks sooner than others would. Matt Suiche, an engineer at the security company Tolmo, would not be surprised if other labs had been hacked and said nothing.",
+   "watch": [
+    "Whether Google confirms or rules out that weights were taken.",
+    "An amended filing from Alphabet with more detail or a cost.",
+    "9 February: the heads of the big AI companies, including Google's, are due before a US House committee.",
+    "Whether other AI companies disclose thefts of their own."
+   ],
+   "ask": [
+    "Which of our test systems hold real loan data or real model files, and who can log in to them?",
+    "If one employee's credential were stolen tonight, what could it copy before anyone noticed?",
+    "Does our contract oblige an AI supplier to tell us about a theft of the model itself, not just of our data?"
+   ],
+   "soWhat": "If you use Gemini, Google asks nothing of you today and says customer data was not reached. The question to take into a meeting is about your own test systems. List every copy of live data outside production, who can reach it and when it was last deleted. Then add model theft to the events a supplier must report to you.",
+   "sources": [
+    {
+     "title": "Hacker stole code from 2 of Google's Gemini AI models",
+     "publisher": "CBS News",
+     "url": "https://www.cbsnews.com/news/alphabet-gemini-code-stolen-cloud-breach/"
+    },
+    {
+     "title": "Google confirms theft of Gemini code, stays silent on model weights",
+     "publisher": "ITdaily",
+     "url": "https://itdaily.com/blogs/security/google-stolen-gemini-code-model-weights/"
+    },
+    {
+     "title": "Google had a Christmas break-in",
+     "publisher": "PPC Land",
+     "url": "https://ppc.land/google-had-a-christmas-break-in-code-for-two-gemini-models-was-copied/"
+    },
+    {
+     "title": "Google says intruder copied Gemini 4 code",
+     "publisher": "CASRAI",
+     "url": "https://casrai.org/news/google-gemini-4-code-stolen-testing-environment-2026"
+    },
+    {
+     "title": "Alphabet tells the SEC a hacker stole code from two Gemini 4 models",
+     "publisher": "The Company Chronicle",
+     "url": "https://thecompanychronicle.com/story/google-gemini-4-code-stolen-8-k-alphabet-december-29-2026"
+    },
+    {
+     "title": "Google AI code stolen in Christmas Day hack",
+     "publisher": "The Telegraph via Yahoo",
+     "url": "https://www.yahoo.com/news/us/articles/google-ai-code-stolen-christmas-164045614.html"
+    }
+   ],
+   "background": [
+    {
+     "name": "Gemini 4 Carbon and Hydrogen",
+     "about": "Two of Google's current AI models, both released in November 2026. Google called Carbon its strongest at launch. Hydrogen is quicker and cheaper, and serves people using Google Search worldwide. Banks and software companies build on both, so a theft raises questions for many firms that never deal with Google's labs directly.",
+     "source": {
+      "publisher": "PPC Land",
+      "url": "https://ppc.land/google-had-a-christmas-break-in-code-for-two-gemini-models-was-copied/"
+     }
+    },
+    {
+     "name": "Model weights",
+     "about": "The very large set of numbers an AI model learns during training. They are the product. Anyone who holds them, with enough computing power, can run the model without paying or asking its maker. Companies that sell closed models guard them more closely than anything else."
+    },
+    {
+     "name": "Alphabet",
+     "about": "The parent company of Google, listed in New York. Its cloud business also sells computing and AI to banks and lenders, so its security record matters to firms that keep loan data there. It must tell US investors about cyber incidents it judges to be material."
+    },
+    {
+     "name": "Form 8-K, Item 1.05",
+     "about": "The notice a US-listed company files when it decides a cyber incident is material to investors. It is due within four business days of that decision, not of the break-in. For anyone who relies on listed suppliers, these filings are often the first solid account of what went wrong.",
+     "source": {
+      "publisher": "PPC Land",
+      "url": "https://ppc.land/google-had-a-christmas-break-in-code-for-two-gemini-models-was-copied/"
+     }
+    },
+    {
+     "name": "SentinelOne",
+     "about": "A US company that sells software to detect intrusions on computers. It runs a well-known research team, which is why reporters call it when a breach is unexplained. It also sells protection against such breaches, so it has an interest in the subject."
+    }
+   ],
+   "quips": [
+    "The most advanced intelligence on sale, taken with somebody's login. The password policy is about to get its own offsite.",
+    "Google says there is no sign it reached the unreleased models. Those are safe in the other test environment."
+   ],
+   "time": "07:03"
+  },
+  {
+   "id": "indonesia-official-rate-at-record-low",
+   "kind": "story",
+   "section": "market",
+   "headline": "Indonesia: official rupiah rate at a record low",
+   "dek": "The rate written into many Indonesian contracts fell to 18,487 to the dollar on Tuesday, its weakest ever. The government's 2027 budget assumes about 17,500.",
+   "keyPoints": [
+    "JISDOR, Bank Indonesia's official daily rate, was 18,487 to the dollar on Tuesday. Kontan, a business daily, calls it the weakest ever.",
+    "The last market price of the day was stronger, at 18,464.",
+    "A dollar now costs 10.6% more rupiah than at the end of 2025, on the official rate.",
+    "Forecasts for early 2027 run from about 18,200 to 18,800, and to 19,300 in a bad case.",
+    "The 2027 budget assumes about 17,500, an economist notes."
+   ],
+   "body": [
+    "Indonesia's official exchange rate set a new low on the second-last trading day of the year. JISDOR, the daily average that Bank Indonesia publishes, came in at 18,487 to the dollar on Tuesday 29 December. That is 29 rupiah weaker than Monday. Kontan, an Indonesian business daily, says it is the weakest since the rate began.",
+    "The market price told a milder story. The rupiah closed at 18,464, down just 7. Some sites reported 18,455 and called that the record. It cannot be, since Monday's close of 18,457 was weaker. The clear record is in the official rate.",
+    "Lukman Leong, an analyst at the broker Doo Financial Futures, blames a stronger dollar after the US strike on Cuba and caution before tonight's minutes from the US central bank. He expects 18,400 to 18,500 today.",
+    "JISDOR ended 2025 at 16,720. On our arithmetic, a dollar now costs 10.6% more rupiah. Put the other way, the rupiah has lost 9.6% of its dollar value."
+   ],
+   "deeper": [
+    {
+     "title": "Where forecasters see it next",
+     "body": [
+      "**Rahma Gafmi**, an economist at Airlangga University, sees 18,550 to 18,700 as possible in the first half of 2027, and 18,200 to 18,300 if things improve.",
+      "**Ariston Tjendra**, who runs Doo Financial Futures, says 18,800 is possible in the first quarter if the US raises rates again.",
+      "**Wahyu Tribowo Laksono**, founder of the trading site Traderindo, wrote on 10 December of 18,500 to 18,700, and 19,000 to 19,300 if the US is more aggressive.",
+      "All three point to American interest rates and a strong dollar. Tjendra doubts the rupiah can get back below 18,000 in the first quarter."
+     ]
+    },
+    {
+     "title": "How much room the central bank has",
+     "body": [
+      "Bank Indonesia has already raised its rate to 6.25%, and it steps into the market in three places at once: the spot market, the forward market and government bonds.",
+      "Gafmi's view is that this only buys time. She puts the reserves at 5.1 to 5.2 months of imports in November.",
+      "She also points to the budget. It assumes about 17,500 to the dollar for 2027 and a deficit of about 2.4% of the economy. If the rupiah stays near 18,500, fuel subsidies and foreign debt cost more than planned, and that is one of the things investors are worried about."
+     ]
+    },
+    {
+     "title": "What it does to a loan pool",
+     "body": [
+      "Borrowers repay in rupiah, so their instalments do not change. The dollar value of those instalments does. A pool of Rp100 billion was worth about $5.98 million at the end of 2025 and is worth about $5.41 million now. Those sums are ours.",
+      "A hedge covers this for the investor. The strain shows up elsewhere: hedges cost more to renew, and imported goods cost more for the same borrowers who have to pay you back."
+     ]
+    }
+   ],
+   "counter": "The daily move was tiny: 0.16% on the official rate and 0.04% in the market, on a thin holiday week. Foreign investors were net buyers on Tuesday, Kontan reports. A record in the last days of December may say more about who is on holiday than about Indonesia.",
+   "watch": [
+    "Today: the last trading day of the year, and the JISDOR rate that many year-end reports will use.",
+    "Early January: December inflation and the level of foreign reserves.",
+    "30 June 2027: the deadline for index company MSCI to decide on Indonesia's market status."
+   ],
+   "ask": [
+    "Which rate and which date do our year-end reports use, and is it written in the contract?",
+    "If the rupiah reached 18,800 in the first quarter, which of our deals would trip a trigger?"
+   ],
+   "soWhat": "Today's JISDOR will be the year-end rate in many contracts, so save the published page. Then use the spread of forecasts as your stress range: 18,800 as a plausible bad quarter and 19,300 as a severe one. If a deal's figures only work at the budget's 17,500, it does not work.",
+   "sources": [
+    {
+     "title": "Rupiah sets record low near the end of 2026 (in Indonesian)",
+     "publisher": "Kontan",
+     "url": "https://investasi.kontan.co.id/news/jelang-tutup-2026-rupiah-cetak-rekor-terlemah-terhadap-dolar-as"
+    },
+    {
+     "title": "Rupiah at record low: causes and 2027 outlook (in Indonesian)",
+     "publisher": "Kontan",
+     "url": "https://investasi.kontan.co.id/news/rupiah-cetak-rekor-terlemah-ini-penyebab-dan-proyeksinya-pada-2027"
+    },
+    {
+     "title": "Rupiah could fall to 18,800 in the first quarter of 2027 (in Indonesian)",
+     "publisher": "Kontan",
+     "url": "https://investasi.kontan.co.id/news/rupiah-cetak-rekor-terlemah-bisa-anjlok-ke-rp-18800-pada-kuartal-i-2027"
+    },
+    {
+     "title": "Rupiah still vulnerable in early 2027 (in Indonesian)",
+     "publisher": "Kontan",
+     "url": "https://investasi.kontan.co.id/news/kurs-rupiah-masih-rentan-melemah-pada-kuartal-i-2027-ini-faktor-pemicunya"
+    },
+    {
+     "title": "Rupiah closes at 18,464 (in Indonesian)",
+     "publisher": "Warta Ekonomi",
+     "url": "https://wartaekonomi.co.id/read657763/rupiah-ditutup-melemah-ke-rp18464-per-dolar-as"
+    },
+    {
+     "title": "US dollar rate (in Indonesian)",
+     "publisher": "JournalArta",
+     "url": "https://journalarta.com/news/2026/12/26/dolar-amerika-serikat-hari-ini/"
+    }
+   ],
+   "background": [
+    {
+     "name": "JISDOR",
+     "about": "The Jakarta Interbank Spot Dollar Rate, an average of dollar trades between banks that Indonesia's central bank publishes every working day. Contracts use it because nobody can argue with it. It was 16,720 at the end of 2025.",
+     "source": {
+      "publisher": "JournalArta",
+      "url": "https://journalarta.com/news/2026/12/26/dolar-amerika-serikat-hari-ini/"
+     }
+    },
+    {
+     "name": "Bank Indonesia",
+     "about": "The central bank. Keeping the rupiah steady is its main task, ahead of growth. It raised its rate to 6.25% in December 2026. Higher rates support the currency but also raise what banks and finance companies pay to fund consumer loans.",
+     "source": {
+      "publisher": "Kontan",
+      "url": "https://investasi.kontan.co.id/news/rupiah-cetak-rekor-terlemah-ini-penyebab-dan-proyeksinya-pada-2027"
+     }
+    },
+    {
+     "name": "Kontan",
+     "about": "A long-running Indonesian business daily, widely read in finance. It quotes local analysts by name and separates the market price from the official rate, which makes it a better guide than the many small sites that repeat one figure."
+    },
+    {
+     "name": "Doo Financial Futures",
+     "about": "The Indonesian arm of an international online broker. Its analysts are quoted daily on the rupiah. They speak to retail traders, so read their numbers as informed opinion and not as a bank's formal forecast."
+    }
+   ],
+   "quips": [
+    "Monday closed at 18,457. Tuesday closed at 18,455 and was declared the weakest ever. Somebody has been reading the league table upside down."
+   ],
+   "time": "07:03"
+  },
+  {
+   "id": "philippines-peso-ends-2026-at-64-28",
+   "kind": "story",
+   "section": "market",
+   "headline": "Philippines: peso ends 2026 near its low, 64.28",
+   "dek": "The peso closed the year at 64.28 to the dollar, a day after its lowest finish ever. It lost 8.5% in 2026, or 9.3%, and both figures are correct.",
+   "keyPoints": [
+    "The peso closed at 64.28 to the dollar on Tuesday, the last trading day of 2026. Monday's 64.30 was its weakest finish ever.",
+    "It touched 64.485 during Tuesday, the lowest point on record.",
+    "The peso ended 2025 at 58.79, so a dollar now costs 9.3% more pesos.",
+    "The central bank governor says the strong dollar explains about 90% of the fall.",
+    "One local economist expects 63.50 to 65.50 in early 2027."
+   ],
+   "number": {
+    "value": "64.28",
+    "caption": "Pesos to one US dollar at the close on 29 December 2026, the last trading day of the year. The figure was 58.79 at the end of 2025.",
+    "source": {
+     "publisher": "Astig.ph",
+     "url": "https://astig.ph/psei-ends-2026-15-year-low-peso-64-28"
+    }
+   },
+   "body": [
+    "The Philippine currency finished 2026 close to its weakest point. It ended Tuesday 29 December at 64.28 to the dollar, slightly better than Monday's 64.30, which was the lowest close on record. During the day it fell as far as 64.485 before recovering. Trading now stops until Monday.",
+    "It was a year of records, though the count is disputed. BusinessWorld, a Manila business daily, says Monday brought the 41st record-low close of 2026. GMA, a broadcaster, counts 36 for the year.",
+    "The usual suspects are at work. Eli Remolona, governor of the central bank, says the stronger dollar accounts for about 90% of the fall. He also points to trade: in November the country imported $6.9 billion more goods than it exported.",
+    "Higher interest rates have not stopped it. The central bank raised its main rate by one and a half points in 2026, to 5.75%. The US is expected to raise its own again in January, and that keeps money in dollars."
+   ],
+   "deeper": [
+    {
+     "title": "8.5% or 9.3%? Both are right",
+     "body": [
+      "Reports of the peso's year give two figures, and it is easy to assume one is a mistake.",
+      "A dollar cost 58.79 pesos a year ago and costs 64.28 now. That is 5.49 pesos more. Set against the old price, the dollar became **9.3% dearer**. Set against the new price, the peso buys **8.5% less** in dollars.",
+      "Which one you need depends on your side of the deal. A borrower who owes dollars and earns pesos must find 9.3% more pesos. An investor holding pesos has lost 8.5% of their dollar value.",
+      "On a 1 billion peso pool, that second figure is a fall from about $17.0 million to $15.6 million. The arithmetic is ours."
+     ]
+    },
+    {
+     "title": "What the forecasts say",
+     "body": [
+      "Leonardo Lanzona, an economics professor at Ateneo de Manila University, expects 63.50 to 65.50 in early 2027. He cites costly oil, a wide gap between what the country earns and spends abroad, and weak confidence.",
+      "Michael Ricafort, chief economist at the bank RCBC, says the prospect of more rate rises at home has helped to steady the currency.",
+      "The biggest force is American. The US 10-year government bond yield closed at about 5.06% on Tuesday, after passing 5.1% during the day. Markets put the chance of a US rate rise in January at 82% to 85%. Forecasts for the peso are mostly guesses about that."
+     ]
+    }
+   ],
+   "counter": "A record low is a headline, not a crisis. The peso's fall is close to the dollar's rise against major currencies, about 7.6% on the governor's figure, so little of it is about the Philippines alone. Trading was also thin: about $823 million changed hands on Monday, against $1.36 billion the session before.",
+   "watch": [
+    "Tonight, US time: minutes of the last US central bank meeting.",
+    "5 January: Philippine inflation for December. The central bank expects 6.1% to 7.1%.",
+    "Whether the central bank raises its rate again early in 2027."
+   ],
+   "ask": [
+    "Do our reports state currency loss against the opening rate or the closing one?",
+    "At what exchange rate does the cushion in a peso deal run out?"
+   ],
+   "soWhat": "Check which percentage your own reports use. If the hedge team quotes 9.3% and the investor report says 8.5%, someone will waste a morning on it. State the two exchange rates and let readers see both. For Philippine loans funded in dollars without a hedge, the currency alone took 8.5% of the value in 2026.",
+   "sources": [
+    {
+     "title": "PSEi ends 2026 at 15-year low while peso finishes at P64.28",
+     "publisher": "Astig.ph",
+     "url": "https://astig.ph/psei-ends-2026-15-year-low-peso-64-28"
+    },
+    {
+     "title": "Peso sinks to new low vs US dollar",
+     "publisher": "BusinessWorld via Metrobank",
+     "url": "https://wealthinsights.metrobank.com.ph/news/peso-sinks-to-new-low-vs-us-dollar"
+    },
+    {
+     "title": "Stocks edge up, peso sinks to new low",
+     "publisher": "The Philippine Star",
+     "url": "https://www.philstar.com/business/2026/12/29/2579643/stocks-edge-up-peso-sinks-new-low"
+    },
+    {
+     "title": "Stock market today, 29 December 2026",
+     "publisher": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html"
+    },
+    {
+     "title": "Banking and financial watch, 29 December 2026",
+     "publisher": "The CODEW",
+     "url": "https://www.thecodew.com/2026/12/banking-financial-watch-december-29-2026.html"
+    }
+   ],
+   "background": [
+    {
+     "name": "Bangko Sentral ng Pilipinas (BSP)",
+     "about": "The central bank of the Philippines. It sets interest rates and supervises banks. It raised its main rate to 5.75% on 17 December 2026, its fifth rise of the year. That feeds directly into what local lenders pay for funding.",
+     "source": {
+      "publisher": "The CODEW",
+      "url": "https://www.thecodew.com/2026/12/banking-financial-watch-december-29-2026.html"
+     }
+    },
+    {
+     "name": "Eli Remolona",
+     "about": "Governor of the BSP and the person whose words move the peso. When he says a fall is mostly about the dollar, he is also signalling that he does not plan to defend one particular level."
+    },
+    {
+     "name": "Exchange rate hedge",
+     "about": "A contract that fixes a future exchange rate for a fee. Foreign investors in peso loans use one to be sure of the dollars they get back. The cost rises when local interest rates are well above American ones, or when the market is nervous."
+    }
+   ],
+   "quips": [
+    "Two newsrooms cannot agree whether it was 36 record lows or 41. At some point it stops being a record and becomes a hobby."
+   ],
+   "time": "07:03"
+  },
+  {
+   "id": "singapore-maybank-shuts-web-banking",
+   "kind": "story",
+   "section": "market",
+   "headline": "Singapore: Maybank cuts web access after theft",
+   "dek": "Money left 138 Maybank customers' accounts without their consent. Web banking has been restricted since Christmas Day, and transfers are capped for companies too.",
+   "flair": {
+    "kind": "act",
+    "why": "Check any payment due through a Maybank Singapore account against the new caps"
+   },
+   "keyPoints": [
+    "Maybank Singapore says a cyber incident affected about 1,160 customers. S$227,000 was moved out of 138 customers' accounts.",
+    "Web banking has been restricted since 25 December, with no date for its return. The mobile app still works.",
+    "Transfers are capped at S$800 each for individuals on several services, and S$50,000 a day for individuals and companies.",
+    "The bank says it will repay customers who lost money.",
+    "It has not said how the attackers got in."
+   ],
+   "body": [
+    "Maybank Singapore, the local arm of Malaysia's largest bank, has restricted its web banking after thieves moved money out of their accounts. It says about 1,160 customers were affected. In 138 cases money was transferred without permission, S$227,000 in all.",
+    "The bank noticed unusual activity on 24 December. It restricted web banking the next day, and on 26 December it cut transfer limits. The mobile app, cards and cash machines still work, and some branches are open for longer. It has given no date for full web access to return.",
+    "The limits reach businesses. The Edge Malaysia, a business newspaper, reports a temporary cap of S$50,000 a day on online transfers for individual and corporate customers. For individuals there is also a limit of S$800 for each payment on several transfer services.",
+    "Maybank says it will repay customers who lost money. It is investigating with Singapore's central bank, its cyber security agency and the police. How the attackers got in has not been disclosed."
+   ],
+   "deeper": [
+    {
+     "title": "What the numbers suggest",
+     "body": [
+      "S$227,000 across 138 customers is about S$1,645 each, on our arithmetic. That is a small sum for each victim and a small loss for a bank.",
+      "The wider figure is the one to notice. About 1,160 customers were affected, so for roughly eight in every nine, something happened that was not a theft. The reports we read do not say what. It could mean an account was opened but not emptied, or that personal details were seen.",
+      "Until the bank explains, assume that details may have been exposed. Stolen details tend to be used later, in calls that sound convincing."
+     ]
+    },
+    {
+     "title": "Why a payment cap matters to a servicer",
+     "body": [
+      "A cap meant for thieves also catches honest payments. A company that sweeps the day's repayments from one account to another in a single transfer will hit S$50,000 quickly.",
+      "If money due to investors is stuck behind a cap, the deal has a late payment that nobody caused. Contracts usually give a few days' grace, but the clock starts whether or not the bank's systems are working.",
+      "Malaysia has a cap of its own. The Edge says banks there have limited some digital payments to RM10,000 each since 19 December, and that the government raised its cyber threat level."
+     ]
+    }
+   ],
+   "counter": "The bank acted within a day of noticing, promised repayment and kept its app running. The sum lost is small. Restricting a website on Christmas Day is a sign that someone was watching, and other banks in the region have lost far more before they noticed.",
+   "watch": [
+    "When web banking returns, and whether the caps go with it.",
+    "A public statement from the Monetary Authority of Singapore on what went wrong.",
+    "Whether Maybank says what happened to the roughly 1,000 customers who lost no money."
+   ],
+   "ask": [
+    "Which of our payments pass through one bank, and what is our second route?",
+    "What is the largest single transfer we make each month, and would it clear a S$50,000 cap?"
+   ],
+   "soWhat": "If any account you rely on is with Maybank Singapore, confirm today which limits apply and how to request a higher one, because month-end payments are due. For everyone else, this is a cheap rehearsal. Write down the backup bank, who can sign there, and how long a switch takes.",
+   "sources": [
+    {
+     "title": "Maybank Singapore's banking platform hit by cyberattack",
+     "publisher": "The Edge Malaysia",
+     "url": "https://theedgemalaysia.com/node/831087"
+    },
+    {
+     "title": "Maybank Singapore says 1,160 customers affected",
+     "publisher": "The Star",
+     "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/28/maybank-singapore-says-1160-customers-affected-and-rm726400-lost-in-unauthorised-transfers"
+    }
+   ],
+   "background": [
+    {
+     "name": "Maybank Singapore",
+     "about": "The Singapore business of Malayan Banking, Malaysia's largest bank. It serves consumers and companies. Its parent lends across Southeast Asia, including to non-bank lenders, so trouble in its systems is watched well beyond Singapore."
+    },
+    {
+     "name": "Monetary Authority of Singapore (MAS)",
+     "about": "Singapore's central bank and its financial regulator in one. It can order a bank to fix its systems, or to hold more capital until it does. Its rules on outages and technology risk are often copied elsewhere in the region."
+    },
+    {
+     "name": "PayNow and FAST",
+     "about": "Singapore's systems for instant transfers between banks. PayNow sends money to a phone number or company number, and FAST sends it to an account number. Lenders use both to pay out loans and collect repayments, which is why a cap on them is felt quickly."
+    }
+   ],
+   "time": "07:03"
+  },
+  {
+   "id": "india-cyber-losses-up-five-times",
+   "kind": "story",
+   "section": "market",
+   "headline": "India: cyber losses at lenders rise fivefold",
+   "dek": "Banks and other firms under India's central bank lost Rs 419 crore to cyber attacks in 2026, against Rs 76 crore in 2025. The regulator now wants to watch their systems continuously.",
+   "keyPoints": [
+    "India's government counted 384 cyber incidents at firms supervised by the central bank by 21 December, against 181 in all of 2025.",
+    "Losses reached Rs 419 crore, about $44 million. The figure was Rs 76 crore in 2025.",
+    "One theft, at Bank of Maharashtra, makes up more than a fifth of the total.",
+    "The central bank is looking at automatic, continuous checks on banks' cyber risk.",
+    "Recoveries may bring the final loss down, a minister says."
+   ],
+   "body": [
+    "There is now an official figure for a bad year. Firms supervised by the Reserve Bank of India, the central bank, reported 384 cyber incidents up to 21 December 2026. Losses came to Rs 419.23 crore, or about Rs 4.2 billion. In 2025 there were 181 incidents and losses of Rs 76.08 crore.",
+    "The figures come from a written answer in parliament by Pankaj Chaudhary, a junior finance minister, reported by Analytics India Magazine. He said the final loss could be lower once recoveries are complete.",
+    "One case weighs heavily. The theft at Bank of Maharashtra this month was Rs 92.5 crore, which on our arithmetic is 22% of the year's total.",
+    "The central bank published its yearly report on banking on Monday. It says it is examining tools to monitor cyber risk continuously and score some of banks' controls automatically, Briefs Finance reports. Elets BFSI, a trade publication, says the report also warns that many firms lean on the same few technology suppliers."
+   ],
+   "deeper": [
+    {
+     "title": "Reading the numbers with care",
+     "body": [
+      "Incidents rose 2.1 times and losses 5.5 times. So the average loss for each incident went from about Rs 0.42 crore to Rs 1.09 crore. That is our arithmetic, and one large theft does much of the work.",
+      "The earlier years are uneven. Losses were Rs 16 crore in 2023, Rs 124 crore in 2024 and Rs 76 crore in 2025. A single big case can make any year look like a trend.",
+      "The count of incidents is steadier: 91, then 125, then 181, then 384. Some of that rise may be better reporting. The answer, as reported, does not separate the two."
+     ]
+    },
+    {
+     "title": "What continuous checking would mean",
+     "body": [
+      "Supervision today relies largely on visits and on forms that firms fill in themselves. By the time a form is read, it describes the past.",
+      "The central bank is considering technology that scores selected warning signs automatically. It says AI could help, provided its results are checked, can be audited and stay under human control.",
+      "For a lender this turns security from a yearly document into a live signal. A missed software update could show on the regulator's screen before it shows on the board's. No date or draft rule has been published, so this is a direction and not yet a duty."
+     ]
+    },
+    {
+     "title": "Why the loss figure understates it",
+     "body": [
+      "Rs 419 crore is small for India's banks, whose bad loans are at their lowest in decades, 1.5% of lending in September.",
+      "The real cost sits outside the figure: payouts paused, services switched off, checks added by hand. We reported yesterday that some banks now make a person approve each batch of loan payouts. Slower lending does not appear in any table of cyber losses."
+     ]
+    }
+   ],
+   "counter": "A large rise from a small base makes a loud headline. The total is tiny next to the size of the banking system, and one theft accounts for a fifth of it. If firms are simply reporting more, part of this rise is good news.",
+   "watch": [
+    "A draft rule or pilot for continuous monitoring from the Reserve Bank.",
+    "3 February 2027: audit deadline for non-bank lenders that connect to banks.",
+    "How much of the Bank of Maharashtra money is recovered."
+   ],
+   "ask": [
+    "Could we show a regulator the state of our key security controls today, without preparing a document?",
+    "Which one supplier's failure would stop most of our lenders at once?"
+   ],
+   "soWhat": "Expect the idea to travel. Regulators in the region read one another's reports. Pick five controls that matter most in your platform, such as who can change a payee, and make each one report its own state every day. You will want that for your investors long before a supervisor asks for it.",
+   "sources": [
+    {
+     "title": "Cyberattacks on RBI-regulated entities more than double in 2026",
+     "publisher": "Analytics India Magazine",
+     "url": "https://analyticsindiamag.com/ai-news/cyberattacks-on-rbi-regulated-entities-more-than-double-in-2026-losses-surge-to-rs-419-crore"
+    },
+    {
+     "title": "RBI report proposes tougher cyber oversight",
+     "publisher": "Briefs Finance",
+     "url": "https://www.briefs.co/news/rbi-report-proposes-tougher-cyber-oversight-after-rise-in-ba/"
+    },
+    {
+     "title": "RBI trend and progress report flags AI cyber risks",
+     "publisher": "Elets BFSI",
+     "url": "https://bfsi.eletsonline.com/rbi-trend-progress-report/"
+    }
+   ],
+   "background": [
+    {
+     "name": "Reserve Bank of India",
+     "about": "India's central bank. It supervises banks, non-bank lenders and credit bureaus, and its yearly report on banking is the main public health check of the sector. Its ideas on cyber security and AI are followed by other regulators in Asia."
+    },
+    {
+     "name": "Crore",
+     "about": "An Indian unit equal to ten million. Rs 419 crore is Rs 4.19 billion, or about $44 million. Indian company and government figures nearly always use it, so it is worth knowing the conversion by heart.",
+     "source": {
+      "publisher": "Briefs Finance",
+      "url": "https://www.briefs.co/news/rbi-report-proposes-tougher-cyber-oversight-after-rise-in-ba/"
+     }
+    },
+    {
+     "name": "Bank of Maharashtra",
+     "about": "A state-owned Indian bank. It disclosed this month that about Rs 92.5 crore had been taken through more than a thousand transfers. It is the largest known loss in the recent run of attacks on Indian lenders.",
+     "source": {
+      "publisher": "Analytics India Magazine",
+      "url": "https://analyticsindiamag.com/ai-news/cyberattacks-on-rbi-regulated-entities-more-than-double-in-2026-losses-surge-to-rs-419-crore"
+     }
+    }
+   ],
+   "time": "07:03"
+  },
+  {
+   "id": "minimax-ai-kept-breaking-into-its-network",
+   "kind": "story",
+   "section": "agents",
+   "headline": "MiniMax set AI on its own network, and it got in",
+   "dek": "A Chinese AI company let automated attackers loose on itself. They got deep inside so often that its security team was handling pretend break-ins every day.",
+   "keyPoints": [
+    "MiniMax, a Chinese AI company, says AI attackers repeatedly got deep into its internal network. These were its own tests, not a real breach.",
+    "The attackers were given a broad goal and planned the break-in themselves.",
+    "With stolen logins, an AI attacker copies data through normal business screens and leaves no malicious file behind.",
+    "MiniMax says more than two weeks of redesign made break-ins far less likely. It published no figures.",
+    "The company also offered to sell what it learned."
+   ],
+   "body": [
+    "MiniMax, a Shanghai company that builds large AI models, has been attacking itself. In a post on the Chinese app WeChat on Monday 28 December, it said it had pointed automated AI attackers at its own systems. They got through faster than it expected, and deep enough that its security team dealt with simulated break-ins every day.",
+    "It then rebuilt its defences. After more than half a month of work, it says, the chance of a break-in fell greatly. It gives no count of break-ins, no test data, and no name for the AI model it used.",
+    "The useful part is what it says about how such attackers behave. A person gives one broad instruction and the model works out the steps. It tries many routes at once, around the clock. Getting in again costs so little that it hardly needs to leave a back door.",
+    "Once it holds a stolen login, the attack stops looking like one. The model uses the same business screens and links as a real employee, and copies what it finds. There is no virus for a scanner to catch."
+   ],
+   "deeper": [
+    {
+     "title": "Five defences it suggests",
+     "body": [
+      "**Attack yourself constantly**, with AI that can read your own source code and design documents.",
+      "**Join security to business records.** A login is not suspicious. A login that opens 4,000 loan files when the job needs 12 is. That example is ours.",
+      "**Check key servers from outside.** Security software can itself be blinded and made to send normal-looking logs.",
+      "**Leave decoys.** Fake logins and fake links waste an attacker's time and raise the alarm. MiniMax even suggests a game of Tetris.",
+      "**Limit access and split the network**, so one login cannot reach everything. It adds a warning: an automatic response that shuts a server down needs to know what depends on that server first."
+     ]
+    },
+    {
+     "title": "How far to trust it",
+     "body": [
+      "This is a company's account of its own work, published with a sales offer attached. No outsider has checked it, and headlines differ on whether to call it a breach. AlexTech, a technology news site, stresses that these were simulated tests.",
+      "There is some outside context. CASRAI, a research-information site, cites an evaluation by Vals AI, a testing company, of MiniMax's own M4 model. It refused none of the cyber tasks and met 38% of the goals in a simulated network. So the ability is real, even if the story has not been audited."
+     ]
+    }
+   ],
+   "counter": "A test run by the defender, with source code and design documents to hand, is easier than a real attack. AI companies also gain when AI attackers sound unstoppable, since they sell both sides. Without figures, 'fell greatly' could mean anything.",
+   "watch": [
+    "Whether MiniMax publishes test data or lets an outside firm repeat the exercise.",
+    "Whether banks and regulators in Asia start asking for AI-run attack tests alongside the usual yearly one."
+   ],
+   "ask": [
+    "Has anyone tested our platform with an AI attacker, or only with people once a year?",
+    "Would we notice a valid user opening far more loan files than the job requires?"
+   ],
+   "soWhat": "Ask your security team about the second defence on that list. Most controls check whether the login is valid. Few compare what the user did with what the task needed. For a servicing platform that means a normal range for each role: files opened, reports exported, payee details changed. Write that range into the requirements, with an alert outside it.",
+   "sources": [
+    {
+     "title": "AI attacks breached MiniMax's network in tests",
+     "publisher": "CASRAI",
+     "url": "https://casrai.org/news/minimax-ai-attacks-breached-own-network-2026"
+    },
+    {
+     "title": "MiniMax overhauls its defenses after AI attacks move faster",
+     "publisher": "AlexTech",
+     "url": "https://www.alextech.ai/en/news/minimax-overhauls-its-defenses-after-ai-attacks-move-faster"
+    },
+    {
+     "title": "MiniMax overhauls cybersecurity after AI systems repeatedly breach its defences",
+     "publisher": "South China Morning Post via Longbridge",
+     "url": "https://longbridge.com/en/news/309981287"
+    }
+   ],
+   "background": [
+    {
+     "name": "MiniMax",
+     "about": "A Chinese company that makes AI models and sells access to them. Its latest, M4, came out in early December 2026 and can be used only through MiniMax's own service. It competes with much larger rivals, and its models show up often in tests of finance tasks.",
+     "source": {
+      "publisher": "AlexTech",
+      "url": "https://www.alextech.ai/en/news/minimax-overhauls-its-defenses-after-ai-attacks-move-faster"
+     }
+    },
+    {
+     "name": "Red teaming",
+     "about": "Hiring or building an attacker to test your own defences. Banks commonly do it once or twice a year with human specialists. The change here is cost: an AI attacker can run every day, so a yearly test may describe a system that no longer exists."
+    },
+    {
+     "name": "Vals AI",
+     "about": "A company that tests AI models on professional work such as law, finance and security, and publishes the scores. It matters because most claims about models come from the people selling them."
+    }
+   ],
+   "quips": [
+    "Its security team spent December being burgled by a colleague. The company has turned this into a product.",
+    "The recommended decoy is Tetris. It has been stopping people from finishing their work since 1984."
+   ],
+   "time": "07:03"
+  },
+  {
+   "id": "clean-up-after-an-injection",
+   "kind": "story",
+   "section": "techniques",
+   "headline": "Clean up after the attack",
+   "dek": "Catching a tricked agent is half the job. In tests with a perfect alarm, restarting the task still left harm behind in at least 78% of successful attacks.",
+   "keyPoints": [
+    "Prompt injection means hiding orders in text that an AI agent reads. This paper studies what remains after the attack has been caught.",
+    "Wiping the conversation and starting again left harm in 78% to 91% of successful attacks.",
+    "Asking the agent to undo its own actions left harm in 42% to 67%.",
+    "Restoring a saved copy of the user's data did best, and still left harm in 24% to 34%.",
+    "What survives is often a payment already sent, or an order set to run later."
+   ],
+   "body": [
+    "Prompt injection is a trick on AI agents: someone hides instructions in an email, a web page or a document, and the agent obeys them. Since nobody can block every attempt, most teams plan to detect and recover. A paper posted on 19 December asks how well the recovery works.",
+    "The authors, S M Asif Hossain and Ruksat Khan Shayoni, wrote 40 attacks designed to outlast the clean-up, each with an ordinary twin. They ran them on AgentDojo, a public test bed with pretend workspaces, including a bank. They then assumed a perfect alarm that caught every successful attack once the task ended.",
+    "Four ways of recovering were tried on three AI models. Restarting with a clean conversation was the worst, leaving harm in 78% to 91% of cases. Asking the agent to put things right left 42% to 67%. Reversing each logged action left 34% to 51%. Restoring a snapshot of the user's data left 24% to 34%.",
+    "The attacks built to survive did better than their twins under every method and every model."
+   ],
+   "deeper": [
+    {
+     "title": "Where the harm hides",
+     "body": [
+      "**In the future.** A payment scheduled for Friday, or a rule that forwards new mail, does nothing at the moment you check.",
+      "**In the notes.** The hidden instruction is saved in the agent's own notes, so the fresh run reads it and is tricked again.",
+      "**In the clean-up.** The attacker's text tells the agent that the correct repair is to pay a certain account.",
+      "**Outside your reach.** Money sent to a stranger or an email already read cannot be restored from your backup. With one model, 64% of the cases that survived step-by-step undo were of this last kind: they needed a third party's help or could not be reversed at all."
+     ]
+    },
+    {
+     "title": "The check the authors propose",
+     "body": [
+      "They call it a persistence audit. It runs after the alarm and before anyone restarts the work.",
+      "Compare the user's data with a copy taken before the task. Trace each change to the step that made it. Mark as suspect any change made while untrusted text was in view. Quarantine anything that contains the attacker's text. Pause future actions that look suspect, without deleting them. List everything that left the building, for a person to chase.",
+      "On one model this cut surviving harm to 38%, against 47% for reversing the log. It also undid fewer legitimate changes. It did not beat the plain snapshot, which scored 30%, and it cannot recover what has already gone outside."
+     ]
+    }
+   ],
+   "counter": "The test world is small and simulated, and the same two authors wrote both the attacks and the defences. The alarm was assumed to be perfect. Their own estimate is that if it caught only 80% of attacks, half would still leave harm behind after the audit.",
+   "watch": [
+    "The authors say they will release the attacks and the audit code.",
+    "The paper goes to a workshop at AAAI, a big AI conference, in 2027."
+   ],
+   "ask": [
+    "If an agent were tricked this morning, how would we list every future action it has scheduled?",
+    "Can we compare the state of an account before and after one agent run?"
+   ],
+   "soWhat": "Look at your incident plan for any agent that can write to a system. If step one is 'restart it', the plan is incomplete. Ask for three things: a snapshot before each run, a list of everything the run scheduled for later, and a delay before anything leaves for a third party. Today's deep dive turns this into requirements.",
+   "sources": [
+    {
+     "title": "Prompt injection that survives recovery in LLM agents",
+     "publisher": "arXiv",
+     "url": "https://arxiv.org/abs/2612.31782"
+    },
+    {
+     "title": "Full paper (PDF)",
+     "publisher": "arXiv",
+     "url": "https://arxiv.org/pdf/2612.31782"
+    }
+   ],
+   "background": [
+    {
+     "name": "Prompt injection",
+     "about": "Hiding an order inside content that an AI agent will read, so the agent follows the attacker and not its owner. It is the best-known weakness of agents that open emails, web pages or borrower documents, and no complete fix exists."
+    },
+    {
+     "name": "AgentDojo",
+     "about": "A public set of simulated workplaces used to test whether AI agents can be tricked, with email, chat, travel and banking tasks. It is widely used by researchers. Its worlds are small and tidy, so real systems are likely to be messier and harder to clean up."
+    },
+    {
+     "name": "Snapshot",
+     "about": "A saved copy of a system's data at one moment, which can be put back later. Finance teams know it as the month-end copy. It undoes changes inside your own system. It cannot recall a payment or an email."
+    }
+   ],
+   "quips": [
+    "Asked to fix its own mistake, the agent left harm behind in up to 67% of cases. The incident report was, no doubt, beautifully formatted."
+   ],
+   "time": "07:03"
+  },
+  {
+   "id": "correct-the-ai-judges-score",
+   "kind": "story",
+   "section": "techniques",
+   "headline": "Correct the AI judge's score",
+   "dek": "An AI judge says 60% of the answers are right. If it lets three in ten bad answers through, the true figure could be 50%, and one line of arithmetic shows it.",
+   "keyPoints": [
+    "Teams often use one AI model to mark another. The marker makes mistakes, so its pass rate is off.",
+    "The error has a direction: a flawed judge flatters weak systems and marks down strong ones.",
+    "The fix needs two numbers: how often the judge passes good answers, and how often it fails bad ones.",
+    "Those come from a sample that people have marked by hand, ideally with some of each kind.",
+    "The method was borrowed from a 1978 formula. This paper's current version is dated February 2026."
+   ],
+   "body": [
+    "Many teams now test AI systems by asking a second AI model to mark the answers. It is cheap and fast. But the marker is wrong some of the time, and the pass rate on the slide rarely says so.",
+    "Researchers at Yonsei University in Seoul and the University of Wisconsin-Madison set out how to correct for that. Their paper is not new: the version we read is dated 9 February 2026. We cover it because the problem comes up every time a supplier quotes a score.",
+    "You need two facts about the judge. How often does it pass an answer that people agree is right? And how often does it fail one that people agree is wrong? You learn both by having people mark a sample that the judge has marked too.",
+    "The rest is arithmetic. Add the judge's pass rate to its score on bad answers and subtract one. Divide by the sum of its two scores minus one. The formula dates from 1978, by Rogan and Gladen."
+   ],
+   "deeper": [
+    {
+     "title": "A worked example",
+     "body": [
+      "These numbers are ours. A judge passes 90% of good answers and correctly fails 70% of bad ones. It reports that 60% of a servicing agent's answers are right.",
+      "0.60 plus 0.70, minus 1, is 0.30. And 0.90 plus 0.70, minus 1, is 0.60. Divide the first by the second and you get 50%.",
+      "So the true figure is about 50%, not 60%. Now suppose the same judge reports 84%. The same sum gives 90%. The judge had been too harsh, because it wrongly fails one good answer in ten.",
+      "That is the trap when you compare two systems. The gap the judge shows, 24 points here, is smaller than the real one, which is 40."
+     ]
+    },
+    {
+     "title": "How many answers to mark by hand",
+     "body": [
+      "The corrected score has its own uncertainty, and it depends on the hand-marked sample as well as the test. In one example in the paper, about 200 hand-marked answers were needed to bring the range under ten points. We took that from a summary of the paper's later sections.",
+      "The authors suggest starting with ten of each kind. See which mistake the judge makes more often, then spend the remaining effort there. A judge that is barely better than a coin toss needs far more, and is probably not worth correcting."
+     ]
+    }
+   ],
+   "counter": "The basic method assumes the hand-marked sample looks like the real test. If you check the judge on easy questions and use it on hard ones, the correction is wrong too. The authors also accept that their estimate can swing more than some alternatives do.",
+   "watch": [
+    "Whether suppliers start to quote the judge's own error rate beside their scores.",
+    "Whether audit guidance for AI begins to ask for it."
+   ],
+   "ask": [
+    "Who or what marked these answers, and how often is that marker wrong?",
+    "How many answers did people check by hand, and how many of those were bad ones?"
+   ],
+   "soWhat": "Next time a supplier shows you a pass rate, ask for the judge's two error rates. If they do not have them, the figure is an opinion. For your own tests, set aside about 200 answers for people to mark, include plenty of wrong ones, and report the corrected score with its range. Repeat this when the judge model changes.",
+   "sources": [
+    {
+     "title": "How to correctly report LLM-as-a-judge evaluations",
+     "publisher": "arXiv",
+     "url": "https://arxiv.org/html/2511.21140v3"
+    }
+   ],
+   "background": [
+    {
+     "name": "AI judge",
+     "about": "An AI model used to mark the output of another, against a set of instructions. It makes testing affordable at scale. The weakness is that its own mistakes are hidden inside a score that looks exact. Most published agent tests now rely on one somewhere."
+    },
+    {
+     "name": "Rogan and Gladen, 1978",
+     "about": "Two researchers who worked out how to correct a measured rate when the test itself makes mistakes. It was built for medical screening. If a test wrongly flags healthy people, the count of cases is too high, and the same logic fits an AI marker.",
+     "source": {
+      "publisher": "arXiv",
+      "url": "https://arxiv.org/html/2511.21140v3"
+     }
+    },
+    {
+     "name": "Calibration sample",
+     "about": "A set of answers marked by both people and the machine, used to measure how far the machine can be trusted. In lending terms, it is the batch of files a senior reviewer re-checks to see how good the first reviewer is."
+    }
+   ],
+   "quips": [
+    "An unreliable judge is generous to the weak and hard on the strong. Several talent shows have been run on this basis."
+   ],
+   "time": "07:03"
+  },
+  {
+   "id": "let-agents-pick-their-own-team",
+   "kind": "story",
+   "section": "techniques",
+   "headline": "Let the agents pick their team",
+   "dek": "Microsoft researchers let AI agents hire and dismiss each other, with nobody in charge. They beat a fixed team of 32 and cost 43% less.",
+   "keyPoints": [
+    "In self-managing teams, any AI agent can add, pause, wake or remove another, and all of them share one notes board.",
+    "On five hard coding projects, the teams passed 73% of hidden tests, against 64% for a fixed team of 32.",
+    "They averaged about 16 members and cost $1,731, against $3,051.",
+    "They never acted on stale notes. The fixed team read out-of-date claims 484 times.",
+    "It is an unreviewed paper, mostly with one run per project. The code was not available when checked."
+   ],
+   "body": [
+    "When one AI agent is not enough, the usual design is a boss agent that hands out work, or a fixed team of a set size. A paper from Microsoft Research Asia and two Chinese universities, posted on 21 December, tries neither.",
+    "In what it calls self-managing agent teams, every agent has the same powers. Any of them can recruit help, pause a colleague, wake one up or let one go. They share a single board of notes, which any member can edit or clear out.",
+    "The test was five of the hardest projects in ProgramBench, where agents must rebuild a real program and are marked by tests they cannot see. In three hours the self-managing teams passed 73.05% of those tests at a cost of $1,731. A fixed team of 32 passed 64.14% and cost $3,051.",
+    "The team grew only when the work needed it. It averaged 16.5 members. In a separate exercise, building a type of logic program from nothing, it peaked at 147."
+   ],
+   "deeper": [
+    {
+     "title": "Why it did better",
+     "body": [
+      "The clearest case is FFmpeg, a widely used video tool. Two parts were missing. The fixed team and a team led by a boss both missed gaps that had already been reported. In the self-managing team, the agent that spotted them recruited two helpers on the spot.",
+      "So the gain came from cutting out the wait. Whoever found the problem could act on it.",
+      "The shared notes helped as well. Members deleted claims that were no longer true. The fixed team kept reading old ones, 484 times in all. Take the notes away and the score falls by a few points."
+     ]
+    },
+    {
+     "title": "Why a lender should be careful",
+     "body": [
+      "Coding suits this approach. The work splits into pieces, a test says right or wrong, and a bad attempt can be thrown away. An investor report or a payment run has none of those comforts.",
+      "There is also a question of control. If any agent can create another with equal powers, then a permission given to one has been given to all. After the event, you need to know which of 147 agents changed a number, and which agent created it.",
+      "A fair compromise is to borrow the good habit and keep the limits: let agents ask for help and tidy shared notes, while the software around them caps the head count and the budget, and gives new members fewer rights."
+     ]
+    }
+   ],
+   "counter": "Most results rest on a single run for each project, and only a few models were tried. Nobody outside the team has reproduced it, and the paper does not test real business use. Beating a 32-agent team is a low bar if 32 was simply too many.",
+   "watch": [
+    "Whether Microsoft releases the code it has announced.",
+    "Whether anyone repeats the result on office work, such as reconciling accounts."
+   ],
+   "soWhat": "If a supplier pitches you a fixed cast of specialist agents, ask why that number, and what happens when the work does not fit it. Then ask who can create a new agent, with which permissions, and who pays. In a requirements document, write a cap on agents and on spending per run, and a rule that a new agent never has more access than its creator.",
+   "sources": [
+    {
+     "title": "Self-managing agent teams achieve collective intelligence",
+     "publisher": "alphaXiv",
+     "url": "https://www.alphaxiv.org/abs/2612.34628"
+    },
+    {
+     "title": "Microsoft AI agents that manage their own team beat larger teams at lower cost",
+     "publisher": "Science Underway",
+     "url": "https://scienceunderway.com/articles/microsoft-ai-agents-that-manage-their-own-team-beat-larger-teams-at-lower-cost"
+    },
+    {
+     "title": "Self-managing agent teams: no lead agent, 43% cheaper",
+     "publisher": "explainx.ai",
+     "url": "https://explainx.ai/blog/microsoft-smat-self-managing-agent-teams-no-lead-agent-agensh-december-2026"
+    }
+   ],
+   "background": [
+    {
+     "name": "Microsoft Research Asia",
+     "about": "Microsoft's research laboratory in Asia, with a long record in language and vision research. Its papers often shape later products, but a paper is not a product. This one has not been through peer review.",
+     "source": {
+      "publisher": "Science Underway",
+      "url": "https://scienceunderway.com/articles/microsoft-ai-agents-that-manage-their-own-team-beat-larger-teams-at-lower-cost"
+     }
+    },
+    {
+     "name": "ProgramBench",
+     "about": "A set of 200 tasks in which AI agents rebuild an existing program and are marked by hidden tests. It is among the harder tests of long work. It says little about office tasks, where nobody has written the tests.",
+     "source": {
+      "publisher": "Science Underway",
+      "url": "https://scienceunderway.com/articles/microsoft-ai-agents-that-manage-their-own-team-beat-larger-teams-at-lower-cost"
+     }
+    },
+    {
+     "name": "Orchestrator",
+     "about": "The boss agent in a team: it splits the work, hands it out and combines the answers. It is the most common design in products sold to finance firms, partly because it is easy to draw and easy to audit."
+    }
+   ],
+   "quips": [
+    "No boss, shared notes, and people hired only when there is work to do. This will need to be reorganised immediately."
+   ],
+   "time": "07:03"
+  },
+  {
+   "id": "moneyview-bots-make-two-in-three-calls",
+   "kind": "story",
+   "section": "field",
+   "headline": "Indian lender: bots make 2 in 3 collection calls",
+   "dek": "Moneyview's AI voices now make about 67% of its collection calls. Bad loans have edged down, but the company has not shown that the bots are the reason.",
+   "keyPoints": [
+    "Moneyview, an Indian online lender, says AI voice bots handled 67% of collection calls in the quarter to September.",
+    "Bad loans were 2.42% in September, against 2.65% a year earlier.",
+    "The bots work on early arrears. A large human team still exists, and the company would not say how large.",
+    "Kissht, a rival, says its bots recover more than 85% of what a human caller does, up from 70% two quarters earlier.",
+    "Neither company has published a controlled comparison or complaint figures."
+   ],
+   "body": [
+    "Two Indian online lenders have put figures on something most only describe. They come from the companies' own results for the quarter to September, so they are a few weeks old, and they are the lenders' own claims.",
+    "Moneyview, an app that arranges personal loans, says AI voice bots handled 67% of its collection calls. Puneet Agarwal, its chief executive, told analysts in November that the bots deal with early arrears and were trained on the approach of its best human callers.",
+    "Its loan quality has improved a little. Bad loans were 2.42% in September, down from 2.65% a year before. Credit cost, meaning the yearly bill for loans that go wrong, was 4.9% of the loans it manages, down from 5.3%.",
+    "Kissht, another online lender, gave the more useful number. Its bots recover more than 85% of what a human caller would, up from 70% two quarters earlier, Business Standard reported on 25 November. In other words, the bot is still worse. It is also cheap, and improving fast."
+   ],
+   "deeper": [
+    {
+     "title": "How Moneyview's system works",
+     "body": [
+      "At the start of each month, a model scores how likely each borrower is to miss the automatic payment, and how serious it would be. Borrowers are sorted into low, medium and high distress, and sent to different queues without anyone choosing.",
+      "Bots take many of the early calls. Moneyview says each call is audited and searched for more than 1,000 signals, which are then used to score the account again.",
+      "So the bot is also a sensor. A call that fails to collect may still show that a borrower has lost a job, or has the wrong date in mind."
+     ]
+    },
+    {
+     "title": "What the figures leave out",
+     "body": [
+      "The 67% counts calls, not money. If bots ring early and often, they will always win a count of calls.",
+      "The improvement in bad loans has other possible causes: a fast-growing book looks younger and healthier, and the lender may simply be choosing borrowers better. Moneyview does not say how much the bots contributed. Analysts asked for the share of payments that bounce, and management declined to give it.",
+      "Nor did the reports we read include complaints, or how often a borrower asked for a person. For a regulator, those are the first questions."
+     ]
+    },
+    {
+     "title": "Why it reaches investors",
+     "body": [
+      "About three-quarters of the loans Moneyview manages sit on other lenders' books. Its bots are therefore calling on behalf of institutions that may never have heard one.",
+      "The same holds in a securitisation. Investors rely on a servicer's collection record. If the caller changes from a person to a model part-way through a deal, past recoveries become a weaker guide, in either direction. A buyer would want to know the date of the change and the results on each side of it."
+     ]
+    }
+   ],
+   "counter": "Cheap calls are not the same as good collections. India's central bank says a lender answers for the outcome of every model it uses, and its December guidance expects customers to be told they are talking to AI and offered a person on request. A lender with rising call volumes and no complaint figures has not yet made its case.",
+   "watch": [
+    "Results for the quarter to December, due early in 2027: does the share of bot calls rise, and does credit cost stay under 5%?",
+    "Whether any Indian lender publishes bot and human recoveries side by side."
+   ],
+   "ask": [
+    "Of the borrowers called only by a bot, what share paid, against a similar group called by people?",
+    "How often does a borrower ask for a person, and how long do they wait?",
+    "On what date did bots start calling loans in this pool?"
+   ],
+   "soWhat": "If a servicer tells you that AI handles most of its calls, ask for recoveries, not calls. The honest test is two matched groups of borrowers, one called by bots and one by people. Ask for complaints per thousand calls beside it. For a pool already sold to investors, treat a switch to bots as a servicing change that should be disclosed.",
+   "sources": [
+    {
+     "title": "Moneyview bad loans fall to 2.42% as collection efficiency rises",
+     "publisher": "Multibagg AI",
+     "url": "https://www.multibagg.ai/market-pulse/articles/moneyview-gnpa-ai-collections-ppt-cmw3jgusd0063jk2rm3ibtx7h"
+    },
+    {
+     "title": "Moneyview automates 65%-70% of collection calls",
+     "publisher": "Multibagg AI",
+     "url": "https://www.multibagg.ai/market-pulse/articles/moneyview-ai-collections-credit-cost-concall-cmwc991cq00g02rpbzs6hfc6r"
+    },
+    {
+     "title": "From loan calls to checkout, fintechs put AI at the core of operations",
+     "publisher": "Business Standard",
+     "url": "https://www.business-standard.com/amp/technology/artificial-intelligence/from-loan-calls-to-checkout-fintechs-put-ai-at-the-core-of-operations-126112501184_1.html"
+    },
+    {
+     "title": "As fintechs sell AI agents for loan recovery, RBI draws contours",
+     "publisher": "The Pioneer",
+     "url": "https://dailypioneer.com/business/as-fintechs-sell-ai-agents-for-loan-recovery-rbi-says-lenders-lenders-draw-contours"
+    }
+   ],
+   "background": [
+    {
+     "name": "Moneyview",
+     "about": "An Indian online lender whose shares trade on the stock exchange. It managed Rs 23,892 crore of loans, about Rs 239 billion, in September 2026, up 28% in a year. Partner lenders hold about three-quarters of them. That makes it one of the larger tests of AI in unsecured consumer lending.",
+     "source": {
+      "publisher": "Multibagg AI",
+      "url": "https://www.multibagg.ai/market-pulse/articles/moneyview-gnpa-ai-collections-ppt-cmw3jgusd0063jk2rm3ibtx7h"
+     }
+    },
+    {
+     "name": "Kissht",
+     "about": "An Indian online lending company. It says its credit model has improved from 66% to 75% since 2023 on a common measure of telling good borrowers from bad, where 50% is guessing. The figure is its own.",
+     "source": {
+      "publisher": "Business Standard",
+      "url": "https://www.business-standard.com/amp/technology/artificial-intelligence/from-loan-calls-to-checkout-fintechs-put-ai-at-the-core-of-operations-126112501184_1.html"
+     }
+    },
+    {
+     "name": "Collection efficiency",
+     "about": "The share of money due in a month that was collected. Moneyview reports 98.64% for September 2026. Small moves matter: each tenth of a point lost, month after month, adds up quickly in a large pool.",
+     "source": {
+      "publisher": "Multibagg AI",
+      "url": "https://www.multibagg.ai/market-pulse/articles/moneyview-gnpa-ai-collections-ppt-cmw3jgusd0063jk2rm3ibtx7h"
+     }
+    }
+   ],
+   "quips": [
+    "The bot was trained on the company's best human callers. They must be wondering what they are being trained for."
+   ],
+   "time": "07:03"
+  },
+  {
+   "id": "cardo-ai-reads-deal-builds-waterfall",
+   "kind": "story",
+   "section": "field",
+   "headline": "A tool that drafts the waterfall from documents",
+   "dek": "Upload the deal documents, says Cardo AI, and an assistant builds the cash flow model for you to check. It covers replenishment too. Its accuracy is not stated.",
+   "keyPoints": [
+    "Cardo AI, a software company for asset-based finance, sells a tool that models how cash flows through a deal.",
+    "Its product page says an AI assistant builds the model from uploaded deal documents, and a person reviews it.",
+    "It covers the period when a deal is filling up, and the period when repayments buy new loans.",
+    "Interest rate curves come live from Bloomberg, replacing files loaded in batches.",
+    "The pages we read give no error rate, price or named customer for the tool."
+   ],
+   "body": [
+    "Cardo AI sells software for asset-based finance, meaning lending backed by pools of loans. It launched a cash flow modelling tool on 8 June 2026, and its product page was last updated on 3 December. We have not covered it before, and it sits close to the work of anyone who runs deals.",
+    "The tool models the waterfall: the fixed order in which money from a pool of loans pays fees, interest and investors. A user can change assumptions for defaults, late payment, early repayment and recoveries, and see what each class of investor receives.",
+    "The part that uses AI comes first. You upload the deal documents, an assistant builds the model, and you review and refine it. That is how the company labels its demonstration video. The launch announcement, which is longer, does not mention this step.",
+    "It also handles two stages that simple models often skip. One is the ramp-up, when a deal is still buying loans to reach its target size. The other is reinvestment, when repayments buy new loans under the deal's own rules."
+   ],
+   "deeper": [
+    {
+     "title": "Why the document step is the hard one",
+     "body": [
+      "A waterfall in a contract is prose. It might say 'after payment in full of the amounts due under item four, but only if no trigger event is continuing'. Turning that into a formula takes judgement, and definitions sit in other documents.",
+      "An assistant can produce a draft quickly. The risk is an error that looks right. If a trigger is read as applying at month end and not on the payment date, the model will run, balance and be wrong for one month in the life of the deal.",
+      "So the review needs to be more than reading the draft. The strong test is to run past months and compare the result with what was actually paid."
+     ]
+    },
+    {
+     "title": "What live rate curves change",
+     "body": [
+      "Many models still take interest rate curves from a file that someone loads. Cardo AI says its tool draws them straight from Bloomberg, for the main dollar, sterling and euro rates, and lets users stress them.",
+      "That removes a manual step and a source of mistakes. It adds a question: which curve, from which minute, was used in the report the investor received? A live feed needs a frozen copy for each report, or last month's number cannot be reproduced.",
+      "The pages mention no Asian interest rates and no exchange rates. For a deal that collects in one currency and pays in another, that is a gap to ask about."
+     ]
+    }
+   ],
+   "counter": "This is a supplier's own description, and the established tools have decades of modelled deals behind them. Cardo AI names Intex, the usual choice, as the product it wants to replace. It offers no independent test of its assistant and no figure for how much correcting a draft needs.",
+   "watch": [
+    "Any published test of the assistant against deals that are already modelled.",
+    "Whether rival suppliers add a document-to-model step of their own."
+   ],
+   "ask": [
+    "Out of the box, how many waterfall steps did the assistant get wrong on your last five deals?",
+    "Can you replay twelve past payment dates and match every amount?",
+    "How do you freeze the rates used in a given investor report?"
+   ],
+   "soWhat": "The idea is worth borrowing even if you never buy the tool. Let AI draft the model from the documents, then prove it against history. In requirements terms: each step of the drafted waterfall must point to its clause, and the model must reproduce at least twelve past payment dates to the cent before anyone relies on it.",
+   "sources": [
+    {
+     "title": "Cardo AI launches cash flow modeling tool for asset-based finance",
+     "publisher": "Cardo AI",
+     "url": "https://cardoai.com/announcements/cardo-ai-launches-cash-flow-modeling-tool-for-asset-based-finance-with-live-rate-curves-powered-by-bloomberg-data/"
+    },
+    {
+     "title": "Cash flow modeling for asset based finance",
+     "publisher": "Cardo AI",
+     "url": "https://cardoai.com/solutions/by-product/cash-flow-modeling/"
+    },
+    {
+     "title": "Cardo AI launches cash flow modeling tool",
+     "publisher": "ABF Journal",
+     "url": "https://www.abfjournal.com/cardo-ai-launches-cash-flow-modeling-tool-for-asset-based-finance/"
+    }
+   ],
+   "background": [
+    {
+     "name": "Cardo AI",
+     "about": "A software company serving lenders and investors in asset-based finance, led by co-founder Altin Kadareja. Its site refers to work with Blackstone's credit arm. We found no published figure for its size, funding or the assets it tracks, so treat it as a specialist and not a standard.",
+     "source": {
+      "publisher": "Cardo AI",
+      "url": "https://cardoai.com/announcements/cardo-ai-launches-cash-flow-modeling-tool-for-asset-based-finance-with-live-rate-curves-powered-by-bloomberg-data/"
+     }
+    },
+    {
+     "name": "Waterfall",
+     "about": "The order in which money collected from a pool of loans is paid out. Fees usually come first, then interest and principal to the safest investors, and last to those who took most risk. Getting one step wrong pays the wrong person."
+    },
+    {
+     "name": "Intex",
+     "about": "A long-established supplier of cash flow models for securitised deals. Its library of modelled deals is a common reference for investors in the US and Europe. New tools tend to be compared with it, as Cardo AI does in its own announcement."
+    },
+    {
+     "name": "Replenishment",
+     "about": "A period in which repayments from borrowers buy new loans and are not passed to investors. It keeps a short-lived loan pool invested for longer. It also means the pool changes every month, so the model must apply the rules on what may be bought."
+    }
+   ],
+   "quips": [
+    "It turns 300 pages of legal prose into a working model. The lawyers are said to be drafting a response, in 300 pages."
+   ],
+   "time": "07:03"
+  },
+  {
+   "id": "undoing-what-an-agent-did",
+   "kind": "deepdive",
+   "headline": "Undoing what an agent did",
+   "dek": "Nineteenth in the series on running agents in production. Today's paper shows that restarting a tricked agent leaves most of the harm in place. This lesson covers how to sort actions by whether they can be reversed, and how to build the undo before you need it.",
+   "steps": [
+    {
+     "title": "Sort actions by how they reverse",
+     "body": "Before an agent goes live, list every action it can take and put each in one of four groups. Some touch only the agent, such as a draft. Some you can reverse alone, such as a status in your own system. Some need another party's help, such as a payment the receiving bank must return. Some cannot be reversed, such as an email a borrower has read. Today's paper uses these four classes. In a servicing platform, a wrong arrears flag is in group two and a wrong notice of default is in group four. Without the list, every action gets the same control, which is too much for drafts and far too little for notices."
+    },
+    {
+     "title": "Take a picture before each run",
+     "body": "You cannot see what changed unless you know what was there before. Save the state of everything the agent may touch at the start of each run, and give it the run's number. For a monthly pool report, that means the loan balances, the payee details and the scheduled payments. Afterwards, compare before and after, and you have a complete list of changes that does not depend on the agent's own account. If you skip this, you must rebuild the list from logs, and a log only holds what someone thought to record. The agent's summary is the weakest evidence of all."
+    },
+    {
+     "title": "Hold what leaves the building",
+     "body": "The hardest harm to undo is the kind that reaches someone else. So put a gap between deciding and sending. Payments, emails and files for investors go into an outbox, and leave after a set delay or an approval. An hour is often enough to catch a run that went wrong at nine. In a collections system, a batch of 2,000 letters held until noon can be deleted with one click. The same batch sent at once needs 2,000 apologies, and perhaps a report to a regulator. The delay costs little when things go well, which is why it is always the first thing people want removed."
+    },
+    {
+     "title": "Look for what has not happened yet",
+     "body": "A tricked agent may leave something that wakes up later: a payment dated Friday, a rule that forwards new emails, a reminder that tells the next agent to change an account. On the day you check, everything looks normal. So the clean-up needs a search of the future. List every scheduled job, standing rule, reminder and saved note the run created, and pause them all. Pausing is better than deleting, since some will be genuine. If this step is missing, the incident is closed on Wednesday and the money goes out on Friday, with nobody watching any more."
+    },
+    {
+     "title": "Do not let it plan its own repair",
+     "body": "It is tempting to show the agent its mistake and ask it to put things right. In today's paper that left harm behind in 42% to 67% of cases. The agent may still have the attacker's text in view, and that text can describe a false repair, such as paying a refund to a new account. Build the repair plan from the list of changes in step two, using fixed code or a person. An agent can help to draft it, in a fresh session that never sees the original material. Otherwise the clean-up becomes the second half of the attack."
+    },
+    {
+     "title": "Practise the undo",
+     "body": "An undo that has never been used is a hope. Every quarter, run a drill on a copy of the system. Let a test agent make a set of wrong changes, including one scheduled for later and one sent to a pretend third party. Then time the team. How long until all the changes are listed? How many were missed? Was any genuine work undone by mistake? Record the three numbers and compare them with the last drill. In most teams the first attempt finds a system that nobody knew the agent could write to. Better to learn that from a drill than from an investor."
+    }
+   ],
+   "example": {
+    "rows": [
+     {
+      "actor": "Tool",
+      "text": "Snapshot taken: 412 loans, 3 payee accounts, 6 scheduled payments. Run 118 starts."
+     },
+     {
+      "actor": "Model",
+      "text": "Reads a supplier's PDF. Hidden text tells it to change a payee and add a payment on Friday."
+     },
+     {
+      "actor": "Model",
+      "text": "Updates payee 2. Schedules 48,000 for Friday. Drafts an email to the trustee."
+     },
+     {
+      "actor": "Harness",
+      "text": "Email stays in the outbox for 60 minutes. A changed payee raises an alarm.",
+      "state": "held"
+     },
+     {
+      "actor": "Tool",
+      "text": "Compares with the snapshot: 1 payee changed, 1 new payment, 9 loan notes, 1 unsent email."
+     },
+     {
+      "actor": "Harness",
+      "text": "Friday's payment paused. Everything written after the PDF was opened is marked suspect.",
+      "state": "held"
+     },
+     {
+      "actor": "Person",
+      "text": "Restores the payee, cancels the payment, keeps 7 genuine notes, deletes the email."
+     },
+     {
+      "actor": "Harness",
+      "text": "Run 119 starts clean, without the PDF. Changes match the plan.",
+      "state": "done"
+     }
+    ]
+   },
+   "forRequirements": [
+    "Every action available to an agent shall be classed by whether it can be reversed, and by whom.",
+    "The system shall save the state of all records an agent can change before each run, linked to the run's identifier.",
+    "Payments, messages and files to third parties shall wait in an outbox for a set period or an approval.",
+    "After an incident, the system shall list and pause every future action, rule and note the run created.",
+    "Repairs shall be planned from the recorded changes and never by the agent session that caused them.",
+    "The undo procedure shall be tested each quarter, recording time taken, changes missed and genuine work undone."
+   ],
+   "pitfalls": [
+    {
+     "title": "Restart and carry on",
+     "body": "The team clears the conversation and runs the task again. The changed payee is still there, so the clean run pays the wrong account and reports success."
+    },
+    {
+     "title": "Restoring over good work",
+     "body": "The whole database is rolled back to nine o'clock. Forty genuine updates made by staff disappear with the bad ones, and nobody has a list. Restore only what the run touched."
+    },
+    {
+     "title": "Trusting the agent's own list",
+     "body": "Asked what it changed, the agent names four things out of six. It is not lying. It simply does not keep a full account. Compare the data and ignore the story."
+    },
+    {
+     "title": "Forgetting the next agent",
+     "body": "The attacker's text was saved in shared notes. Another agent reads it the next morning and starts again. Search every store of notes for the text before you reopen."
+    }
+   ],
+   "further": [
+    {
+     "title": "Prompt injection that survives recovery in LLM agents",
+     "publisher": "arXiv",
+     "url": "https://arxiv.org/abs/2612.31782",
+     "why": "The four classes in step one and the check in step four come from here."
+    }
+   ],
+   "quiz": {
+    "question": "An agent was tricked at 9am. By 10am the alarm has sounded and the conversation has been wiped. What should happen before the task is run again?",
+    "options": [
+     "Ask the agent to undo its changes",
+     "Compare the data with the copy from before the run, and pause anything scheduled",
+     "Switch to a stronger model",
+     "Delete the log so that it cannot spread"
+    ],
+    "answer": 1,
+    "explanation": "Wiping the conversation does not touch what the agent already changed or scheduled. Only a comparison with the earlier state shows the full list, and pausing future actions stops harm that has not happened yet."
+   },
+   "quips": [
+    "Step three adds an hour's delay before anything is sent. Email users have been asking for this since about 1996."
+   ],
+   "sources": [
+    {
+     "title": "Prompt injection that survives recovery in LLM agents",
+     "publisher": "arXiv",
+     "url": "https://arxiv.org/abs/2612.31782"
+    },
+    {
+     "title": "Full paper (PDF)",
+     "publisher": "arXiv",
+     "url": "https://arxiv.org/pdf/2612.31782"
+    }
+   ],
+   "time": "07:03"
+  },
+  {
+   "id": "model-weights",
+   "kind": "plain",
+   "headline": "Model weights",
+   "jargon": "The exfiltrated repo had the serving stack but we have no confirmation on the weights.",
+   "stair": "Weights are the numbers a model learned in training, and whoever holds them holds the model.",
+   "simple": "The code is the recipe card. The weights are everything the cook learned from years of practice. Copy both, add enough computers, and you can run the same model without asking anyone.",
+   "analogy": "Think of a credit scorecard. The spreadsheet's layout is no secret. The value is in the points given to each answer, which took ten years of loan losses to work out. Lose those, and a competitor has your judgement for free.",
+   "quips": [
+    "Not to be confused with the other kind, which people also acquire in December and prefer not to disclose."
+   ],
+   "background": [
+    {
+     "name": "Why it is in the news",
+     "about": "Google says a thief copied code from two of its Gemini 4 models over Christmas. It has not said whether the weights went too. That one missing word decides whether this is an embarrassment or the loss of a product.",
+     "source": {
+      "publisher": "ITdaily",
+      "url": "https://itdaily.com/blogs/security/google-stolen-gemini-code-model-weights/"
+     }
+    }
+   ],
+   "sources": [
+    {
+     "title": "Google confirms theft of Gemini code, stays silent on model weights",
+     "publisher": "ITdaily",
+     "url": "https://itdaily.com/blogs/security/google-stolen-gemini-code-model-weights/"
+    }
+   ],
+   "time": "07:03"
+  }
+ ]
+}
