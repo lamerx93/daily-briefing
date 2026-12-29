@@ -1014,8 +1014,9 @@
       await loadIndex();
       let nodes;
       let restore = back || same;
+      let spot = null;
       if (next.view === "feed") {
-        if (feedKept) { nodes = feedKept; restore = true; }
+        if (feedKept) { nodes = tidy(feedKept); spot = landing(nodes); restore = true; }
         else nodes = await feed();
         feedKept = null;
       } else if (next.view === "editions") nodes = editions();
@@ -1057,6 +1058,7 @@
       watch();
       scrolled = false;
       window.scrollTo(0, restore ? scrolls[next.key] || 0 : 0);
+      if (spot) window.scrollBy(0, spot.node.getBoundingClientRect().top - spot.top);
       lastY = window.scrollY;
       dock.classList.remove("away");
       if (!same && next.view === "you") lively();
@@ -1072,6 +1074,46 @@
       if (next.view !== "feed" && index) { location.replace("#/"); return; }
       app.replaceChildren(empty("The briefing couldn't load", "Connect to the internet and open it again."));
     }
+  }
+
+  // The timeline comes back as it was left, less whatever has been read or answered since. Those posts are
+  // hidden, not dropped, so one marked unread again returns to its place. A day with nothing left
+  // loses its heading too, and when that day is the newest the "up to date" note takes its place.
+  function tidy(kept) {
+    const read = store.all();
+    const quizzes = new Set(keptList("briefing.quiz.v1").map((k) => k + "/quiz"));
+    const nodes = kept.filter((n) => n.nodeType === 1);
+    const groups = [[]];
+    nodes.forEach((n) => {
+      if (n.matches(".done, .feed-end")) return;
+      if (n.matches("a.daybreak")) groups.push([]);
+      groups[groups.length - 1].push(n);
+    });
+    const counts = (n) => n.matches(".post") && /^\d{4}-\d{2}-\d{2}\/[a-z0-9-]+(\/quiz)?$/.test(n.dataset.key || "");
+    const alive = groups.map((group) => {
+      group.forEach((n) => { n.hidden = n.matches(".post") && (read.has(n.dataset.key) || quizzes.has(n.dataset.key)); });
+      const some = group.some((n) => counts(n) && !n.hidden);
+      if (!some) group.forEach((n) => { n.hidden = true; });
+      // "Seen earlier, still unread" goes when nothing is left under it.
+      group.forEach((n, i) => { if (n.matches("p.seen-earlier")) n.hidden = !group.slice(i + 1).some((m) => !m.hidden); });
+      return some;
+    });
+    let done = nodes.find((n) => n.matches(".done"));
+    if (!done && tab === "all" && !alive[0] && groups[0].some(counts)) { done = upToDate(); nodes.unshift(done); }
+    if (done) done.hidden = alive[0];
+    return nodes;
+  }
+  // Which post to line up on return, and where. It is the one that was at the top of the screen or,
+  // if that has gone, the next one still there, clear of the bar.
+  function landing(nodes) {
+    if (!peek) return null;
+    const first = peek.nodes[0];
+    const at = nodes.indexOf(first);
+    if (at < 0) return null;
+    const done = nodes[0].matches(".done") && !nodes[0].hidden ? nodes[0] : null;
+    if (done && first !== done && !nodes.slice(0, at + 1).some((n) => n.matches("a.daybreak"))) return { node: done, top: peek.start };
+    const node = nodes.slice(at).find((n) => !n.hidden);
+    return node ? { node, top: node === first ? peek.top : Math.max(peek.top, peek.line) } : null;
   }
   function watch() {
     if (!watcher) return;
@@ -1276,13 +1318,16 @@
     return [
       heading ? el("a", { class: "daybreak", href: "#/" + date }, el("b", { text: longDate(date) }), el("span", { text: "See the whole day" })) : null,
       unseen.map((it) => draw(day, it)),
-      unseen.length && rest.length ? el("p", { class: "daybreak" }, el("b", { text: "Seen earlier, still unread" })) : null,
+      unseen.length && rest.length ? el("p", { class: "daybreak seen-earlier" }, el("b", { text: "Seen earlier, still unread" })) : null,
       rest.map((it) => draw(day, it))
     ].flat().filter(Boolean);
   }
 
   function empty(title, text) {
     return el("div", { class: "empty" }, el("h2", { text: title }), el("p", { text }));
+  }
+  function upToDate() {
+    return el("div", { class: "done" }, empty("You're up to date", "Everything from today is read. Earlier posts follow."));
   }
   // The index says what each day holds, so a day with nothing left for this tab is passed over
   // without being loaded. An index from before that was recorded passes over nothing.
@@ -1322,7 +1367,7 @@
       const day = await loadDay(d.date).catch(() => null);
       const nodes = day ? dayPosts(day, feedDays > 0) : [];
       if (feedDays === 0 && day && tab === "all" && !nodes.length) {
-        out.push(el("div", { class: "done" }, empty("You're up to date", "Everything from today is read. Earlier posts follow.")));
+        out.push(upToDate());
       }
       out.push(...nodes);
       count += nodes.length;
@@ -1921,13 +1966,22 @@
   let peek = null;
   function glimpse() {
     const seen = [...app.children].filter((n) => { const r = n.getBoundingClientRect(); return r.bottom > 0 && r.top < window.innerHeight; });
-    return seen.length ? { nodes: seen, top: seen[0].getBoundingClientRect().top } : null;
+    if (!seen.length) return null;
+    return {
+      nodes: seen,
+      top: seen[0].getBoundingClientRect().top,
+      line: bar.getBoundingClientRect().bottom,   // where the first post can start and be seen
+      start: app.getBoundingClientRect().top + (parseFloat(getComputedStyle(app).paddingTop) || 0) + window.scrollY
+    };
   }
   function lift() {
     if (!feedKept || !peek || calm.matches || trail[trail.length - 2] !== "/") return;
-    const page = el("main", { class: "v-feed" }, peek.nodes);
+    feedKept = tidy(feedKept);
+    const spot = landing(feedKept);
+    if (!spot) return;
+    const page = el("main", { class: "v-feed" }, feedKept.slice(feedKept.indexOf(spot.node)).filter((n) => !n.hidden).slice(0, peek.nodes.length + 3));
     under = el("div", { class: "under", "aria-hidden": "true" }, page);
-    under.style.setProperty("--y", peek.top + "px");
+    under.style.setProperty("--y", spot.top + "px");
     sync(page);
     document.body.append(under);
     app.classList.add("over");
