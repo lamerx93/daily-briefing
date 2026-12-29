@@ -1667,6 +1667,178 @@
    "quips": [
     "Almost all lenders are using, piloting or exploring AI. By that measure, almost all of us are using, piloting or exploring the gym."
    ]
+  },
+  {
+   "id": "hong-kong-record-emergency-overnight-loans",
+   "time": "15:49",
+   "kind": "story",
+   "section": "market",
+   "headline": "Hong Kong: late payments, record bank borrowing",
+   "dek": "Hong Kong's banks borrowed HK$35.3 billion overnight on Monday, the most since records began in 1998. The regulator's explanation is not bad loans. It is payments that were running late.",
+   "keyPoints": [
+    "Banks borrowed HK$35.3 billion ($4.5 billion) from the Hong Kong Monetary Authority on Monday 28 December, a record for its overnight lending facility.",
+    "The authority says payment delays at individual banks disrupted money moving between banks. It named none, and says the payment system itself worked normally.",
+    "Standard Chartered's online and mobile banking failed in four markets the same day. No public statement we found says this caused the borrowing.",
+    "The overnight rate between banks rose above 4.6% on Tuesday, its highest in more than a year. The one-month rate fell below 4%."
+   ],
+   "body": [
+    "Banks in Hong Kong borrowed HK$35.3 billion, about $4.5 billion, from the Hong Kong Monetary Authority (HKMA) on Monday 28 December. The HKMA is the city's central bank in all but name. The money came through its discount window, where banks can borrow overnight against good collateral.",
+    "It is the largest amount since records began in 1998, according to Guandian, a Hong Kong business news site, and Bloomberg data quoted elsewhere. Other local outlets say only that it is the most in at least seven years.",
+    "The HKMA said it had noticed delays in payment operations at individual banks. Those delays affected the flow of money between banks in the city's instant settlement system. It said the system itself was running normally, and that banks may use the window whenever they need to.",
+    "On the same day, Standard Chartered, a London-based bank that does most of its business in Asia, Africa and the Middle East, had technical trouble. Online and mobile banking failed in Hong Kong, Singapore, Malaysia and Kenya. Service was back by Monday night. The bank says its checks so far point to no cyber attack.",
+    "The two events share a date, and Bloomberg's report set them side by side. That is not proof. The HKMA named no bank, and we found nothing saying that Standard Chartered's outage reached its payments to other banks.",
+    "By Tuesday the pressure was mixed. The overnight rate between banks rose for a third day to above 4.6%, i-Cable, a Hong Kong broadcaster, reported. The one-month rate fell for a fourth day to below 4%."
+   ],
+   "deeper": [
+    {
+     "title": "How a late payment becomes a loan",
+     "body": [
+      "Hong Kong's large bank payments settle one at a time, in full, at once. This is called real-time gross settlement. A bank needs money in its account at the HKMA before its payment can go out.",
+      "Banks therefore count on money coming in to cover money going out. If one large bank pays late, the banks waiting for it can be short, even though nobody has lost anything and the money will arrive.",
+      "The discount window fills that gap. A bank hands over eligible securities, receives Hong Kong dollars overnight and reverses the trade afterwards. So a large draw can mean a timing problem and not a weak bank. The HKMA has not said how many banks borrowed or whether the money has been repaid."
+     ]
+    },
+    {
+     "title": "How big HK$35.3bn is",
+     "body": [
+      "The figure is about 4.6 times the HK$7.66 billion lent in November, which TVB, a local broadcaster, had called the most in nearly seven years. In February 2025 a draw of HK$5.5 billion was enough to make international news.",
+      "It is also large beside the cash banks keep for settling payments. That pool, called the aggregate balance, stood at HK$54.1 billion on 22 December, says Understand HK, a local data site. By our sum, Monday's loans equal about 65% of it.",
+      "Timing did not help. Cash is often tight at the year end, and the overnight rate had already risen before Tuesday. It was 4.43% on Monday. The window's basic rate has been 4.50% since 10 December."
+     ]
+    },
+    {
+     "title": "What this means for loan payments",
+     "body": [
+      "A funded loan deal depends on cash arriving on the right day: collections from borrowers, currency swaps, then payments to investors. Each step usually passes through a bank account. A bank can be perfectly sound and still pay late.",
+      "This is a different risk from a bank failing. A minimum credit rating for the account bank guards against failure. It does nothing about a payment that leaves six hours late.",
+      "What helps is dull and practical: a cash reserve that covers a missed day, a grace period in the contract, a second way to send payments, and a named person who can confirm by phone whether money has moved."
+     ]
+    }
+   ],
+   "timeline": [
+    {
+     "date": "Feb 2025",
+     "event": "Banks borrow HK$5.5 billion in a day, then the most since December 2019, as demand for shares ties up cash."
+    },
+    {
+     "date": "Nov 2026",
+     "event": "The HKMA lends HK$7.66 billion, reported as the most in nearly seven years."
+    },
+    {
+     "date": "5 Dec 2026",
+     "event": "Standard Chartered switches off digital banking in several markets after spotting unusual activity."
+    },
+    {
+     "date": "28 Dec 2026",
+     "event": "A second Standard Chartered outage. The same day, banks borrow a record HK$35.3 billion."
+    },
+    {
+     "date": "29 Dec 2026",
+     "event": "The overnight rate passes 4.6%, while the one-month rate drops below 4%."
+    }
+   ],
+   "counter": "A record draw may show the safety net working. Aidan Shevlin, who runs international cash funds at JPMorgan Asset Management, said the lending helped to calm markets, a Malay-language account of Bloomberg's report says. Frances Cheung of the Singapore bank OCBC made a similar point: the window exists to keep payments moving. She still expects very short-term rates to stay high into the year end.",
+   "watch": [
+    "The HKMA's next daily figures: whether discount window lending falls back to normal levels.",
+    "The overnight rate through the last trading days of the year.",
+    "Any account from the HKMA of which banks paid late, and why.",
+    "What Singapore's regulator says about the root cause of Standard Chartered's second outage this month."
+   ],
+   "ask": [
+    "If our account bank paid six hours late on a payment date, would that count as a default under the contract?",
+    "Do we have a second bank that could send the same payments, and when was that route last tested?",
+    "Does the system tell apart 'sent', 'accepted by the bank' and 'received', or does it show one status for all three?"
+   ],
+   "soWhat": "This week, trace one payment date from collection to investor and mark each point where a single bank's outage would stop it. For your requirements, ask for separate statuses for sent, accepted and received, and an alert when cash has not arrived by a set hour. Year end is a poor time to find the gap.",
+   "quips": [
+    "The system was operating normally. It just needed HK$35.3 billion to keep doing so."
+   ],
+   "sources": [
+    {
+     "title": "HKMA lends HK$35.3 billion through discount window, highest since 1998 (in Chinese)",
+     "publisher": "Guandian",
+     "url": "https://www.guandian.hk/article/20261229/10108761.html"
+    },
+    {
+     "title": "HKMA injects over HK$35.3b via discount window, largest in at least seven years",
+     "publisher": "The Standard",
+     "url": "https://www.thestandard.com.hk/finance/article/352566/HKMA-injects-over-HK353b-via-discount-window-largest-in-at-least-seven-years"
+    },
+    {
+     "title": "Standard Chartered hit by second online banking outage this month across Asia, Africa",
+     "publisher": "Reuters, via Kitco",
+     "url": "https://www.kitco.com/news/off-the-wire/2026-12-28/standard-chartered-hit-second-online-banking-outage-month-across-asia"
+    },
+    {
+     "title": "Hong Kong dollar rates mostly fall after record HK$35.3 billion lending (in Chinese)",
+     "publisher": "i-Cable",
+     "url": "https://www.i-cable.com/%E8%B2%A1%E7%B6%93%E8%B3%87%E8%A8%8A/540249/%E9%87%91%E7%AE%A1%E5%B1%80%E6%8A%95%E6%94%BE%E5%89%B5%E8%A8%98%E9%8C%84353%E5%84%84%E8%B3%87%E9%87%91%E5%BE%8C-%E6%B8%AF%E5%85%83%E6%8B%86%E6%81%AF%E6%99%AE%E9%81%8D%E8%B7%8C"
+    },
+    {
+     "title": "Hong Kong banks borrowed HK$35.3 billion the day Standard Chartered went down",
+     "publisher": "Startup Fortune",
+     "url": "https://startupfortune.com/hong-kong-banks-borrowed-hk353-billion-the-day-standard-chartered-went-down/"
+    },
+    {
+     "title": "HKMA lending to banks hits record after Standard Chartered disruption (Malay account of a Bloomberg report)",
+     "publisher": "CariGold",
+     "url": "https://carigold.com/forum/threads/pinjaman-hkma-kepada-bank-cecah-rekod-susulan-gangguan-operasi-standard-chartered.927954/"
+    },
+    {
+     "title": "Discount window",
+     "publisher": "Hong Kong Monetary Authority",
+     "url": "https://www.hkma.gov.hk/eng/data-publications-and-research/guide-to-monetary-banking-and-financial-terms/discount_window/"
+    },
+    {
+     "title": "HKMA puts about HK$35.3 billion into the market (in Chinese)",
+     "publisher": "TVB News",
+     "url": "https://news.tvb.com/tc/1214258-%E9%87%91%E7%AE%A1%E5%B1%80%E5%90%91%E5%B8%82%E5%A0%B4%E6%8A%95%E6%94%BE%E7%B4%84353%E5%84%84%E6%B8%AF%E5%85%83%E6%B5%81%E5%8B%95%E6%80%A7%E8%A6%8F%E6%A8%A1%E8%87%B3%E5%B0%91%E4%B8%83%E5%B9%B4%E4%BE%86%E6%9C%80%E5%A4%9A"
+    },
+    {
+     "title": "Hong Kong rates and monetary base, December 2026",
+     "publisher": "Understand HK",
+     "url": "https://understandhk.com/en/blog/hk-rates-monetary-base-dec-2026"
+    },
+    {
+     "title": "Hong Kong stock rally triggers cash squeeze among banks",
+     "publisher": "Bloomberg, via China Daily",
+     "url": "https://www.chinadailyhk.com/hk/article/604943"
+    }
+   ],
+   "background": [
+    {
+     "name": "Hong Kong Monetary Authority (HKMA)",
+     "about": "Hong Kong's central banking institution. It keeps the Hong Kong dollar tied to the US dollar, supervises the city's banks and lends to them overnight. Hong Kong is one of Asia's main centres for US dollar funding, so strain there is watched by lenders and investors across the region."
+    },
+    {
+     "name": "Discount window",
+     "about": "The HKMA facility where banks borrow Hong Kong dollars overnight against eligible securities. It is a standing service and not a rescue. Its basic rate was 4.50% in late December. Use is normally small: HK$5.5 billion in a day made headlines in February 2025.",
+     "source": {
+      "publisher": "Understand HK",
+      "url": "https://understandhk.com/en/blog/hk-rates-monetary-base-dec-2026"
+     }
+    },
+    {
+     "name": "HIBOR",
+     "about": "The Hong Kong Interbank Offered Rate: what banks charge each other to borrow Hong Kong dollars, quoted from overnight to twelve months. Many Hong Kong loans are priced from it. The overnight rate rose to 4.43% on Monday and passed 4.6% on Tuesday.",
+     "source": {
+      "publisher": "i-Cable",
+      "url": "https://www.i-cable.com/%E8%B2%A1%E7%B6%93%E8%B3%87%E8%A8%8A/540249/%E9%87%91%E7%AE%A1%E5%B1%80%E6%8A%95%E6%94%BE%E5%89%B5%E8%A8%98%E9%8C%84353%E5%84%84%E8%B3%87%E9%87%91%E5%BE%8C-%E6%B8%AF%E5%85%83%E6%8B%86%E6%81%AF%E6%99%AE%E9%81%8D%E8%B7%8C"
+     }
+    },
+    {
+     "name": "Real-time gross settlement (RTGS)",
+     "about": "A system that settles each large payment between banks singly and at once, with no netting at the end of the day. Most financial centres have one. It removes the risk that a bank fails before settling, but it means every bank needs cash ready through the day."
+    },
+    {
+     "name": "Standard Chartered",
+     "about": "A bank based in London that does most of its business in Asia, Africa and the Middle East. It serves companies and funds across the region as well as households. This was its second digital banking disruption in December; it switched services off itself in the first, as a precaution.",
+     "source": {
+      "publisher": "Reuters, via Kitco",
+      "url": "https://www.kitco.com/news/off-the-wire/2026-12-28/standard-chartered-hit-second-online-banking-outage-month-across-asia"
+     }
+    }
+   ]
   }
  ]
 }

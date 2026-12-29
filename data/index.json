@@ -24,7 +24,8 @@
         "jpmorgan-puts-25-agents-behind-one-tool",
         "what-an-agent-should-forget",
         "straight-through-processing",
-        "india-non-banks-lean-harder-on-banks"
+        "india-non-banks-lean-harder-on-banks",
+        "hong-kong-record-emergency-overnight-loans"
       ],
       "kinds": [
         "market",
@@ -43,6 +44,7 @@
         "field",
         "deepdive",
         "plain",
+        "market",
         "market"
       ],
       "flair": [
