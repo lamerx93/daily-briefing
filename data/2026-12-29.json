@@ -1506,6 +1506,167 @@
     }
    ],
    "time": "07:01"
+  },
+  {
+   "id": "india-non-banks-lean-harder-on-banks",
+   "time": "11:48",
+   "kind": "story",
+   "section": "market",
+   "headline": "India: non-banks told to widen their funding",
+   "dek": "India's non-bank lenders grew loans to individuals 29.5% in a year, and bank loans to those lenders rose 24.6%. The central bank wants them to find other sources of money.",
+   "keyPoints": [
+    "The Reserve Bank of India, the central bank, published its yearly review of the banking system on Monday 28 December.",
+    "Bank loans to non-bank lenders rose 24.6% to Rs 19.43 trillion in the year to March 2026. They reached Rs 21.12 trillion by September.",
+    "Retail credit grew 29.5% in the year to March 2026, against 18.6% the year before.",
+    "Reported bad loans are low: 2.5% of non-bank lending, before provisions.",
+    "Almost all the non-bank lenders surveyed are using AI, testing it or looking into it."
+   ],
+   "body": [
+    "The Reserve Bank of India (RBI), the country's central bank, released its annual review of the financial system on Monday 28 December. Its message to non-bank lenders is that growth is strong, loans are performing, and too much of the money comes from too few places.",
+    "Bank loans to these lenders grew 24.6% to Rs 19.43 trillion in the year to March 2026, up from 16.6% growth the year before. Their total borrowing grew more slowly, by 17.9%, to Rs 49.04 trillion. Business Standard, an Indian financial daily, reported the figures.",
+    "The trend has carried on since. By September, bank loans stood at Rs 21.12 trillion out of Rs 52.53 trillion, according to NewsBytes, an Indian news site. Bank loans and bonds together made up 74.1% of all borrowing, against 73.7% in March.",
+    "The money is going to individuals. Business Standard says retail credit grew 29.5% in the year to March, against 18.6% a year earlier. Lending by non-banks now equals 16.5% of India's yearly economic output, up from 15.2%.",
+    "The RBI says lenders should diversify their funding to reduce the risk of depending on banks and markets. It also wants governance, risk management and customer service to improve as the sector gets bigger.",
+    "We could not open the RBI's own report, so every figure here comes from press accounts of it. None of those we read gives a figure for securitisation, or for unsecured consumer loans."
+   ],
+   "deeper": [
+    {
+     "title": "Why bank money took over",
+     "body": [
+      "Bank loans were 39.6% of non-bank lenders' borrowing in March 2026, up from 35.3% four years earlier. Bonds went the other way, to 34.1% from 40%. Lapaas Voice, an Indian business site, reported this from an earlier RBI study.",
+      "Part of the reason is a rule. In November 2023 the RBI made banks hold more capital against loans to these lenders. It later undid that, in February 2025 by Lapaas Voice's account. Lending to them became cheaper for banks again.",
+      "Falling bank loan rates also helped. That support has weakened: the RBI raised its main rate by half a point to 6% on 4 December, as we reported then."
+     ]
+    },
+    {
+     "title": "How trouble would travel",
+     "body": [
+      "The link runs in both directions. If a few big non-bank lenders struggle to repay, their banks take the loss. If banks pull back, the lenders have less to lend, and borrowers who relied on a new loan may fall behind.",
+      "That second path matters to anyone holding a pool of consumer loans. Borrowers can start missing payments because credit dried up around them, and not because their own income changed. The pool's past arrears would give no warning of it.",
+      "Nothing in the reports suggests this is happening now. The RBI describes capital in the sector as strong."
+     ]
+    },
+    {
+     "title": "The bad-loan figures, and the gaps",
+     "body": [
+      "Gross bad loans were 2.5% of lending and net bad loans 1%, two news sites report. Net means after money already set aside for losses. Sahyadri Startups, an Indian business site, puts the sector's capital at 25.1% of risk-weighted assets in September.",
+      "Microfinance, meaning very small loans to low-income borrowers, improved too. Sahyadri says bad loans there fell to 2.9% from 4.3%, without giving the dates compared. But the books shrank: smaller banks and general non-bank lenders cut theirs by more than 13% in the year to March.",
+      "Fast growth flatters these ratios. New loans enlarge the total at once, while bad ones take months to show."
+     ]
+    },
+    {
+     "title": "What it says about AI",
+     "body": [
+      "The RBI surveyed lenders holding nearly half the sector's assets. Almost all had put AI to work, were piloting it or were exploring it, NewsBytes reports. Uses include judging risk, spotting fraud and digital lending. Large lenders lead and some others have barely begun.",
+      "Treat 'almost all' with care. It puts a lender with a live system beside one that is only looking, and no report we read gives the split.",
+      "AI is taking a rising share of the sector's technology spending. The RBI pairs that with warnings about cyber attacks, and points to AI governance policies and human oversight."
+     ]
+    }
+   ],
+   "timeline": [
+    {
+     "date": "Nov 2023",
+     "event": "The RBI makes banks hold more capital against loans to non-bank lenders."
+    },
+    {
+     "date": "Feb 2025",
+     "event": "It reverses the increase, and bank lending to the sector becomes cheaper again."
+    },
+    {
+     "date": "Mar 2026",
+     "event": "Bank loans to the sector reach Rs 19.43 trillion, up 24.6% in a year."
+    },
+    {
+     "date": "4 Dec 2026",
+     "event": "The RBI raises its main interest rate by half a point to 6%."
+    },
+    {
+     "date": "28 Dec 2026",
+     "event": "The yearly review asks non-bank lenders to spread their funding."
+    }
+   ],
+   "counter": "The shift is slow and the sector looks sound. Bank loans and bonds rose only from 73.7% to 74.1% of borrowing in six months. The central bank itself reports strong capital and improving loan quality, and its October bulletin asked only that bank dependence be monitored for systemic concerns, 'if any'.",
+   "watch": [
+    "Whether the RBI turns its advice on funding into a limit or a rule.",
+    "Whether banks pass December's rate rise on to non-bank lenders in the coming months.",
+    "The split between AI in live use and AI merely being explored, once the full survey is reported."
+   ],
+   "ask": [
+    "What share of each lender's funding comes from its three largest banks?",
+    "If those banks stopped lending for a quarter, how long could it keep making new loans?",
+    "Which AI systems at this lender are live in credit decisions, and which are pilots?"
+   ],
+   "soWhat": "If you look at Indian lenders, add funding concentration to the checks you already run on their loans. A regulator asking for more varied funding is a useful opening for securitisation, though the reports do not say it named that route. For AI, ask lenders what is live, not whether they use it.",
+   "sources": [
+    {
+     "title": "NBFCs' governance in focus as RBI flags growing systemic importance",
+     "publisher": "Business Standard",
+     "url": "https://www.business-standard.com/amp/finance/news/rbi-flags-governance-cyber-risks-as-nbfcs-grow-in-systemic-importance-126122801256_1.html"
+    },
+    {
+     "title": "RBI notes NBFCs' bank borrowings rise as asset quality improves",
+     "publisher": "NewsBytes",
+     "url": "https://www.newsbytesapp.com/news/business/rbi-notes-nbfcss-bank-borrowings-rise-as-asset-quality-improves/tldr"
+    },
+    {
+     "title": "RBI reports microfinance lending falls as NBFCs adopt AI",
+     "publisher": "NewsBytes",
+     "url": "https://www.newsbytesapp.com/news/business/rbi-reports-microfinance-lending-falls-as-nbfcs-adopt-ai/tldr"
+    },
+    {
+     "title": "RBI Banking Report 2025-26",
+     "publisher": "Sahyadri Startups",
+     "url": "https://sahyadristartups.com/news/rbi-banking-report-2025-26/"
+    },
+    {
+     "title": "NBFC bank borrowings rise 24.6% in FY26",
+     "publisher": "Lapaas Voice",
+     "url": "https://lapaasvoice.com/nbfc-bank-borrowings-rise-24-6-to-%E2%82%B919-43-lakh-crore-in-fy26"
+    },
+    {
+     "title": "NBFCs' dependence on bank borrowings rose in 2025",
+     "publisher": "Business Standard",
+     "url": "https://www.business-standard.com/amp/industry/banking/nbfcs-reliance-on-bank-borrowings-rises-amid-strong-credit-growth-rbi-126102301611_1.html"
+    },
+    {
+     "title": "Trend and Progress of Banking in India: list of reports",
+     "publisher": "Reserve Bank of India",
+     "url": "https://www.rbi.org.in/Scripts/AnnualPublications.aspx?head=Trend+and+Progress+of+Banking+in+India"
+    }
+   ],
+   "background": [
+    {
+     "name": "Reserve Bank of India (RBI)",
+     "about": "India's central bank. It sets interest rates and also licenses and supervises banks and non-bank lenders. Its yearly review, required by law, is the fullest official picture of the sector. Advice in it is not a rule, but it often shows where the supervisor is looking."
+    },
+    {
+     "name": "Non-bank lender (NBFC)",
+     "about": "A company that lends without a full banking licence, known in India as a non-banking financial company. The sector had Rs 56.92 trillion of loans in March 2026. These lenders provide much of India's vehicle, gold and personal credit, and are major sellers of loan pools to investors.",
+     "source": {
+      "publisher": "Lapaas Voice",
+      "url": "https://lapaasvoice.com/nbfc-bank-borrowings-rise-24-6-to-%E2%82%B919-43-lakh-crore-in-fy26"
+     }
+    },
+    {
+     "name": "Report on Trend and Progress of Banking",
+     "about": "The RBI's annual review of banks, co-operative banks and non-bank lenders, published each December. This edition covers the year to March 2026 and the months since. Investors and rating agencies can use it to compare one lender with the whole sector.",
+     "source": {
+      "publisher": "Elets BFSI",
+      "url": "https://bfsi.eletsonline.com/rbi-trend-progress-report/"
+     }
+    },
+    {
+     "name": "Gross and net bad loans",
+     "about": "Gross is the share of lending classed as bad. Net subtracts the money already set aside for losses. A wide gap means the lender has provided for more of the trouble. Loan pools sold to investors are usually judged on late payments instead, so the two are not directly comparable."
+    },
+    {
+     "name": "Risk weight",
+     "about": "The rule that decides how much capital a bank must hold against a loan. A higher weight makes that loan dearer for the bank to offer. Changing it is how India's central bank first slowed, then freed, bank lending to non-bank lenders."
+    }
+   ],
+   "quips": [
+    "Almost all lenders are using, piloting or exploring AI. By that measure, almost all of us are using, piloting or exploring the gym."
+   ]
   }
  ]
 }

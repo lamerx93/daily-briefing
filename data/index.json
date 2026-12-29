@@ -23,7 +23,8 @@
         "colorado-ai-law-starts-enforcement-waits",
         "jpmorgan-puts-25-agents-behind-one-tool",
         "what-an-agent-should-forget",
-        "straight-through-processing"
+        "straight-through-processing",
+        "india-non-banks-lean-harder-on-banks"
       ],
       "kinds": [
         "market",
@@ -41,7 +42,8 @@
         "field",
         "field",
         "deepdive",
-        "plain"
+        "plain",
+        "market"
       ],
       "flair": [
         "india-banks-put-a-person-back-on-payouts",
