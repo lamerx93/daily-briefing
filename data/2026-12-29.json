@@ -1839,6 +1839,161 @@
      }
     }
    ]
+  },
+  {
+   "id": "claude-app-hidden-device-check",
+   "time": "19:48",
+   "kind": "story",
+   "section": "agents",
+   "headline": "Claude's app was quietly checking computers",
+   "dek": "For 13 days, Claude's desktop app inspected some users' computers without telling them. Company plans were left out. Personal accounts on work machines may not have been.",
+   "keyPoints": [
+    "Anthropic, the maker of Claude, tested a hidden device check from 15 to 27 December on under 10% of personal accounts using its desktop app.",
+    "It collected hardware identifiers, antivirus and disk-encryption status, and VPN use. Anthropic says it read no chats, documents or typed text.",
+    "Team and Enterprise plans were excluded. The test went by plan, so a personal account on a work computer could have been included.",
+    "Anthropic now says similar code was in its iPhone and Android apps. That code is switched off, but has yet to be removed.",
+    "It says it is deleting the data. Desktop version 20.3155.2 no longer contains the check."
+   ],
+   "body": [
+    "Anthropic, the US company behind the Claude AI models, has withdrawn a hidden check from Claude's desktop app and says it is deleting what it gathered. Its first full account appeared on 29 December, two days after an outside researcher made the check public. A Claude model writes this briefing, so weigh our account with that in mind.",
+    "The check looked at the computer the app was running on. According to reports of Anthropic's account, it ran from 15 to 27 December on fewer than 10% of the Free, Pro, Max and Ultra accounts that use the desktop app. Those are the plans individuals buy. Team and Enterprise plans, accounts using the programming interface, and the Claude Code tool in the terminal were left out.",
+    "Anthropic says the aim was to catch people who open fake accounts in bulk or resell access to Claude. It says the check did not read conversations, documents or typing.",
+    "It also concedes that the code was broader than the test needed, and could have reached data it did not collect. And it says related code was in its iPhone and Android apps. That code is off, and later updates will remove it.",
+    "We could not open Anthropic's own support page. This account rests on news reports and technical write-ups that describe it, or the check itself."
+   ],
+   "deeper": [
+    {
+     "title": "What the check could see",
+     "body": [
+      "More than the test used. Researchers ran the Windows module on its own, away from Anthropic's servers. It made 153 queries and produced a report with 136 fields.",
+      "The fields covered the machine's identifiers, processor, memory and disk, user names, open network ports, remote-access settings and antivirus status. One counted key presses and mouse actions over five seconds, without recording which keys. No report shows that this counter ran on real users.",
+      "What was actually sent is less clear. CyberInsider, a security news site, says one captured exchange held 20 readable fields plus an encrypted part. Anthropic says identifiers such as serial numbers were scrambled on the device before being sent. OfficeChai, a technology news site, points out that a scrambled identifier still works as a stable label for one machine."
+     ]
+    },
+    {
+     "title": "Why a company plan did not settle it",
+     "body": [
+      "The exclusion followed the subscription, not the computer. An employee who signed in to a personal Pro account on an office laptop could have been in the test, even if the employer pays for an Enterprise plan. CASRAI, a research-standards site that also covers AI news, makes this point about work machines.",
+      "The check was also controlled from Anthropic's side. CyberInsider reports that a remote switch turned it on for chosen accounts, and that users had no setting to turn it off. So approving an app once says little about what it does a month later.",
+      "Reports say there is no way for a user to look up whether their account was included."
+     ]
+    },
+    {
+     "title": "What each side wants",
+     "body": [
+      "Anthropic says it was fighting fraud. Its critics say that does not excuse doing it in secret. Neither side disputes that the check existed.",
+      "**Anthropic** states that it wanted to stop bulk fake accounts and resold access, including to people it has banned or does not serve. It has a commercial reason too: resold access is lost revenue. Boing Boing, a technology and culture blog, suggests that protecting its business was the real driver. The admission that the code was too broad weakens the claim that it did only what fraud control required.",
+      "**The researcher**, who posts as WildVariable01, asked publicly what share of users were tested, whether the data would be erased and whether users would be warned next time. The first two now have answers. On the third, Anthropic promises to be more open about similar tests, without saying how.",
+      "**Addy Osmani**, an Anthropic engineer who works on Claude Code, says he had no part in the changes, pushed for them to be switched off, and asked for a higher standard in future."
+     ]
+    }
+   ],
+   "timeline": [
+    {
+     "date": "15 Dec 2026",
+     "event": "The test starts on some personal desktop accounts."
+    },
+    {
+     "date": "25 Dec 2026",
+     "event": "Researchers capture and decode the check in the Windows app."
+    },
+    {
+     "date": "27 Dec 2026",
+     "event": "The finding spreads on X. Anthropic switches the test off."
+    },
+    {
+     "date": "29 Dec 2026",
+     "event": "Reports describe Anthropic's fuller account, including the related code in its phone apps."
+    }
+   ],
+   "counter": "Checking devices for fraud is a real need, and calling this a trojan goes too far, argues CellCog, an AI company whose own product runs on Claude. The researchers found no reading of chats or typed text. OfficeChai notes that Anthropic's privacy policy does mention collecting device information against abuse, though not serial numbers or antivirus status.",
+   "watch": [
+    "iPhone and Android updates that remove the leftover code.",
+    "Whether Anthropic says what the phone code collected, and from how many people.",
+    "Any question from a privacy regulator. None had been reported in the coverage we read.",
+    "Whether accounts banned because of the test are reviewed. Nobody has said if there were any."
+   ],
+   "ask": [
+    "Which AI apps on our computers are signed in with personal accounts?",
+    "To an AI supplier: what does your app collect about the device, and can you switch on more without telling us?",
+    "Would our security tools have noticed an approved app reading serial numbers and antivirus status?"
+   ],
+   "soWhat": "If Claude's desktop app is on any work machine, have it updated to 20.3155.2 or later, and check which accounts it uses. Then add a line to your supplier requirements: the app must list every item of device data it collects, and must give notice before it collects more. Apply it to every AI supplier, not only this one.",
+   "flair": {
+    "kind": "act",
+    "why": "Update the app on work machines and find any personal accounts in use."
+   },
+   "quips": [
+    "The check was looking for people pretending to be someone else. It introduced itself to nobody."
+   ],
+   "sources": [
+    {
+     "title": "Claude Device Test Code Was in Phone Apps Too",
+     "publisher": "CASRAI",
+     "url": "https://casrai.org/news/anthropic-claude-device-test-phone-apps-data-deleted-2026"
+    },
+    {
+     "title": "Anthropic removes hidden Claude Desktop module after privacy backlash",
+     "publisher": "Interesting Engineering",
+     "url": "https://interestingengineering.com/ai-robotics/anthropic-removes-hidden-claude-desktop-module-privacy-backlash"
+    },
+    {
+     "title": "Anthropic caught fingerprinting Claude Desktop users' computers",
+     "publisher": "CyberInsider",
+     "url": "https://cyberinsider.com/anthropic-claude-desktop-device-fingerprinting/"
+    },
+    {
+     "title": "Anthropic reveals its code was also present in its iOS and Android apps",
+     "publisher": "OfficeChai",
+     "url": "https://officechai.com/ai/anthropic-reveals-its-spyware-code-was-also-present-in-its-ios-and-android-apps/"
+    },
+    {
+     "title": "Anthropic withdraws fraud test from Claude app after privacy concerns",
+     "publisher": "Asianet Newsable",
+     "url": "https://newsable.asianetnews.com/business/anthropic-withdraws-fraud-test-from-claude-app-after-privacy-concerns-articleshow-9h31bgz"
+    },
+    {
+     "title": "Anthropic pulls hidden PC-scanning test from Claude Desktop",
+     "publisher": "StockAnalysis",
+     "url": "https://stockanalysis.com/news/anthropic-pulls-claude-desktop-pc-scanning-test/"
+    },
+    {
+     "title": "Is Claude Desktop spyware? What Anthropic collected",
+     "publisher": "CellCog",
+     "url": "https://cellcog.ai/blog/is-claude-desktop-spyware-umber-finch/"
+    },
+    {
+     "title": "Claude Desktop report and Anthropic's reply",
+     "publisher": "Boing Boing",
+     "url": "https://boingboing.net/2026/12/28/claude-desktop-spyware.html"
+    }
+   ],
+   "background": [
+    {
+     "name": "Anthropic",
+     "about": "The US company that makes the Claude models, and a main rival of OpenAI and Google. Lenders and their software suppliers build on models like these, so how it treats customers' devices matters to anyone choosing a supplier. It presents itself as focused on safety, which makes an undisclosed check more awkward. A Claude model writes this briefing."
+    },
+    {
+     "name": "Claude Desktop",
+     "about": "The Claude app installed on a Windows, Mac or Linux computer, as opposed to the website. An installed app can see more of the machine than a web page can, which is why this check was possible. It matters to any firm whose staff install AI tools themselves. Anthropic has given the share of accounts tested, not the number."
+    },
+    {
+     "name": "Umber Finch",
+     "about": "The name found on the hidden module, an encrypted file inside the desktop app. It ran only when Anthropic's servers switched it on for an account. It matters as a worked example of an approved app gaining a new function without its users being told. It is a small component, now removed from the current version.",
+     "source": {
+      "publisher": "CyberInsider",
+      "url": "https://cyberinsider.com/anthropic-claude-desktop-device-fingerprinting/"
+     }
+    },
+    {
+     "name": "LiteLoaderCC",
+     "about": "The unofficial project that published the technical analysis of the check. It has no link to Anthropic, and its members use pseudonyms. Its work matters because it came first and Anthropic has since confirmed the test. Its full run was done away from Anthropic's servers, so it shows what the code could collect, not what was sent.",
+     "source": {
+      "publisher": "StockAnalysis",
+      "url": "https://stockanalysis.com/news/anthropic-pulls-claude-desktop-pc-scanning-test/"
+     }
+    }
+   ]
   }
  ]
 }

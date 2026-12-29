@@ -25,7 +25,8 @@
         "what-an-agent-should-forget",
         "straight-through-processing",
         "india-non-banks-lean-harder-on-banks",
-        "hong-kong-record-emergency-overnight-loans"
+        "hong-kong-record-emergency-overnight-loans",
+        "claude-app-hidden-device-check"
       ],
       "kinds": [
         "market",
@@ -45,12 +46,14 @@
         "deepdive",
         "plain",
         "market",
-        "market"
+        "market",
+        "agents"
       ],
       "flair": [
         "india-banks-put-a-person-back-on-payouts",
         "cuba-cuts-us-ties-markets-stay-calm",
-        "philippines-one-month-to-register-foreign-loans"
+        "philippines-one-month-to-register-foreign-loans",
+        "claude-app-hidden-device-check"
       ]
     },
     {
