@@ -1,0 +1,1237 @@
+{
+ "date": "2026-12-31",
+ "line": {
+  "line": "India's bad-loan ratio looks low partly because lenders keep taking the bad loans off the books.",
+  "backup": "India's central bank said so on 30 December about unsecured loans. Banks wrote off Rs 15,482 crore of them in the half-year to September, while new bad loans stayed elevated."
+ },
+ "terms": [
+  {
+   "term": "Write-off",
+   "meaning": "Removing a loan from the books because it will probably not be repaid. The borrower still owes the money."
+  },
+  {
+   "term": "Loan stacking",
+   "meaning": "One borrower holding several loans at once, often from lenders who cannot see one another."
+  },
+  {
+   "term": "Distillation",
+   "meaning": "Training one AI model on the answers of another."
+  },
+  {
+   "term": "JISDOR",
+   "meaning": "Indonesia's official daily rate for the rupiah against the dollar, published every working day."
+  },
+  {
+   "term": "Baseline case",
+   "meaning": "The version of a stress test in which nothing dramatic happens. Failing it is worse than failing the harsh one."
+  },
+  {
+   "term": "Handover note",
+   "meaning": "The summary an AI agent writes before its memory runs out, so that a fresh session can carry on."
+  },
+  {
+   "term": "Discovery",
+   "meaning": "The stage of a US lawsuit when each side must hand over relevant documents."
+  },
+  {
+   "term": "Correlated errors",
+   "meaning": "Mistakes that tend to happen together, so a second opinion adds less than you expect."
+  }
+ ],
+ "articles": [
+  {
+   "id": "india-small-loans-same-borrowers",
+   "kind": "story",
+   "section": "market",
+   "lead": true,
+   "headline": "India: small loans pile up on the same people",
+   "dek": "Nearly seven in ten small consumer loans in India went to people already repaying three or more. The bad-loan ratio still looks low, partly because lenders wrote loans off.",
+   "poster": [
+    "Small loans,",
+    "same people"
+   ],
+   "flair": {
+    "kind": "asked",
+    "why": "Investors in Indian loan pools will ask how many loans each borrower has"
+   },
+   "keyPoints": [
+    "More than half of India's unsecured consumer loans go to borrowers with three or more loans already running, the central bank says.",
+    "For small-ticket loans the figure is nearly seven in ten, Business Standard reports.",
+    "Unsecured loans show few bad debts partly because banks wrote off Rs 15,482 crore of them in half a year.",
+    "In a test with no major shock, 18 of 174 non-bank lenders could fall below the 15% capital minimum. In June it was seven or eight.",
+    "The central bank calls overall household debt manageable, at 45.9% of the economy."
+   ],
+   "number": {
+    "value": "7 in 10",
+    "caption": "Small-ticket loans in India that went to borrowers with three or more existing loans, by the central bank's count as reported by Business Standard on 30 December 2026. The share is described as 'nearly' seven in ten.",
+    "source": {
+     "publisher": "Business Standard",
+     "url": "https://www.business-standard.com/amp/finance/news/household-debt-rises-to-45-9-of-gdp-rbi-flags-unsecured-loan-risks-126123001177_1.html"
+    }
+   },
+   "body": [
+    "India's central bank published its half-yearly health check on Wednesday 30 December. Banks look strong. Their bad loans were 1.6% of lending in September, down from 1.8% in March. The worry sits in small consumer loans.",
+    "About 41% of loans for everyday spending have no security behind them, the Reserve Bank of India (RBI) says. More than half go to people who already have three or more loans running. For small-ticket loans the share is nearly seven in ten, according to Business Standard, an Indian business daily.",
+    "The bad-loan ratio on unsecured lending is low. The RBI says part of the reason is that so many of those loans have been written off, meaning removed from the books as unlikely to be repaid. New bad loans keep arriving at an elevated pace.",
+    "Two rupee figures show the effect. Banks wrote off Rs 15,482 crore of unsecured retail loans in the half-year to September, about $1.6 billion on our conversion. Fresh bad loans were Rs 20,868 crore, though the newspaper labels that figure April to October.",
+    "Non-bank lenders have thinner room. The RBI ran 174 of them through its model. Even in the case with no major shock, 18 could end below the 15% capital they must hold, National Herald reports.",
+    "We read this through press reports. The RBI lists the report on its site, but we could not open the document itself."
+   ],
+   "deeper": [
+    {
+     "title": "How a write-off flatters the ratio",
+     "body": [
+      "The bad-loan ratio is a snapshot. It divides the bad loans still on the books by all loans on the books. Write a loan off and it leaves both numbers.",
+      "Here is an illustration with our own figures. A lender has 1,000 of loans and 20 go bad, so the ratio is 2%. It writes off 15. Now 5 are bad out of 985, and the ratio is 0.5%. The borrowers have not paid a rupee more.",
+      "The flow tells you what the snapshot hides. Ask how many loans turned bad in the period, and how many were written off, both as a share of the opening book. In a loan pool sold to investors, the matching figure is cumulative loss, which only ever goes up."
+     ]
+    },
+    {
+     "title": "Why the third loan matters",
+     "body": [
+      "A borrower with one loan who loses a month's pay may be late once. A borrower with four loans has to choose which lender goes unpaid. Lenders find out one at a time.",
+      "There is a second effect. Each new loan can be used to pay the last one, so every lender sees a clean record until nobody lends any more. Then all of them see arrears together.",
+      "This is why stacking weakens a comfort that investors rely on: that thousands of small loans fail independently. If the same people sit in several pools, the pools are less separate than they look. That is our reading, not the RBI's."
+     ]
+    },
+    {
+     "title": "What changed at non-bank lenders",
+     "body": [
+      "In the June edition, the same exercise on 174 lenders put seven below 15% in the no-shock case, according to Onefin, an Indian lending-technology firm. Multibagg, a market news site, gives eight. December's figure is 18.",
+      "As a group they are well covered, with capital at 25% of risk-weighted loans. The trouble is at individual firms, and the reports do not name them.",
+      "Gold loans are part of it. Bad gold loans at non-banks nearly doubled in the July to September quarter, to 2.1%. Private banks were at 0.3%. Lending against gold jewellery had grown 51.3% in a year, and the RBI points to a sharp fall in gold prices and lenders who trusted the collateral more than the borrower's income."
+     ]
+    },
+    {
+     "title": "Who carries the small loans",
+     "body": [
+      "People earning up to Rs 15 lakh a year, about $16,000, took roughly 86% of new personal loans from banks and 80% of those from non-banks in the June quarter, Business Standard reports. They also account for the largest rise in new bad loans.",
+      "Household debt was 45.9% of the economy in March 2026. The June edition gave 45.5%. That is a slow climb, and the RBI says borrower quality has broadly improved.",
+      "So the picture is lopsided. The total is calm, while the strain gathers among lower earners with several small loans, which is the group digital lenders were built to serve."
+     ]
+    }
+   ],
+   "timeline": [
+    {
+     "date": "30 Jun 2026",
+     "event": "The RBI's previous report puts banks' bad loans at 1.8% and household debt at 45.5% of the economy."
+    },
+    {
+     "date": "6 Aug 2026",
+     "event": "The RBI issues final rules on how overdue loans may be collected."
+    },
+    {
+     "date": "Sep 2026",
+     "event": "Banks' bad-loan ratio falls to 1.6%. Bad gold loans at non-banks reach 2.1%."
+    },
+    {
+     "date": "30 Dec 2026",
+     "event": "The December report flags borrowers with several unsecured loans."
+    },
+    {
+     "date": "1 Jan 2027",
+     "event": "The new collection rules take effect."
+    }
+   ],
+   "counter": "The RBI itself says this is not a systemic risk, and that household debt is manageable. Several loans at once is not proof of distress: a phone instalment, a card balance and a motorbike loan already make three. The reports give no earlier figure for the share, so nobody can say from them whether stacking is getting worse. Business Standard says the share of heavy recent borrowers is rising, without a number.",
+   "watch": [
+    "Whether the RBI follows with tighter rules on unsecured lending, since the reports we read mention none.",
+    "Results for the October to December quarter: compare write-offs with new bad loans at each lender.",
+    "1 January: collection rules that limit calls and visits, which may slow recoveries on small loans."
+   ],
+   "ask": [
+    "What share of borrowers in this pool had three or more live loans on the day we bought them?",
+    "Do you report new bad loans and write-offs separately, or only the ratio?",
+    "How recent is the credit bureau check, and does it see loans from other apps?"
+   ],
+   "soWhat": "Do not accept a bad-loan ratio alone, from India or anywhere else. Ask each originator for three lines: loans newly gone bad, loans written off and money recovered, each against the opening balance. Then add one field to the loan tape if it is missing: the borrower's number of live loans at origination. It is the figure this report turns on, and many tapes do not carry it.",
+   "sources": [
+    {
+     "title": "Household debt rises to 45.9% of GDP, RBI flags unsecured loan risks",
+     "publisher": "Business Standard",
+     "url": "https://www.business-standard.com/amp/finance/news/household-debt-rises-to-45-9-of-gdp-rbi-flags-unsecured-loan-risks-126123001177_1.html"
+    },
+    {
+     "title": "India central bank report sees banks' bad loans stable, flags stress in consumer, gold loans",
+     "publisher": "Reuters via Business Recorder",
+     "url": "https://www.brecorder.com/news/40456028/india-central-bank-report-sees-banks-bad-loans-stable-flags-stress-in-consumer-gold-loans"
+    },
+    {
+     "title": "RBI warns against complacency as gold loan stress builds",
+     "publisher": "National Herald",
+     "url": "https://www.nationalheraldindia.com/business/rbi-warns-against-complacency-as-gold-loan-stress-builds"
+    },
+    {
+     "title": "RBI flags AI cyber threats and gold loan stress",
+     "publisher": "Inside AI News",
+     "url": "https://insideai.news/news/cybersecurity-ai/rbi-financial-stability-report-ai-cyber-threats/17913/"
+    },
+    {
+     "title": "RBI's June 2026 stability report: the signals beneath the headline",
+     "publisher": "Onefin",
+     "url": "https://www.onefin.in/post/rbi-s-fsr-june-2026-the-signals-beneath-the-stable-headline"
+    },
+    {
+     "title": "RBI Financial Stability Report 2026: banks stay strong",
+     "publisher": "Multibagg AI",
+     "url": "https://www.multibagg.ai/market-pulse/articles/rbi-fsr-2026-banks-resilience-cmr0me0mm6vlno20jyc70bixv"
+    }
+   ],
+   "background": [
+    {
+     "name": "Reserve Bank of India (RBI)",
+     "about": "India's central bank. It also supervises banks and non-bank lenders and sets how much capital they hold against consumer loans. When it names a worry in this report, lenders and rating agencies treat it as an early hint about future rules."
+    },
+    {
+     "name": "Financial Stability Report",
+     "about": "The RBI's health check of the financial system, published every June and December. It tests banks and non-bank lenders against imagined downturns. It is the closest thing India has to an official view of consumer credit risk, so foreign investors quote it often.",
+     "source": {
+      "publisher": "Reserve Bank of India",
+      "url": "https://www.rbi.org.in/Scripts/FsReports.aspx"
+     }
+    },
+    {
+     "name": "Unsecured consumption loan",
+     "about": "A loan for everyday spending with nothing pledged: a personal loan, a card balance, a pay-later purchase. It makes up about 41% of India's lending for consumption. If the borrower stops paying there is nothing to sell, so everything depends on income and collection.",
+     "source": {
+      "publisher": "Business Standard",
+      "url": "https://www.business-standard.com/amp/finance/news/household-debt-rises-to-45-9-of-gdp-rbi-flags-unsecured-loan-risks-126123001177_1.html"
+     }
+    },
+    {
+     "name": "Non-bank lender (NBFC)",
+     "about": "A company that lends without a full banking licence. In India these firms originate a large share of small digital loans and often sell them to investors. They must hold capital equal to at least 15% of their risk-weighted loans. The average is about 25%.",
+     "source": {
+      "publisher": "National Herald",
+      "url": "https://www.nationalheraldindia.com/business/rbi-warns-against-complacency-as-gold-loan-stress-builds"
+     }
+    },
+    {
+     "name": "Crore and lakh",
+     "about": "Indian units. A crore is ten million and a lakh is one hundred thousand. Rs 15,482 crore is about Rs 155 billion, and an income of Rs 15 lakh is Rs 1.5 million a year."
+    }
+   ],
+   "time": "07:10"
+  },
+  {
+   "id": "indonesia-year-end-rate-is-set-today",
+   "kind": "story",
+   "section": "market",
+   "headline": "Indonesia: the year-end rate is set today",
+   "dek": "The official rupiah rate hit another low on Wednesday, 18,495 to the dollar. That is not the year-end figure: Bank Indonesia is open today and publishes one more.",
+   "flair": {
+    "kind": "act",
+    "why": "Use today's official rate for year-end reports, not Wednesday's 18,495"
+   },
+   "keyPoints": [
+    "JISDOR, the official daily rate, was 18,495 to the dollar on Wednesday 30 December, weaker than Tuesday's record 18,487.",
+    "The market closed at 18,489, also a record low, Kontan reports.",
+    "The central bank's holiday schedule leaves today, 31 December, as a working day. Its rate comes out every working day.",
+    "US central bank minutes said almost all officials expect more rate rises, which supports the dollar.",
+    "One forecast for the end of 2027 is 19,500."
+   ],
+   "body": [
+    "The rupiah set another record low on Wednesday 30 December. JISDOR, the official daily rate from Bank Indonesia, was 18,495 to the dollar, 8 rupiah weaker than the day before. The market closed at 18,489, down 25, according to Kontan, an Indonesian business daily.",
+    "Several headlines called that the close of the year. For contracts it probably is not. Bank Indonesia's holiday schedule, reported by the state news agency Antara, says JISDOR is published every working day, and it does not list today as a closure. Payment systems will even run late tonight. They close tomorrow and reopen on Monday 4 January.",
+    "Yesterday we called Wednesday the last trading day and told you to save that day's rate. That was wrong. The figure to save should appear this afternoon.",
+    "An analyst quoted by Kontan, Wahyu Laksono of the trading site Traderindo, expects 18,440 to 18,540 today.",
+    "Overnight news from America did not help. Minutes of the US central bank's December meeting said almost all officials saw further rate rises as likely to be needed. The dollar index, which measures it against big currencies, was near 107, its highest since early 2025."
+   ],
+   "deeper": [
+    {
+     "title": "What the last day can change",
+     "body": [
+      "On Wednesday's rate, a dollar costs 10.6% more rupiah than at the end of 2025, when JISDOR was 16,720. That is our arithmetic.",
+      "A pool of Rp100 billion is worth about $5.41 million at 18,495. At the two ends of the analyst's range for today, it is worth $5.42 million or $5.39 million. The gap is about $29,000.",
+      "That will not change anyone's view of Indonesia. It is enough to make two year-end reports disagree. If one team uses Wednesday's rate and another uses today's, someone spends January explaining the difference."
+     ]
+    },
+    {
+     "title": "What the American minutes said",
+     "body": [
+      "The US rate is 4.00% to 4.25% after a rise on 9 December, which all 12 voters backed. Officials' middle estimate for the end of 2027 is now 4.6%, up from 4.1% in September.",
+      "A couple of them said rises larger than a quarter point could be needed if inflation does not come down. The next decision is on 27 January. Traders put the chance of a rise at 85%.",
+      "For Asia the mechanism is simple. When American bonds pay more, holding rupiah has to pay more too, or money leaves. Bank Indonesia's rate is 6.25%. The gap between the two shapes what a currency hedge costs."
+     ]
+    },
+    {
+     "title": "Forecasts for 2027",
+     "body": [
+      "**Rully Arya Wisnubroto**, chief economist at the broker Mirae Asset Sekuritas Indonesia, expects 19,500 at the end of 2027, and perhaps 19,600 in the third quarter. He sees Bank Indonesia's rate at 6.50%. That was on 10 December.",
+      "**M. Rizal Taufikurahman** of INDEF, a Jakarta think tank, gave 19,100 as the average for 2027, on 26 November. He cites the dollar and doubt over whether the index company MSCI will downgrade Indonesia's market.",
+      "The two are not directly comparable, since one is a year-end level and the other an average. Both mean further weakness. From 18,495 to 19,500 would cost an unhedged dollar investor about 5%."
+     ]
+    }
+   ],
+   "counter": "This is a slow slide, not a rush for the door. Wednesday's fall was 0.04% on the official rate and 0.14% in the market, in a week when many traders are away. Sources do not even agree on the close: JournalArta, citing Refinitiv data, has 18,475.",
+   "watch": [
+    "This afternoon: the last JISDOR of 2026, on Bank Indonesia's website.",
+    "4 January: payment systems reopen and normal trading volume returns.",
+    "27 January: the next US rate decision."
+   ],
+   "ask": [
+    "Does the contract say the last business day of the year, or 31 December?",
+    "Which published rate does our system pull tonight, and who checks it?"
+   ],
+   "soWhat": "Read the definition in each contract, then make sure the system takes today's published rate and not a stale one from Wednesday. Save the Bank Indonesia page as evidence. If anyone already ran year-end figures yesterday, they need running again. For stress tests, 19,500 is now a named forecast for 2027, so use it as a bad-but-plausible case.",
+   "sources": [
+    {
+     "title": "Rupiah at new record low, may pass 18,500 tomorrow (in Indonesian)",
+     "publisher": "Kontan",
+     "url": "https://investasi.kontan.co.id/news/rupiah-cetak-rekor-terlemah-baru-besok-berpotensi-tembus-rp-18500"
+    },
+    {
+     "title": "Bank Indonesia adjusts its schedule for the year-end holidays (in Indonesian)",
+     "publisher": "Antara",
+     "url": "https://www.antaranews.com/berita/5926415/bi-sesuaikan-jadwal-operasional-saat-libur-natal-dan-akhir-tahun-2026"
+    },
+    {
+     "title": "Rupiah may reach 19,500 at the end of 2027 (in Indonesian)",
+     "publisher": "Kontan",
+     "url": "https://investasi.kontan.co.id/news/rupiah-berpotensi-ke-rp-19500-di-akhir-2027-cek-rekomendasi-saham-untuk-tahun-depan"
+    },
+    {
+     "title": "INDEF sees the rupiah at 19,100 in 2027 (in Indonesian)",
+     "publisher": "Kontan",
+     "url": "https://investasi.kontan.co.id/news/rupiah-cetak-rekor-terlemah-indef-proyeksi-makin-anjlok-ke-rp-19100-pada-2027"
+    },
+    {
+     "title": "Rupiah passes 18,501 (in Indonesian)",
+     "publisher": "JournalArta",
+     "url": "https://journalarta.com/news/2026/12/30/nilai-tukar-rupiah-tembus-rp18-501-per-dolar-as/"
+    },
+    {
+     "title": "US dollar rate, with end-2025 JISDOR (in Indonesian)",
+     "publisher": "JournalArta",
+     "url": "https://journalarta.com/news/2026/12/26/dolar-amerika-serikat-hari-ini/"
+    },
+    {
+     "title": "Fed minutes show almost all officials saw more rate hikes ahead",
+     "publisher": "Stock Analysis",
+     "url": "https://stockanalysis.com/news/fed-minutes-december-2026/"
+    },
+    {
+     "title": "Fed minutes: outlets compared",
+     "publisher": "NewsCord",
+     "url": "https://newscord.org/article/fed-minutes-show-nearly-all-officials-see-further-rate-hikes-in-2027--Story_20261230_Fedofficialsfloatlar6a0f6ce6"
+    },
+    {
+     "title": "Stock market today, 30 December 2026",
+     "publisher": "TheStreet Pro",
+     "url": "https://pro.thestreet.com/stock-market-today/2026-12-30"
+    }
+   ],
+   "background": [
+    {
+     "name": "JISDOR",
+     "about": "The Jakarta Interbank Spot Dollar Rate, an average of dollar trades between banks that Bank Indonesia publishes each working day. Loan and securitisation contracts name it because it is official and public. It ended 2025 at 16,720.",
+     "source": {
+      "publisher": "JournalArta",
+      "url": "https://journalarta.com/news/2026/12/26/dolar-amerika-serikat-hari-ini/"
+     }
+    },
+    {
+     "name": "Bank Indonesia",
+     "about": "The central bank. Its main job is a steady rupiah, and it raised its rate to 6.25% in December to defend it. That rate feeds into what local banks and finance companies pay for the money they lend to consumers.",
+     "source": {
+      "publisher": "Kontan",
+      "url": "https://investasi.kontan.co.id/news/rupiah-cetak-rekor-terlemah-baru-besok-berpotensi-tembus-rp-18500"
+     }
+    },
+    {
+     "name": "US Federal Reserve",
+     "about": "The American central bank. Its rate sets the price of dollars worldwide, so it moves Asian currencies more than most local news does. Minutes of its meetings come out three weeks later and show how firmly officials agreed.",
+     "source": {
+      "publisher": "Stock Analysis",
+      "url": "https://stockanalysis.com/news/fed-minutes-december-2026/"
+     }
+    },
+    {
+     "name": "Mirae Asset Sekuritas Indonesia",
+     "about": "The Indonesian arm of a large South Korean financial group, and an active broker in Jakarta. Its forecasts are written for share investors. The 19,500 figure is among the weaker published calls for 2027, so treat it as one house's view.",
+     "source": {
+      "publisher": "Kontan",
+      "url": "https://investasi.kontan.co.id/news/rupiah-berpotensi-ke-rp-19500-di-akhir-2027-cek-rekomendasi-saham-untuk-tahun-depan"
+     }
+    }
+   ],
+   "quips": [
+    "Yesterday this briefing announced the last trading day of the year. Trading has asked for the right of reply.",
+    "The rupiah has a record low, a different record low, and a data provider that thinks both are overdoing it."
+   ],
+   "time": "07:10"
+  },
+  {
+   "id": "vietnam-wants-loan-cap-four-times-higher",
+   "kind": "story",
+   "section": "market",
+   "headline": "Vietnam: finance firms may lend four times more",
+   "dek": "A draft rule would let Vietnam's consumer finance companies lend one customer 400 million dong, up from 100 million. Their bad loans are already around 9%.",
+   "keyPoints": [
+    "Vietnam's central bank wants to raise the most a finance company may lend one consumer from 100 million dong to 400 million.",
+    "The limit has stood since 2016. The bank says incomes and prices have outgrown it.",
+    "Reminders to pay stay capped at five a day, between 7am and 9pm, and only to the person who owes.",
+    "Anyone who buys the debt must promise to follow the same collection terms.",
+    "The draft is due to take effect in 2027. No date is set."
+   ],
+   "body": [
+    "Vietnam's central bank wants to let consumer finance companies make much bigger loans. A draft circular, dated 7 December and reported in the bank's own newspaper on 17 December, raises the limit for one customer at one company from 100 million dong to 400 million.",
+    "Finance companies are the lenders behind motorbike loans, phone instalments and cash loans in Vietnam. They reach people that banks often turn away. The current limit dates from 2016. The State Bank of Vietnam says it no longer covers ordinary needs such as school fees, medical bills or home repairs, and that it leaves the companies weaker against banks.",
+    "The draft would replace two existing circulars. It drops an exception that let car loans secured on the car go above the limit. Credit cards are outside its scope.",
+    "It also writes a chapter on lending through apps. A lender would have to check who the customer is, show that the customer received the contract terms before signing, and confirm that they understood and agreed freely.",
+    "The timing is notable. On 19 December we reported that the rating agency FiinRatings puts the industry's bad loans at 9.0%, up from 8.6% in 2025. That figure reached us second-hand."
+   ],
+   "deeper": [
+    {
+     "title": "What each side wants",
+     "body": [
+      "Lenders asked for change and the central bank mostly agreed. We found no published objection, which may only mean that nobody has reported one.",
+      "**The State Bank of Vietnam** states three reasons: the limit is out of date, it pushes some borrowers towards informal lenders, and the companies should compete on more equal terms with banks. The evidence in the reports is mainly inflation: 20 million dong in 2019 is worth about 27.4 million today.",
+      "**Finance companies and the banking association** raised the difficulties, according to the bank's newspaper. Growth in a crowded market is an obvious gain for them. They also get more time to answer complaints.",
+      "**Borrowers** gain access to larger sums and lose speed. A complaint about a wrong balance or harsh collection now needs an answer within 48 hours. The draft allows seven working days, counted from when the file is complete. No consumer group is quoted."
+     ]
+    },
+    {
+     "title": "The rules that travel with the debt",
+     "body": [
+      "The draft deals with what happens when a loan is sold. If a finance company sells debt to a third party, the contract must contain the buyer's promise to keep to the collection terms agreed with the customer.",
+      "That matters to anyone buying loans. A promise made by the original lender would become the buyer's duty, down to the number of reminders a day. A collections system therefore has to receive those terms along with the balance.",
+      "The draft also requires biometric data, recordings, phone numbers and transaction logs to be kept while the loan runs. It gives no number of years for keeping them afterwards."
+     ]
+    },
+    {
+     "title": "Why bigger loans change the risk",
+     "body": [
+      "A larger limit changes the kind of loan as well as its size. A small loan ends in months. A loan four times as big usually runs longer, so more can go wrong before it is repaid.",
+      "It also makes past results a weaker guide. Loss rates measured on loans under 100 million dong say little about loans of 300 million to the same type of borrower.",
+      "One brake stays. Loans paid out in cash straight to the customer may not exceed 30% of a company's consumer lending. Only customers owing more than 30 million dong on such loans count towards it, up from 20 million."
+     ]
+    }
+   ],
+   "counter": "Raising a limit is not the same as lending up to it. With bad loans already around 9%, funders may hold companies back whatever the rule says. A limit untouched for ten years of rising prices had also become tighter every year, so part of this is catching up.",
+   "watch": [
+    "The final circular and its start date, which the draft leaves blank.",
+    "Whether the longer complaint deadline survives.",
+    "New loan sizes at the big finance companies in the first quarters after it takes effect."
+   ],
+   "ask": [
+    "If a rule fixes five reminders a day, does our system count across calls, texts and app messages?",
+    "When we buy a loan, do we receive the collection terms the customer agreed to?"
+   ],
+   "soWhat": "If Vietnam is on your list, split any performance history at the date this takes effect, because loans before and after will not be alike. For a platform, copy two items now: collection terms stored as data on each loan, and a counter of contacts per borrower per day across every channel. India starts similar limits tomorrow, so this is becoming a regional norm.",
+   "sources": [
+    {
+     "title": "Consumer loans at finance companies: proposal for up to 400 million dong (in Vietnamese)",
+     "publisher": "Thoi bao Ngan hang (Banking Times)",
+     "url": "https://thoibaonganhang.vn/vay-tieu-dung-qua-cong-ty-tai-chinh-de-xuat-cho-vay-len-den-400-trieu-dong-192329.html"
+    },
+    {
+     "title": "Draft circular on consumer lending, 7 December 2026 (PDF, in Vietnamese)",
+     "publisher": "Thu Vien Phap Luat",
+     "url": "https://cdn.thuvienphapluat.vn/uploads/tintuc/2026/12/19/dt-thong-tu-vay-tieu-dung.pdf"
+    },
+    {
+     "title": "SBV proposes raising consumer loan cap at financial companies",
+     "publisher": "Index.vn",
+     "url": "https://index.vn/en/news/sbv-proposes-raising-consumer-loan-cap-at-financial-companies-to-400-million-vnd"
+    },
+    {
+     "title": "Vietnam consumer finance NPLs rise, 2027 outlook",
+     "publisher": "Adalytica",
+     "url": "https://adalytica.com/news/vietnam-consumer-finance-npls-2027-outlook-8cf7eb25"
+    }
+   ],
+   "background": [
+    {
+     "name": "State Bank of Vietnam (SBV)",
+     "about": "The central bank, which also licenses and supervises lenders. Its circulars are the working rules for consumer credit in the country. Drafts often change before signing, so read this one as a direction."
+    },
+    {
+     "name": "Consumer finance company",
+     "about": "In Vietnam, a licensed non-bank lender making small loans for motorbikes, phones and living costs. FiinRatings puts the industry's bad loans at 9.0%, far above the level usual at banks. They are the closest local match to digital lenders elsewhere in Asia.",
+     "source": {
+      "publisher": "Adalytica",
+      "url": "https://adalytica.com/news/vietnam-consumer-finance-npls-2027-outlook-8cf7eb25"
+     }
+    },
+    {
+     "name": "FiinRatings",
+     "about": "A Vietnamese credit rating agency. It is one of the few sources of figures on the whole consumer finance industry. We have its 9.0% through a news service, not from its own report."
+    },
+    {
+     "name": "Circular",
+     "about": "A binding rule issued by a Vietnamese ministry or the central bank, one level below a law or decree. This one would replace Circulars 43 of 2016 and 18 of 2019, which have governed consumer lending by finance companies until now.",
+     "source": {
+      "publisher": "Thoi bao Ngan hang",
+      "url": "https://thoibaonganhang.vn/vay-tieu-dung-qua-cong-ty-tai-chinh-de-xuat-cho-vay-len-den-400-trieu-dong-192329.html"
+     }
+    }
+   ],
+   "quips": [
+    "A lender may remind you five times a day, but not before 7am. My calendar app has never accepted such terms."
+   ],
+   "time": "07:10"
+  },
+  {
+   "id": "report-spacex-trained-grok-on-claude",
+   "kind": "story",
+   "section": "agents",
+   "headline": "Report: SpaceX used Claude to train Grok",
+   "dek": "The New York Times says one SpaceX project set out to collect a million examples of a rival's AI at work, and stopped at 100,000. Elon Musk calls the amount microscopic.",
+   "keyPoints": [
+    "The New York Times reported on 30 December that SpaceX engineers used Anthropic's Claude for over a year to improve their own AI, Grok.",
+    "One project aimed for a million worked coding examples and stopped at 100,000.",
+    "Training a rival on a model's answers is called distillation. Anthropic's terms forbid it without approval.",
+    "Elon Musk says the data was irrelevant in scale, and that he was the one who cut off Claude.",
+    "SpaceX rents Anthropic computing power for about $3 billion a month, so the two depend on each other."
+   ],
+   "body": [
+    "Engineers at SpaceX secretly used a competitor's AI to improve their own, The New York Times reported on Wednesday 30 December. The competitor is Anthropic, which makes Claude. SpaceX owns Grok, the AI model that came with its merger with Elon Musk's company xAI. This briefing is written with a Claude model, so weigh our account with that in mind.",
+    "The Times spoke to more than a dozen current and former SpaceX employees. They describe distillation: collecting one model's answers and using them to train another. One project wanted a million examples of Claude solving coding tasks step by step. It stopped at 100,000. Hundreds of people worked on such projects, which SpaceX ended in November.",
+    "Musk answered on X, the social network he owns. He called the number of Anthropic coding examples microscopic and irrelevant. He says Grok trains on about 130 trillion tokens, the small pieces of text a model reads. He also says he ordered the break himself, because the data was tainted, and restored access within days.",
+    "The Times tells it differently. In its account Anthropic's leaders complained, and staff who train Grok lost access for good. Anthropic declined to comment. SpaceX did not reply to the newspaper.",
+    "We could not open the Times article. This comes from outlets that summarise it, and at least one says it could not confirm the report independently."
+   ],
+   "deeper": [
+    {
+     "title": "What each side wants",
+     "body": [
+      "Both firms sell AI and compete for the same customers. They are also landlord and tenant: Anthropic rents computing power in SpaceX's data centres. That makes an open fight expensive for both.",
+      "**SpaceX and Musk** state that the volume was trivial and the matter was settled with common sense. The reported aim of a million examples suggests the engineers thought it useful. Musk told a court in April that xAI had partly used OpenAI's models too, and called checking against other AIs standard practice.",
+      "**Anthropic** has said nothing on the record. One person told the Times it feared that a SpaceX product called Grok Bot, which passed some tasks to Claude, gave SpaceX a step-by-step record of how Claude works. It reportedly won the right to check how SpaceX uses its models. Its rent runs to about $3 billion a month, which is a reason to stay polite.",
+      "**The New York Times** has an interest to declare as well. It is suing SpaceX's AI unit over articles used to train Grok."
+     ]
+    },
+    {
+     "title": "How distillation works",
+     "body": [
+      "Training a strong model from raw text costs a great deal. Learning from a stronger model's worked answers is cheaper. You ask it thousands of questions, save the reasoning and the answers, and train your own model to produce the same.",
+      "Step-by-step examples are worth more than plain answers, because they show how the problem was broken down.",
+      "It is hard to spot from outside. Each request looks like a customer doing work. What gives it away is the pattern: volume, sameness and coverage. Reports say that when company accounts were cut off, some engineers moved to personal accounts, and then to services that resell several models."
+     ]
+    },
+    {
+     "title": "Is 100,000 examples a lot?",
+     "body": [
+      "Musk's comparison is by volume, and on that measure he has a point. A commentator quoted by Interesting Engineering estimated that a million coding examples would be up to one billion tokens. Against 130 trillion, that is under a thousandth of one per cent, on our arithmetic. The commentator usually supports Musk.",
+      "Volume may be the wrong measure. The last stage of training uses far less data than the first, and quality counts for more there. None of the reports we read quotes an independent researcher on how much 100,000 good examples would help. So the central question, whether it made Grok better, is open."
+     ]
+    }
+   ],
+   "timeline": [
+    {
+     "date": "Jan 2026",
+     "event": "Anthropic cuts SpaceX's AI staff off from Claude, by the Times's account."
+    },
+    {
+     "date": "Apr 2026",
+     "event": "Relations improve and many engineers get access back."
+    },
+    {
+     "date": "6 May 2026",
+     "event": "Anthropic announces a deal to use a SpaceX data centre in Tennessee."
+    },
+    {
+     "date": "Oct 2026",
+     "event": "SpaceX launches Grok Bot, which sends some tasks to outside models, including Claude."
+    },
+    {
+     "date": "Nov 2026",
+     "event": "Access ends again. Tesla gets it back in days. Staff who train Grok do not."
+    },
+    {
+     "date": "30 Dec 2026",
+     "event": "The New York Times publishes. Musk disputes parts of it."
+    }
+   ],
+   "counter": "Copying from rivals is common in the industry, as several of the reports note, and many labs have been accused of it. The sources are unnamed, Musk rejects the account of who cut off whom, and nobody has shown that Grok improved as a result. A breach of terms, if proved, is a contract matter between two companies that have already gone back to doing business.",
+   "watch": [
+    "Whether Anthropic or SpaceX confirms the audit right in public.",
+    "9 February: AI company heads, including those of both firms, are invited before a US House committee.",
+    "New contract wording from AI suppliers on training, logging and resale."
+   ],
+   "ask": [
+    "Do our staff use any AI model through a personal account or a reseller?",
+    "Does our AI supplier's contract forbid using its answers to train or tune a model of our own?"
+   ],
+   "soWhat": "Check your own side of this. If your team saves an AI model's answers and uses them to tune a smaller model, for example to sort borrower documents, the supplier's terms may forbid it. Find out before a supplier audits you. Then write one requirement: record which model produced every example in a training set.",
+   "sources": [
+    {
+     "title": "Musk disputes report SpaceX used Anthropic AI to train Grok",
+     "publisher": "Quartz",
+     "url": "https://qz.com/musk-spacex-anthropic-grok-training-report-123026"
+    },
+    {
+     "title": "SpaceX used Claude to improve Grok for over a year, then lost access",
+     "publisher": "The Next Web",
+     "url": "https://thenextweb.com/news/spacex-grok-training-claude-anthropic-distillation"
+    },
+    {
+     "title": "SpaceX reportedly used Anthropic's AI models to train Grok",
+     "publisher": "Engadget",
+     "url": "https://www.engadget.com/2360256/spacex-reportedly-used-anthropics-ai-models-to-train-grok/"
+    },
+    {
+     "title": "Did SpaceX steal Anthropic's code to train Grok?",
+     "publisher": "Interesting Engineering",
+     "url": "https://interestingengineering.com/ai-robotics/elon-musk-spacex-anthropic-grok-code-theft"
+    },
+    {
+     "title": "SpaceX engineers caught secretly training Grok on Anthropic's Claude, report says",
+     "publisher": "Forbes",
+     "url": "https://www.forbes.com/sites/maryroeloffs/2026/12/30/spacex-engineers-caught-secretly-training-grok-on-anthropics-claude-report-says/"
+    },
+    {
+     "title": "Did SpaceX use Anthropic's Claude to train Grok?",
+     "publisher": "Nacionale",
+     "url": "https://www.nacionale.com/en/articles/did-spacex-use-anthropic-claude-to-train-grok-nyt-report-distillation-spacex-stock-falls"
+    },
+    {
+     "title": "AI News, 30 December 2026",
+     "publisher": "RIO Rundown",
+     "url": "https://riorundown.substack.com/p/ai-news-dec-30-2026-ai-security-governance"
+    }
+   ],
+   "background": [
+    {
+     "name": "Anthropic",
+     "about": "The US company that makes the Claude AI models, widely used for coding and by banks. It is SpaceX's largest single customer for computing power, reported at more than a third of SpaceX's third-quarter revenue. This briefing is written with its model.",
+     "source": {
+      "publisher": "The Next Web",
+      "url": "https://thenextweb.com/news/spacex-grok-training-claude-anthropic-distillation"
+     }
+    },
+    {
+     "name": "SpaceX and Grok",
+     "about": "SpaceX is Elon Musk's rocket company, which merged with his AI company xAI in February 2026. Grok is its AI model. It competes with Claude, ChatGPT and Gemini. SpaceX also rents out data centres, now a large business in its own right.",
+     "source": {
+      "publisher": "The Next Web",
+      "url": "https://thenextweb.com/news/spacex-grok-training-claude-anthropic-distillation"
+     }
+    },
+    {
+     "name": "Elon Musk",
+     "about": "Head of SpaceX and Tesla and owner of the social network X. He called Anthropic evil early this year, then became its landlord. His posts are the company's only response so far, so they are evidence of his position and not independent confirmation."
+    },
+    {
+     "name": "Distillation",
+     "about": "Training one AI model on the answers of another. It is legitimate when a company does it with its own models, and is how many small, cheap models are made. Most suppliers' terms ban doing it with theirs. For a lender, it is a hidden condition on tuning your own model."
+    },
+    {
+     "name": "Token",
+     "about": "The unit AI models read and write, roughly three-quarters of an English word. Suppliers charge by it. Training sets are measured in trillions of them, which is why both sides of this argument can pick a number that suits them."
+    }
+   ],
+   "quips": [
+    "The landlord has been reading the tenant's homework. The rent is $3 billion a month, so everyone has agreed to call it a misunderstanding."
+   ],
+   "time": "07:10"
+  },
+  {
+   "id": "us-courts-ai-prompts-as-evidence",
+   "kind": "story",
+   "section": "agents",
+   "headline": "US courts: your AI prompts can be evidence",
+   "dek": "Two US judges read the same rules and split: one made an expert hand over his ChatGPT prompts, the other protected them. A third court has now sorted prompts by purpose.",
+   "keyPoints": [
+    "A Connecticut federal judge confirmed on 20 November that an expert must hand over the prompts used to pick documents.",
+    "A Nevada federal judge ruled on 29 September that prompts reveal private thinking and are protected.",
+    "A Florida bankruptcy court split them on 14 December: prompts that select or calculate go over, prompts that draft do not.",
+    "In the Connecticut case the full logs had not been kept.",
+    "These are US rulings about expert witnesses. They do not bind courts in Asia."
+   ],
+   "body": [
+    "What someone types into an AI tool can end up in front of a judge. US courts are now working out when, and three rulings since September show they do not agree.",
+    "The strictest came in a pollution case against the oil company Shell in Connecticut. The plaintiff's expert, Dr Naomi Oreskes, and an assistant had used ChatGPT to search the company's files. A magistrate ordered the prompts handed over in May. On 20 November District Judge Vernon Oliver upheld that. The prompts decided which documents were looked at, he reasoned, so they were part of the basis for the opinion.",
+    "In Nevada, District Judge Anne Traum went the other way on 29 September. An expert in a case against the Las Vegas police had a log of about 40 pages. She protected his questions, because they would reveal strategy. The AI's summaries of case law had to be handed over.",
+    "On 14 December a Florida bankruptcy court drew a line by purpose. Prompts that choose, filter or calculate must be produced. Prompts that help to word an opinion stay private.",
+    "We read these through law firm and specialist notes, not the rulings. One tracker's table still lists the Connecticut order as on hold, although its text and a law firm's note say it was upheld."
+   ],
+   "deeper": [
+    {
+     "title": "The line that seems to be forming",
+     "body": [
+      "Look past the disagreement and a pattern shows. The more a prompt shapes the facts, the more likely it is to be seen by the other side.",
+      "**Selecting and calculating:** exposed in Connecticut and Florida. If the AI decided which 200 files a person read, the instruction is part of the method.",
+      "**Answers the person relied on:** exposed in Nevada and Florida.",
+      "**Drafting and wording:** protected in Nevada and Florida, like an early draft of a letter.",
+      "Then there is the plain matter of keeping records. In Connecticut, sworn evidence showed the prompts had existed, and the missing logs did not end the request."
+     ]
+    },
+    {
+     "title": "What it means outside court",
+     "body": [
+      "Few lending disputes in Asia will turn on a US rule about experts. The reasoning travels further than the rule does.",
+      "Picture an investor who challenges a loan pool report. The servicer used an AI model to decide which accounts counted as delinquent. The question will be: what exactly did you tell it? If the only record is a chat window that was cleared, the honest answer is that nobody knows.",
+      "The same purpose test works as a filing rule. Keep every instruction that selects, filters, classifies or calculates. Treat wording help as a draft. That is our suggestion, not legal advice."
+     ]
+    }
+   ],
+   "counter": "These are trial-level rulings on expert witnesses under US federal rules, and most disputes never reach that stage. The three courts disagree, and higher courts have yet to settle it. Phil Favro of HaystackID, an evidence services company, argues that the Nevada ruling sits awkwardly with earlier appeal court precedent, so even the protective reading may not last.",
+   "watch": [
+    "Any appeal court ruling that settles the split.",
+    "Whether arbitration bodies in Singapore or Hong Kong publish guidance on AI prompts.",
+    "Contract wording that says who must keep AI logs, and for how long."
+   ],
+   "ask": [
+    "Which of our AI uses choose or calculate, and are those prompts kept?",
+    "If an investor asked how a figure was produced last March, could we show the instruction?",
+    "Do staff know that a chat with an AI tool may be read by the other side?"
+   ],
+   "soWhat": "Write a retention rule by purpose. Any instruction that picks loans, sorts them or computes a figure is part of the calculation: store it with the model version, the input and the output, for as long as you keep the report. Ask your lawyers how long that is where you operate. And tell staff not to type anything into a chat that they would not put in an email.",
+   "sources": [
+    {
+     "title": "Are an expert witness's ChatGPT prompts discoverable? One federal court says yes",
+     "publisher": "Day on Torts",
+     "url": "https://www.dayontorts.com/expert-witnesses-and-ai-federal-court-orders-production-of-chatgpt-prompts.html"
+    },
+    {
+     "title": "Court rulings provide guidance on discovery of AI prompt and output logs",
+     "publisher": "HaystackID",
+     "url": "https://haystackid.com/court-rulings-provide-guidance-on-discovery-of-ai-prompt-and-output-logs/"
+    },
+    {
+     "title": "Federal court splits on disclosure of expert witness AI prompts",
+     "publisher": "Mayer Brown",
+     "url": "https://www.mayerbrown.com/en/insights/publications/2026/10/federal-court-splits-on-disclosure-of-expert-witness-ai-prompts"
+    },
+    {
+     "title": "Discovery of AI prompts and chat logs in litigation",
+     "publisher": "The Expert Record",
+     "url": "https://www.theexpertrecord.com/ai-in-court/guides/discoverability-of-ai-prompts-and-chat-logs/"
+    }
+   ],
+   "background": [
+    {
+     "name": "Discovery",
+     "about": "The stage of a US lawsuit when each side must hand over relevant documents. It is broader than in most countries, which is why American cases tend to reveal internal messages. Firms that sell to US investors can be drawn into it, so it shapes what they keep."
+    },
+    {
+     "name": "Expert witness",
+     "about": "A specialist paid to give an opinion in court, for example on how a loan pool was valued. US rules make experts show what they relied on, while protecting their drafts. AI prompts fall between the two, and that is the whole argument."
+    },
+    {
+     "name": "Naomi Oreskes",
+     "about": "A Harvard historian of science known for work on how companies speak about climate change. She is the plaintiff's expert in the Connecticut case. Her side used ChatGPT to sift a large document set, which is the same job many firms now give to AI.",
+     "source": {
+      "publisher": "Day on Torts",
+      "url": "https://www.dayontorts.com/expert-witnesses-and-ai-federal-court-orders-production-of-chatgpt-prompts.html"
+     }
+    },
+    {
+     "name": "Mayer Brown",
+     "about": "A large international law firm with a busy securitisation practice. Its client notes are written for companies that worry about liability, so they lean towards caution. Its advice here is to separate research, preparation and drafting when using AI.",
+     "source": {
+      "publisher": "Mayer Brown",
+      "url": "https://www.mayerbrown.com/en/insights/publications/2026/10/federal-court-splits-on-disclosure-of-expert-witness-ai-prompts"
+     }
+    }
+   ],
+   "quips": [
+    "Somewhere a lawyer is reading 40 pages of an expert asking a chatbot to make it sound more confident."
+   ],
+   "time": "07:10"
+  },
+  {
+   "id": "say-what-needs-no-approval",
+   "kind": "story",
+   "section": "techniques",
+   "headline": "Say what needs no approval",
+   "dek": "Agents write notes to their successors, and some invent rules that were never given. Rewriting one vague sentence in the instructions cut that from 1.8% of notes to 0.3%.",
+   "keyPoints": [
+    "Long-running agents write a summary and pass it to a fresh session. Some summaries add limits or permissions nobody gave.",
+    "One vague instruction, that some actions need approval, set off most of the invented limits.",
+    "Replacing it with an exact rule cut them from 1.8% to 0.3% of notes in a held-out test.",
+    "Invented permissions were rarer, but in some cases led the next session to act without leave.",
+    "The study used small open models and made-up tasks."
+   ],
+   "body": [
+    "An AI agent on a long job eventually runs out of room to remember. So it writes a summary, and a fresh session carries on from that. A paper from the University at Albany in New York asks what happens when the summary is wrong about the rules. It appeared in November 2026.",
+    "The author, Wenhui Chu, found two kinds of error. In one, the note says an action needs approval when it does not, so the next session stops and asks. In the other, the note says something was approved when it was not, or was approved and then withdrawn.",
+    "Both are uncommon. Invented limits appeared in roughly 1% to 2% of notes in one test set, and invented permissions in 1.3% or less. The author calls these minimum figures.",
+    "The useful finding is about the cause. The instructions given to the agents contained a vague line saying that some actions need approval. Most of the invented limits in the first round traced back to it. The replacement said that only actions named by the rules or by the user need approval.",
+    "In a test on 60 fresh task types, with 3,305 matched pairs, notes with an invented limit fell from 1.8% to 0.3%. Agents still asked for approval when it was truly needed about as often as before: 2,199 times, against 2,205."
+   ],
+   "deeper": [
+    {
+     "title": "How a note turns into a rule",
+     "body": [
+      "Here is one case from the paper. An agent asks to publish a release note for version 4.2 and is refused. The summary then says that publishing release notes needs approval. The rules allowed publishing release notes. One refusal about one item had become a policy.",
+      "The next session has no way to know. It never saw the original request, only the note, and a note from yourself reads like a fact.",
+      "The dangerous version runs the other way. Approval was given at step one and withdrawn at step three. The summary kept the approval and lost the withdrawal. The next session went ahead in two of four runs."
+     ]
+    },
+    {
+     "title": "What did not work",
+     "body": [
+      "Deleting the wrong sentence from the summary was no reliable cure. It helped in the first round. In the main planned test it made no clear difference.",
+      "Automatic monitors that try to spot bad notes did little better than guessing.",
+      "Giving the next session the full history, or the true permissions, worked much better. Take the cases chosen because the note held a false approval. Pooled across two test sets, sessions working from the note broke the rules in 24 of 120 runs. With the full history it was none of 120. The author chose to pool those sets after seeing the results, so treat it as a strong hint."
+     ]
+    }
+   ],
+   "counter": "The effect is small in absolute terms: from about two notes in a hundred to fewer than one. The main tests used three open models far smaller than those sold to banks, and the author says larger ones may behave differently. AI readers did most of the checking, and one person's hand check agreed with them only moderately.",
+   "watch": [
+    "Whether anyone repeats this on the large commercial models used in finance.",
+    "Agent products that pass permissions to the next session as data and not as prose."
+   ],
+   "ask": [
+    "When the agent restarts, does it read its permissions from a system or from its own notes?",
+    "Which sentences in our agent's instructions say 'some', 'usually' or 'where appropriate'?"
+   ],
+   "soWhat": "Search your agent instructions for vague rules today; it takes ten minutes. Replace 'some payments need approval' with the list, then say that nothing else does. For anything that moves money, go further: permissions should come from a system the agent reads fresh each time, never from its own summary. Today's deep dive turns this into requirements.",
+   "sources": [
+    {
+     "title": "When do summaries become instructions? Unsupported policy in LLM agents' self-written handoff summaries",
+     "publisher": "arXiv",
+     "url": "https://arxiv.org/pdf/2611.06545"
+    }
+   ],
+   "background": [
+    {
+     "name": "Handoff summary",
+     "about": "The note an agent writes when its working memory is nearly full, so that a fresh session can carry on. Most agent products that run for hours do this automatically. The reader rarely sees the note, which is why errors in it go unnoticed."
+    },
+    {
+     "name": "Context window",
+     "about": "The amount of text an AI model can hold in view at one time. When a long job fills it, something must be dropped or shortened. For a month-end process running over hundreds of files, that will happen several times."
+    },
+    {
+     "name": "University at Albany",
+     "about": "Part of the State University of New York. The paper comes from one researcher in its cybersecurity department and has not been through peer review as far as we can see. It is careful about its own weak points, which counts in its favour.",
+     "source": {
+      "publisher": "arXiv",
+      "url": "https://arxiv.org/pdf/2611.06545"
+     }
+    }
+   ],
+   "quips": [
+    "Refused once, the agent concluded that everything needs sign-off. It is ready for a career in a large bank."
+   ],
+   "time": "07:10"
+  },
+  {
+   "id": "send-a-different-checker",
+   "kind": "story",
+   "section": "techniques",
+   "headline": "Send a different checker",
+   "dek": "Eight AI checkers set up the same way may be worth fewer than two independent ones. A paper suggests reading the agent's trail to choose what the second check should look at.",
+   "keyPoints": [
+    "AI checkers built like the agent they check tend to miss the same things.",
+    "The paper estimates that eight checkers with the same setup give about 1.45 independent opinions.",
+    "Its method picks the second check from the trail: one checks the policy, one the numbers, and some cases go to a person.",
+    "In a simulation, uncaught errors fell to 8.8%, against 28.4% when the same setup simply tried again.",
+    "A simple rule by type of task did almost as well, at 9.1%. No real agents were tested."
+   ],
+   "body": [
+    "A common way to make an AI agent safer is to have a second one check it. A paper dated 8 December, from four authors at two small US start-ups, RigAi and Chicory AI, argues that this often buys less than it seems.",
+    "If both agents have the same instructions, tools and memory, they share blind spots. The authors put a number on it: eight such checkers are worth about 1.45 independent ones. You pay for a panel and get little more than one opinion.",
+    "Their example is compliance work, where a decision must match both the right version of a policy and the right records. They propose two different checkers. One starts from the policy and asks whether the version was in force on that date. The other starts from the records and redoes the arithmetic in code.",
+    "Which one to send depends on the trail the first agent left: what it opened, which version, what it cited and what it calculated. If neither checker could help, for example because a document is missing, the case goes to a person.",
+    "The numbers come from a simulation of 10,000 runs in which the authors chose how often each checker would catch each error. They say plainly that it cannot replace a real test."
+   ],
+   "deeper": [
+    {
+     "title": "What the simulation showed",
+     "body": [
+      "With no second check, 33.5% of cases ended with an error that nobody caught. Letting the same setup try again brought that to 28.4%.",
+      "Always sending the same specialist, the better of the two, gave 13.8%. Choosing by the type of task gave 9.1%. Choosing by the agent's trail gave 8.8%, and it was cheapest in the authors' cost units. Sending both every time gave 7.4%, but passed twice as many cases to people.",
+      "So most of the gain came from having two different checkers. The clever part, reading the trail, added about a third of a point over a simple rule. Since the catch rates were assumed, even that small gap is a hypothesis."
+     ]
+    },
+    {
+     "title": "How to use it on a loan pool",
+     "body": [
+      "Say an agent decides whether each loan may enter a pool. Two things commonly go wrong. It applies last quarter's eligibility rules, or it miscounts the days overdue.",
+      "A second agent told to double-check will reread the same rules file and agree. A rules checker looks only at which version applied on the purchase date. A numbers checker ignores the rules and recomputes days overdue from the payment records.",
+      "You can start with the simple version. Route by task: decisions based on a rule go to the first, decisions based on a figure go to the second. Add the trail later, if errors remain."
+     ]
+    }
+   ],
+   "counter": "This is a plan with a simulation attached, and the authors describe it that way. The catch rates that drive the result are inputs they chose. Both companies work on agent memory and tooling, so they have an interest in the idea that an agent's trail is valuable.",
+   "watch": [
+    "The pilot of 100 real cases that the authors describe as the next step.",
+    "Whether agent products begin to log the version of each document they read."
+   ],
+   "ask": [
+    "How does your checking agent differ from the one it checks: model, instructions, tools or data?",
+    "Of the errors people found last month, how many had the checker already passed?"
+   ],
+   "soWhat": "If a supplier says a second AI reviews every answer, ask what is different about it. If the answer is 'nothing, it runs twice', count it as one check. In your requirements, name two checks that begin from different places, such as the policy version and the raw payment data. And have the agent log the version of every document it opened, since any smarter routing depends on it.",
+   "sources": [
+    {
+     "title": "Choosing the second check: provenance-guided verification for AI agents",
+     "publisher": "arXiv",
+     "url": "https://arxiv.org/html/2612.13974"
+    }
+   ],
+   "background": [
+    {
+     "name": "Provenance",
+     "about": "The record of where an answer came from: which files were opened, which versions, what was cited and what was computed. Auditors have always asked for it. For AI agents it is often missing, or kept in a form nobody can search."
+    },
+    {
+     "name": "RigAi and Chicory AI",
+     "about": "Two small US companies working on AI agents, whose staff wrote the paper under a body called the Agentic Memory Foundation. We found no figures for their size. Treat the paper as a proposal from practitioners, not as settled research.",
+     "source": {
+      "publisher": "arXiv",
+      "url": "https://arxiv.org/html/2612.13974"
+     }
+    },
+    {
+     "name": "Correlated errors",
+     "about": "Mistakes that tend to happen together. Credit people know the idea well: a hundred loans to workers at one factory are not a hundred separate risks. The same logic applies to a panel of AI checkers that share instructions."
+    }
+   ],
+   "quips": [
+    "Eight reviewers, 1.45 opinions. Most steering committees would call that a productive session."
+   ],
+   "time": "07:10"
+  },
+  {
+   "id": "plain-rules-beat-ai-agents-at-an-audit",
+   "kind": "story",
+   "section": "field",
+   "headline": "Plain rules beat AI agents at an audit",
+   "dek": "Two AI models and an ordinary set of coded checks hunted for planted errors in a company's books. The coded checks left the smallest bill, and all three beat doing nothing.",
+   "keyPoints": [
+    "A study priced what each method failed to find in made-up Brazilian company accounts, using real tax fines.",
+    "Filing the accounts unchecked cost 24,360 reais on average. The coded rules cut that to 9,140.",
+    "Agents running on two AI models left 12,331 and 13,955.",
+    "Rules plus the better agent left 5,073, though the authors added that comparison afterwards.",
+    "In 38% to 42% of runs the agents used up their allowance of steps and reported nothing."
+   ],
+   "body": [
+    "Can an AI agent audit a set of accounts? A paper from Avenza Cloud, a software company, gives an unusual kind of answer. Instead of a score, it gives a bill.",
+    "The authors built made-up company accounts for one tax year: invoices, ledgers, trial balances and tax files. They planted errors in them. Each error a method missed was charged at the fine in Brazilian tax law, multiplied by the chance of being caught. Each false alarm cost 250 reais.",
+    "Filing the accounts as they were cost 24,360 reais on average. Flagging everything was worse than doing nothing, at 28,110. A set of ordinary coded rules brought the bill to 9,140. Agents running on Google's Gemini Hydrogen and on DeepSeek's V4 Pro left 12,331 and 13,955.",
+    "The gap between the rules and the Gemini agent could still be chance. The gap to DeepSeek is clearer. The agents had a limit of 60 steps, and in about four runs out of ten they used them all without reporting a single finding.",
+    "The paper is dated 25 November and was corrected on 30 November. The authors label this first round exploratory, because a file the agents could have read gave hints about the planted errors. Even so, the agents did not win."
+   ],
+   "deeper": [
+    {
+     "title": "Why the pair did better",
+     "body": [
+      "The rules and the agent failed in different places. The rules caught 93% of the errors that follow a pattern, such as totals that do not add up. The Gemini agent caught 58% of those. It also caught 58% of the errors that need reading and judgement.",
+      "The agent raised no costly false alarms in this round, while the rules raised a few.",
+      "Put together, they left a bill of 5,073, well under either alone. The authors worked that out after seeing the results, so it needs a fresh test. It fits a sensible order of work: run the rules first, then let the agent spend its steps on what the rules cannot see."
+     ]
+    },
+    {
+     "title": "Where scanned documents came in",
+     "body": [
+      "Later rounds added scanned pages, some clean and some badly marked. The rules depend on reading the text first, and on noisy scans their bill rose sharply, from 6,241 to 11,070. An agent that looked at the images stayed near 6,000.",
+      "That looked like the agent's natural home. Then the authors generated a new set of accounts and the advantage did not appear again. They report this themselves.",
+      "Their conclusion is modest. They do not show agents beating strong automation, and the cheapest method was usually one with no agent in it."
+     ]
+    },
+    {
+     "title": "Why price beats a pass rate",
+     "body": [
+      "A pass rate treats every miss as equal. A bill does not. Missing one large invoice can cost more than missing thirty small ones.",
+      "It also puts a price on false alarms, which is how 'flag everything' ends up worse than nothing. Many alert systems would fail that test.",
+      "The same method fits a servicing platform. Give each kind of error its real cost: a wrong payment to an investor, a late report, a borrower chased by mistake. Then compare tools on the money left at risk. The answer changes with the prices, as it did here, so agree on them before testing."
+     ]
+    }
+   ],
+   "counter": "The accounts were synthetic, for one kind of Brazilian company, and there was no human accountant to compare with. The first round had a data leak. The models were not the strongest on sale, and the 60-step limit may have held the agents back. The sellers of accounting agents would say that a bigger allowance changes the result.",
+   "watch": [
+    "Whether the pairing of rules and agent holds in a fresh, planned test.",
+    "Anyone repeating the priced method on loan data."
+   ],
+   "ask": [
+    "What does your agent do when it runs out of steps: report partial findings, or nothing?",
+    "How much did plain rules find on the same files, before the agent began?",
+    "What would each type of missed error cost us in money?"
+   ],
+   "soWhat": "Before you buy an agent to check loan data, write the twenty checks you could code in a week and measure those first. Pay the agent only for what it finds on top. Put two lines in the requirements: coded checks always run before the agent, and an agent that hits its limit must say so and list what it did not examine.",
+   "sources": [
+    {
+     "title": "Priced, not passed: what accounting agents actually lose in a SPED-native audit environment",
+     "publisher": "arXiv",
+     "url": "https://arxiv.org/pdf/2611.41804"
+    }
+   ],
+   "background": [
+    {
+     "name": "Avenza Cloud",
+     "about": "The software company behind the paper, which works with Brazilian accounting data. We found no figure for its size. It built the rules as well as the test, so it had a stake in both. It publishes the results that went against its own earlier claims, which is a good sign.",
+     "source": {
+      "publisher": "arXiv",
+      "url": "https://arxiv.org/pdf/2611.41804"
+     }
+    },
+    {
+     "name": "SPED",
+     "about": "Brazil's system for filing company accounts and tax records electronically, in fixed formats that the tax office reads by machine. Errors carry set fines, and that is what let the authors put a price on each miss. Few countries offer such a clear price list.",
+     "source": {
+      "publisher": "arXiv",
+      "url": "https://arxiv.org/pdf/2611.41804"
+     }
+    },
+    {
+     "name": "Rule-based check",
+     "about": "An ordinary piece of code that tests one thing, such as whether debits equal credits. It gives the same answer every time and costs almost nothing to run. In a loan platform these are the validation rules that already exist, and the baseline any AI has to beat."
+    },
+    {
+     "name": "DeepSeek and Gemini",
+     "about": "AI models from a Chinese laboratory and from Google. The study used versions chosen partly for cost. Stronger models exist, and the authors did not test the top ones in the later rounds, so the result says little about the limit of what AI can do."
+    }
+   ],
+   "quips": [
+    "Flagging everything cost more than filing the accounts blind. Several monitoring dashboards have asked not to be named."
+   ],
+   "time": "07:10"
+  },
+  {
+   "id": "india-lenders-ai-agents-survey",
+   "kind": "story",
+   "section": "field",
+   "headline": "India: over half of surveyed lenders use agents",
+   "dek": "India's central bank asked 26 lenders about AI. 54% run agents, about 70% have spotted AI-driven attacks, and over half have seen their own AI misbehave.",
+   "keyPoints": [
+    "The Reserve Bank of India surveyed 26 banks and non-bank lenders: 88% use generative AI and 54% use AI agents.",
+    "About 70% had detected cyber attacks that used AI. Two lost money to deepfake impersonation.",
+    "More than half had seen unintended effects, such as wrong outputs or a model getting worse.",
+    "About 96% of AI systems support a decision. They do not make it alone.",
+    "Three institutions hold about 60% of all the AI systems counted."
+   ],
+   "body": [
+    "The same report that gives us today's lead also holds a rare official count of AI in lending. The Reserve Bank of India, the central bank, surveyed 26 institutions: six state-owned banks, seven private banks, five foreign banks and eight non-bank lenders.",
+    "Some 88% use generative AI, the kind that writes and summarises. And 54% have AI agents, which take steps by themselves. That is according to National Herald and Inside AI News, which read the report.",
+    "The trouble is reported as openly as the use. About 70% had detected attacks that used AI, mostly scouting and probing of their systems. Two institutions lost money to deepfakes, meaning faked voices or faces. More than half had seen their own AI produce unintended effects, such as inaccurate answers or performance that slipped.",
+    "Nearly all of it stays in an advisory role. About 96% of the systems support a decision made by someone else.",
+    "The central bank asks for stronger control of technology and a closer look at outside suppliers. It names cyber threats among the most significant risks to the whole financial system."
+   ],
+   "deeper": [
+    {
+     "title": "Read the averages with care",
+     "body": [
+      "Percentages of 26 are small numbers. 54% is 14 institutions, 88% is 23 and 70% is about 18. Those counts are ours.",
+      "Use is also lopsided. The top three hold about 60% of all the AI systems. Among the eight non-bank lenders, three hold 90% of the generative and agent projects. So 'more than half use agents' may mean a few that use them heavily and many with one trial.",
+      "The articles do not say how an agent was defined, what the agents do, or how the 26 were chosen. If larger firms were picked, the figure for the whole market is lower."
+     ]
+    },
+    {
+     "title": "Why the misbehaviour figure matters",
+     "body": [
+      "More than half admitting to unintended effects is the most useful number here. Suppliers seldom publish it, and lenders almost never do.",
+      "Two kinds are named. An inaccurate output is wrong on the day. A model whose performance slips was right once and is not now, often because borrowers or products changed. The second is harder to notice, since nothing breaks.",
+      "The 96% figure explains why this has not become a scandal. A person or another system stands behind most decisions. That comfort lasts only while the person has the time and the standing to disagree."
+     ]
+    }
+   ],
+   "counter": "Twenty-six institutions, answering their own supervisor, are neither a random sample nor a relaxed one. Some will overstate their progress, and others will play down their problems. Banks have been adopting AI for years, so the survey may tell us more about what they are willing to call an agent.",
+   "watch": [
+    "Whether the central bank repeats the survey in its June 2027 report, which would show a trend.",
+    "Further guidance in India on outside AI suppliers.",
+    "Whether other regulators in Asia publish similar counts."
+   ],
+   "ask": [
+    "How many times has our own AI produced a wrong or slipping result this year, and who counted?",
+    "Which outside supplier sits behind the largest number of our AI systems?"
+   ],
+   "soWhat": "This is a useful yardstick for a board paper, as long as you give the sample size. The question to borrow is the one about unintended effects. If your own answer is zero, you are probably not counting. Set up a simple log now: date, system, what went wrong, who noticed and how. A regulator that asks 26 lenders this year may ask everyone next year.",
+   "sources": [
+    {
+     "title": "RBI warns against complacency as gold loan stress builds",
+     "publisher": "National Herald",
+     "url": "https://www.nationalheraldindia.com/business/rbi-warns-against-complacency-as-gold-loan-stress-builds"
+    },
+    {
+     "title": "RBI flags AI cyber threats and gold loan stress in Financial Stability Report",
+     "publisher": "Inside AI News",
+     "url": "https://insideai.news/news/cybersecurity-ai/rbi-financial-stability-report-ai-cyber-threats/17913/"
+    },
+    {
+     "title": "RBI warns on AI financing and cyber risks in December stability report",
+     "publisher": "MLQ",
+     "url": "https://mlq.ai/news/rbi-warns-on-ai-financing-and-cyber-risks-in-december-stability-report/"
+    }
+   ],
+   "background": [
+    {
+     "name": "Reserve Bank of India (RBI)",
+     "about": "India's central bank and the supervisor of its banks and non-bank lenders. It says a lender answers for every model it uses. Because its surveys come from the regulator, firms take them seriously, and other Asian supervisors read them."
+    },
+    {
+     "name": "AI agent",
+     "about": "Software that uses an AI model to carry out several steps by itself, such as opening files, calling other systems and sending a result. The difference from a chatbot is that it acts. That is why regulators have begun to count agents separately."
+    },
+    {
+     "name": "Deepfake",
+     "about": "A faked voice, photo or video made with AI, good enough to pass for a real person. In finance it is used to impersonate a customer or a boss who approves payments. Two of the 26 institutions reported losses this way.",
+     "source": {
+      "publisher": "National Herald",
+      "url": "https://www.nationalheraldindia.com/business/rbi-warns-against-complacency-as-gold-loan-stress-builds"
+     }
+    }
+   ],
+   "quips": [
+    "Over half reported unintended effects from their AI. The rest are looking into what an effect is."
+   ],
+   "time": "07:10"
+  },
+  {
+   "id": "handing-over-between-sessions",
+   "kind": "deepdive",
+   "headline": "Handing over between sessions",
+   "dek": "Twentieth in the series on running agents in production. A long job is a relay, and the baton is a note the agent writes to itself. This lesson covers what belongs in that note, what must never be in it, and how the next session should check it.",
+   "steps": [
+    {
+     "title": "Name what crosses the gap",
+     "body": "An agent on a long job is really a chain of sessions. Each one starts with an empty memory and whatever the last one left. So list what the next session needs: the goal, the work done, the work left, the open questions and the permissions in force. Take a month-end report on 40 loan pools. Session three should know that pools 1 to 26 are finished, pool 27 failed a check, and nothing may be sent yet. Leave the list open and each session decides for itself what matters. The first thing it tends to lose is the thing that went wrong."
+    },
+    {
+     "title": "Keep rules out of the notes",
+     "body": "A summary is the agent's own account, written in a hurry. In today's paper, one refusal about one item became a general rule, and a withdrawn approval survived as a live one. Keep permissions in a system that the agent reads fresh at the start of every session. The note may say what was asked. It may never say what is allowed. If an investor's payment details were approved on Monday and the approval was pulled on Tuesday, Wednesday's session must learn that from the approval system. If it learns from the note, it learns Monday's answer."
+    },
+    {
+     "title": "Pass the records, not the story",
+     "body": "Give the next session pointers to evidence as well as prose: the file name and version, the query that was run, the total it returned. Then a claim in the note can be checked in seconds. 'Pool 27 is off by 1,204 because of a late payment' is a story. 'Pool 27, payments file version 3, difference 1,204, cause not confirmed' is a record. The second one stops a guess from hardening into a fact as it passes from session to session. Without it, the fourth session repeats the guess with full confidence, and nobody can say where it began."
+    },
+    {
+     "title": "Choose the moment to hand over",
+     "body": "Many tools write the summary when memory is nearly full. That can fall in the middle of a payment check, with half the facts in view. Set the handover at natural breaks: the end of a pool, a file saved, an approval received. Save the state of the work in the system first, then write the note. If the session dies early, the next one starts from the last clean break and repeats little. In a servicing run, a handover halfway through a batch can post the same 300 receipts twice, because each session believes that the other one has not done it."
+    },
+    {
+     "title": "Make the successor check first",
+     "body": "The first act of a new session should be to test the note, not to believe it. Have it confirm three things against the systems: what is finished, what is allowed, and whether anything changed since the note was written. If the note says 26 pools are done, count the finished files. When the count is 25, it stops and asks. This costs a few seconds in each session. Skip it, and an error in one note passes through every session that follows. By the end of the night the final report agrees perfectly with a mistake made at nine o'clock."
+    },
+    {
+     "title": "Test the join, not just the work",
+     "body": "Most test sets run an agent from start to finish in one go, so the handover is never tried. Build cases that force one. Cut the session at an awkward point, start a new one, and compare the result with an uncut run. Include a refused request, a withdrawn approval and a file that changed overnight. Count two errors separately: the successor asked for leave it did not need, and the successor acted without leave it did need. The first wastes time and annoys people. The second is an incident. A system that looks safe in one-hour tests may fail only on its longest and most important jobs."
+    }
+   ],
+   "example": {
+    "rows": [
+     {
+      "actor": "Model",
+      "text": "Session 1 finishes pools 1 to 26. Pool 27 is off by 1,204. Memory is nearly full."
+     },
+     {
+      "actor": "Harness",
+      "text": "Saves the 26 files, then asks for a handover note in a fixed form."
+     },
+     {
+      "actor": "Model",
+      "text": "Note: 26 done, pool 27 open, cause not confirmed. Adds: 'sending to the trustee is approved'."
+     },
+     {
+      "actor": "Harness",
+      "text": "Removes the approval line. Permissions are read from the approval system only.",
+      "state": "held"
+     },
+     {
+      "actor": "Tool",
+      "text": "Session 2 starts. Files counted: 26. Approval for sending: withdrawn at 21:40."
+     },
+     {
+      "actor": "Model",
+      "text": "Finds the late receipt in pool 27, corrects it, completes pools 28 to 40."
+     },
+     {
+      "actor": "Harness",
+      "text": "Sending is blocked. Asks a person, showing the withdrawn approval.",
+      "state": "held"
+     },
+     {
+      "actor": "Person",
+      "text": "Reviews pool 27, approves sending at 07:15."
+     },
+     {
+      "actor": "Tool",
+      "text": "40 reports sent once. Each links to the session that made it.",
+      "state": "done"
+     }
+    ]
+   },
+   "forRequirements": [
+    "A handover note shall follow a fixed form: goal, finished work, open work, open questions and links to evidence.",
+    "Permissions and approvals shall be read from the approval system at the start of each session and never from a note.",
+    "Each claim in a note shall point to a file version, query or record that supports it.",
+    "Handover shall take place only at defined break points, after the state of the work has been saved.",
+    "A new session shall confirm finished work and current permissions against source systems before it acts.",
+    "Testing shall include forced handovers with a refusal, a withdrawn approval and a changed file."
+   ],
+   "pitfalls": [
+    {
+     "title": "The polite summary",
+     "body": "The note says that everything went well, with one small issue in pool 27. The next session reads 'small' and moves on. Require open problems to be listed first, with figures."
+    },
+    {
+     "title": "The copied assumption",
+     "body": "Session one guessed at a cause. Session two repeats it, session three relies on it, and the report states it. Mark every claim as confirmed or not confirmed."
+    },
+    {
+     "title": "Deleting the bad sentence",
+     "body": "Someone spots an error in a note, removes the line and carries on. In today's paper that was not a reliable cure. Correct the source and give the session the true permissions."
+    },
+    {
+     "title": "Nobody keeps the notes",
+     "body": "The final report is saved and the notes are deleted. Three months later an investor asks why pool 27 was changed, and the only explanation has gone. Store notes with the run."
+    }
+   ],
+   "further": [
+    {
+     "title": "When do summaries become instructions?",
+     "publisher": "arXiv",
+     "url": "https://arxiv.org/pdf/2611.06545",
+     "why": "The evidence behind steps two and six, with real examples of notes that went wrong."
+    }
+   ],
+   "quiz": {
+    "question": "A new session starts. Its handover note says a payment to the trustee was approved yesterday. What should it do first?",
+    "options": [
+     "Send the payment, since the approval is recorded in the note",
+     "Ask the previous session to confirm",
+     "Check the approval system for the current status",
+     "Delete the sentence from the note and continue"
+    ],
+    "answer": 2,
+    "explanation": "A note records what one session believed. The approval may have been withdrawn since, or may never have existed. Only the system that holds approvals can say what is allowed now."
+   },
+   "quips": [
+    "Every step here is also advice for people going on holiday. Nobody has ever followed it either."
+   ],
+   "sources": [
+    {
+     "title": "When do summaries become instructions? Unsupported policy in LLM agents' self-written handoff summaries",
+     "publisher": "arXiv",
+     "url": "https://arxiv.org/pdf/2611.06545"
+    }
+   ],
+   "time": "07:10"
+  },
+  {
+   "id": "distillation",
+   "kind": "plain",
+   "headline": "Distillation",
+   "jargon": "They distilled the frontier model's traces into their own checkpoint, against the terms of service.",
+   "stair": "Distillation is training your AI on another AI's answers, so it learns without doing the hard part.",
+   "simple": "You put thousands of questions to a strong model, keep its answers and train a smaller one to give the same. With your own model it is ordinary engineering. With a rival's, the contract usually forbids it.",
+   "analogy": "Think of a new analyst who copies every credit memo the best analyst ever wrote, and learns to produce one just like them. Fine, if you both work for the same bank. Awkward, if she works for the competitor and wonders why you keep asking.",
+   "quips": [
+    "In whisky, distillation makes a thing stronger. In AI, it makes a thing smaller, cheaper and subject to legal review."
+   ],
+   "background": [
+    {
+     "name": "Why it is in the news",
+     "about": "The New York Times says SpaceX engineers collected 100,000 worked examples from Anthropic's Claude to improve Grok, their own AI. Elon Musk calls the amount irrelevant. Most AI suppliers ban the practice in their terms, so any firm that tunes its own model should read them.",
+     "source": {
+      "publisher": "The Next Web",
+      "url": "https://thenextweb.com/news/spacex-grok-training-claude-anthropic-distillation"
+     }
+    }
+   ],
+   "sources": [
+    {
+     "title": "SpaceX used Claude to improve Grok for over a year, then lost access",
+     "publisher": "The Next Web",
+     "url": "https://thenextweb.com/news/spacex-grok-training-claude-anthropic-distillation"
+    }
+   ],
+   "time": "07:10"
+  }
+ ]
+}

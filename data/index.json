@@ -1,6 +1,44 @@
 {
   "days": [
     {
+      "date": "2026-12-31",
+      "poster": [
+        "Small loans,",
+        "same people"
+      ],
+      "headline": "India: small loans pile up on the same people",
+      "ids": [
+        "india-small-loans-same-borrowers",
+        "indonesia-year-end-rate-is-set-today",
+        "vietnam-wants-loan-cap-four-times-higher",
+        "report-spacex-trained-grok-on-claude",
+        "us-courts-ai-prompts-as-evidence",
+        "say-what-needs-no-approval",
+        "send-a-different-checker",
+        "plain-rules-beat-ai-agents-at-an-audit",
+        "india-lenders-ai-agents-survey",
+        "handing-over-between-sessions",
+        "distillation"
+      ],
+      "kinds": [
+        "market",
+        "market",
+        "market",
+        "agents",
+        "agents",
+        "techniques",
+        "techniques",
+        "field",
+        "field",
+        "deepdive",
+        "plain"
+      ],
+      "flair": [
+        "india-small-loans-same-borrowers",
+        "indonesia-year-end-rate-is-set-today"
+      ]
+    },
+    {
       "date": "2026-12-30",
       "poster": [
         "One login,",
