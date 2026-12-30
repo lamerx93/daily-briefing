@@ -1295,6 +1295,192 @@
     }
    ],
    "time": "07:03"
+  },
+  {
+   "id": "india-debt-collection-rules-start-friday",
+   "time": "17:49",
+   "kind": "story",
+   "section": "market",
+   "headline": "India: debt collection rules start on Friday",
+   "dek": "From 1 January, Indian lenders must record collection calls, keep them for six months and ring only between 8am and 7pm. The rules never mention AI callers.",
+   "flair": {
+    "kind": "act",
+    "why": "Ask Indian servicers this week for one recorded call and its log"
+   },
+   "keyPoints": [
+    "India's new rules on recovering overdue loans take effect on Friday 1 January 2027. They cover banks and most non-bank lenders.",
+    "Lenders must record collection calls, log their time and number, and keep them for six months, or until any court case ends.",
+    "A financed phone cannot be restricted until the loan is 30 days overdue. Unlocking late costs the lender Rs 250 an hour.",
+    "The text for non-bank lenders does not mention AI or automated callers, so how it applies to voice bots is unsettled.",
+    "Complaints about recovery and unfair practices reached 24,964 in the last financial year, up from 8,024 two years earlier."
+   ],
+   "body": [
+    "India's new rulebook for collecting overdue loans takes effect on Friday 1 January 2027. The Reserve Bank of India (RBI), the central bank, issued it on 6 August. It applies to banks and to most non-bank lenders, the companies that make loans without a full banking licence.",
+    "The government put fresh numbers behind it this week. Finance Minister Nirmala Sitharaman gave parliament a written reply on Monday 28 December. Complaints about loan recovery and unfair practices rose to 24,964 in the last financial year, from 8,024 two years before, according to News Karnataka, a regional news site.",
+    "The same reply said eight non-bank lenders have lost their licences over digital lending in the past three years. The reasons included the conduct of outside firms they had hired. It named none of them. It also said 674 fraudulent loan apps had been blocked by 30 November.",
+    "From Friday, a lender or its agent may call or visit only between 8am and 7pm, unless the borrower asks for another time. Calls in both directions must be recorded. A borrower must be told which agency is coming at least a day before its first visit.",
+    "Debt may be discussed only with the borrower or guarantor. Harassing relatives, friends or co-workers counts as harsh practice, and so does calling too often. The rules set no number for 'too often'.",
+    "We reported on 15 December that the RBI had no specific rule for AI collection agents. That holds, but the article should have mentioned these directions, because they govern the collecting that such agents do."
+   ],
+   "deeper": [
+    {
+     "title": "What a system has to prove",
+     "body": [
+      "The RBI's text for non-bank lenders reads like a list of system requirements. Several parts can be tested with a query.",
+      "**The clock.** No contact before 8am or after 7pm without the borrower's request. The dialler has to enforce that, not a training slide.",
+      "**The recording.** Keep the content of each call, with its time and the number of calls, for six months. If a case is in court, keep it until the case ends. So deletion has to check for litigation first.",
+      "**The agency list.** Publish the agencies used and update the list within seven days of a change. Tell the borrower at once if the agency changes partway through.",
+      "**The people.** Outside agents need a certificate from the Indian Institute of Banking and Finance, a training body. Existing agents without one have a year from Friday to get it."
+     ]
+    },
+    {
+     "title": "Where AI callers fit",
+     "body": [
+      "The rules define a recovery agent as a representative of a recovery agency, working where the lender meets the customer. They say nothing about software. We found no mention of AI, bots or automated calls in the non-bank version.",
+      "Two companies that sell voice agents, Sonex Labs and Trustt, read the silence the same way: automated calls are not banned, and should meet the same standards as human ones. That is their interpretation, and they have a product to sell.",
+      "One gap is plain. An agent must hold a training certificate, and software cannot sit the exam. The other duties carry over easily. A bot can be held to a clock, recorded and logged more reliably than a call centre.",
+      "The RBI's separate guidance of 3 December makes a lender accountable for the outcomes of every model it uses. Together, the two leave little room to blame the supplier."
+     ]
+    },
+    {
+     "title": "Locking a borrower's phone",
+     "body": [
+      "Some lenders finance phones and disable them remotely when payments stop. The new rules allow that only for a device the lender itself financed, and only if the contract says so.",
+      "Nothing may be restricted until the loan is 30 days overdue and notices have been served. Restrictions then build up in steps. The full set, including blocking outgoing calls, must wait until 60 days. Incoming calls, texts and emergency calls can never be blocked.",
+      "Once the borrower pays, the lender has one hour to undo it. After that it owes Rs 250 an hour, up to the amount of the loan. The lender may not use the phone's contacts, messages, photos or location for any purpose.",
+      "For anyone modelling these loans, the tool now arrives later. Recovery rates from before 2027 may partly reflect earlier locking, and are a weaker guide to what comes next."
+     ]
+    },
+    {
+     "title": "What each side wants",
+     "body": [
+      "Few people object to the aim in public. The argument is about cost, time and whether earlier rules failed for want of words or want of enforcement.",
+      "**The central bank** did not set out its reasons in the August announcement, which says only that feedback was examined. We could not open its separate feedback statement. Elets BFSI, an Indian banking trade publication, notes that harassment complaints persisted after earlier rules going back to 2003.",
+      "**Lenders** asked for more time to change systems and certify staff, according to Whalesbook, a financial news site. The start moved from 1 October to 1 January. In February an unnamed executive at a large non-bank lender told Business Standard that costs may rise for firms using outside agencies. Another official there said the effect may be small.",
+      "**The government** presents the figures as part of a campaign against fraudulent loan apps. The reply answered a member of parliament's question about apps aimed at students."
+     ]
+    }
+   ],
+   "timeline": [
+    {
+     "date": "Feb 2026",
+     "event": "Draft rules on recovery agents are open for comment, with a planned start of 1 July."
+    },
+    {
+     "date": "20 May 2026",
+     "event": "The RBI publishes a revised draft."
+    },
+    {
+     "date": "6 Aug 2026",
+     "event": "Final rules are issued. The start date moves from 1 October to 1 January."
+    },
+    {
+     "date": "28 Dec 2026",
+     "event": "The finance minister gives parliament new complaint figures."
+    },
+    {
+     "date": "1 Jan 2027",
+     "event": "The rules take effect."
+    },
+    {
+     "date": "1 Jan 2028",
+     "event": "Roughly when existing agents must hold the training certificate."
+    }
+   ],
+   "counter": "India has had rules on recovery agents since the 2000s, and harassment went on. Sceptics cited by CreditNirvana, a collections software firm, say banks already worked under much of this. The rules also leave gaps: no limit on the number of calls, and nothing that says collection must pause while a complaint is open.",
+   "watch": [
+    "Whether the RBI publishes questions and answers that mention automated or AI calls.",
+    "The first penalty for a missing recording or a call outside hours.",
+    "January and February collection figures from Indian lenders, the first under the new limits."
+   ],
+   "ask": [
+    "Can you show me one collection call from last week, with its recording, time stamp and call count?",
+    "Which of your callers are software, and who decided they meet the new rules?",
+    "Does your deletion job check for open court cases before it removes a recording?"
+   ],
+   "soWhat": "If a pool or partner touches India, ask the servicer this week for one recorded call, its log and its agency list. If it cannot produce them now, it will not on Friday. Elsewhere in Asia, borrow the rulebook: enforced calling hours, linked recordings and a litigation hold are ready-made requirements for any collections system, human or AI.",
+   "sources": [
+    {
+     "title": "Non-Banking Financial Companies: Responsible Business Conduct, Third Amendment Directions, 2026",
+     "publisher": "Reserve Bank of India",
+     "url": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT230A919C5A725694DD78C1C3640B455C4E9.PDF"
+    },
+    {
+     "title": "Press release on the recovery directions, 6 August 2026",
+     "publisher": "Reserve Bank of India",
+     "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63305"
+    },
+    {
+     "title": "RBI cancels licences of eight NBFCs over digital lending violations",
+     "publisher": "News Karnataka",
+     "url": "https://newskarnataka.com/finance/rbi-cancels-licences-of-eight-nbfcs-over-digital-lending-violations/29122026/"
+    },
+    {
+     "title": "674 fraudulent loan apps blocked, licences of 8 NBFCs cancelled",
+     "publisher": "Business Today",
+     "url": "https://www.businesstoday.in/latest/economy/story/674-fraudulent-loan-apps-blocked-licences-of-8-nbfcs-cancelled-govt-steps-up-digital-lending-crackdown-576043-2026-12-28"
+    },
+    {
+     "title": "RBI recovery directions: calling hours and recording",
+     "publisher": "Sonex Labs",
+     "url": "https://www.sonexlabs.com/blog/rbi-recovery-directions"
+    },
+    {
+     "title": "RBI recovery agent rules from 1 January 2027",
+     "publisher": "Trustt",
+     "url": "https://www.trustt.com/blog/rbi-recovery-agent-rules-2027/"
+    },
+    {
+     "title": "RBI extends loan recovery rule deadline to January 2027",
+     "publisher": "Whalesbook",
+     "url": "https://www.whalesbook.com/news/English/rbi/RBI-Extends-Loan-Recovery-Rule-Deadline-to-Jan-2027/6a74a850699b085e86f65055"
+    },
+    {
+     "title": "NBFCs may incur additional costs to train agents under RBI norms",
+     "publisher": "Business Standard",
+     "url": "https://www.business-standard.com/industry/banking/nbfcs-additional-cost-train-outsourced-recovery-agents-rbi-norms-126021500293_1.html"
+    },
+    {
+     "title": "RBI's new rules on recovery agents and borrower rights",
+     "publisher": "Elets BFSI",
+     "url": "https://bfsi.eletsonline.com/reining-in-banks-debt-collectors-rbi-s-new-rules-on-recovery-agents/"
+    },
+    {
+     "title": "RBI guidelines for recovery agents 2027",
+     "publisher": "CreditNirvana",
+     "url": "https://creditnirvana.ai/blog/rbi-recovery-agent-guidelines/"
+    }
+   ],
+   "background": [
+    {
+     "name": "Reserve Bank of India (RBI)",
+     "about": "India's central bank. It also licenses and supervises banks and non-bank lenders, and can cancel a lender's licence. That makes its conduct rules binding on the companies that make, service and sell Indian consumer loans."
+    },
+    {
+     "name": "Recovery agency",
+     "about": "An outside firm or person a lender hires to collect from borrowers who have fallen behind. Smaller non-bank lenders in India lean on them heavily. In a loan securitisation, they are often who actually brings in late payments, so limits on them can affect cash flow."
+    },
+    {
+     "name": "Non-bank lender (NBFC)",
+     "about": "A company that lends without a full banking licence, known in India as a non-banking financial company. The sector had Rs 56.92 trillion of loans in March 2026. These lenders are major sellers of consumer loan pools to investors.",
+     "source": {
+      "publisher": "Lapaas Voice",
+      "url": "https://lapaasvoice.com/nbfc-bank-borrowings-rise-24-6-to-%E2%82%B919-43-lakh-crore-in-fy26"
+     }
+    },
+    {
+     "name": "Nirmala Sitharaman",
+     "about": "India's finance minister. Her written replies to parliament are formal government statements, so the complaint and licence figures carry official weight. We read them through press reports and not in the original."
+    },
+    {
+     "name": "Indian Institute of Banking and Finance",
+     "about": "The body that trains and examines Indian bank staff. Its debt recovery certificate becomes compulsory for outside agents. CreditNirvana, a collections software firm, puts the pass rate at about 47% last year, which would make certified agents scarce. We have not checked that at the institute.",
+     "source": {
+      "publisher": "CreditNirvana",
+      "url": "https://creditnirvana.ai/blog/rbi-recovery-agent-guidelines/"
+     }
+    }
+   ]
   }
  ]
 }

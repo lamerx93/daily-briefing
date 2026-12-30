@@ -20,7 +20,8 @@
         "moneyview-bots-make-two-in-three-calls",
         "cardo-ai-reads-deal-builds-waterfall",
         "undoing-what-an-agent-did",
-        "model-weights"
+        "model-weights",
+        "india-debt-collection-rules-start-friday"
       ],
       "kinds": [
         "agents",
@@ -35,11 +36,13 @@
         "field",
         "field",
         "deepdive",
-        "plain"
+        "plain",
+        "market"
       ],
       "flair": [
         "google-says-gemini-4-code-was-stolen",
-        "singapore-maybank-shuts-web-banking"
+        "singapore-maybank-shuts-web-banking",
+        "india-debt-collection-rules-start-friday"
       ]
     },
     {
