@@ -82,7 +82,12 @@ phones then update themselves and show the new number at the foot of the Edition
 Creates the day's file with the full set, all with the same `time`:
 
 - one lead story (`"lead": true`, with `poster`);
-- 2 to 4 stories in each of the four daily sections, plus a `world` story only if one qualifies;
+- 2 to 4 stories in `techniques` ("For your requirements"), every day;
+- 0 to 4 stories in each of `agents`, `field` and `market`. There is no minimum: a story goes in
+  only if the reader would be glad to have read it, because it is surprising, changes a decision
+  or is worth repeating to someone. Leave a section empty rather than fill it with a routine
+  announcement, a minor product note or a small data release. A short edition is a good edition;
+- a `world` story only if one qualifies;
 - one deep dive and one plain-language term;
 - `line` (the line for the room) and `terms` (2 to 8 glossary terms used that day);
 - `number` on one market story when there is a good figure.
@@ -253,7 +258,8 @@ The facts stay straight and the jokes get their own voice. `quips` holds 1 or 2 
 at most, shown as a comment from "Back row", the heckler at the back of the room. The first shows
 under the post in the timeline, the second only inside the thread, as a reward for opening it.
 Every other field stays factual: no jokes, irony or exaggeration in a headline, `dek`, `keyPoints`
-or body. A morning set carries jokes on at least five articles, usually about two thirds of them.
+or body. A morning set carries jokes on at least five articles, or half of them when there are
+fewer than nine; about two thirds is usual.
 
 What works is what earns the top comment on Reddit or X:
 

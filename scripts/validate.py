@@ -11,7 +11,8 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-DAILY = ("agents", "techniques", "field", "market")  # every morning set has stories in each of these
+DAILY = ("agents", "techniques", "field", "market")  # the four sections checked for news every day
+STORY_MIN = {"techniques": 2}  # fewest stories in a morning set; the other sections may be empty
 SECTIONS = DAILY + ("world",)  # world news appears only when something big enough happens
 problems = []
 
@@ -310,16 +311,17 @@ def main():
             text(g, "meaning", "terms")
 
     if full:
-        for sec in DAILY:
+        for sec, least in STORY_MIN.items():
             n = sum(1 for a in arts if a.get("kind") == "story" and a.get("section") == sec)
-            need(n >= 2, f"morning set: section '{sec}' needs at least 2 stories (it has {n})")
+            need(n >= least, f"morning set: section '{sec}' needs at least {least} stories (it has {n})")
         need(any(a.get("kind") == "deepdive" for a in arts), "morning set: the deep dive is missing")
         need(any(a.get("kind") == "plain" for a in arts), "morning set: the plain-language term is missing")
         need(line is not None, "morning set: the line for the room is missing")
         need(terms is not None, "morning set: the terms are missing")
         if date >= QUIPS_FROM:
             n = sum(1 for a in arts if a.get("quips"))
-            need(n >= QUIPS_MIN, f"morning set: {n} articles carry a joke in 'quips'; {QUIPS_MIN} at least")
+            least = min(QUIPS_MIN, (len(arts) + 1) // 2)  # a short edition needs fewer
+            need(n >= least, f"morning set: {n} articles carry a joke in 'quips'; {least} at least")
 
     try:
         index = json.loads((ROOT / "data" / "index.json").read_text(encoding="utf-8"))
