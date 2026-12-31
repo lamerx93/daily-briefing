@@ -20,7 +20,8 @@
         "handing-over-between-sessions",
         "distillation",
         "india-smbc-takes-control-of-yes-bank",
-        "opus-5-6-keeps-prompts-for-30-days"
+        "opus-5-6-keeps-prompts-for-30-days",
+        "trump-weighs-new-iran-strikes-oil-jumps"
       ],
       "kinds": [
         "market",
@@ -35,11 +36,13 @@
         "deepdive",
         "plain",
         "market",
-        "agents"
+        "agents",
+        "world"
       ],
       "flair": [
         "india-small-loans-same-borrowers",
-        "indonesia-year-end-rate-is-set-today"
+        "indonesia-year-end-rate-is-set-today",
+        "trump-weighs-new-iran-strikes-oil-jumps"
       ]
     },
     {

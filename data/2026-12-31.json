@@ -1594,6 +1594,194 @@
      "about": "Amazon's service for using AI models from several makers inside its cloud. Finance firms often choose it because their data already sits there. It has its own storage settings, so terms agreed directly with a model's maker may not apply."
     }
    ]
+  },
+  {
+   "id": "trump-weighs-new-iran-strikes-oil-jumps",
+   "time": "13:44",
+   "kind": "story",
+   "section": "world",
+   "headline": "Report: Trump weighs new Iran strikes; oil jumps",
+   "dek": "Nothing has been ordered, but oil rose almost 4% on Thursday on a report that Donald Trump is seriously considering a return to major strikes on Iran.",
+   "flair": {
+    "kind": "asked",
+    "why": "Investors will ask what dearer oil does to Asian currencies"
+   },
+   "keyPoints": [
+    "The New York Times reports that Trump is seriously weighing major strikes on Iran. It cites US and Israeli officials. He has not decided.",
+    "Brent, the global oil benchmark, rose 3.7% to $87.43 a barrel by 12.20pm Singapore time. That recovers a fall of about 3% on Wednesday.",
+    "The stated reason is Iran's attacks on shipping and its silence on talks. A suspected underground nuclear site is a possible target.",
+    "Shares and the dollar barely moved. Gold rose 1.3%, and copper jumped for a separate reason: a new US tariff.",
+    "Trump has considered resuming strikes several times this year, then pulled back."
+   ],
+   "body": [
+    "US President Donald Trump is seriously weighing a return to major military strikes on Iran, the New York Times reported, citing US and Israeli officials. He has not made a final decision. The size and timing of any attack are unclear.",
+    "Trump met his top security officials on Wednesday at Mar-a-Lago, his Florida home. Pete Hegseth, the defence secretary, and General Dan Caine, the most senior US military officer, reportedly attended. The US military has prepared options that run from limited strikes to a long campaign.",
+    "The war began on 28 February, when the US and Israel attacked Iran. A loose ceasefire has held back large-scale fighting since April. It never brought calm. US aircraft have repeatedly hit Iranian air defences and missile sites over the past month, according to The Week, an Indian news magazine.",
+    "Shipping is the main flashpoint. Iran restricts the Strait of Hormuz, the narrow exit from the Persian Gulf, and the US navy blockades Iran. This week Iranian forces said several tankers had hit mines there and caught fire. The US rejects those claims, and nobody independent has confirmed them.",
+    "A second front added to the nerves. The Houthis, an armed group in Yemen backed by Iran, said they had attacked energy sites in Saudi Arabia. Authorities in Riyadh, the Saudi capital, issued a danger alert on Thursday, then lifted it about ten minutes later.",
+    "We found no official White House confirmation of the report. We read it as republished by the Deccan Herald, an Indian newspaper."
+   ],
+   "deeper": [
+    {
+     "title": "What each side wants",
+     "body": [
+      "The US says it wants safe shipping, and a deal that ends Iran's nuclear work. Iran wants the blockade and sanctions lifted before it talks. Officials in Washington doubt that bombing would settle either point.",
+      "**United States, stated:** stop attacks on ships and end the stalemate. Trump says Iran is desperate for a deal. The evidence is mixed: Iran has not replied to a December letter from Vice-President JD Vance and Treasury Secretary Scott Bessent that asked for direct talks.",
+      "**United States, on timing:** Trump told reporters a January decision was likely. His opponents, the Democrats, take over the House of Representatives on 3 January. Their leader there, Hakeem Jeffries, promises an early vote to limit the war.",
+      "**Israel:** keep Iran from rebuilding its weapons. Israel believes the Pickaxe Mountain site holds enriched uranium and advanced centrifuges. Experts question whether it is active. Israel used to press for more strikes. Since Gadi Eisenkot became prime minister in December, Trump is reported to be the one pushing.",
+      "**Iran:** end the blockade, the sanctions and the fighting first. It called a leaked US proposal cover for an attack. Its president says the disruption in Hormuz serves no one, yet its forces keep targeting ships.",
+      "**Saudi Arabia:** its oil sites are being hit already. We found no Saudi statement on the report."
+     ]
+    },
+    {
+     "title": "How markets moved",
+     "body": [
+      "Oil moved, and most other markets did not. The figures are from Thursday, during Asian trading.",
+      "**Oil:** Brent up 3.7% to $87.43 at 12.20pm Singapore time. US crude up 3.8% to $79.28. Brent was at $88.40 on Wednesday morning, before a rise in US stockpiles pushed it down.",
+      "**Shares:** the MSCI Asia Pacific index, which covers the region, was down 0.2% and futures on the main US index 0.1%. Japan and South Korea were closed.",
+      "**Gold:** up 1.3% to $3,571.50 an ounce. **Dollar:** little changed.",
+      "**Copper:** up as much as 8.1% to $12,974.50 a ton in London. That was not Iran. The US announced a 15% tariff on refined copper from 1 January.",
+      "**Bitcoin:** up 4.2% to about $50,850, which Bloomberg links to progress on a security fix.",
+      "**Bonds:** US government bonds did not trade in Asian hours, so there is no reading yet. Apart from oil, times are around 11.30am Singapore time. Year-end trading is thin, which can exaggerate moves."
+     ]
+    },
+    {
+     "title": "Why this strait moves oil",
+     "body": [
+      "Before the war, about a fifth of the world's seaborne oil passed through the Strait of Hormuz. There is no easy way round it for much of the Gulf's output.",
+      "The flow collapsed after the war began. It was 21.6 million barrels a day in the last quarter of 2025 and 4.9 million in the second quarter of 2026, according to US government figures cited by Straits Insider, a tracking site.",
+      "We found no reliable count of ships for this week. So part of the damage is already in the price: Brent is up about 43% this year. New strikes would matter most if they stopped the oil that still gets out, or if Iran hit back at Gulf producers."
+     ]
+    }
+   ],
+   "timeline": [
+    {
+     "date": "28 Feb 2026",
+     "event": "The US and Israel attack Iran. Iran closes the Strait of Hormuz the same day."
+    },
+    {
+     "date": "8 Mar 2026",
+     "event": "Brent crude passes $100 a barrel."
+    },
+    {
+     "date": "8 Apr 2026",
+     "event": "A ceasefire is declared, but attacks on ships continue."
+    },
+    {
+     "date": "13 Apr 2026",
+     "event": "The US navy starts to blockade Iranian ports."
+    },
+    {
+     "date": "18 Jun 2026",
+     "event": "The US lifts the blockade after the two sides sign a memorandum."
+    },
+    {
+     "date": "14 Jul 2026",
+     "event": "The US brings the blockade back."
+    },
+    {
+     "date": "30 Dec 2026",
+     "event": "Trump meets security officials. The New York Times reports he is weighing major strikes."
+    }
+   ],
+   "counter": "He may not do it. The New York Times notes that Trump has considered resuming strikes several times this year and pulled back. His advisers are divided, and some doubt that even killing Iran's remaining leaders would bring it to talks. The oil jump may fade too: the US Energy Information Administration expects world oil stocks to build substantially in the first half of 2027.",
+   "watch": [
+    "Any order or statement from Trump. One outlet says a decision meeting is due on Thursday; we could not confirm that.",
+    "3 January: Democrats take control of the House and promise an early vote on the war.",
+    "Whether Iran answers the December letter asking for direct talks.",
+    "The first full trading days of January, when normal volumes return and US bonds have reacted."
+   ],
+   "soWhat": "The route to Asian credit is oil, then currencies. India imports most of its oil, and traders expected the rupee to open weaker today, partly for that reason. The rupiah was already near a record low, mainly because of a strong dollar. If you report to investors in dollars, have an answer ready on hedging. Nothing has been ordered, so say this is a risk and not an event.",
+   "background": [
+    {
+     "name": "Strait of Hormuz",
+     "about": "The narrow sea passage between Iran and Oman that links the Gulf's oil producers to the rest of the world. About a fifth of the world's seaborne oil used it before the war. Dearer oil raises prices and weakens currencies in Asian countries that import it, which makes household loans harder to repay.",
+     "source": {
+      "publisher": "Straits.live",
+      "url": "https://straits.live/is-the-strait-of-hormuz-closed"
+     }
+    },
+    {
+     "name": "Brent crude",
+     "about": "The oil price most of the world uses as its reference. It is up about 43% in 2026, which feeds into fuel prices, inflation and interest rates across Asia. Those in turn shape what borrowers can afford and what lenders pay for money.",
+     "source": {
+      "publisher": "Investing.com",
+      "url": "https://in.investing.com/news/commodities-news/oil-prices-jump-4-as-houthi-threats-and-iran-strike-risk-revive-supply-fears-5776901"
+     }
+    },
+    {
+     "name": "The Houthis",
+     "about": "An armed group that controls much of Yemen and is backed by Iran. It has been attacking Saudi energy sites, in a conflict that spilled over from the Iran war. It matters to markets because Saudi Arabia is one of the world's largest oil exporters, and some of its oil avoids Hormuz by leaving through the Red Sea."
+    },
+    {
+     "name": "Pickaxe Mountain",
+     "about": "An underground site in Iran that Israel believes holds enriched uranium and the machines that purify it. US bombing in June 2025 did not fully deal with it. Whether it is active is disputed: Trump himself has spoken of only very small signs of activity. It is named as a possible target.",
+     "source": {
+      "publisher": "The Week",
+      "url": "https://www.theweek.in/news/middle-east/2026/12/31/trump-considers-fresh-military-strikes-against-iran.html"
+     }
+    },
+    {
+     "name": "Gadi Eisenkot",
+     "about": "Israel's prime minister since December, when he replaced Benjamin Netanyahu. He met Trump at Mar-a-Lago in late December, and the two agreed to consult closely on Iran. His views matter because Israel fought the war beside the US and has been told that a major attack is possible.",
+     "source": {
+      "publisher": "The Week",
+      "url": "https://www.theweek.in/news/middle-east/2026/12/31/trump-considers-fresh-military-strikes-against-iran.html"
+     }
+    }
+   ],
+   "sources": [
+    {
+     "title": "Trump weighing new round of major strikes against Iran",
+     "publisher": "New York Times via Deccan Herald",
+     "url": "https://www.deccanherald.com/world/us/donald-trump-weighing-new-round-of-major-strikes-against-iran-4273133"
+    },
+    {
+     "title": "Oil prices up nearly 4% on report that US is weighing new Iran strikes",
+     "publisher": "Reuters via Yahoo Finance",
+     "url": "https://finance.yahoo.com/news/oil-prices-rise-more-2-015302131.html"
+    },
+    {
+     "title": "Oil gains on Iran report, copper jumps on tariff",
+     "publisher": "Bloomberg via Swissinfo",
+     "url": "https://www.swissinfo.ch/eng/oil-gains-on-iran-report,-copper-jumps-on-tariff:-markets-wrap/92616744"
+    },
+    {
+     "title": "Trump weighs fresh strikes on Iran as diplomacy stalls",
+     "publisher": "The Week",
+     "url": "https://www.theweek.in/news/middle-east/2026/12/31/trump-considers-fresh-military-strikes-against-iran.html"
+    },
+    {
+     "title": "Trump says Iran is desperate for a deal, but renewed war is on the table",
+     "publisher": "Latin Times",
+     "url": "https://www.latintimes.com/trump-weighs-renewed-war-iran-hormuz-tensions-603686"
+    },
+    {
+     "title": "Oil prices jump 4% as Houthi threats and Iran strike risk revive supply fears",
+     "publisher": "Investing.com",
+     "url": "https://in.investing.com/news/commodities-news/oil-prices-jump-4-as-houthi-threats-and-iran-strike-risk-revive-supply-fears-5776901"
+    },
+    {
+     "title": "Strait of Hormuz 2026 timeline",
+     "publisher": "Straits Insider",
+     "url": "https://straitinsider.com/strait-of-hormuz/timeline/"
+    },
+    {
+     "title": "Is the Strait of Hormuz closed?",
+     "publisher": "Straits.live",
+     "url": "https://straits.live/is-the-strait-of-hormuz-closed"
+    },
+    {
+     "title": "Fed minutes and oil prices to weigh on Indian rupee",
+     "publisher": "Reuters via Business Recorder",
+     "url": "https://www.brecorder.com/news/40456138/hawkish-fed-minutes-higher-oil-prices-to-weigh-on-indian-rupee"
+    },
+    {
+     "title": "Rupiah at risk of weakening on the last day of 2026 (in Indonesian)",
+     "publisher": "Tirto",
+     "url": "https://tirto.id/kurs-rupiah-hari-ini-melemah-di-penutupan-tahun-2026-iffi"
+    }
+   ]
   }
  ]
 }
