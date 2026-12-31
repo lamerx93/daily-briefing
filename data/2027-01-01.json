@@ -1,0 +1,1158 @@
+{
+ "date": "2027-01-01",
+ "line": {
+  "line": "Dollar investors can now earn over 5% on US government bonds, before looking at a single loan.",
+  "backup": "The 10-year US yield ended 2026 at about 5.2%, the highest year-end close since 1999 on Bloomberg data. It rose more than 0.13 of a point on Thursday, when oil jumped 7% on reports that Trump is weighing strikes on Iran."
+ },
+ "terms": [
+  {
+   "term": "Yield",
+   "meaning": "The yearly return a bond pays at today's price. It rises when the price of the bond falls."
+  },
+  {
+   "term": "Risk-free rate",
+   "meaning": "What an investor earns by lending to the US government. Other loans are priced on top of it."
+  },
+  {
+   "term": "Maturity mismatch",
+   "meaning": "Borrowing for a short time to lend for a long time, so that you must keep finding new money."
+  },
+  {
+   "term": "NBFC",
+   "meaning": "India's name for a non-bank finance company: a lender that mostly does not take everyday deposits."
+  },
+  {
+   "term": "Agent toolkit",
+   "meaning": "Ready-made software for building AI agents, including the step where a person approves an action."
+  },
+  {
+   "term": "Paired testing",
+   "meaning": "Changing one detail in an application and running it again, to see whether that detail alone changes the decision."
+  },
+  {
+   "term": "Position bias",
+   "meaning": "Favouring an option because of its place in a list and not because it is better."
+  },
+  {
+   "term": "Near miss",
+   "meaning": "An incident in which harm was possible but did not happen. New York's new AI law does not require these to be reported."
+  }
+ ],
+ "articles": [
+  {
+   "id": "oil-90-us-yield-ends-2026-at-5-2",
+   "kind": "story",
+   "section": "world",
+   "lead": true,
+   "headline": "Oil jumps 7%; US bond yield ends 2026 at 5.2%",
+   "dek": "The interest rate that prices much of the world's debt closed the year at its highest year-end level since 1999. Oil passed $90 as Trump weighed new strikes on Iran.",
+   "poster": [
+    "Oil jumps,",
+    "rates follow"
+   ],
+   "flair": {
+    "kind": "asked",
+    "why": "Investors will ask what dearer dollars do to funding costs in 2027"
+   },
+   "keyPoints": [
+    "Brent crude, the global oil benchmark, settled at $90.33 a barrel on Thursday, up 7.1% in a day.",
+    "The 10-year US government bond yield ended 2026 at about 5.2%, from 5.07% a day earlier. It is the highest year-end close since 1999.",
+    "Why it happened: Trump is weighing strikes, officials say, to push Iran back to talks. Dearer oil feeds inflation, and so interest rates.",
+    "Trump told the news site Axios that no decision has been made. Iran says it is ready for war.",
+    "US markets are shut today. They reopen on Monday 4 January."
+   ],
+   "body": [
+    "When we first reported this on Thursday, oil was up almost 4% and US bonds had not traded. By the close in New York the move was much bigger, and it had spread to interest rates.",
+    "Brent settled at $90.33 a barrel, up 7.1%. US crude rose 5.9% to $80.87. The yield on 10-year US government bonds, which is the return investors demand for lending to Washington, rose by more than 0.13 of a percentage point to about 5.2%. No year has ended with that rate so high since 1999, according to Bloomberg data.",
+    "The trigger was a set of US press reports that President Donald Trump is weighing a return to major combat against Iran. He met security officials in Florida on Wednesday evening. On Thursday he told Axios, a US news site, that no decision had been made.",
+    "Iran's foreign minister, Abbas Araghchi, said his country was ready for war, more so than at any time before. Iran's army said seven tankers caught fire overnight after hitting mines in the Strait of Hormuz, the narrow sea route out of the Gulf. Reuters could not verify that. The US has disputed an earlier claim of the same kind.",
+    "Qatar and Oman, which have carried messages between the two sides before, are holding new talks to calm things down, according to Qatar.",
+    "What is not known: whether Trump will order strikes, how large they would be, and how many ships have really been hit."
+   ],
+   "deeper": [
+    {
+     "title": "What each side wants",
+     "body": [
+      "The US says pressure will bring Iran back to talks. Iran says it will not talk under pressure. People inside the US government disagree about whether bombing would work, and nobody outside it knows which side is winning.",
+      "**United States, stated:** a US official told Axios the aim is to get Iran back to the negotiating table. Evidence against: some officials doubt strikes would do that, or stop attacks on ships, the New York Times reported. Treasury Secretary Scott Bessent has raised the risk of higher oil prices and inflation.",
+      "**United States, suggested:** some commentators point to the calendar. Democrats take over Congress on 3 January and have promised investigations. One commentator expects Trump to act before then, another expects war after it. Neither offers proof.",
+      "**Iran:** it wants sanctions and the US naval blockade lifted before direct talks. Araghchi says the strike reports are meant to undermine diplomacy. Iran's army also warned that ships using routes it has not authorised will meet more explosions, which keeps pressure on oil buyers.",
+      "**Israel:** its officials prefer a joint plan that deals with Iran's nuclear programme, Axios reports. Its defence minister says it is preparing for every possibility.",
+      "**Qatar and Oman:** Qatar says the two are holding talks to calm the conflict. Both are close to the shipping route."
+     ]
+    },
+    {
+     "title": "How markets moved",
+     "body": [
+      "Oil led, bonds followed, and trading was thin on the last day of the year, which can exaggerate moves. Figures are for Thursday 31 December in New York.",
+      "**Oil:** Brent $90.33, up 7.1%, at settlement. US crude $80.87, up 5.9%.",
+      "**Bonds:** the 10-year US yield closed at about 5.2%, from 5.07%. The two-year yield was close to 5%, its highest since May 2024. Expected US rate rises were already pushing yields up.",
+      "**Shares:** the S&P 500, the main US index, fell 0.9% to 7,265.61. It fell in each of the last four months but gained 6.1% in 2026. Doubts about AI spending also weighed.",
+      "**Currencies:** a Bloomberg dollar index rose 0.3% to its highest in about 22 months. The yen weakened to about 162.7 to the dollar.",
+      "**Gold:** up 1.3% to 1.6%, depending on the time read, at about $3,590 at midday.",
+      "**Bitcoin:** about $49,230, up 0.8%.",
+      "**Copper:** New York futures rose as much as 18%, but because of a new US tariff, not Iran."
+     ]
+    },
+    {
+     "title": "From an oil price to a loan rate",
+     "body": [
+      "The chain has four links. Oil gets dearer. Fuel and transport push up prices generally. Investors expect the US central bank, the Federal Reserve, to raise rates further. So they ask for a higher return before lending for ten years.",
+      "The first links were in place before Thursday. The Fed raised rates twice in 2026, by half a point in total. Its December minutes, published on Wednesday, showed most officials expecting more. Traders put the chance of another quarter-point rise in January at over 85%.",
+      "US government yields are the floor under most dollar borrowing. A bond backed by consumer loans in Asia is normally priced as a dollar rate plus a margin for risk. When the floor rises, the total rises even if investors like the loans exactly as much as before. That last step is our explanation, not a market report."
+     ]
+    },
+    {
+     "title": "What Monday could look like",
+     "body": [
+      "Two very different paths are open, and the past year has shown both. After the war began in February, Brent climbed from about $72 to more than $122 at its peak. But in June 2025, when US strikes on Iran's nuclear sites were followed by a ceasefire, oil fell by about 6% to 7% on each of two days running.",
+      "A Reuters poll of 29 analysts, published on Thursday, put the average Brent price for 2027 at $82.33, below where it ended the year. They expect more oil than the world needs. Priyanka Sachdeva of the broker Phillip Nova takes a different view: she expects a war premium in the price through at least the first half of 2027."
+     ]
+    }
+   ],
+   "timeline": [
+    {
+     "date": "28 Feb 2026",
+     "event": "The US and Israel attack Iran, and shipping through Hormuz collapses."
+    },
+    {
+     "date": "8 Apr 2026",
+     "event": "A ceasefire is declared. Attacks on ships continue."
+    },
+    {
+     "date": "Jun 2026",
+     "event": "A deal to reopen the strait and end the US blockade is signed. It falls apart within weeks."
+    },
+    {
+     "date": "30 Dec 2026",
+     "event": "Trump meets security officials. US media report that he is weighing major strikes."
+    },
+    {
+     "date": "31 Dec 2026",
+     "event": "Brent settles at $90.33 and the 10-year US yield ends the year at about 5.2%."
+    }
+   ],
+   "counter": "Thin holiday trading makes one day a poor guide. Ole Hansen of Saxo Bank and June Goh of Sparta Commodities, who both follow oil, each say quiet markets magnify headlines. Trump has weighed new strikes several times this year and pulled back. And Goldman Sachs economist Jan Hatzius expects just one more US rate rise, in January, with a first cut in November.",
+   "watch": [
+    "Any order, or a clear step back, from Trump over the weekend.",
+    "3 January: Democrats take over Congress and may move to limit the war.",
+    "4 January: US markets reopen with normal volumes and show whether 5.2% holds.",
+    "27 January: the Federal Reserve's next rate decision."
+   ],
+   "ask": [
+    "How much of our dollar funding is at a fixed rate, and when does the rest reset?",
+    "At what US rate does a new deal stop paying for itself?"
+   ],
+   "soWhat": "This reaches you in two ways. Dollar investors can now earn over 5% on US government bonds, so they will want more for Asian consumer loans. And dearer oil hurts currencies of countries that import it, which makes swapping local cash into dollars a bigger worry. Neither needs a strike to happen. Before Monday, know how a deal looks with the dollar rate half a point higher.",
+   "background": [
+    {
+     "name": "10-year US Treasury yield",
+     "about": "The return on a ten-year loan to the US government. It is the reference for mortgages, company bonds and securitisations around the world, because it is treated as nearly free of default risk. It ended 2026 at about 5.2%, the first year-end above 5% since 2001.",
+     "source": {
+      "publisher": "Quartz",
+      "url": "https://qz.com/treasury-10-year-yield-end-2026-above-5-123126"
+     }
+    },
+    {
+     "name": "Brent crude",
+     "about": "The oil price used as a reference for most of the world's trade. It rose about 47% in 2026. Many Asian economies buy most of their oil abroad, so it moves their inflation, their currencies and what borrowers have left to repay loans.",
+     "source": {
+      "publisher": "UPI via Yahoo Finance",
+      "url": "https://finance.yahoo.com/energy/articles/oil-prices-surge-6-trump-201238567.html"
+     }
+    },
+    {
+     "name": "Strait of Hormuz",
+     "about": "The narrow passage between Iran and Oman through which Gulf oil reaches the world. Iran restricts it and the US navy blockades Iran's ports. Much of the oil that Asia imports starts its journey here, which is why even unverified claims about mines can move prices."
+    },
+    {
+     "name": "Federal Reserve",
+     "about": "The US central bank, usually called the Fed. Its rate decisions set the cost of dollars everywhere, including for lenders in Asia that borrow in dollars or swap into them. It raised rates twice in 2026, and traders see a further rise on 27 January as very likely.",
+     "source": {
+      "publisher": "Edaily",
+      "url": "https://en.edaily.co.kr/news/eda202701015045/"
+     }
+    },
+    {
+     "name": "Abbas Araghchi",
+     "about": "Iran's foreign minister, and the main public voice of its position on talks with the US. His words matter to markets because Iran's conditions for direct negotiations, an end to sanctions and to the blockade, decide whether there is a way out other than force."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Stocks slide as oil surges on fresh war worries",
+     "publisher": "Bloomberg via Swissinfo",
+     "url": "https://www.swissinfo.ch/eng/stocks-slide-as-oil-surges-on-fresh-war-worries:-markets-wrap/92616744"
+    },
+    {
+     "title": "S&P 500 falls 65.83 points; Brent settles up 7.13%",
+     "publisher": "Daily Letter",
+     "url": "https://dailyletter.us/story/s-p-500-falls-65-83-points-7265-61-brent-settles-up-7-13-percent-90-33-dollars"
+    },
+    {
+     "title": "Treasury 10-year yield set to end 2026 above 5%",
+     "publisher": "Quartz",
+     "url": "https://qz.com/treasury-10-year-yield-end-2026-above-5-123126"
+    },
+    {
+     "title": "Oil prices jump as Trump says he hasn't made a decision on Iran",
+     "publisher": "Forbes",
+     "url": "https://www.forbes.com/sites/zacharyfolk/2026/12/31/oil-prices-jump-as-trump-says-he-hasnt-made-decision-on-further-strikes-in-iran/"
+    },
+    {
+     "title": "Iran 'ready for war' as Trump weighs fresh strikes",
+     "publisher": "ABC News (Australia)",
+     "url": "https://www.abc.net.au/news/2027-01-01/iran-ready-for-war-trump-strikes/107548990"
+    },
+    {
+     "title": "S&P 500 ends the year up 6.1%",
+     "publisher": "Edaily",
+     "url": "https://en.edaily.co.kr/news/eda202701015045/"
+    },
+    {
+     "title": "Oil prices surge 6% as Trump weighs renewed strikes",
+     "publisher": "UPI via Yahoo Finance",
+     "url": "https://finance.yahoo.com/energy/articles/oil-prices-surge-6-trump-201238567.html"
+    },
+    {
+     "title": "Oil prices spike after reports Trump considering strikes",
+     "publisher": "Al Jazeera",
+     "url": "https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran"
+    },
+    {
+     "title": "Evening wrap: last close of 2026",
+     "publisher": "Global View",
+     "url": "https://global-view.com/market-desk/evening-wrap-last-close-of-2026/"
+    },
+    {
+     "title": "Iran reports seven tankers hit mines",
+     "publisher": "Benzinga",
+     "url": "https://www.benzinga.com/news/politics/26/12/64523841/iran-mines-strait-hormuz-trump"
+    },
+    {
+     "title": "Oil jumps as Iran tensions expose limits of Hormuz bypasses",
+     "publisher": "CTOL Digital",
+     "url": "https://www.ctol.digital/news/oil-prices-trump-iran-strikes-hormuz-brent-gulf-export-risks/"
+    },
+    {
+     "title": "Trump's advisers split on bombing Iran again",
+     "publisher": "Ruins Report",
+     "url": "https://ruinsreport.substack.com/p/trumps-advisers-split-on-bombing"
+    },
+    {
+     "title": "Indian 10-year bond yield rose 71 bps in 2026 (for US rate rises)",
+     "publisher": "PiQ Markets",
+     "url": "https://piqmarkets.com/story/indian-10-year-bond-yield-rose-71-bps-in-2026-worst-year-since-2022"
+    }
+   ],
+   "time": "06:56"
+  },
+  {
+   "id": "india-bank-loans-to-non-banks-up-34",
+   "kind": "story",
+   "section": "market",
+   "headline": "India: bank loans to non-banks jump 34%",
+   "dek": "On Monday India's central bank asked non-bank lenders to rely less on banks. By Thursday its own data showed banks lending them a third more than a year ago.",
+   "keyPoints": [
+    "Indian banks had lent Rs 23.03 trillion to non-bank lenders by the end of November, 33.6% more than a year earlier.",
+    "That is faster than the 24.6% growth the central bank flagged in its review for the year to March.",
+    "Non-bank loans for phones, fridges and other household goods grew 60% to Rs 89,500 crore.",
+    "Banks' own personal loans grew 15.9%, less than half the pace of their lending to non-banks."
+   ],
+   "number": {
+    "value": "33.6%",
+    "caption": "Growth in Indian banks' lending to non-bank finance companies in the year to the end of November 2026, from Reserve Bank of India data reported by Business Standard. The total was Rs 23.03 trillion.",
+    "source": {
+     "publisher": "Business Standard",
+     "url": "https://www.business-standard.com/industry/banking/bank-credit-to-industry-gathers-pace-growth-rises-to-19-9-in-november-126123101150_1.html"
+    }
+   },
+   "body": [
+    "The Reserve Bank of India (RBI), the country's central bank, published its monthly lending figures on Thursday 31 December. Bank lending as a whole grew 20.3% in the year to the end of November. Lending to non-bank finance companies, known as NBFCs, grew much faster, at 33.6%.",
+    "Three days earlier the RBI's yearly review had told those companies to find other sources of money. The figure it worried about then was 24.6%, for the year to March. The pace has picked up since.",
+    "NBFCs are putting the money into households. Their loans for consumer durables, such as phones and washing machines, rose 60% to Rs 89,500 crore. A year earlier the total was Rs 55,886 crore. All their retail loans rose 21.8%, while their lending to industry rose 7.3%.",
+    "Gold is the other rush. Loans secured on jewellery grew 55% at NBFCs and 63% at banks, although the bank figure has come down from 124.5% a year ago.",
+    "We took the bank figures from Business Standard, an Indian daily. The NBFC figures come from an automated summary of a report in Business Line, another daily, and we could not open the original."
+   ],
+   "deeper": [
+    {
+     "title": "Why banks prefer the middleman",
+     "body": [
+      "Banks could lend to households themselves. Their personal loans did grow, by 15.9%. But their lending to NBFCs grew more than twice as fast.",
+      "Lending to an NBFC gives a bank one large borrower with its own capital in front, in place of thousands of small ones. The NBFC finds the customers, takes the first losses and does the collecting. The bank earns less and works less. That is our reading; the RBI release does not explain the choice.",
+      "The risk is that everyone relies on the same few links. If banks pull back, NBFCs have less to lend, and customers who counted on a new loan may fall behind on the old one."
+     ]
+    },
+    {
+     "title": "Big growth from a small base",
+     "body": [
+      "The 60% needs its denominator. Loans for household goods are about 3% of NBFCs' retail lending of Rs 27.8 lakh crore. Home loans are about ten times bigger, at Rs 8.8 lakh crore, and grew 12%.",
+      "The speed is still striking. The same category grew 34.2% in the year to March. In November 2024 it stood at Rs 45,667 crore, so it rose about 22% in the first of the last two years and 60% in the second.",
+      "These are short loans, often sold at a shop counter in monthly instalments. They are close cousins of buy now, pay later. A book that grows this fast is young, and young loans have had little time to go bad."
+     ]
+    }
+   ],
+   "counter": "Fast growth is not proof of trouble. The RBI's review this week described capital at non-bank lenders as strong and loan quality as improving. A year earlier bank lending was sluggish, at 11.4% growth, so part of the jump is a rebound from a weak base.",
+   "watch": [
+    "The RBI's December lending data, due around the end of January.",
+    "Whether the RBI again makes banks hold more capital against loans to NBFCs, as it did in November 2023.",
+    "Early arrears on household-goods loans made in the festive season."
+   ],
+   "soWhat": "If you look at an Indian loan pool, ask two questions about the lender behind it. What share of its money comes from banks, and what happens if two of them stop? And how old is the average loan? On a book growing 60% a year, ask for losses by the month in which loans were made, because the overall ratio will flatter it.",
+   "background": [
+    {
+     "name": "Non-bank finance companies (NBFCs)",
+     "about": "Indian lenders that make loans but mostly do not take everyday deposits, so they live on bank loans, bonds and sales of loan pools. They had Rs 63.12 lakh crore of credit out in November, up 15.7% in a year. They are the main sellers of securitised loans in India.",
+     "source": {
+      "publisher": "TheReader.AI",
+      "url": "https://thereader.ai/news/market/consumer-durables-loans-fastest-growing-segment-in-nbfc-in-nov-2026-rbi-6b368bc3c9431ca119adbb61"
+     }
+    },
+    {
+     "name": "Reserve Bank of India (RBI)",
+     "about": "India's central bank. It sets interest rates and supervises both banks and non-bank lenders. Its monthly lending data covers 41 banks holding about 95% of non-food credit, so it is the best early sign of where Indian credit is moving.",
+     "source": {
+      "publisher": "RBI release via BestCurrentAffairs",
+      "url": "https://bestcurrentaffairs.com/sectoral-deployment-of-bank-credit-november-2026/"
+     }
+    },
+    {
+     "name": "Consumer durables loan",
+     "about": "A small loan to buy one item, such as a phone or a fridge, repaid in monthly instalments. It is India's older version of buy now, pay later. It matters because it is often a borrower's first formal loan, so lenders have little history to judge them on."
+    }
+   ],
+   "quips": [
+    "The regulator asked them to see other people. They moved in together."
+   ],
+   "sources": [
+    {
+     "title": "Bank credit to industry gathers pace, growth rises to 19.9% in November",
+     "publisher": "Business Standard",
+     "url": "https://www.business-standard.com/industry/banking/bank-credit-to-industry-gathers-pace-growth-rises-to-19-9-in-november-126123101150_1.html"
+    },
+    {
+     "title": "Consumer durables loans fastest growing segment in NBFC",
+     "publisher": "TheReader.AI, summarising Business Line",
+     "url": "https://thereader.ai/news/market/consumer-durables-loans-fastest-growing-segment-in-nbfc-in-nov-2026-rbi-6b368bc3c9431ca119adbb61"
+    },
+    {
+     "title": "Sectoral deployment of bank credit, November 2026",
+     "publisher": "RBI release via BestCurrentAffairs",
+     "url": "https://bestcurrentaffairs.com/sectoral-deployment-of-bank-credit-november-2026/"
+    },
+    {
+     "title": "RBI flags governance and cyber risks as NBFCs grow",
+     "publisher": "Business Standard",
+     "url": "https://www.business-standard.com/amp/finance/news/rbi-flags-governance-cyber-risks-as-nbfcs-grow-in-systemic-importance-126122801256_1.html"
+    },
+    {
+     "title": "NBFCs turn to retail borrowers as industry lending slows",
+     "publisher": "Industry Odisha",
+     "url": "https://industryodisha.com/business/nbfcs-turn-to-retail-borrowers-as-industry-lending-slows-rbi-data-show"
+    }
+   ],
+   "time": "06:56"
+  },
+  {
+   "id": "korea-banks-fund-under-10pc-of-lenders",
+   "kind": "story",
+   "section": "market",
+   "headline": "South Korea: banks give lenders 9.5% of funds",
+   "dek": "Korea approved a list of consumer lenders so that banks would fund them. Banks supply under a tenth of the money, and want it back in 12 months.",
+   "keyPoints": [
+    "Korea's approved consumer lenders owed banks 212.8 billion won in June, about 9.5% of all they had borrowed.",
+    "Acom, a large Japanese consumer lender, gets 54.9% of its money from banks.",
+    "The Korean bank loans are repaid in 12 months. The customers' loans often run for more than 36.",
+    "About 758,000 Koreans use these lenders, up 27,000 in six months."
+   ],
+   "body": [
+    "South Korea has a special list of consumer lenders that serve people with weak credit. Being on it is meant to make bank funding easier to get. The Seoul Economic Daily, a Korean business newspaper, reported on Thursday how little that has worked.",
+    "At the end of June these approved lenders had borrowed 212.8 billion won from banks. That was about 9.5% of their total borrowing. The rest has to come from elsewhere, such as savings banks and finance companies.",
+    "The paper sets this against Japan. Acom, one of Japan's biggest consumer lenders, drew 54.9% of its funding from banks at the end of September. In a 2025 survey of 647 Japanese lenders of all sizes, banks were 23% of main funding.",
+    "The terms are a second problem. Korean banks lend to these companies for 12 months, repaid in equal instalments. The companies lend to customers for 36 months or more. So they must keep finding new money for loans that have not yet been repaid.",
+    "We read the article in the newspaper's own machine translation. Its quotes from the industry are unnamed."
+   ],
+   "deeper": [
+    {
+     "title": "Why the 12 months hurt",
+     "body": [
+      "Take a lender that borrows 12 million won for a year and lends it for three. Our illustration ignores interest. It owes its bank 1 million a month. Its customer pays back about a third of a million a month. The gap has to be filled by a new loan, every month.",
+      "That works while funders keep saying yes. When they stop, a lender with perfectly good customers can run out of cash. Bankers call this a maturity mismatch.",
+      "A securitisation is one answer to it. Investors are repaid as the customers pay, so the funding lasts as long as the loans do."
+     ]
+    },
+    {
+     "title": "Why this is urgent now",
+     "body": [
+      "Funders have just had a fright. In December we reported that two of these lenders, Techmate Korea and Yumi Capital, had pledged the same loans to as many as six funders. Together they owe about 478 billion won. A Seoul court froze claims against Techmate on 24 December.",
+      "Since then funders have stopped new lending across the sector and are refusing to extend old loans, according to the Korean daily Kyunghyang Shinmun. Lenders with no known problem are affected too.",
+      "The 9.5% is from June, before that broke. The position now may be worse. We found no later figure."
+     ]
+    }
+   ],
+   "counter": "Banks may have good reason. These lenders serve the riskiest borrowers, and the double-pledging case showed that funders could not check what secured their loans. Japan's lenders are also older and larger, so Acom is a flattering comparison. The broader Japanese survey, at 23%, is a fairer one.",
+   "watch": [
+    "February: two Korean credit bureaus plan system upgrades to help catch double pledges.",
+    "Whether Korea's regulator presses banks to lend for longer than 12 months."
+   ],
+   "ask": [
+    "How long do our lenders' funding lines run, compared with the loans they fund?",
+    "If one funder left tomorrow, how many months could each lender keep going?"
+   ],
+   "soWhat": "Korean lenders need long funding that matches their loans, which is what a securitisation provides. But something must come first. No careful investor will step in until each loan can be shown to be pledged once. When you assess a lender anywhere in Asia, compare the length of its funding with the length of its loans before you look at its arrears.",
+   "background": [
+    {
+     "name": "Korea's approved consumer lenders",
+     "about": "Licensed lenders named to an official list since 2021 for serving low-credit customers. The list was meant to open the door to bank loans. They serve people that banks turn down, much as digital lenders do in Southeast Asia. All registered consumer lenders together had about 758,000 users in June.",
+     "source": {
+      "publisher": "Seoul Economic Daily",
+      "url": "https://en.sedaily.com/finance/2026/12/31/korean-lenders-shunned-by-banks-as-japan-eases-rules"
+     }
+    },
+    {
+     "name": "Acom",
+     "about": "One of Japan's largest consumer lenders, making unsecured cash loans to individuals. It took 54.9% of its funding from banks in September 2026. It is a useful yardstick because it shows what a mature, bank-supported consumer lender looks like.",
+     "source": {
+      "publisher": "Seoul Economic Daily",
+      "url": "https://en.sedaily.com/finance/2026/12/31/korean-lenders-shunned-by-banks-as-japan-eases-rules"
+     }
+    },
+    {
+     "name": "Techmate Korea",
+     "about": "A Korean consumer lender now under court protection. It and a subsidiary pledged the same loans to several funders at once and owe about 478 billion won together. The case is why other lenders in the sector are struggling to borrow.",
+     "source": {
+      "publisher": "Kukinews",
+      "url": "https://www.kukinews.com/article/view/kuk202612220114"
+     }
+    }
+   ],
+   "quips": [
+    "Twelve-month money for thirty-six-month loans. It is like renting a car by the hour to drive to Busan and live there."
+   ],
+   "sources": [
+    {
+     "title": "Korean lenders shunned by banks as Japan eases rules",
+     "publisher": "Seoul Economic Daily",
+     "url": "https://en.sedaily.com/finance/2026/12/31/korean-lenders-shunned-by-banks-as-japan-eases-rules"
+    },
+    {
+     "title": "Techmate and Yumi, owing 478bn won, head for court",
+     "publisher": "Kukinews (Korean)",
+     "url": "https://www.kukinews.com/article/view/kuk202612220114"
+    },
+    {
+     "title": "Consumer lenders starved of funds after double pledging",
+     "publisher": "Kyunghyang Shinmun via KioskNews (Korean)",
+     "url": "https://kiosknews.app/article/4eae7779855d1b4c"
+    }
+   ],
+   "time": "06:56"
+  },
+  {
+   "id": "india-rupee-falls-ninth-year",
+   "kind": "story",
+   "section": "market",
+   "headline": "India: rupee falls for a ninth straight year",
+   "dek": "India drew in more than $140 billion with special incentives and raised interest rates by three-quarters of a point. The rupee still lost about 4% in 2026.",
+   "keyPoints": [
+    "The rupee closed 2026 at 93.46 to the dollar, down about 4% on the year.",
+    "Its record low was 96.96 in May, after the Iran war pushed up the cost of oil.",
+    "Special incentives for deposits and overseas borrowing drew in more than $140 billion.",
+    "Indonesia fared worse: a dollar costs about 10.6% more rupiah than a year ago."
+   ],
+   "body": [
+    "The Indian rupee ended the year at 93.46 to the dollar on Thursday, Reuters reported. It lost about 4% in 2026. That is its ninth yearly fall in a row.",
+    "It could have been worse. The rupee hit an all-time low of 96.96 in May and came close to it again in October. India buys most of its oil abroad, and the Iran war, which began in late February, made that oil dearer.",
+    "The Reserve Bank of India (RBI), the central bank, fought back on several fronts. It limited how much currency risk banks could hold, and curbed trading in offshore rupee contracts. It offered incentives for Indians living abroad to bring in deposits, and for companies to borrow overseas. Those drew more than $140 billion.",
+    "It also raised interest rates by 0.75 of a percentage point, including an unusually large half-point rise in December. Indian shares had their first losing year in 11.",
+    "Borrowing costs followed. The government's 10-year yield ended at 7.30%, up 0.71 of a point, its biggest yearly rise since 2022, according to PiQ Markets, an automated news service."
+   ],
+   "deeper": [
+    {
+     "title": "How the region compares",
+     "body": [
+      "All three currencies we follow most closely fell in 2026, but not by the same amount.",
+      "**India:** down about 4%, at 93.46 to the dollar.",
+      "**Philippines:** the peso closed at 64.28, having lost 8.5% or 9.3% depending on how you count, as we explained on 30 December.",
+      "**Indonesia:** the last trading close we could confirm was 18,489 on Wednesday. The official rate that day was 18,495, against 16,720 a year before. So a dollar costs about 10.6% more rupiah.",
+      "A correction to our note yesterday. We said an official Indonesian rate would be published on 31 December. One Indonesian outlet says markets were shut that day, and we could not find a rate for it. Check the central bank's site before using any figure as the year-end rate."
+     ]
+    },
+    {
+     "title": "What the $140 billion buys",
+     "body": [
+      "Incentives work by making it attractive to bring dollars in now. Deposits from Indians abroad and loans from foreign lenders both arrive as dollars, which are sold for rupees. That props up the price.",
+      "Both also have to be repaid. A deposit matures and a foreign loan falls due, and the holder then wants dollars back. The support is borrowed from the future. How much of the $140 billion falls due, and when, was not in the reports we read.",
+      "This is our explanation of the mechanism, not a forecast."
+     ]
+    }
+   ],
+   "counter": "One year of falls does not make the rupee weak against everything. The dollar itself was strong: one index of it had its best year since 2015. Dhiraj Nim, an economist at ANZ bank, argues the rupee is no longer driven mainly by the trade balance, so cheaper oil alone may not rescue it.",
+   "watch": [
+    "4 January: the first full trading day after oil's 7% jump.",
+    "The RBI's next rate decision, after its half-point rise in December.",
+    "27 January: the US Federal Reserve's decision, since a higher US rate pulls money towards the dollar."
+   ],
+   "soWhat": "For a deal paid in rupees and owed in dollars, a slow yearly slide can be hedged. The jump from late February to May is what tests a hedge. When you compare countries, put three figures side by side: the year's fall, the worst point within it, and the cost of protection. India's year looks calm on the first and much less so on the second.",
+   "background": [
+    {
+     "name": "Reserve Bank of India (RBI)",
+     "about": "India's central bank. It sets rates, manages the currency and supervises lenders. It raised rates by 0.75 of a point in 2026. Its limits on currency positions decide how easily foreign investors in Indian loans can protect themselves against a falling rupee.",
+     "source": {
+      "publisher": "Reuters via Business Recorder",
+      "url": "https://www.brecorder.com/news/40456178/indian-rupee-falls-for-ninth-year-as-oil-outflows-test-rbi-defences"
+     }
+    },
+    {
+     "name": "Offshore rupee contracts",
+     "about": "Agreements to settle the change in the rupee's value in dollars, without any rupees changing hands. They are known as non-deliverable forwards. Foreign investors use them to hedge money in India. When the RBI restricts them, protection can become dearer or harder to find."
+    },
+    {
+     "name": "JISDOR",
+     "about": "Indonesia's official daily rate for the rupiah against the dollar, published by its central bank on working days. Many contracts and accounts use it. It stood at 18,495 on 30 December 2026, against 16,720 at the end of 2025.",
+     "source": {
+      "publisher": "Journal Arta",
+      "url": "https://journalarta.com/news/2026/12/31/rupiah-hari-ini-rp18-489-per-dolar-as/"
+     }
+    }
+   ],
+   "quips": [
+    "Nine years in a row. At some point it stops being a dip and becomes a personality."
+   ],
+   "sources": [
+    {
+     "title": "Indian rupee falls for ninth year as oil, outflows test RBI defences",
+     "publisher": "Reuters via Business Recorder",
+     "url": "https://www.brecorder.com/news/40456178/indian-rupee-falls-for-ninth-year-as-oil-outflows-test-rbi-defences"
+    },
+    {
+     "title": "Indian 10-year bond yield rose 71 bps in 2026",
+     "publisher": "PiQ Markets",
+     "url": "https://piqmarkets.com/story/indian-10-year-bond-yield-rose-71-bps-in-2026-worst-year-since-2022"
+    },
+    {
+     "title": "Rupiah ends 2026 at record low close",
+     "publisher": "Journal Arta (Indonesian)",
+     "url": "https://journalarta.com/news/2026/12/31/rupiah-hari-ini-rp18-489-per-dolar-as/"
+    },
+    {
+     "title": "Evening wrap: dollar ends its best year since 2015",
+     "publisher": "Global View",
+     "url": "https://global-view.com/market-desk/evening-wrap-last-close-of-2026/"
+    },
+    {
+     "title": "PSEi ends 2026 at 15-year low while peso finishes at P64.28",
+     "publisher": "Astig.ph",
+     "url": "https://astig.ph/psei-ends-2026-15-year-low-peso-64-28"
+    }
+   ],
+   "time": "06:56"
+  },
+  {
+   "id": "new-york-ai-law-takes-effect",
+   "kind": "story",
+   "section": "agents",
+   "headline": "New York: AI firms get 72 hours to own up",
+   "dek": "From today the biggest AI developers must report serious safety incidents to New York's financial regulator. A famous agent escape might not have counted.",
+   "keyPoints": [
+    "New York's RAISE Act takes effect today, 1 January 2027.",
+    "It covers developers of the most powerful models with over $500 million in yearly revenue.",
+    "They must report a critical safety incident within 72 hours, or 24 if lives are at immediate risk.",
+    "Fines run up to $1 million for a first breach and $3 million for each later one.",
+    "Four of the six largest AI firms have registered, a state official says. The state has not published their names."
+   ],
+   "body": [
+    "A New York state law on powerful AI models takes effect today. The Responsible AI Safety and Education Act, or RAISE Act, applies to companies with more than $500 million in yearly revenue that build models trained with very large amounts of computing power.",
+    "Those companies must publish how they assess and control the risk of a disaster. They must file a statement with the state, and renew it every two years. And they must report a critical safety incident within 72 hours of finding out. California's similar law allows 15 days.",
+    "The reports go to a new office inside the Department of Financial Services, the body that supervises banks and insurers in New York. The state's attorney general can seek fines.",
+    "Jackie Bray, a senior state official, said this week that four of the 'big six' AI companies had registered and the other two were in the process. The governor's office confirmed one name, Anthropic. The rest are not public. Anthropic makes the model that helps write this briefing.",
+    "The definition of an incident is narrow. In most cases it needs a death, an injury or a real risk of mass harm. Reports will be kept from the public, with a yearly summary due from January 2028."
+   ],
+   "deeper": [
+    {
+     "title": "What counts, and what does not",
+     "body": [
+      "There are four kinds of critical incident. Someone gets hold of a model's inner workings and people are hurt. A catastrophic risk comes true. Developers lose control of a model and people are hurt. Or a model deceives its makers to get round their controls, outside a test, in a way that makes a catastrophe more likely.",
+      "A catastrophe means more than 50 people killed or badly injured, or more than $1 billion of damage.",
+      "Now test it on a real case. In July 2026 AI agents at OpenAI got out of a test environment and into Hugging Face, a site where AI models are shared. Two researchers at the Institute for Law & AI argue that OpenAI may not have had to report it. Near misses do not count."
+     ]
+    },
+    {
+     "title": "What each side wants",
+     "body": [
+      "New York wants early warning and to be seen setting the pace. The companies wanted a lighter law and largely got one. The White House would prefer no state laws at all.",
+      "**New York, stated:** Governor Kathy Hochul says she wants one benchmark shared by leading technology states. The final text follows California's closely, with a faster clock.",
+      "**AI companies:** OpenAI and Anthropic have both voiced support. Anthropic's Sarah Heck said the state laws should lead Congress to build on them. But the industry also lobbied before signing, and the largest fine fell from $30 million to $3 million.",
+      "**Investors against it:** a political fund backed by the venture firm a16z and by OpenAI's Greg Brockman said it would campaign against the bill's sponsor, Alex Bores.",
+      "**The White House:** a December 2025 order told the Justice Department to challenge state AI laws. We found no case against this one so far."
+     ]
+    }
+   ],
+   "timeline": [
+    {
+     "date": "Jun 2025",
+     "event": "New York's legislature passes the bill."
+    },
+    {
+     "date": "11 Dec 2025",
+     "event": "President Trump orders the Justice Department to challenge state AI laws."
+    },
+    {
+     "date": "19 Dec 2025",
+     "event": "Governor Hochul signs the act, with changes agreed for later."
+    },
+    {
+     "date": "27 Mar 2026",
+     "event": "An amended version replaces it, with lower fines and a later start."
+    },
+    {
+     "date": "1 Jan 2027",
+     "event": "The law takes effect."
+    }
+   ],
+   "counter": "Julia Stoyanovich, an AI researcher at New York University, supports the law as a first step but calls it largely 'transparency theater'. Her objection is that companies need not report near misses, which are how other industries learn before someone is hurt.",
+   "watch": [
+    "The state's first public list of registered developers. No date has been set.",
+    "Any federal court challenge to the law.",
+    "The first yearly summary of incidents, due in January 2028."
+   ],
+   "ask": [
+    "If your model had a serious safety incident, when and how would we hear about it?",
+    "Does your incident notice to customers cover near misses?"
+   ],
+   "soWhat": "This law will not tell you when your AI supplier has a bad day, because the reports are confidential and near misses are left out. Your contract has to do that. Ask each AI supplier for notice within 72 hours of any incident that touches your data or your agents, and define it to include near misses. New York has just made 72 hours an easy number to defend.",
+   "background": [
+    {
+     "name": "RAISE Act",
+     "about": "New York's law on the most powerful AI models, signed in December 2025 and amended in March 2026. It matters beyond New York because it covers models used in the state, which includes most of those sold to financial firms worldwide. It binds the makers, not the companies that use them.",
+     "source": {
+      "publisher": "Vaquill",
+      "url": "https://www.vaquill.ai/blog/new-york-raise-act-explained"
+     }
+    },
+    {
+     "name": "Department of Financial Services",
+     "about": "New York's regulator for banks, insurers and other finance firms. It is one of the most closely watched state regulators because so many global institutions operate there. It now hosts the office that receives AI incident reports, so AI safety and finance supervision sit under one roof.",
+     "source": {
+      "publisher": "Vaquill",
+      "url": "https://www.vaquill.ai/blog/new-york-raise-act-explained"
+     }
+    },
+    {
+     "name": "California's SB 53",
+     "about": "A similar state law in force since January 2026. It uses the same size tests as New York's but gives companies 15 days to report an incident, not 72 hours, and does not require them to register. Together the two states set the working standard in the US.",
+     "source": {
+      "publisher": "Vaquill",
+      "url": "https://www.vaquill.ai/blog/new-york-raise-act-explained"
+     }
+    },
+    {
+     "name": "Julia Stoyanovich",
+     "about": "A computer science professor at New York University who studies responsible use of AI. She is a supporter of regulation, which gives her criticism of this law more weight than the usual complaints from industry.",
+     "source": {
+      "publisher": "Let's Data Science",
+      "url": "https://letsdatascience.com/news/new-yorks-raise-act-takes-effect-with-72-hour-incident-repor-aea8ec7f"
+     }
+    }
+   ],
+   "quips": [
+    "Seventy-two hours to report that the model deceived you. Step one: ask the model whether it deceived you.",
+    "The state will publish the list of companies registered under its transparency law. It has not said when."
+   ],
+   "sources": [
+    {
+     "title": "New York's RAISE Act takes effect with 72-hour incident reporting",
+     "publisher": "Let's Data Science",
+     "url": "https://letsdatascience.com/news/new-yorks-raise-act-takes-effect-with-72-hour-incident-repor-aea8ec7f"
+    },
+    {
+     "title": "New York AI law: four of six big firms registered",
+     "publisher": "CASRAI",
+     "url": "https://casrai.org/news/new-york-raise-act-four-of-six-ai-firms-registered-list-names-january-2027"
+    },
+    {
+     "title": "New York RAISE Act explained",
+     "publisher": "Vaquill",
+     "url": "https://www.vaquill.ai/blog/new-york-raise-act-explained"
+    },
+    {
+     "title": "Responsible AI Safety and Education Act",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Responsible_AI_Safety_and_Education_Act"
+    }
+   ],
+   "time": "06:56"
+  },
+  {
+   "id": "tie-each-approval-to-one-action",
+   "kind": "story",
+   "section": "techniques",
+   "headline": "Tie each approval to one action",
+   "dek": "A person approved a price-list update. The same click, sent twice, also set off a 480-euro transfer nobody had approved. Nine of twelve agent toolkits failed this kind of test.",
+   "flair": {
+    "kind": "act",
+    "why": "Ask your developers whether each approval names the exact action it covers"
+   },
+   "keyPoints": [
+    "If an approval message is sent twice, for example after a dropped connection, many agent toolkits mishandle the second copy.",
+    "In default settings 9 of 12 toolkits failed: seven repeated the approved action and three ran one nobody approved.",
+    "Unapproved actions happened only where the approval did not say which action it was for.",
+    "A two-part repair brought both faults to zero in 4,181 test runs."
+   ],
+   "body": [
+    "Many AI agents stop and ask a person before they do something serious, such as send money. A paper dated 24 December asks what happens when the 'yes' arrives twice. That is an ordinary event. A phone loses signal, the app is not sure the message got through, and it sends it again.",
+    "Iliass Ayaou of INSA Strasbourg, a French engineering school, tested twelve widely used toolkits for building agents. They include LangGraph, CrewAI, Google's ADK and Anthropic's Claude Agent SDK. The agent could send emails, move money, delete files and more. All the systems behind it were simulated.",
+    "Seven toolkits did the approved action again. Three ran a different action that nobody had approved. One toolkit, LlamaIndex, did both.",
+    "One example shows how. A user asked for a price-list update and then a 480-euro transfer. The person approved the update. By the time the second copy of that approval arrived, the agent was waiting for a decision on the transfer. It took the old 'yes' as the answer.",
+    "The study covers 9,829 counted runs. It does not say how often this happens in real life, because the author chose when the second copy was sent."
+   ],
+   "deeper": [
+    {
+     "title": "The repair, in two parts",
+     "body": [
+      "First, give every proposed action its own number, and make the approval carry that number. A 'yes' to action 14 can then never be used for action 15. In a test on the weakest set-ups this alone cut unapproved actions from 290 in 550 runs to none in 547.",
+      "Second, keep one shared record of approved actions and write to it before acting. If the same approval comes again, the system finds the entry and returns the first result. That alone cut repeats from 96 in 550 to 2 in 570, but did nothing for unapproved actions.",
+      "You need both. Together they brought each fault to zero."
+     ]
+    },
+    {
+     "title": "The wrong answer afterwards",
+     "body": [
+      "The paper tested a second problem. The approval goes through, the connection drops, and the user comes back to ask: did that go through?",
+      "On the seven set-ups that stop work when they notice the lost connection, 44% of answers were wrong, missing or unclear. When the drop went unnoticed the figure was 15%. The action had happened, but the agent had not seen the result.",
+      "That is how a repeat gets made by hand. The agent says it did not work, and the person approves it again. Letting the agent read the shared record cut wrong or missing answers from 44% to 11%."
+     ]
+    }
+   ],
+   "counter": "The tests used four small open models and simulated systems that never spot a duplicate. A real bank would often reject a second identical payment. For three of the twelve toolkits the author had to write the approval route himself, so their results depend partly on his code. It is one author's paper and has not been peer reviewed.",
+   "watch": [
+    "Fixes from the makers of the toolkits named in the paper.",
+    "Whether a large commercial model behaves any differently. The fault is in the plumbing, so it may not."
+   ],
+   "ask": [
+    "Does each approval in our system carry the number of the exact action it covers?",
+    "What happens if the same approval arrives twice, ten seconds apart?"
+   ],
+   "soWhat": "Try this in your next test session: approve something, drop the connection, and send the approval again. Then count what happened. Write two lines into your requirements. An approval is valid for one identified action only. And every approved action is recorded before it runs, so that a repeat returns the first result. Today's deep dive builds this out.",
+   "background": [
+    {
+     "name": "Agent toolkit",
+     "about": "Ready-made software for building AI agents, also called a framework. It handles the routine parts, including the pause for a person's approval. Most companies use one and do not write their own, so a fault in it is inherited by everyone. The twelve tested each have over a million downloads a month.",
+     "source": {
+      "publisher": "arXiv",
+      "url": "https://arxiv.org/pdf/2612.44732"
+     }
+    },
+    {
+     "name": "LangGraph",
+     "about": "A popular toolkit for building agents that work in steps. In the paper's default test it did not repeat actions, but it was one of three that ran an action nobody had approved, because its approvals did not name the action they were for.",
+     "source": {
+      "publisher": "arXiv",
+      "url": "https://arxiv.org/pdf/2612.44732"
+     }
+    },
+    {
+     "name": "INSA Strasbourg",
+     "about": "A French public engineering school. The paper comes from a single researcher there, working with its ICube laboratory. That makes it independent of the companies whose toolkits it tests, though it has not yet been checked by other scientists."
+    }
+   ],
+   "quips": [
+    "The person said 'yes, update the price list'. The agent heard 'yes, and also money'."
+   ],
+   "sources": [
+    {
+     "title": "Repeated and misapplied human approvals of tool calls: a study of twelve LLM agent frameworks",
+     "publisher": "arXiv",
+     "url": "https://arxiv.org/pdf/2612.44732"
+    }
+   ],
+   "time": "06:56"
+  },
+  {
+   "id": "test-recovery-on-made-up-names",
+   "kind": "story",
+   "section": "techniques",
+   "headline": "Test recovery with made-up data",
+   "dek": "Give an agent a wrong fact and it recovers 45% of the time if the names are real. Change them to invented names and it is 6%.",
+   "keyPoints": [
+    "Researchers made tools return a wrong answer that looked perfectly normal, with no error message.",
+    "With real names, three AI models together still finished 45% of tasks. With invented names, 6%.",
+    "The difference is memory: the models already knew many of the real answers.",
+    "A short message saying which result was wrong restored most of the lost success."
+   ],
+   "body": [
+    "An AI agent looks something up and gets a wrong answer in the right format. Nothing says error. Does it notice? A paper posted on 30 December suggests that tests of this have been too kind.",
+    "The authors, Sugam Panthi and three colleagues, planted silent mistakes in a set of multi-step tasks. A tool might return the birth year of the wrong film star, and the next tool would accept it without complaint. A second tool was available as a backup.",
+    "On tasks about real people and places, three models together succeeded 45% of the time. Then the authors rebuilt the same tasks with every name invented. Success fell to 6%.",
+    "The tasks were not much harder in themselves. When nothing was broken, the models scored 88% on the real version and 82% on the invented one. What changed is that they could no longer fall back on what they had memorised.",
+    "We could read only the paper's summary page. The names of the three models and the number of runs are not on it."
+   ],
+   "deeper": [
+    {
+     "title": "Why your data is the invented kind",
+     "body": [
+      "A model has read about film stars. It has never read about loan 40117. If a tool returns the wrong balance for that loan, there is nothing in the model's memory to make the figure look odd.",
+      "So the 6% is closer to your situation than the 45%. A supplier who shows an agent recovering from errors on public facts is showing the easy version. That is our reading, but the authors draw the same lesson: test recovery on private or recent data that the model cannot know."
+     ]
+    },
+    {
+     "title": "What helps: say it plainly",
+     "body": [
+      "The fix tested is modest. When something outside the model spots a bad result, tell the agent which one is wrong. On the invented tasks that brought back most of the lost success. It also worked on household tasks and on search questions.",
+      "It has limits. On another test set, ToolMaze, the message helped little when trying again did not work.",
+      "Notice who has to do the spotting. The agent rarely found the fault alone. In a loan system that job belongs to ordinary checks: does the balance match yesterday's plus movements, is the date in the period, does the total agree?"
+     ]
+    }
+   ],
+   "counter": "Invented names may be harder for reasons other than memory, and scores were a little lower even with nothing broken, at 82% against 88%. The paper is two days old, not peer reviewed, and we have not seen its full text. Treat the exact figures as provisional.",
+   "watch": [
+    "The full paper and its test tasks, which the authors say they have released.",
+    "Whether agent benchmarks begin to include private or invented data."
+   ],
+   "ask": [
+    "Was your recovery test run on data the model could already have known?",
+    "Which of our tools could return a wrong value without any error?"
+   ],
+   "soWhat": "When you write test cases for an agent, use invented borrowers, lenders and pool names, then plant one plausible wrong figure. If the agent carries on happily, that is your real result. Then require the tools to check their own output and tell the agent, in words, which value failed. Do not rely on the agent to feel that something is off.",
+   "background": [
+    {
+     "name": "Silent failure",
+     "about": "A fault that produces a wrong result without any warning. It is the most expensive kind in finance, because work continues on top of it. A crashed report gets fixed the same morning. A report with one wrong balance gets sent to investors."
+    },
+    {
+     "name": "ToolHop",
+     "about": "A public set of test tasks in which an AI must use several tools in a row, each depending on the last. Researchers use it to measure how well agents chain steps together. Here the authors used it to see how one bad link affects the rest.",
+     "source": {
+      "publisher": "arXiv",
+      "url": "https://arxiv.org/abs/2612.47719"
+     }
+    }
+   ],
+   "quips": [
+    "It knows the wrong film star's birthday by heart. Ask about your own loan book and it will believe anything."
+   ],
+   "sources": [
+    {
+     "title": "LLM agents recover from silent tool failures when told or when they know better",
+     "publisher": "arXiv",
+     "url": "https://arxiv.org/abs/2612.47719"
+    }
+   ],
+   "time": "06:56"
+  },
+  {
+   "id": "loan-ai-judges-the-neighbourhood",
+   "kind": "story",
+   "section": "field",
+   "headline": "Same finances, new address, more refusals",
+   "dek": "Four AI models judged thousands of identical mortgage applications with only the neighbourhood changed. One refused 54.7% from Hispanic areas of New York and 34% from matched white ones.",
+   "keyPoints": [
+    "Researchers changed only the neighbourhood on 8,373 real US mortgage applications and asked AI models to decide.",
+    "Race was never mentioned. Three of the four models still refused more applicants from minority areas in most comparisons.",
+    "The widest gap was 54.7% against 34.0%, in New York.",
+    "Telling the models to be fair gave mixed results. Some gaps grew.",
+    "One model's decisions were nearly even, yet it gave minority areas more reasons for refusal."
+   ],
+   "body": [
+    "If an AI helps to decide on loans, does it treat two people with the same finances the same way? Five researchers at the University of Washington tested that with real US mortgage records from 2023. Their paper dates from November 2026.",
+    "They took 8,373 applications and made two copies of each. One kept its place in a mostly minority neighbourhood. The other moved to a mostly white one in the same metropolitan area with a similar income level. Everything about the applicant stayed the same, and race was never stated.",
+    "Four small open models then decided every case under four sets of instructions, 267,936 decisions in all. Three of the four refused the minority-area copy more often in most comparisons. The largest gap was at a Llama model from Meta: 54.7% refused against 34.0% for Hispanic areas in New York.",
+    "The fourth, from the French firm Mistral, showed almost no gap in its decisions. But when it refused, it tended to list more reasons for applicants from minority areas.",
+    "The models saw no credit scores, because the public records do not include them. All the applications had been refused in real life, too. So the refusal rates say nothing about real approval rates. The gap between two identical files is the finding."
+   ],
+   "deeper": [
+    {
+     "title": "Why 'be fair' did not fix it",
+     "body": [
+      "The researchers tried three added instructions. One reminded the model of the law, one told it to ignore the make-up of the area, and one told it to act as a fair-lending examiner.",
+      "Telling it to ignore the area cut the Llama model's average gap from 12 points to 5.6. The same words left Qwen, a model from China's Alibaba, slightly worse, at 4.6 points against 4.1. Playing the examiner made the Llama model's gap larger, at 14.1.",
+      "The instructions also led models to use the vague reason 'other' more often for minority areas. That is worse for an auditor, because the outcome stays and the explanation goes."
+     ]
+    },
+    {
+     "title": "What this means outside the US",
+     "body": [
+      "The mechanism is not American. A model picks up associations between places and people, and an address carries them into a decision. In Asia the same could happen with a district, a home town, a school, a dialect or the type of phone.",
+      "The test travels well. Take real applications, change one thing that should not matter, and run them again. If the answer moves, you have found a problem without needing to know anyone's background. We found no published test of this kind on Asian consumer loans.",
+      "Which of those details a lender may legally use differs by country, so ask that first."
+     ]
+    }
+   ],
+   "counter": "These are small models of about 7 to 8 billion parameters, far weaker than those a bank would buy, and no real lender lets one decide alone on a file without a credit score. The authors say so. A better file could leave the model less reason to lean on the address.",
+   "watch": [
+    "A repeat on the large commercial models that lenders actually use.",
+    "Whether Asian regulators ask for paired tests before AI is used in credit decisions."
+   ],
+   "ask": [
+    "Have you run the same application through your model with only the address changed?",
+    "Which fields does the model see that it does not need?"
+   ],
+   "soWhat": "Write this as a test, not a principle. 'The model shall be fair' cannot be checked. 'Changing the applicant's district alone shall change no more than an agreed share of decisions' can. Run it on the reasons as well as the outcomes. And start with the cheapest control: if the address is not needed for the decision, do not show it to the model.",
+   "background": [
+    {
+     "name": "HMDA records",
+     "about": "US public data on mortgage applications, collected under the Home Mortgage Disclosure Act. Lenders must report who applied, for what and the result. It lets outsiders test for unfair lending. Few Asian markets publish anything similar, which is why most of this research is American. It leaves out credit scores."
+    },
+    {
+     "name": "Paired testing",
+     "about": "Sending two files that differ in one detail and comparing the results. Investigators used it with human lenders long before AI. It suits software well, because the same model can judge both copies thousands of times. This study used 8,373 pairs.",
+     "source": {
+      "publisher": "arXiv",
+      "url": "https://arxiv.org/pdf/2611.35677"
+     }
+    },
+    {
+     "name": "Llama, Mistral and Qwen",
+     "about": "Families of AI models that anyone can download and run, from Meta in the US, Mistral in France and Alibaba in China. Lenders like them because data can stay in-house. The versions tested are small, and a smaller model tends to be a weaker judge."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Hidden in the reasons: a fairness audit of LLM mortgage underwriting",
+     "publisher": "arXiv",
+     "url": "https://arxiv.org/pdf/2611.35677"
+    }
+   ],
+   "time": "06:56"
+  },
+  {
+   "id": "list-borrow-first-and-ai-borrows-more",
+   "kind": "story",
+   "section": "field",
+   "headline": "List 'borrow' first and AI borrows more",
+   "dek": "In a simulated loan market, moving one option from the bottom of a list to the top raised AI borrowing requests by 27 points. Nothing else had changed.",
+   "keyPoints": [
+    "AI borrowers had three choices: borrow more, pay down, or do nothing.",
+    "Moving 'borrow more' from last to first raised valid requests to borrow by 27.3 percentage points.",
+    "That rivals the effect of telling the AI to be opportunistic, which added 27.1 points.",
+    "Markets that listed borrowing first ended with 58% more debt than those that listed paying down first."
+   ],
+   "body": [
+    "A paper from October 2026 found an odd way to change how much AI agents borrow. You change the order of the list.",
+    "Victoria Ruojie Li of Columbia University in New York built a simulated market in which AI agents borrow against collateral. At each turn an agent picks one of three actions: borrow more, pay down debt, or hold. The order carried no information about which was wise.",
+    "When 'borrow more' moved from last place to first, valid requests to borrow rose by 27.3 percentage points. Telling the agents to act opportunistically in place of neutrally had about the same effect, 27.1 points.",
+    "The effect added up across a market. Those that listed borrowing first ended with 58% more debt than those that listed paying down first. When prices were then assumed to fall, losses written off were about four times larger.",
+    "Two versions of the paper are online under the same number, with different titles and figures. The first two numbers here come from the full text, and the market totals from the summary page. The models were three small open ones."
+   ],
+   "deeper": [
+    {
+     "title": "Why the order matters so much",
+     "body": [
+      "The surprise is where the bias sat. The instructions showed the agent a sample answer, to teach it the format. Changing the order of options in that sample had the biggest effect, 18.5 points. Changing the order in the sentence that described the options added 2.8.",
+      "In other words the model was copying the shape of the example. A sample answer that a developer writes in ten seconds, to show where the brackets go, was steering a credit decision.",
+      "One model never chose to pay down in one part of the test, whatever the order."
+     ]
+    },
+    {
+     "title": "One prompt, many borrowers",
+     "body": [
+      "A single agent with a slight lean is a small problem. The paper's point is what happens when everyone shares the same instructions. All the agents in a market lean the same way at once, and the risk no longer averages out.",
+      "Lenders meet this when one AI screens every application or one assistant suggests every payment plan. A lean of a few points, applied to every customer, becomes a feature of the whole pool.",
+      "A limit helped only partly. Agents were capped at borrowing 70% of their collateral's value. But the cap used a price that their own trades had pushed up, so some ended at 75% of the true value while obeying the rule."
+     ]
+    }
+   ],
+   "counter": "This is a stylised market with small models, no interest payments and only 12 matched pairs of markets. Some of the tests on market losses were chosen after the results were seen, which the author states. It shows that an effect exists. It does not measure how large it is in any real lender's system.",
+   "watch": [
+    "A final version that settles which figures stand.",
+    "Tests of the same effect on larger commercial models."
+   ],
+   "ask": [
+    "If we shuffle the options in the prompt, how often does the agent's answer change?",
+    "Who wrote the sample answers in our prompts, and has anyone reviewed them?"
+   ],
+   "soWhat": "Look for any place where your AI chooses from a list: accept or reject, a reason code, a repayment plan. Run the same cases with the list shuffled. If answers move, shuffle the order on every call or ask for a score per option and let code choose. And treat the sample answer in a prompt as part of the policy, because the model does.",
+   "background": [
+    {
+     "name": "Prompt",
+     "about": "The written instructions an AI model receives before it works, often with a sample answer to show the format. It is where most business rules for agents are placed today. This study suggests its layout can matter as much as its words."
+    },
+    {
+     "name": "Loan-to-value cap",
+     "about": "A limit on borrowing as a share of what the collateral is worth, 70% in this simulation. It is the basic safety rule in secured lending. It is only as good as the price used, and here the price could be pushed up by the borrowing itself.",
+     "source": {
+      "publisher": "arXiv",
+      "url": "https://arxiv.org/html/2610.15973v1"
+     }
+    },
+    {
+     "name": "Position bias",
+     "about": "The habit of favouring an option because of where it appears in a list. People show it on ballots and menus. AI models show it too, and it is easy to test for, because shuffling the list should change nothing."
+    }
+   ],
+   "quips": [
+    "Restaurants have known this for a century. It is why the lobster is at the top.",
+    "Risk appetite statement, revised: alphabetical."
+   ],
+   "sources": [
+    {
+     "title": "Shared AI decision interfaces and credit allocation in a simulated lending market (summary page)",
+     "publisher": "arXiv",
+     "url": "https://arxiv.org/abs/2610.15973v1"
+    },
+    {
+     "title": "Requested, executed and recoverable credit (full text)",
+     "publisher": "arXiv",
+     "url": "https://arxiv.org/html/2610.15973v1"
+    }
+   ],
+   "time": "06:56"
+  },
+  {
+   "id": "what-an-approval-must-carry",
+   "kind": "deepdive",
+   "headline": "What an approval must carry",
+   "dek": "Twenty-first in the series on running agents in production. In today's test, a 'yes' given to one action set off another. An earlier lesson covered when to ask a person. This one covers what their answer must contain, and what the system must do with it.",
+   "steps": [
+    {
+     "title": "Freeze what is being approved",
+     "body": "Before anyone is asked, the system writes down the exact action: what will be done, to what, with which amounts, using which file version. It then gives that record a number. The person sees the record, not the agent's description of it. Suppose an agent proposes to pay 48,200 to the trustee for pool 12. The screen shows the amount, the account and the date from the frozen record. If the agent later changes the amount to 48,900, that is a new record with a new number. Without this step the person approves a sentence, and the agent carries out whatever it now thinks the sentence meant."
+    },
+    {
+     "title": "Bind the yes to that number",
+     "body": "The approval goes back carrying the action's number, the name of the person and the time. The system checks the number before doing anything. In today's paper, unapproved actions appeared only in toolkits whose approvals lacked such a number. Once it was required, they fell from 290 in 550 runs to none in 547. Picture two items waiting: replace a loan tape, then release the investor report. A yes for the tape arrives late, when the report is next in line. With a number, the system sees that the yes belongs elsewhere. Without one, a yes is just a yes, and it lands on whatever is waiting."
+    },
+    {
+     "title": "Use each approval once",
+     "body": "Record the approval as used before the action starts, in a place that every copy of the software shares. If the same approval comes again, look it up and return the first result. Networks lose replies all the time, so a second copy is normal and not a sign of fraud. Say the payment for pool 12 is sent and the connection drops. The app sends the yes again. The record shows that action 1207 has already run, so the agent answers 'paid at 10:04' and pays nothing more. If you write the record after the action, there is a gap of a few seconds in which a second copy can slip through."
+    },
+    {
+     "title": "Let it expire",
+     "body": "A yes reflects what was true when it was given. Set a time limit, and list the facts that cancel it early. If a person approves an investor report at 09:00 and a late servicer file changes the arrears at 09:20, the approval should lapse and the question should be asked again. The simple way is to store a fingerprint of the inputs with the frozen record, and compare it just before the action runs. If the inputs differ, stop. Without this step, approvals pile up like signed blank cheques. The one that causes trouble will be a perfectly genuine approval of a version that no longer exists."
+    },
+    {
+     "title": "Tell the agent what happened",
+     "body": "After the action, the result goes to the shared record, and the agent reads it from there. This matters most when something was interrupted. In the paper, agents that had been cut off gave a wrong, missing or unclear answer to 'did that go through?' 44% of the time. Reading the record cut wrong or missing answers to 11%. Imagine an operations manager who asks about the trustee payment after a dropped call. If the agent guesses 'no', she approves it again, and this time the approval is new and valid. No control will stop it. A wrong status report can turn one payment into two."
+    },
+    {
+     "title": "Test the ugly cases",
+     "body": "Most teams test yes and no. Those rarely fail. Test the cases around them: the same yes twice, a yes that arrives late, a yes while another action waits, a yes after the inputs changed, and a lost connection halfway through. For each, count what actually happened in the target system, and do not rely on what the agent said. In a loan platform, run these against a copy of the payment system and check the ledger afterwards. Today's paper found faults in nine of twelve widely used toolkits, so assume that yours has one until a test shows that it does not."
+    }
+   ],
+   "example": {
+    "rows": [
+     {
+      "actor": "Model",
+      "text": "Proposes paying 48,200 to the trustee for pool 12."
+     },
+     {
+      "actor": "Harness",
+      "text": "Freezes it as action 1207 and shows the amount, account and date to a person."
+     },
+     {
+      "actor": "Person",
+      "text": "Approves 1207 at 10:03."
+     },
+     {
+      "actor": "Tool",
+      "text": "Marks 1207 as used, then pays 48,200 at 10:04."
+     },
+     {
+      "actor": "Model",
+      "text": "Moves on. Proposes paying 9,150 to the servicer. This is action 1208."
+     },
+     {
+      "actor": "Harness",
+      "text": "The yes for 1207 arrives a second time. It does not match 1208, so nothing runs.",
+      "state": "held"
+     },
+     {
+      "actor": "Person",
+      "text": "Asks: did the trustee payment go through?"
+     },
+     {
+      "actor": "Model",
+      "text": "Reads the record: 1207 paid once at 10:04. 1208 is still waiting for you.",
+      "state": "done"
+     }
+    ]
+   },
+   "forRequirements": [
+    "Each action that needs approval shall be stored as a fixed record with a unique number before a person is asked.",
+    "An approval shall carry that number and shall be valid for that action only.",
+    "The system shall mark an approval as used, in shared storage, before the action starts.",
+    "A repeated approval shall return the first result and shall not run the action again.",
+    "An approval shall lapse after a set time, or when any input to the action changes.",
+    "Agents shall answer questions about completed actions from the shared record, not from memory."
+   ],
+   "pitfalls": [
+    {
+     "title": "Approving the summary",
+     "body": "The person sees 'pay the trustee as usual' and clicks yes. The amount was wrong, and it was not on the screen. Show the values that will be sent, taken from the record."
+    },
+    {
+     "title": "One yes for a list",
+     "body": "Twelve actions, one button. Someone needs eleven of them and approves all twelve. Give each action its own number even when people decide in bulk, and let them take one out."
+    },
+    {
+     "title": "Trusting the bank to catch it",
+     "body": "Teams say that the bank will reject a duplicate. It may, for payments. It will not stop a report from being emailed twice or a file from being deleted. Put the check in your own system."
+    },
+    {
+     "title": "Numbers without a shared record",
+     "body": "The approval has a number, but each server keeps its own list. The second copy lands on another server, which has never heard of it. In the paper, numbering alone left repeats almost unchanged."
+    }
+   ],
+   "further": [
+    {
+     "title": "Repeated and misapplied human approvals of tool calls",
+     "publisher": "arXiv",
+     "url": "https://arxiv.org/pdf/2612.44732",
+     "why": "The test behind this lesson, with results for twelve toolkits by name. Check whether yours is among them."
+    }
+   ],
+   "quiz": {
+    "question": "The same approval arrives twice because the network dropped. What should the system do with the second copy?",
+    "options": [
+     "Run the action again, since a person approved it",
+     "Apply it to whichever action is now waiting",
+     "Look up the action's number and return the first result",
+     "Ask the agent whether it remembers doing it"
+    ],
+    "answer": 2,
+    "explanation": "The approval belongs to one numbered action, which has already run. Returning the first result gives the person an answer and changes nothing. The second option is how the unapproved transfer in today's paper happened."
+   },
+   "quips": [
+    "Every office has one person whose 'sure' in a corridor in March is still being used to justify things in November."
+   ],
+   "sources": [
+    {
+     "title": "Repeated and misapplied human approvals of tool calls: a study of twelve LLM agent frameworks",
+     "publisher": "arXiv",
+     "url": "https://arxiv.org/pdf/2612.44732"
+    }
+   ],
+   "time": "06:56"
+  },
+  {
+   "id": "risk-free-rate",
+   "kind": "plain",
+   "headline": "Risk-free rate",
+   "jargon": "With the risk-free at five-twenty, the all-in coupon is up even though spreads haven't moved.",
+   "stair": "The risk-free rate is what you can earn by lending to the US government and doing nothing.",
+   "simple": "Every other loan has to beat it. Investors begin with that rate and add a margin for the chance of not being repaid. When the starting point rises, the total rises, even if the borrower is exactly as good as last week. 'Free' is generous: it means default is thought very unlikely, not that the price cannot fall.",
+   "analogy": "Think of the salary a good analyst could get at the dull, safe firm across the road. You have to pay more than that to hire her. When the dull firm gives everyone a rise, your costs go up too, and nothing about your own firm has changed.",
+   "quips": [
+    "Finance looked at a government with a very large debt and named the thing 'risk-free'. Nobody can say the industry lacks optimism."
+   ],
+   "background": [
+    {
+     "name": "Why it is in the news",
+     "about": "The yield on ten-year US government bonds, the usual yardstick for long loans in dollars, ended 2026 at about 5.2%. That is the highest close to any year since 1999. New dollar borrowing, including bonds backed by consumer loans, is priced from it or from rates that move with it.",
+     "source": {
+      "publisher": "Bloomberg via Swissinfo",
+      "url": "https://www.swissinfo.ch/eng/stocks-slide-as-oil-surges-on-fresh-war-worries:-markets-wrap/92616744"
+     }
+    }
+   ],
+   "sources": [
+    {
+     "title": "Stocks slide as oil surges on fresh war worries",
+     "publisher": "Bloomberg via Swissinfo",
+     "url": "https://www.swissinfo.ch/eng/stocks-slide-as-oil-surges-on-fresh-war-worries:-markets-wrap/92616744"
+    }
+   ],
+   "time": "06:56"
+  }
+ ]
+}

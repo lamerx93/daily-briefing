@@ -1,6 +1,44 @@
 {
   "days": [
     {
+      "date": "2027-01-01",
+      "poster": [
+        "Oil jumps,",
+        "rates follow"
+      ],
+      "headline": "Oil jumps 7%; US bond yield ends 2026 at 5.2%",
+      "ids": [
+        "oil-90-us-yield-ends-2026-at-5-2",
+        "india-bank-loans-to-non-banks-up-34",
+        "korea-banks-fund-under-10pc-of-lenders",
+        "india-rupee-falls-ninth-year",
+        "new-york-ai-law-takes-effect",
+        "tie-each-approval-to-one-action",
+        "test-recovery-on-made-up-names",
+        "loan-ai-judges-the-neighbourhood",
+        "list-borrow-first-and-ai-borrows-more",
+        "what-an-approval-must-carry",
+        "risk-free-rate"
+      ],
+      "kinds": [
+        "world",
+        "market",
+        "market",
+        "market",
+        "agents",
+        "techniques",
+        "techniques",
+        "field",
+        "field",
+        "deepdive",
+        "plain"
+      ],
+      "flair": [
+        "oil-90-us-yield-ends-2026-at-5-2",
+        "tie-each-approval-to-one-action"
+      ]
+    },
+    {
       "date": "2026-12-31",
       "poster": [
         "Small loans,",
