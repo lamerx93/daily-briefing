@@ -18,7 +18,9 @@
         "plain-rules-beat-ai-agents-at-an-audit",
         "india-lenders-ai-agents-survey",
         "handing-over-between-sessions",
-        "distillation"
+        "distillation",
+        "india-smbc-takes-control-of-yes-bank",
+        "opus-5-6-keeps-prompts-for-30-days"
       ],
       "kinds": [
         "market",
@@ -31,7 +33,9 @@
         "field",
         "field",
         "deepdive",
-        "plain"
+        "plain",
+        "market",
+        "agents"
       ],
       "flair": [
         "india-small-loans-same-borrowers",

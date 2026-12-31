@@ -1232,6 +1232,368 @@
     }
    ],
    "time": "07:10"
+  },
+  {
+   "id": "india-smbc-takes-control-of-yes-bank",
+   "time": "09:51",
+   "kind": "story",
+   "section": "market",
+   "headline": "India: Japan's SMBC to take over Yes Bank",
+   "dek": "A Japanese bank will put up to $5.7bn into an Indian lender rescued in 2020. Its votes may still be capped at 26%, even if it owns 62% of the shares.",
+   "keyPoints": [
+    "Japan's SMBC agreed on 30 December to lift its stake in India's Yes Bank from 24.9% to at least 62%.",
+    "It will buy up to Rs 53,180 crore of new shares, about $5.7bn, at Rs 22.10 each.",
+    "The money goes into the bank, not to sellers. Yes Bank's net worth would more than double, to about Rs 1.2 lakh crore.",
+    "SMBC also owns SMFG India Credit, a consumer lender with Rs 65,446 crore of loans. The announcement does not say what happens to it.",
+    "Shareholders vote on 23 January. Indian and Japanese regulators must also approve, and SMBC expects to finish during 2027."
+   ],
+   "body": [
+    "Sumitomo Mitsui Banking Corporation (SMBC), one of Japan's largest banks, agreed on Wednesday 30 December to take control of Yes Bank, a private-sector Indian bank. Its stake would rise from 24.9% to at least 62%, and to no more than 74%.",
+    "There are three parts, all priced at Rs 22.10 a share. SMBC will buy up to Rs 53,180 crore of new shares, about $5.7bn. It will fold four of its Indian branches into Yes Bank in return for shares worth about Rs 16,750 crore. And it will offer to buy up to 26% of the enlarged bank from public shareholders.",
+    "The parts are linked. The more shares the public sells, the less new money SMBC puts in. The floor for new money is Rs 16,000 crore, the Daily Pioneer newspaper reports from the filing.",
+    "Yes Bank would become a subsidiary of SMBC and stay listed in India. SMBC could name most of the board. Yet Kotak Neo, an Indian broker, says its votes would be capped at 26%, a limit for private banks in India.",
+    "The deal is not done. Yes Bank's shareholders vote on 23 January. The Reserve Bank of India (RBI), the central bank, the Indian government, the competition and markets regulators and Japan's financial regulator must all agree. SMBC expects to finish during 2027.",
+    "The price is about 4% above the Rs 21.21 at which the shares closed before the announcement. They rose on Wednesday, but reports of the closing price differ, from Rs 21.55 to Rs 22.02."
+   ],
+   "deeper": [
+    {
+     "title": "The consumer lender nobody mentioned",
+     "body": [
+      "SMBC's group already owns all of SMFG India Credit, a non-bank lender once called Fullerton India. It had Rs 65,446 crore of loans on 30 September, says ICRA, an Indian credit rating agency. About 52% of the book was unsecured in March, including personal loans and rural group loans.",
+      "SMBC's announcement lists the company as background and stops there. We found no statement on whether it will be merged, sold or left alone.",
+      "The question matters because the two fund themselves differently. A bank has deposits. SMFG India Credit relies on bank loans for 48% of its funding and bonds for 22%. Selling and securitising loans supplies 7%.",
+      "Its unsecured loans also cost more to carry. Net write-offs were Rs 2,153 crore in the year to March, or 3.4% of closing loans. Bad loans stood at 2.4%, against 1.9% a year earlier."
+     ]
+    },
+    {
+     "title": "The bill left over from 2020",
+     "body": [
+      "Yes Bank nearly failed in 2020 and was rescued. As part of that, it wiped out Rs 8,415 crore of AT1 bonds. These are bonds designed to take losses when a bank is in trouble.",
+      "On 15 October this year India's Supreme Court upheld a ruling that set the write-down aside. Yes Bank has not booked the cost. If it did, its reported September-quarter profit of Rs 1,080 crore would become a loss of Rs 5,217 crore, and net worth would fall from Rs 53,268 crore to Rs 46,970 crore.",
+      "Set against that, Rs 53,180 crore of new capital is large. Even the Rs 16,000 crore minimum is more than twice the hit to net worth. PRESS Insider, a news site, says the bank has asked the court to review its decision. We have not confirmed that."
+     ]
+    },
+    {
+     "title": "What each side wants",
+     "body": [
+      "SMBC wants a full Indian bank of its own and Yes Bank wants a wealthy parent. Regulators have still to say what they want in return.",
+      "**SMBC** states that it wants to join Yes Bank's local customers to its own global network and money, and to serve trade between India and Japan. Reuters reads it as part of a wider move by Japanese lenders to grow outside their home market. In October 2025 an SMBC executive said it was not actively looking to go above 24.99%. We found no explanation of the change.",
+      "**Yes Bank** says it gains a long-term owner and a stronger capital base. The unpaid bond ruling is an obvious pressure, but the bank has not given it as a reason.",
+      "**India's regulators** have not commented in the reports we read. The RBI let SMBC go up to 24.99% in 2025 on the footing that it would not be a controlling owner, so it needs to decide afresh.",
+      "**Other shareholders** would be diluted. Those besides SMBC would own about 37% before any sales to it, by the estimate of Univest, an Indian investment site."
+     ]
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2020",
+     "event": "Yes Bank is rescued, and its AT1 bonds are written off."
+    },
+    {
+     "date": "Nov 2021",
+     "event": "SMBC's parent buys 74.9% of the consumer lender now called SMFG India Credit. It buys the rest in 2024."
+    },
+    {
+     "date": "Sep 2025",
+     "event": "SMBC completes its first purchase of Yes Bank shares, from Indian banks."
+    },
+    {
+     "date": "Oct 2025",
+     "event": "An SMBC executive says it is not actively looking to go above 24.99%."
+    },
+    {
+     "date": "15 Oct 2026",
+     "event": "The Supreme Court upholds the ruling against the bond write-down."
+    },
+    {
+     "date": "30 Dec 2026",
+     "event": "SMBC and Yes Bank sign the takeover agreement."
+    },
+    {
+     "date": "23 Jan 2027",
+     "event": "Yes Bank shareholders vote."
+    }
+   ],
+   "counter": "Control here is less than it sounds: 62% of the shares may bring only 26% of the votes. The headline sum is a ceiling, and SMBC can withdraw if approvals fail. Citi, a US bank, rated the shares a sell on 17 December with a target of Rs 16.50, says Univest. That was before the deal, and we found no broker note since.",
+   "watch": [
+    "By 6 January: the detailed statement of the offer to public shareholders.",
+    "23 January: the shareholder vote, which needs two-thirds approval by value.",
+    "Any word from SMBC on whether SMFG India Credit joins Yes Bank.",
+    "The RBI's decision on letting a foreign bank control a large Indian one again."
+   ],
+   "ask": [
+    "Which Indian lenders we follow now have, or are looking for, a foreign bank as parent?",
+    "If a lender gains a bank's deposits, will it still need to sell or securitise its loans?"
+   ],
+   "soWhat": "Big foreign banks are now buying Indian lenders outright, not just funding them. Emirates NBD closed a $2.75bn deal for 60% of RBL Bank this year. When you size up an Indian lender, ask who its parent may be in two years. Cheaper parent money can shrink the supply of loans for sale, though nothing in this deal says so yet.",
+   "quips": [
+    "October 2025: not actively looking to own more. December 2026: 62%, please. Most of us know this relationship.",
+    "Own 62%, vote 26%. Finally, a shareholder who knows how the rest of us feel in steering committees."
+   ],
+   "sources": [
+    {
+     "title": "Consolidation of YES BANK Limited through additional share acquisition and merger with SMBC's India operations",
+     "publisher": "Sumitomo Mitsui Banking Corporation",
+     "url": "https://www.smbc.co.jp/news_e/pdf/e20261230_01.pdf"
+    },
+    {
+     "title": "SMBC to invest US$5.7 billion in Yes Bank and take a controlling stake",
+     "publisher": "The Standard (Reuters)",
+     "url": "https://www.thestandard.com.hk/finance/article/352697/Japans-SMBC-to-invest-US57-billion-in-Indias-Yes-Bank-take-controlling-stake"
+    },
+    {
+     "title": "SMBC to raise YES Bank stake to 62%",
+     "publisher": "Daily Pioneer",
+     "url": "https://dailypioneer.com/business/smbc-to-raise-yes-bank-stake-to-62-with-up-to-rs-53180-crore-investment"
+    },
+    {
+     "title": "Yes Bank shares rise as board approves SMBC investment",
+     "publisher": "Kotak Neo",
+     "url": "https://www.kotakneo.com/news/stocks/yes-bank-share-price-rises-1-6-percent-as-board-approves-53180-crore-smbc-investment-open-offer-at-22-10/"
+    },
+    {
+     "title": "Rationale for SMFG India Credit ratings, 27 November 2026",
+     "publisher": "ICRA",
+     "url": "https://www.icra.in/Rating/GetRationalReportFilePdf?id=147225"
+    },
+    {
+     "title": "Yes Bank faces SMBC open offer for 26% stake",
+     "publisher": "Blacklitt",
+     "url": "https://blacklitt.com/insights/yes-bank-faces-smbc-open-offer-for-26-stake-at-22-10-a-share"
+    },
+    {
+     "title": "SMBC's YES Bank stake targets 62%, may fall to 61%",
+     "publisher": "Multibagg",
+     "url": "https://www.multibagg.ai/market-pulse/articles/smbc-yes-bank-stake-limits-announcement"
+    },
+    {
+     "title": "SMBC and Yes Bank control deal",
+     "publisher": "PRESS Insider",
+     "url": "https://pressinsider.com/business/smbc-yes-bank-control-stake-deal/"
+    },
+    {
+     "title": "Yes Bank SMBC deal: equity, open offer and approvals",
+     "publisher": "Univest",
+     "url": "https://univest.in/blogs/yes-bank-smbc-deal-board-nod-rs-53180-crore-equity-open-offer-62-percent-stake-approvals-30-december-2026"
+    },
+    {
+     "title": "Yes Bank second-quarter results and the AT1 bond ruling",
+     "publisher": "Kotak Neo",
+     "url": "https://www.kotakneo.com/news/stocks/yes-bank-share-price-and-q2-fy-27-results/"
+    },
+    {
+     "title": "SMBC rules out plans to raise stake in Yes Bank, October 2025",
+     "publisher": "Business Standard (Reuters)",
+     "url": "https://www.business-standard.com/companies/news/smbc-rules-out-plans-to-raise-stake-in-yes-bank-beyond-current-level-125101700423_1.html"
+    },
+    {
+     "title": "Emirates NBD completes RBL Bank deal",
+     "publisher": "Gulf News",
+     "url": "https://gulfnews.com/business/banking/emirates-nbd-completes-275-billion-rbl-bank-deal-takes-60-stake-1.500578382"
+    }
+   ],
+   "background": [
+    {
+     "name": "SMBC",
+     "about": "Sumitomo Mitsui Banking Corporation, the main bank of Sumitomo Mitsui Financial Group in Japan. The group earned 1.58 trillion yen in the year to March 2026. It matters here because it already owns an Indian consumer lender and has the balance sheet to fund many more loans.",
+     "source": {
+      "publisher": "SMBC",
+      "url": "https://www.smbc.co.jp/news_e/pdf/e20261230_01.pdf"
+     }
+    },
+    {
+     "name": "Yes Bank",
+     "about": "India's sixth-largest private-sector bank, and fifth after this deal. Bad loans were 1.2% of its book in September. It is best known for its 2020 rescue, which makes its sale to a foreign bank a test of how far India will open the sector.",
+     "source": {
+      "publisher": "Kotak Neo",
+      "url": "https://www.kotakneo.com/news/stocks/yes-bank-share-price-and-q2-fy-27-results/"
+     }
+    },
+    {
+     "name": "SMFG India Credit",
+     "about": "A non-bank lender to households and small firms, owned by SMBC's parent. It held Rs 65,446 crore of loans in September 2026 and has ICRA's top rating, helped by that parent. It sells and securitises some of its loans, which puts it in the reader's market.",
+     "source": {
+      "publisher": "ICRA",
+      "url": "https://www.icra.in/Rating/GetRationalReportFilePdf?id=147225"
+     }
+    },
+    {
+     "name": "Reserve Bank of India (RBI)",
+     "about": "India's central bank, which licenses and supervises banks and non-bank lenders. Nobody can take control of an Indian bank without its approval, so its decision matters more to this deal than the shareholder vote does."
+    },
+    {
+     "name": "AT1 bonds",
+     "about": "Additional Tier 1 bonds, a kind of bank debt that counts as capital because it can be cancelled in a crisis. Holders are paid extra for that risk. The dispute over Yes Bank's Rs 8,415 crore is a reminder that loss terms can be tested in court years later.",
+     "source": {
+      "publisher": "Kotak Neo",
+      "url": "https://www.kotakneo.com/news/stocks/yes-bank-share-price-and-q2-fy-27-results/"
+     }
+    },
+    {
+     "name": "Emirates NBD and RBL Bank",
+     "about": "Emirates NBD is a large Dubai bank. RBL is a smaller private Indian bank. Its $2.75bn purchase of 60%, completed in 2026, is the closest comparison to the Yes Bank deal and showed that India would let a foreign bank take a majority.",
+     "source": {
+      "publisher": "Gulf News",
+      "url": "https://gulfnews.com/business/banking/emirates-nbd-completes-275-billion-rbl-bank-deal-takes-60-stake-1.500578382"
+     }
+    }
+   ]
+  },
+  {
+   "id": "opus-5-6-keeps-prompts-for-30-days",
+   "time": "09:51",
+   "kind": "story",
+   "section": "agents",
+   "headline": "Opus 5.6 stores prompts, even on no-store deals",
+   "dek": "A company with a 'zero data retention' agreement does not get it automatically on Anthropic's newest Opus model. Prompts and answers are kept for 30 days unless Anthropic agrees otherwise.",
+   "keyPoints": [
+    "Claude Opus 5.6 needs prompts and answers to be stored for 30 days. Existing zero-retention agreements do not carry over automatically.",
+    "Without storage or a confirmed exception, requests to the model return an error.",
+    "The rule also reaches Claude bought through Amazon, Google and Microsoft clouds, each with its own settings.",
+    "Anthropic says stored data is not used for training without permission, and that staff cannot read it by default.",
+    "Opus 5.5 can still be used with nothing stored. Sonnet 5.6 is not on Anthropic's list of affected models."
+   ],
+   "body": [
+    "Anthropic, the US company behind the Claude models, is facing complaints from business customers over how its newest Opus model handles their data. The rule came with Claude Opus 5.6 on 21 December. Reports of the pushback spread on Wednesday 30 December.",
+    "The issue is zero data retention, a contract term under which an AI supplier stores nothing you send or receive. Banks and other regulated firms often insist on it. For Opus 5.6, Anthropic instead requires 30 days of storage by default.",
+    "Its help pages, which we read, call Opus 5.6 a 'covered model'. A firm with zero retention must either switch storage on or have an exception confirmed. Until then, requests fail with an error.",
+    "Exceptions exist. An eligible firm can keep zero retention for its own internal use, and for products whose users cannot type instructions to Claude. Anthropic does not promise approval.",
+    "Many customers will notice nothing. Firms on Anthropic's standard terms, and people using the Claude app, already had their data stored.",
+    "We mentioned this rule on 22 December but could not confirm it then. Anthropic's own pages now do. A note on interest: this briefing is written with an Anthropic model. We could not open the original report of the complaints, and found no customer named in the coverage we read."
+   ],
+   "deeper": [
+    {
+     "title": "What is stored, and who can see it",
+     "body": [
+      "Prompts and answers are deleted after 30 days, says Anthropic. The exceptions are data flagged by its safety systems and data the law requires it to keep. Its Claude Code page says flagged sessions may be held for up to two years.",
+      "By default no employee can read stored conversations. A small group of approved reviewers can open flagged ones, and each access is logged. Retained data is not used for training without the customer's express permission.",
+      "These are the company's own statements. We found no independent audit of them in the pages we read."
+     ]
+    },
+    {
+     "title": "It depends where you buy it",
+     "body": [
+      "The same model behaves differently by supplier, so a contract with one says little about another.",
+      "**Amazon Bedrock**, Amazon's service for renting AI models, keeps the data inside Amazon's cloud, for up to 30 days. **Google Cloud** needs data sharing switched on, region by region. Anthropic says the data stays in Google's cloud. **Microsoft Foundry** sets storage for each subscription, so a zero-retention firm needs a separate one for this model.",
+      "Bought direct, storage can be switched on for one workspace and left off in the others. A workspace is a walled-off area of an account. Two traps: the choice cannot be reversed where the customer holds its own encryption keys, and the default workspace catches requests from anyone who did not pick another."
+     ]
+    },
+    {
+     "title": "What each side wants",
+     "body": [
+      "Anthropic wants to see patterns of misuse. Customers with confidentiality duties want nothing stored outside. Both cannot be fully met by the same setting.",
+      "**Anthropic** states that some attacks only show up across many requests, each harmless alone. It names espionage, data extortion and repeated attempts to break safeguards. It first applied the rule in June to its most powerful models, Mythos and Fable, and has now extended it to an Opus model.",
+      "**Business customers** may be bound by law or contract to keep data from outside parties, a problem Anthropic acknowledges. Crypto Briefing, a news site, says the outcome for regulated firms depends on the exceptions, and that Anthropic has not said how many it will grant.",
+      "**Cloud providers** sit in between. They have put the rule into their own settings, and we found no public comment from them on it."
+     ]
+    }
+   ],
+   "timeline": [
+    {
+     "date": "9 Jun 2026",
+     "event": "Anthropic's storage rule for 'covered models' takes effect, starting with Mythos and Fable."
+    },
+    {
+     "date": "21 Dec 2026",
+     "event": "Opus 5.6 launches as a covered model, the first Opus on the list."
+    },
+    {
+     "date": "22 Dec 2026",
+     "event": "Anthropic softens the wording of its notice about the rule, according to the news site ai.info."
+    },
+    {
+     "date": "30 Dec 2026",
+     "event": "Reports spread that some business customers are objecting."
+    }
+   ],
+   "counter": "Storing for 30 days is not unusual. Google also logs prompts for some of its own top models for up to 30 days, and zero retention there needs setting up too, says Nirmata, a cloud software firm. Anthropic's own case is that a more capable model needs watching for misuse, and that Opus 5.5 remains for firms that must store nothing.",
+   "watch": [
+    "Whether Anthropic publishes clear criteria for exceptions, or narrows the rule.",
+    "Whether future Sonnet models join the list of covered models.",
+    "Whether OpenAI and Google tie storage to their strongest models in the same way."
+   ],
+   "ask": [
+    "Which exact models do our tools call today, and could an upgrade change what is stored?",
+    "Is zero retention confirmed for this model, on this cloud account, in writing?",
+    "If content is flagged, how long is it kept, and who can read it?"
+   ],
+   "soWhat": "Data terms now attach to a model, not just to a supplier. Write that into your requirements: name the approved models, and make any model change trigger a fresh data check. Before borrower data or deal documents go near Opus 5.6, get the retention setting confirmed in writing. If the answer must be 'nothing stored', use a model that still allows it.",
+   "quips": [
+    "Zero data retention: a promise to remember nothing, now available with a 30-day memory.",
+    "Somewhere a compliance team is rereading a contract it was told, in writing, it would never need to reread."
+   ],
+   "sources": [
+    {
+     "title": "Data retention practices for Covered Models",
+     "publisher": "Anthropic",
+     "url": "https://support.claude.com/en/articles/15425996-data-retention-practices-for-covered-models"
+    },
+    {
+     "title": "API and data retention",
+     "publisher": "Anthropic",
+     "url": "https://platform.claude.com/docs/en/manage-claude/api-and-data-retention"
+    },
+    {
+     "title": "Turn on data retention for a workspace in a zero data retention organization",
+     "publisher": "Anthropic",
+     "url": "https://support.claude.com/en/articles/16824617-turn-on-data-retention-for-a-workspace-in-a-zero-data-retention-organization"
+    },
+    {
+     "title": "Anthropic extends 30-day data retention to Claude Opus 5.6",
+     "publisher": "Crypto Briefing",
+     "url": "https://cryptobriefing.com/anthropic-claude-opus-5-6-data-retention/"
+    },
+    {
+     "title": "Is Bedrock, Azure OpenAI or Vertex AI zero data retention by default?",
+     "publisher": "Nirmata",
+     "url": "https://nirmata.com/2026/12/28/is-bedrock-azure-openai-or-vertex-ai-zero-data-retention-by-default/"
+    },
+    {
+     "title": "Zero data retention in Claude Code",
+     "publisher": "Anthropic",
+     "url": "https://code.claude.com/docs/en/zero-data-retention"
+    },
+    {
+     "title": "Opus 5.6 data retention: 30 days, no automatic zero retention",
+     "publisher": "explainx.ai",
+     "url": "https://explainx.ai/blog/claude-opus-5-6-30-day-data-retention-zdr-customers-enterprise-frontier-safeguards-december-2026"
+    },
+    {
+     "title": "Claude Opus 5.6 needs 30-day retention unless a customer qualifies",
+     "publisher": "ai.info",
+     "url": "https://ai.info/news/claude-opus-5-6-data-retention-default"
+    }
+   ],
+   "background": [
+    {
+     "name": "Anthropic",
+     "about": "A US AI company and maker of the Claude models, which many firms use for documents, code and agents. It competes with OpenAI and Google. Its data terms matter to a finance firm because they decide whether loan files and contracts may be sent to it at all."
+    },
+    {
+     "name": "Claude Opus 5.6",
+     "about": "Anthropic's newest Opus model, released on 21 December 2026 for demanding work. It is the default in Claude Code, its programming tool, on most plans. So a team can end up on it through a routine upgrade, without anyone making a decision about data.",
+     "source": {
+      "publisher": "Anthropic",
+      "url": "https://code.claude.com/docs/en/zero-data-retention"
+     }
+    },
+    {
+     "name": "Zero data retention",
+     "about": "A contract term, often shortened to ZDR, under which an AI supplier does not store prompts or answers after replying. Regulated firms use it to keep client data from outside parties. It is not a law or a standard, so its meaning depends on each contract and its exceptions."
+    },
+    {
+     "name": "Mythos and Fable",
+     "about": "Anthropic's most powerful family of models. Fable is the version with extra safeguards. They were the first to carry the 30-day storage rule, in June 2026, which is why they are the precedent for what has now happened to Opus.",
+     "source": {
+      "publisher": "Anthropic",
+      "url": "https://support.claude.com/en/articles/15425996-data-retention-practices-for-covered-models"
+     }
+    },
+    {
+     "name": "Amazon Bedrock",
+     "about": "Amazon's service for using AI models from several makers inside its cloud. Finance firms often choose it because their data already sits there. It has its own storage settings, so terms agreed directly with a model's maker may not apply."
+    }
+   ]
   }
  ]
 }
