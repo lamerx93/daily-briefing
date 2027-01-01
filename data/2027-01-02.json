@@ -1,0 +1,1472 @@
+{
+ "date": "2027-01-02",
+ "line": {
+  "line": "The last oil price, $90.33, was set before the strikes on Iran. Nobody has a real one yet.",
+  "backup": "Brent crude settled at $90.33 on Thursday, and oil does not trade again until Monday morning in Singapore. Axios reports that US and Israeli forces struck Iran early today. Neither government had confirmed it when this was written."
+ },
+ "terms": [
+  {
+   "term": "Finality",
+   "meaning": "The moment when a payment can no longer be reversed. Before it, the money is only promised."
+  },
+  {
+   "term": "Source of truth",
+   "meaning": "The one system whose answer counts when several systems disagree."
+  },
+  {
+   "term": "npm",
+   "meaning": "The public library from which most JavaScript software, including many AI agent tools, is installed."
+  },
+  {
+   "term": "KHQR",
+   "meaning": "Cambodia's single QR code for payments, accepted by every bank in the country."
+  },
+  {
+   "term": "JISDOR",
+   "meaning": "Bank Indonesia's official daily rupiah rate against the dollar, used in many contracts."
+  },
+  {
+   "term": "Return on equity",
+   "meaning": "A year's profit divided by the owners' money in the business. A negative figure means the owners are losing money."
+  },
+  {
+   "term": "False alarm and miss",
+   "meaning": "A false alarm flags something that is fine. A miss lets a real problem through."
+  },
+  {
+   "term": "Decoy system",
+   "meaning": "A fake computer left open on purpose, so that security firms can see who attacks it and how."
+  }
+ ],
+ "articles": [
+  {
+   "id": "us-israel-reported-striking-iran",
+   "section": "world",
+   "lead": true,
+   "headline": "US and Israel reported to be striking Iran",
+   "dek": "Explosions were heard in Tehran and other cities early today. Axios cites US and Israeli officials. No government has confirmed it, and most markets are shut until Monday.",
+   "poster": [
+    "Iran hit",
+    "again"
+   ],
+   "flair": {
+    "kind": "asked",
+    "why": "Investors will ask about oil, the dollar and hedging costs on Monday morning"
+   },
+   "keyPoints": [
+    "Axios, a US news site, says US and Israeli forces struck multiple targets in Iran overnight. It cites officials in both countries.",
+    "Iranian state media reported explosions in Tehran, Mashhad, Isfahan and other cities early on Saturday.",
+    "Neither the US nor Israel had confirmed it in the reports we read, which run to about 07:00 Singapore time.",
+    "Why: talks were stuck, and Trump is said to believe that only force will win concessions. Democrats take over Congress on Sunday.",
+    "Oil last settled at $90.33, before the strikes. There is no market price for them yet."
+   ],
+   "body": [
+    "This is moving fast, and much of it is unconfirmed. Around 06:30 Singapore time today, 2 January, Iranian state media began to report explosions in Tehran and other cities, and said air defences were firing over the capital. One Iranian outlet counted at least 21 blasts in the city.",
+    "Soon after, the New York Post reported that President Donald Trump had ordered a major new round of air strikes, and that members of Congress had been told. Axios then said that US and Israeli forces were hitting multiple targets, citing officials from both countries.",
+    "The Associated Press, a news agency, said that neither government had claimed responsibility. It said the attacks would be the widest since at least July, if confirmed. The day before, an unnamed US official had called a report of earlier strikes in southern Iran fake news.",
+    "One blast was in Mashhad, a large city in the north-east. Axios reports, from two sources, that Israel was trying to kill a senior Iranian leader there. He has not been named, and the outcome is not known. Some people were reported injured. No death toll has been published.",
+    "Iran has promised a devastating response. Shortly after 07:00 the headline of a live report in Haaretz, an Israeli daily, said that sirens had sounded in central Israel. We could not open the page to see why. Britain had pulled its embassy staff out of Tehran hours earlier."
+   ],
+   "deeper": [
+    {
+     "title": "What each side wants",
+     "body": [
+      "The US is said to want concessions that talks did not bring. Iran wants the pressure lifted before it talks. Neither government had explained these strikes when we published.",
+      "**United States, reported:** Trump believes that diplomacy is deadlocked and that only strikes will move Iran, says Israel's Channel 12. It describes a limited operation and not an attempt to topple the government. On Thursday he had said that nothing was imminent.",
+      "**United States, suggested:** several reports note the calendar. Democrats take control of Congress on Sunday and plan to limit his power to resume the war. The Wall Street Journal says his interest grew after the strikes on Cuba.",
+      "**Israel:** officials say they follow Washington's lead. The reported target in Mashhad suggests that it also wants to remove leaders. Israel has not commented.",
+      "**Iran:** it wants sanctions and the US naval blockade lifted first. Its security chief, Mohsen Rezaei, warns of a global economic crisis, which is a threat to oil buyers.",
+      "**Both, suggested:** Gregory Brew of Eurasia Group, a risk adviser, said before the strikes that each side thinks time is on its side."
+     ]
+    },
+    {
+     "title": "How markets moved",
+     "body": [
+      "For the strikes themselves, we do not know yet. Shares, bonds, oil and gold were closed for New Year or the weekend. These are the last prices before them.",
+      "**Oil:** Brent, the world benchmark, settled at $90.33 on Thursday, up 7.1% on reports that strikes were being weighed. Trading resumes on Sunday evening in the US, which is Monday morning in Singapore.",
+      "**Bitcoin:** it trades all weekend. It fell to about $47,500 at 05:40 Singapore time today, from above $51,000 on Thursday. That was after a report that Trump had decided, and before the explosions. We found no reliable price since.",
+      "**Bonds:** the 10-year US yield ended Thursday at about 5.2%.",
+      "**Shares:** the S&P 500 closed at 7,265.61, down 0.9%.",
+      "**Gold:** about $3,578, up about 1.5% on Thursday.",
+      "**Currencies:** the dollar index ended the year at 107.18. Expected US rate rises were already lifting it."
+     ]
+    },
+    {
+     "title": "The price to watch on Monday",
+     "body": [
+      "Some of this is already in the oil price. Brent jumped on Thursday because traders feared exactly this. So Monday's move depends on what is new: whether oil sites were hit, how Iran answers, and whether ships can still pass the Strait of Hormuz.",
+      "The past year shows how wide the range is. Brent peaked above $120 during the fighting of 2026 and still ended the year at $90. Most banks forecast an average of $77 to $88 for 2027. Those forecasts were made before today.",
+      "For Asia the chain is short. Most of the region imports its oil. When oil rises, importers need more dollars, and local currencies tend to weaken."
+     ]
+    }
+   ],
+   "timeline": [
+    {
+     "date": "28 Feb 2026",
+     "event": "The US and Israel attack Iran. Supreme Leader Ali Khamenei is killed."
+    },
+    {
+     "date": "8 Apr 2026",
+     "event": "A ceasefire is agreed. Talks follow, and attacks on ships go on."
+    },
+    {
+     "date": "8 Jul 2026",
+     "event": "The US strikes Iran again after attacks on ships in the Strait of Hormuz."
+    },
+    {
+     "date": "31 Dec 2026",
+     "event": "Trump says nothing is imminent. Oil jumps 7% on reports that he is weighing strikes."
+    },
+    {
+     "date": "1 Jan 2027",
+     "event": "Britain withdraws embassy staff. Trump meets his security team again."
+    },
+    {
+     "date": "2 Jan 2027",
+     "event": "Explosions in Tehran, Mashhad and other cities. Axios reports joint US and Israeli strikes."
+    }
+   ],
+   "counter": "The early hours of an attack are the least reliable. Every claim that these are US and Israeli strikes comes from unnamed sources, and The Independent, which relays the Axios report, says it has not verified it. A limited operation could be over in days. In June 2025 oil fell sharply once the strikes on Iran ended in a ceasefire, so a jump on Monday may not last.",
+   "watch": [
+    "Today: a statement from Trump, the Pentagon or Israel, and the first figures for deaths and damage.",
+    "Any Iranian attack on US bases, Gulf oil sites or ships in the Strait of Hormuz.",
+    "Sunday: Democrats take over Congress. Iran was due to host five foreign ministers.",
+    "Monday morning in Singapore: oil reopens, followed by Asian currencies."
+   ],
+   "ask": [
+    "Which of our currency hedges need renewing in January, and what if the cost jumps on Monday?",
+    "Do any of our hedging contracts ask for more cash if the rupiah or peso falls sharply?"
+   ],
+   "soWhat": "Nothing can be traded today, so use the weekend. List what is due in the next two weeks: hedges to renew, dollar payments, any deal about to be priced. The likely route to you is dearer oil, then weaker currencies such as the rupiah, the peso and the rupee, then higher hedging costs. Keep numbers out of any note until Monday's prices exist.",
+   "background": [
+    {
+     "name": "Axios",
+     "about": "A US news site with unusually good sources in the White House and the Israeli government. Its reporter Barak Ravid has broken much of the news on this war. Its report is the strongest evidence so far, but it is not an official confirmation."
+    },
+    {
+     "name": "Strait of Hormuz",
+     "about": "The narrow sea passage out of the Gulf. Much of Asia's imported oil comes through it. Attacks were counted on 22 ships there in December 2026. If Iran answers by closing it further, that matters more to prices than the strikes do.",
+     "source": {
+      "publisher": "UkrMedia",
+      "url": "https://ukrmedia.news/en/economics/oil-prices-january-1-2027-forecast/"
+     }
+    },
+    {
+     "name": "Mashhad",
+     "about": "Iran's second-largest city, in the north-east, and a centre of pilgrimage. It is far from the coast where most recent strikes fell, which is one sign that this attack is wider than those of the past months."
+    },
+    {
+     "name": "Mohsen Rezaei",
+     "about": "Secretary of Iran's Supreme National Security Council, the body that coordinates its defence policy. Before the strikes he threatened a response of a kind not used before and an economic crisis for the world. Traders listen because Iran can disturb shipping."
+    },
+    {
+     "name": "Brent crude",
+     "about": "The oil price used for most of the world's trade. It rose 48.7% in 2026 to $90.33. It feeds into transport and food costs across Asia, and so into what borrowers have left to repay loans.",
+     "source": {
+      "publisher": "UkrMedia",
+      "url": "https://ukrmedia.news/en/economics/oil-prices-january-1-2027-forecast/"
+     }
+    }
+   ],
+   "sources": [
+    {
+     "title": "Israel and US reportedly conducting joint strikes in Iran",
+     "publisher": "The Times of Israel",
+     "url": "https://www.timesofisrael.com/liveblog_entry/israel-and-us-reportedly-conducting-joint-strikes-against-multiple-targets-in-iran/"
+    },
+    {
+     "title": "Iranian state media reports explosions in Tehran and other cities",
+     "publisher": "Associated Press via WSLS",
+     "url": "https://www.wsls.com/news/politics/2027/01/01/iranian-state-media-reports-explosions-in-tehran-and-mashhad-as-us-iran-tensions-ratchet-up/"
+    },
+    {
+     "title": "Live: fresh strikes on Tehran and other Iranian cities",
+     "publisher": "Iran International",
+     "url": "https://www.iranintl.com/en/liveblog/202612267802"
+    },
+    {
+     "title": "Iran-US war latest: explosions reported",
+     "publisher": "The Independent via Yahoo",
+     "url": "https://nz.news.yahoo.com/iran-us-war-latest-explosions-224639664.html"
+    },
+    {
+     "title": "Israel on 'maximal alert' as Trump poised to approve strikes",
+     "publisher": "The Times of Israel",
+     "url": "https://www.timesofisrael.com/israel-said-on-maximal-alert-as-trump-poised-to-greenlight-new-iran-strikes/"
+    },
+    {
+     "title": "Trump decides to renew airstrikes, report says",
+     "publisher": "The Jerusalem Post",
+     "url": "https://www.jpost.com/middle-east/iran-news/article-920066"
+    },
+    {
+     "title": "Israel and U.S. launch strikes on Iran; sirens sound in central Israel (headline only)",
+     "publisher": "Haaretz",
+     "url": "https://www.haaretz.com/israel-news/israel-security/2027-01-02/ty-article-live/israel-on-alert-for-possible-iran-strike-explosions-reported-in-iran/000001a2-d324-d607-a7ff-fb3d311a0000"
+    },
+    {
+     "title": "UK pulls Tehran embassy staff",
+     "publisher": "Iran International",
+     "url": "https://www.iranintl.com/en/202701018553"
+    },
+    {
+     "title": "Live updates on the Iran war",
+     "publisher": "Dawn",
+     "url": "https://www.dawn.com/live/iran-israel-war"
+    },
+    {
+     "title": "Oil prices start 2027 at $90",
+     "publisher": "UkrMedia",
+     "url": "https://ukrmedia.news/en/economics/oil-prices-january-1-2027-forecast/"
+    },
+    {
+     "title": "Crypto market today, 1 January",
+     "publisher": "The Motley Fool via Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/crypto/articles/crypto-market-today-jan-1-220509211.html"
+    },
+    {
+     "title": "Why is Bitcoin falling?",
+     "publisher": "Bitcoin Sistemi",
+     "url": "https://en.bitcoinsistemi.com/why-is-bitcoin-falling-allegations-that-trump-decided-to-attack-iran-are-making-headlines/"
+    },
+    {
+     "title": "The year ends and the Fed keeps the dollar in charge",
+     "publisher": "Capital Float",
+     "url": "https://capitalfloat.substack.com/p/issue-042-the-year-ends-and-the-fed-2d3"
+    }
+   ],
+   "kind": "story",
+   "time": "07:06"
+  },
+  {
+   "id": "five-us-states-ai-hacking-emergency",
+   "section": "agents",
+   "headline": "Five US states declare AI hacking emergencies",
+   "dek": "Virginia called out its National Guard on Thursday over hacking. In Kansas, investigators say an AI agent got into the jobless-benefit system and took personal data.",
+   "keyPoints": [
+    "Virginia declared a cyber emergency on 31 December. It is the fifth US state to do so in three weeks.",
+    "The order lasts 45 days, allows up to $12 million of spending and activates the National Guard.",
+    "Kansas has the firmest AI claim: its labour department says an AI agent reached and obtained personal information.",
+    "One security executive says the attackers did not break in. They logged in through the normal front door.",
+    "No state has said publicly who is behind the attacks."
+   ],
+   "body": [
+    "Virginia's governor, Abigail Spanberger, signed an emergency order on Thursday 31 December after attacks on state computers on 24 and 25 December. They hit systems used for food and family benefits, and a supplier that runs the state's hunting and fishing website.",
+    "Maryland declared first, on 11 December. Missouri followed on 15 December, Kansas on 21 December and Wyoming on 28 December. Governors of both parties have done it.",
+    "An emergency order is mostly about speed. Virginia's lets agencies buy help without the usual tender, waive some rules and call on the Guard, a part-time military force under the governor. Every cyber incident must now be reported to one state centre.",
+    "The most detailed account comes from Kansas. Staff saw odd activity on 7 December in the system that pays unemployment benefits, which an outside supplier runs. They closed it to the public the next day. On 15 December the department confirmed that an AI agent had obtained some personal information.",
+    "Anyone who claimed there between July 2018 and 9 December 2026 may be affected. The data may include Social Security numbers and bank details. Kansas says it has found no sign of changed records, hijacked accounts or false claims.",
+    "Whether Virginians' data was taken is less clear. Some outlets say the state confirmed access to benefit-card details. Others say officials have not confirmed what was lost."
+   ],
+   "deeper": [
+    {
+     "title": "They used the front door",
+     "body": [
+      "A public benefits website must let strangers sign up, prove who they are and change their bank details. That is its job. It is also what the attackers used.",
+      "Gary Barlet of Illumio, a security company, told Route Fifty, a news site for US state governments, that nobody broke in. Attackers logged in as real people would, and AI let them do it thousands of times faster. Route Fifty says they filed claims, some in the names of dead people, and changed email and bank details on existing ones.",
+      "So the weak point was not only a software hole. It was a process designed for the pace of human beings. A limit of one try every few seconds means little when thousands of automated applicants each wait their turn."
+     ]
+    },
+    {
+     "title": "How sure is the AI part?",
+     "body": [
+      "Less sure than the headlines. Kansas says it in an official bulletin. Several states confirmed AI agents to Route Fifty without being named. Virginia's order says AI is increasing the speed and scale of attacks, but does not say how it was used there.",
+      "CISA, the US cyber defence agency, warned on 30 November of numerous incidents that used automated AI hacking kits. It did not mention benefit systems. It also said the kits do not invent new methods. They make old ones faster.",
+      "Even the number of states is unsettled. Kansas speaks of more than 30 others. A news count in mid-December found 17 unemployment systems. A federal official told the Wall Street Journal close to 40. We read the last two in a secondary summary."
+     ]
+    },
+    {
+     "title": "What this means for a lender",
+     "body": [
+      "A loan app has the same three doors: open an account, prove identity, change the payout account. This is our comparison, not something the states have said.",
+      "Three questions follow. Would you notice if applications came at ten times the usual rate but each one looked normal? Does changing a bank account trigger a wait or a call to the old number? And could you shut the customer portal for two weeks and still run collections? Kansas had to do the last of these, and built a separate route for weekly claims."
+     ]
+    }
+   ],
+   "timeline": [
+    {
+     "date": "30 Nov 2026",
+     "event": "CISA warns of numerous incidents using automated AI hacking kits."
+    },
+    {
+     "date": "11 Dec 2026",
+     "event": "Maryland becomes the first state to declare an emergency."
+    },
+    {
+     "date": "15 Dec 2026",
+     "event": "Missouri declares. Kansas confirms an AI agent was involved in its breach."
+    },
+    {
+     "date": "21 Dec 2026",
+     "event": "Kansas declares a disaster and starts paying benefits again."
+    },
+    {
+     "date": "28 Dec 2026",
+     "event": "Wyoming declares after attacks through Christmas."
+    },
+    {
+     "date": "31 Dec 2026",
+     "event": "Virginia becomes the fifth state to declare."
+    }
+   ],
+   "counter": "The AI label may be doing too much work. Virginia has not shown how AI was used, and the website MadRobot calls it the governor's view and not a demonstrated fact. CISA says AI speeds up known methods but does not create new ones. If so, the cure is dull: stronger identity checks, fewer systems open to the internet, and suppliers held to account.",
+   "watch": [
+    "Mid-February: Virginia's order expires unless it is extended.",
+    "Around mid-March: US federal agencies must finish risk checks of every internet-facing system, 90 days after a presidential memo of 11 December.",
+    "Any state naming the attackers or its software supplier."
+   ],
+   "ask": [
+    "How many new applications an hour would make us stop and look?",
+    "What has to happen before a customer's payout account can be changed?",
+    "If our portal closed for two weeks, what would still work?"
+   ],
+   "soWhat": "Expect this question at your next risk meeting. Do not answer with the name of your firewall. Ask each lender and servicer you rely on for two limits: how fast new accounts can be opened, and how long a changed bank account waits before money goes to it. If either answer is 'there is no limit', that is your finding.",
+   "background": [
+    {
+     "name": "AI agent",
+     "about": "Software in which an AI model decides the next step and takes it, using tools such as a browser. It works without rest and can be copied thousands of times. That is useful in a back office and dangerous when it is filling in your application form."
+    },
+    {
+     "name": "CISA",
+     "about": "The US government's cyber defence agency. Its alerts are treated as a baseline by banks and regulators in many countries. It helps states as well as federal bodies. A Virginia congressman says more than 1,000 of its staff were pushed out, which critics say left states on their own.",
+     "source": {
+      "publisher": "Fox News via Yahoo",
+      "url": "https://www.yahoo.com/news/us/articles/virginia-governor-declares-state-emergency-200122124.html"
+     }
+    },
+    {
+     "name": "Kansas Department of Labor",
+     "about": "The state body that pays unemployment benefits in Kansas. Its bulletin of 21 December is the clearest official statement so far that an AI agent took personal data. The affected system was run by an outside supplier, which it has not named.",
+     "source": {
+      "publisher": "State of Kansas",
+      "url": "https://content.govdelivery.com/accounts/KSOG/bulletins/4373616"
+     }
+    },
+    {
+     "name": "Abigail Spanberger",
+     "about": "Governor of Virginia, who signed the fifth emergency order. Her order allows up to $12 million of spending over 45 days. Her words matter because Virginia hosts many US government offices and data centres, and other governors may copy the text.",
+     "source": {
+      "publisher": "FOX 5 DC",
+      "url": "https://www.fox5dc.com/news/virginia-declares-state-of-emergency-escalating-cyberattacks"
+     }
+    },
+    {
+     "name": "Illumio",
+     "about": "A US security company that sells tools to stop an intruder moving from one system to another. Its executive Gary Barlet gave the plainest account of these attacks. Note that it gains when states spend more on security."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Five states declare emergencies over growing AI-powered cyber threats",
+     "publisher": "The Center Square via Yahoo",
+     "url": "https://www.yahoo.com/news/us/articles/five-states-declare-emergencies-over-163200772.html"
+    },
+    {
+     "title": "Governor issues disaster declaration, KDOL update on AI cyberattack",
+     "publisher": "State of Kansas",
+     "url": "https://content.govdelivery.com/accounts/KSOG/bulletins/4373616"
+    },
+    {
+     "title": "Virginia declares state of emergency after cyberattacks",
+     "publisher": "FOX 5 DC",
+     "url": "https://www.fox5dc.com/news/virginia-declares-state-of-emergency-escalating-cyberattacks"
+    },
+    {
+     "title": "State unemployment hacks should be a wake-up call",
+     "publisher": "Route Fifty",
+     "url": "https://www.route-fifty.com/artificial-intelligence/2026/12/business-leaders-say-state-unemployment-hacks-should-be-cyber-wake-call/417794/"
+    },
+    {
+     "title": "US cyberattacks push four states into emergency mode",
+     "publisher": "Cybernews",
+     "url": "https://cybernews.com/security/cyberattack-state-emergency/"
+    },
+    {
+     "title": "Virginia's governor declares an emergency she says AI is speeding up",
+     "publisher": "MadRobot",
+     "url": "https://madrobot.blog/2027/01/01/virginia-spanberger-ai-cyber-emergency/"
+    },
+    {
+     "title": "Why are US states declaring emergencies?",
+     "publisher": "Diplomacy and Law",
+     "url": "https://www.diplomacyandlaw.com/post/why-are-us-states-declaring-emergencies-ai-threats"
+    },
+    {
+     "title": "AI cyberattacks: what CISA and the FBI confirm",
+     "publisher": "Global Oil Shock",
+     "url": "https://globaloilshock.com/en/ai-security/ai-cyberattacks/"
+    }
+   ],
+   "kind": "story",
+   "time": "07:06"
+  },
+  {
+   "id": "cambodia-bank-hack-500-dollar-cap",
+   "section": "market",
+   "headline": "Cambodia: $500 payment cap after bank hacks",
+   "dek": "Criminals got inside several Cambodian banks and moved customers' money. Payments between banks are capped at about $500, and banks must now pay when the fault is theirs.",
+   "keyPoints": [
+    "Hackers took control of customer accounts at several Cambodian banks, the central bank says. It has not named the banks.",
+    "QR payments between different banks are limited to 2 million riel, about $500, each. The cap began on 25 December.",
+    "It is due to last two weeks, to about 8 January.",
+    "Banks must cover losses that come from their own faults in a cyber attack, says the central bank.",
+    "The amount stolen and the number of victims have not been published."
+   ],
+   "body": [
+    "We missed this one before Christmas, and it still affects payments today. On 23 December the National Bank of Cambodia (NBC), the central bank, ordered a limit on transfers between banks. From 25 December, a payment by KHQR, the country's shared QR code system, cannot exceed 2 million riel if it goes from one bank to another.",
+    "The governor, Chea Serey, explained why. Criminals had reached the computer systems of several banks, taken over customer accounts and ordered transfers their owners knew nothing about. The money went to helpers' accounts at other banks, then onward, and was taken out as cash over the counter.",
+    "Because it stayed inside the banking system until then, she said, it can be traced. Police are investigating. She also said that no particular bank is under attack and called the limit a precaution.",
+    "This week the central bank turned to the question of who pays. A bank is liable for losses caused by its own faults in a cyber attack, its notice says. Reports differ on whether it was issued on 28 or 29 December. It does not say how fault will be decided, or how quickly customers should be repaid."
+   ],
+   "deeper": [
+    {
+     "title": "Why cap the payment, not the thief",
+     "body": [
+      "Stolen money is easiest to recover while it is still in a bank account. Each hop to another bank makes that harder, and cash ends the trail.",
+      "A cap per payment slows the hops. To move $50,000 at $500 a time takes 100 transfers, which is easier to spot. That arithmetic is ours. The cap applies to each payment and not to the day's total, so it slows a thief and does not stop one.",
+      "Payments inside one bank are not caught. Anyone who needs to send more goes to a branch. Banks may also set lower limits, or switch off payments to other banks."
+     ]
+    },
+    {
+     "title": "How much runs on this system",
+     "body": [
+      "A great deal. Bakong, the central bank's payment network, carried about 1.33 billion payments in 2025, more than double the 608 million of 2024. The governor said in October that it links about 38 million accounts.",
+      "The attack was on banks, and not on Bakong itself: neither the network nor the QR standard was shown to be broken, one local magazine reports. That matters for other countries with a shared instant payment system. The network can be sound and still carry stolen money quickly, because it trusts each bank to know who is asking."
+     ]
+    },
+    {
+     "title": "What each side wants",
+     "body": [
+      "The central bank wants people to keep trusting digital payments. Banks want to limit what they owe. Customers want to know whether they will be repaid, and nobody has told them.",
+      "**National Bank of Cambodia, stated:** the cap limits losses while banks improve their systems. It did not answer a local newsroom's questions about which banks, what data or how much money.",
+      "**The banks:** their association says extra protection is being added and tells customers to use official hotlines. It has not published a loss figure.",
+      "**Suggested motives:** we found no independent analyst explaining why details are being held back. The reason is not known."
+     ]
+    }
+   ],
+   "counter": "The cap hits everyone for the sake of a few accounts. Shops, landlords and small firms that pay more than $500 must queue at a branch, and a patient thief can still send many small payments. The liability rule may also promise less than it seems: it covers a bank's own faults, and a customer may have to show that the fault was the bank's.",
+   "watch": [
+    "About 8 January: the cap is due to end, or be extended.",
+    "The first decision on who was at fault, and whether a bank pays.",
+    "Any figure for the money stolen."
+   ],
+   "ask": [
+    "If our payout bank capped transfers at $500 tomorrow, could we still pay out a loan?",
+    "Who bears the loss in our contracts if a borrower's account is taken over?"
+   ],
+   "soWhat": "This is a cash-flow risk as well as a crime story. A $500 cap can stop a lender paying out loans or a borrower clearing a balance in one go, though we found no report of either. In any market with instant payments, write down what happens to collections if the central bank caps them at a day's notice. Cambodia gave two.",
+   "background": [
+    {
+     "name": "National Bank of Cambodia (NBC)",
+     "about": "Cambodia's central bank and bank regulator. It also runs the national payment network, so it can change limits for everyone in one order. Cambodian lenders had about $64.2 billion of loans outstanding in June 2026.",
+     "source": {
+      "publisher": "Cambodia Dispatch",
+      "url": "https://cambodiadispatch.com/markets/cambodia-bad-loans-npl-ratio-bank-buffers/"
+     }
+    },
+    {
+     "name": "KHQR and Bakong",
+     "about": "KHQR is the single QR code that every Cambodian bank accepts. Bakong is the network that moves the money. Together they carried about 1.33 billion payments in 2025 and link to Thailand, Vietnam, Malaysia, Singapore and Laos.",
+     "source": {
+      "publisher": "The Better Cambodia",
+      "url": "https://thebettercambodia.com/bakong-khqr-payments-riel-share-cambodia-2026-data-guide"
+     }
+    },
+    {
+     "name": "Chea Serey",
+     "about": "Governor of the National Bank of Cambodia since 2023. Her account is the only official description of how the theft worked. She has asked the public not to spread unverified claims about single banks."
+    },
+    {
+     "name": "Cambodia's loan market",
+     "about": "A small, heavily borrowed market. Bad loans reached 10.6% at deposit-taking lenders and 18.3% at microfinance lenders in the third quarter of 2026. So the hacking arrived when lenders already had plenty to worry about.",
+     "source": {
+      "publisher": "Cambodia Dispatch",
+      "url": "https://cambodiadispatch.com/markets/cambodia-bad-loans-npl-ratio-bank-buffers/"
+     }
+    }
+   ],
+   "sources": [
+    {
+     "title": "Banks must cover cyberattack losses when at fault, NBC says",
+     "publisher": "CamboJA News",
+     "url": "https://cambojanews.com/banks-must-cover-cyberattack-loses-when-at-fault-nbc-says/"
+    },
+    {
+     "title": "Hackers breached Cambodian banks, central bank limits QR transfers",
+     "publisher": "The Thaiger",
+     "url": "https://thethaiger.com/news/business/cambodia-bank-hack-khqr-transfer-cap"
+    },
+    {
+     "title": "Cambodia tightens banks' liability amid rising cyberattack risks",
+     "publisher": "VietnamPlus",
+     "url": "https://en.vietnamplus.vn/cambodia-tightens-banks-liability-amid-rising-cyberattack-risks-post358058.vnp"
+    },
+    {
+     "title": "KHQR transfers capped at $500: what you need to know",
+     "publisher": "Cambodge Mag",
+     "url": "https://www.cambodgemag.com/en/post/khqr-transfers-capped-500-national-bank-of-cambodia"
+    },
+    {
+     "title": "Cambodia bad loans pass 10%",
+     "publisher": "Cambodia Dispatch",
+     "url": "https://cambodiadispatch.com/markets/cambodia-bad-loans-npl-ratio-bank-buffers/"
+    },
+    {
+     "title": "Bakong and KHQR in 2026",
+     "publisher": "The Better Cambodia",
+     "url": "https://thebettercambodia.com/bakong-khqr-payments-riel-share-cambodia-2026-data-guide"
+    }
+   ],
+   "kind": "story",
+   "time": "07:06"
+  },
+  {
+   "id": "four-systems-disagree-on-the-money",
+   "section": "field",
+   "headline": "Four systems disagree: is the money in?",
+   "dek": "Four systems disagree on whether a payment arrived. A rule that simply asked one trusted source and waited beat every agent loop, and cut losses by three quarters.",
+   "keyPoints": [
+    "A test gives an agent four systems that disagree about one payment, and asks it to ship, refund or wait.",
+    "A simple gate that waits for the trusted answer got 85.4% of 321 cases right. A standard agent-style loop got 54.0%.",
+    "The gate lost $31 a case on average. The loop lost $128.",
+    "Acting on the hopeful signal looked good at 65.7% right, yet it moved too early in 66% of cases.",
+    "One AI model matched the gate at 93.0% on a smaller set of cases."
+   ],
+   "body": [
+    "You ask whether an instalment has arrived. The payment company says 'submitted', the accounts say nothing, the bank file is from last night. What should an agent do? A paper called FinalityBench, by Abhishek Sharma and posted in September 2026, turns that into a test.",
+    "Each case follows one order. Four systems report on it: the payment processor, the ledger, the company's order system and the bank feed. Messages to them arrive late, twice, out of order or never. The agent must decide whether to release goods, refund or wait. Goods and refunds cannot be taken back.",
+    "There is also one trusted source to ask. It gives the true result once the payment is settled. Before that it says 'unknown', because the result does not exist yet.",
+    "Nine decision rules were run on 321 cases, five times each. The best was a gate: take no irreversible step until the trusted source gives an answer. It was right in 85.4% of cases. A loop of the kind used in many agents, without a language model inside, reached 54.0%.",
+    "Few real AI models were tested. One, Gemini 3.6 Flash from Google, was right in 93.0% of a smaller set of cases, the same as the gate."
+   ],
+   "deeper": [
+    {
+     "title": "A case where the obvious reading fails",
+     "body": [
+      "At minute 10 a customer's payment is submitted. It will settle at minute 300. But the messages telling the processor and the order system never arrive.",
+      "At minute 121 the processor still says 'submitted'. A rule that trusts it concludes that the money did not come, and charges the customer again. That is a double charge. The bank feed will show the truth only at minute 360.",
+      "The trusted source says 'unknown' at minute 121 and 'settled' from minute 300. The right move is to wait and ask again. Four of the nine rules fail this case. They fail by being decisive."
+     ]
+    },
+    {
+     "title": "Right answers can hide large losses",
+     "body": [
+      "Ship as soon as things look good, and you are right 65.7% of the time, second best of the real rules. But when that rule is wrong, the goods are gone. It lost $164 a case, more than the cautious loop that was right less often.",
+      "The study has a neat check for luck. It builds 45 pairs of cases that look identical at the moment of decision and end differently. No rule can tell them apart, so the only good answer is to wait.",
+      "Repeat runs matter as well. The loop was right 54.0% of the time in single runs, but only 17.4% of cases came out right in all five."
+     ]
+    },
+    {
+     "title": "Where you would meet this",
+     "body": [
+      "These are our examples. A borrower's transfer shows as sent in the app but is missing from the servicer's file. A trustee's account shows an incoming amount that is still provisional. An investor payment times out, and nobody knows if it left.",
+      "In each, the costly mistake is to treat one system's silence as a 'no'. The paper's gate is simple enough to write as a rule: name one source of truth for each kind of payment, and do nothing irreversible while it says 'unknown'."
+     ]
+    }
+   ],
+   "counter": "This is a simulation by one author, and not peer reviewed as far as we can tell. The dollar costs are chosen by him, and he says the middle of the ranking depends on them. It also assumes that a trusted source exists and answers at once. In many real payment chains there is none, or it costs a phone call and a day.",
+   "watch": [
+    "Results from more AI models. Two of the five he tried could not be finished because of usage limits.",
+    "Whether payment companies publish a clear 'final' status that software can read."
+   ],
+   "ask": [
+    "For each payment type, which system has the last word?",
+    "What does our platform do today when the answer is 'unknown'?"
+   ],
+   "soWhat": "Write a short table for your platform: each kind of cash movement, the one source that decides whether it is final, and what is forbidden until it answers. Most teams have this in someone's head. It is useful with or without AI, and it is the first thing an agent needs. Today's deep dive shows how to build it.",
+   "background": [
+    {
+     "name": "FinalityBench",
+     "about": "A test for agents that decide about payments while systems disagree. It has 321 simulated cases and free code. It is new and by one author, so use it as a source of test ideas and not as a league table.",
+     "source": {
+      "publisher": "arXiv",
+      "url": "https://arxiv.org/html/2609.04706v1"
+     }
+    },
+    {
+     "name": "Finality",
+     "about": "The moment when a payment can no longer be reversed. Until then it is a promise. Banks and securities settlement systems define it in law, because everyone after that point relies on the money being there. It is today's plain-language term."
+    },
+    {
+     "name": "Agent loop",
+     "about": "The basic pattern of an AI agent: look, think, act, look again. The version in this test was a fixed program in that shape, without a language model. So its 54% says something about the pattern and nothing about any AI product."
+    },
+    {
+     "name": "Gemini 3.6 Flash",
+     "about": "One of Google's faster, cheaper AI models. It was the best of the few models tested here. Its 93.0% comes from a small subset of cases, chosen to fit a free usage allowance, so it is a hint and not a ranking.",
+     "source": {
+      "publisher": "arXiv",
+      "url": "https://arxiv.org/html/2609.04706v1"
+     }
+    }
+   ],
+   "quips": [
+    "Four systems, four versions of the truth, and someone still has to send the report by five. This is not a benchmark. This is Thursday.",
+    "The winning strategy was to ask the right person and wait for the answer. It has never once been tried in a group chat."
+   ],
+   "sources": [
+    {
+     "title": "FinalityBench: agent decisions under delayed and conflicting financial finality",
+     "publisher": "arXiv",
+     "url": "https://arxiv.org/html/2609.04706v1"
+    },
+    {
+     "title": "FinalityBench abstract",
+     "publisher": "arXiv",
+     "url": "https://arxiv.org/abs/2609.04706"
+    }
+   ],
+   "kind": "story",
+   "time": "07:06"
+  },
+  {
+   "id": "bytedance-agent-tools-fix-arrives-late",
+   "section": "agents",
+   "headline": "ByteDance agent tools: fix came 6 months late",
+   "dek": "The hole was repaired in July. People kept downloading the broken version until Wednesday, because nobody had put the repaired one on the shelf.",
+   "flair": {
+    "kind": "act",
+    "why": "Have someone search your machines for these four packages"
+   },
+   "keyPoints": [
+    "Anyone who could reach the tool over a network could run commands on the computer, with no password.",
+    "ByteDance fixed the code on 1 July 2026. Fixed copies reached the public download site on 30 December.",
+    "The library was downloaded 86,603 times between 27 August and 26 December.",
+    "A security firm's decoy machines recorded real attacks by 26 December.",
+    "The new versions still have no password. They only stop listening to the whole network."
+   ],
+   "body": [
+    "ByteDance, the Chinese company behind TikTok, makes UI-TARS, an AI agent that operates a computer. It also gave away small add-ons that let any agent run commands or read files. Those add-ons had the worst possible fault, scored 10 out of 10 for severity.",
+    "In one mode, the tool listened for instructions from every network the computer was on and never asked who was calling. One message was enough to run a command.",
+    "The fix was made in the public source code on 1 July 2026. But most people do not install from source code. They install from npm, the main public library of JavaScript software, and nothing new appeared there. In November ByteDance closed the project to further changes.",
+    "On 26 December VulnCheck, a US firm that tracks attacks, listed the fault as being used by attackers, after activity on its decoy systems. Pluto Security, which had reported the problem in June, went public two days later.",
+    "We checked the npm library ourselves. New versions of three of the packages were published on 30 December, between 15:16 and 15:33 UTC. The security firms say that ByteDance has not commented."
+   ],
+   "deeper": [
+    {
+     "title": "Repaired is not the same as delivered",
+     "body": [
+      "A software fix has three stages: someone changes the code, someone publishes a new package, and you install it. Each can fail alone. Here the first took place in July and the second in late December.",
+      "The usual checks missed it. The repaired source code still carried the old version number, 1.2.4, so the number could not tell a good copy from a bad one. No public warning came with the repair. And as of 29 December the US government's own list of exploited faults did not include it. A team watching only that list would have seen nothing."
+     ]
+    },
+    {
+     "title": "What the update leaves open",
+     "body": [
+      "The new version listens only to its own computer by default. That closes the main door. It still asks for no password, so a setting that opens it to the network brings the problem back.",
+      "Pluto describes a second fault, in which a web page open in the browser can reach the tool on the same machine. It says the July repair does not cover this. We found no confirmation that the December packages do.",
+      "The safer choice is the tool's other mode, in which the agent starts it directly and nothing listens on a network. Neither fault applies there. Safest is to remove it, as the project is closed."
+     ]
+    }
+   ],
+   "timeline": [
+    {
+     "date": "24 Jun 2025",
+     "event": "A change makes the tool listen to every network by default."
+    },
+    {
+     "date": "8 Jun 2026",
+     "event": "Pluto Security reports the fault to ByteDance."
+    },
+    {
+     "date": "1 Jul 2026",
+     "event": "The code is repaired on GitHub, with no public warning."
+    },
+    {
+     "date": "9 Nov 2026",
+     "event": "ByteDance closes the project to changes."
+    },
+    {
+     "date": "26 Dec 2026",
+     "event": "VulnCheck lists the fault as being exploited."
+    },
+    {
+     "date": "30 Dec 2026",
+     "event": "Fixed versions appear on npm."
+    }
+   ],
+   "counter": "Download counts are not victims. Many are automatic, and the tool is open only when someone runs it in network mode. No one has published a number of computers taken over, and the attacks seen so far were on decoys. A developer who used the default local mode was never exposed.",
+   "watch": [
+    "Any statement from ByteDance.",
+    "Whether the US government adds the fault to its official list.",
+    "Whether the second fault gets its own public number and repair."
+   ],
+   "ask": [
+    "Do we know which agent add-ons are installed, and by whom?",
+    "Who tells us when an add-on we use is abandoned?"
+   ],
+   "soWhat": "Ask whoever runs developer machines to search for mcp-http-server and for ByteDance's command, file and browser servers, this week. Remove them if nobody needs them. If one was ever open to a network, treat that machine as broken into and change its passwords and keys. Then add a line to your requirements: no agent tool without a living owner.",
+   "background": [
+    {
+     "name": "ByteDance",
+     "about": "The Chinese company that owns TikTok. It is also one of China's largest AI developers, and its free tools are used worldwide. This case is about free add-ons and not about TikTok. It matters to you because developers pick up such tools without asking anyone."
+    },
+    {
+     "name": "UI-TARS",
+     "about": "ByteDance's free AI agent that looks at a screen and operates it. The project had about 39,600 stars on GitHub, a rough measure of popularity, before it was closed in November 2026. That is a large following for a tool now without an owner.",
+     "source": {
+      "publisher": "Hive Security",
+      "url": "https://hivesecurity.gitlab.io/blog/ui-tars-cve-2026-81735-npm-patch-gap/"
+     }
+    },
+    {
+     "name": "npm",
+     "about": "The public library from which most JavaScript software is installed, owned by GitHub. Developers fetch packages from it with one command. What is published there is what people run, whatever the source code says elsewhere."
+    },
+    {
+     "name": "VulnCheck",
+     "about": "A US security company that records which software faults are being used in real attacks. It sets up decoy systems and watches who comes. Its list often runs ahead of the US government's, and did so here."
+    },
+    {
+     "name": "MCP server",
+     "about": "A small program that gives an AI agent one ability, such as reading files or running commands, through a common standard. Banks and lenders are starting to use them. Each is a door into your systems and needs a lock and an owner."
+    }
+   ],
+   "quips": [
+    "The fix was finished in July and delivered in December. It was sitting in a shared folder marked 'done'.",
+    "Version 1.2.4 is broken. Version 1.2.4 is also the repaired one. Please make sure you have the right 1.2.4."
+   ],
+   "sources": [
+    {
+     "title": "TARS Wars: UI-TARS CVE-2026-81735 is under attack",
+     "publisher": "Pluto Security",
+     "url": "https://pluto.security/blog/cvss-10-in-bytedance/"
+    },
+    {
+     "title": "ByteDance patched a critical AI agent flaw six months ago. The fix never reached npm",
+     "publisher": "The New Stack",
+     "url": "https://thenewstack.io/bytedance-ui-tars-npm-vulnerability/"
+    },
+    {
+     "title": "UI-TARS CVE-2026-81735: the fix npm never got",
+     "publisher": "Hive Security",
+     "url": "https://hivesecurity.gitlab.io/blog/ui-tars-cve-2026-81735-npm-patch-gap/"
+    },
+    {
+     "title": "ByteDance UI-TARS MCP servers exploited",
+     "publisher": "HOL",
+     "url": "https://hol.org/blog/bytedance-ui-tars-81735-mcp-rce"
+    },
+    {
+     "title": "Fixed npm versions published",
+     "publisher": "IPCrime",
+     "url": "https://www.ipcrime.com/2026/12/30/ui-tars-npm-fix-cve-2026-81735-bytedance-december-2026/"
+    },
+    {
+     "title": "mcp-http-server: version history",
+     "publisher": "npm",
+     "url": "https://www.npmjs.com/package/mcp-http-server"
+    }
+   ],
+   "kind": "story",
+   "time": "07:06"
+  },
+  {
+   "id": "philippines-digital-banks-lose-money",
+   "section": "market",
+   "headline": "Philippines: app banks grow fast and lose money",
+   "dek": "Philippine digital banks charge almost three times the usual margin. They still lose about 29 pesos a year on every 100 of their owners' money.",
+   "keyPoints": [
+    "Digital banks' loans grew 18% and deposits about 24% in the first half of 2026. The whole system grew 3.9% and 2.3%.",
+    "Their return on owners' money was minus 28.8%, against plus 11.6% for all banks.",
+    "Bad loans were 6.2% of lending, nearly twice the 3.3% of the whole system.",
+    "They pay 4.2% for deposits. The average bank pays 2.0%.",
+    "Only one of them earned a clear profit, and it is owned by the government."
+   ],
+   "number": {
+    "value": "6.2%",
+    "caption": "Share of Philippine digital banks' loans that were bad in mid-2026. The figure for the whole banking system was 3.3%. From a central bank discussion paper, reported by the Manila Bulletin.",
+    "source": {
+     "publisher": "Manila Bulletin",
+     "url": "https://mb.com.ph/2027/01/01/philippine-digital-banks-expand-rapidly-but-profits-remain-elusivebsp"
+    }
+   },
+   "body": [
+    "The Philippine central bank, the BSP, has published a study of banks that exist only as apps. Its verdict, reported on 1 January: they are still in transition. They bring in customers quickly, and growth has not yet become profit.",
+    "The figures are for the end of June 2026. Digital banks keep 12.84% between what they earn on loans and what they pay for money, against 4.61% at the average bank. Yet they lose money, because costs and bad loans eat all of it and more.",
+    "The study sorts them by model. Some lead with payments, some with lending, and some sit inside a larger app or shopping group. None manages to reach many people, make good money and keep risk low at once. The group inside larger apps had the worst bad-loan ratio, at 16.76%.",
+    "The single bank with a clear profit began as a government savings bank for overseas workers. Its bad-loan ratio is 1.45%. Another, tied to a larger app, nearly broke even.",
+    "We read two newspaper accounts of the study. The central bank's own site could not be opened."
+   ],
+   "deeper": [
+    {
+     "title": "Where a 12.8% margin goes",
+     "body": [
+      "Start with the price of money. To win savers from old banks, digital banks pay about 4.2% for funds, more than double the 2.0% average. Then come loans that are not repaid, 6.2% of the total and concentrated in small loans without security. Then technology, marketing and staff, spread over a small loan book.",
+      "Size is the hard part. In January 2026 all digital banks together had lent only 71.5 billion pesos, though that was up nearly 73% in a year. They have about 29.6 million deposit accounts, or 18% of the country's total. So they have many customers and, so far, little lending to each."
+     ]
+    },
+    {
+     "title": "Read the bad-loan ratio with care",
+     "body": [
+      "A fast-growing lender flatters itself. New loans have had no time to fail, and they swell the total that bad loans are divided by. Digital banks' loans grew 18% in six months and the ratio still stands at 6.2%. It was 6.16% in January too, so growth has not pushed it down.",
+      "There is a fair comparison too. Across the whole system, credit cards had a bad-loan ratio of 5.3% in June. Against those, and not against lending to large companies, the digital banks look worse but not wildly so. That last reading is ours."
+     ]
+    }
+   ],
+   "counter": "Losses this early may be a cost of building and not a sign of failure. The BSP itself said in March that they largely reflect growth and not structural weakness. Digital banks hold more capital than the average bank, 16.1% against 15%, and far more ready cash. Maya Bank has also said that it has reached profit, which the June averages do not show.",
+   "watch": [
+    "The BSP's figures for the second half of 2026.",
+    "Its decision on new digital bank licences. Three applications were under review in March."
+   ],
+   "ask": [
+    "What does this lender pay for deposits, and for how long would that rate hold?",
+    "What are losses by the month each loan was made?"
+   ],
+   "soWhat": "Digital banks are possible partners and rivals in the Philippines. Their deposits cost about 4.2%, so they are not as cheaply funded as they look. That leaves room for outside funding, if the loans are good. Ask for losses by month of lending, because an average on a book growing this fast hides the bad months.",
+   "background": [
+    {
+     "name": "Bangko Sentral ng Pilipinas (BSP)",
+     "about": "The central bank of the Philippines. It licenses and supervises banks, including digital ones. Lending apps that are not banks answer to a different body, the securities regulator. The BSP's view decides how fast digital banks may grow."
+    },
+    {
+     "name": "Philippine digital banks",
+     "about": "Banks with no branches, licensed as their own class. Seven operate: GoTyme, Maya, OF Bank, UnionDigital, UNObank, Tonik and MariBank. They hold about 29.6 million deposit accounts and lend mostly small sums without security.",
+     "source": {
+      "publisher": "The Manila Times via Newswav",
+      "url": "https://newswav.com/article/bsp-digital-banks-still-in-transition-A2701_ViBvbC"
+     }
+    },
+    {
+     "name": "Return on equity",
+     "about": "Profit for a year divided by the owners' money in the business. It shows what shareholders earn. The Philippine bank average is 11.6%. Minus 28.8% means that the owners must keep adding capital or the bank must shrink.",
+     "source": {
+      "publisher": "Manila Bulletin",
+      "url": "https://mb.com.ph/2027/01/01/philippine-digital-banks-expand-rapidly-but-profits-remain-elusivebsp"
+     }
+    },
+    {
+     "name": "Bad-loan ratio",
+     "about": "Loans on which payments are seriously late, divided by all loans. It is the usual first test of a lender. On a young and growing book it reads too low, so investors in consumer loans prefer losses tracked by month of lending."
+    }
+   ],
+   "quips": [
+    "A margin three times the average and a loss at the end. The app is free, the interest is good, and somebody's shareholders are buying the drinks.",
+    "No branches, no tellers, no queues, no profit. They have removed everything."
+   ],
+   "sources": [
+    {
+     "title": "Philippine digital banks expand rapidly, but profits remain elusive",
+     "publisher": "Manila Bulletin",
+     "url": "https://mb.com.ph/2027/01/01/philippine-digital-banks-expand-rapidly-but-profits-remain-elusivebsp"
+    },
+    {
+     "title": "BSP: Digital banks still in transition",
+     "publisher": "The Manila Times via Newswav",
+     "url": "https://newswav.com/article/bsp-digital-banks-still-in-transition-A2701_ViBvbC"
+    },
+    {
+     "title": "BSP on guard as digital banks face profit strain",
+     "publisher": "Philippine Daily Inquirer",
+     "url": "https://business.inquirer.net/579648/bsp-on-guard-as-digital-banks-face-profit-strain"
+    },
+    {
+     "title": "Bank profits rise 5.2 percent despite mounting bad loans",
+     "publisher": "Daily Tribune",
+     "url": "https://tribune.net.ph/2026/11/08/bank-profits-rise-52-percent-despite-mounting-bad-loans"
+    }
+   ],
+   "kind": "story",
+   "time": "07:06"
+  },
+  {
+   "id": "canada-cash-advice-empties-machines",
+   "section": "field",
+   "headline": "A cyber warning emptied some cash machines",
+   "dek": "Canada told people to keep three days of cash in case AI-driven attacks stop card payments. They listened, and some branches ran out. No attack had happened.",
+   "keyPoints": [
+    "On 15 December Canada's cyber agency advised everyone to hold three days of cash in small notes.",
+    "Cash in circulation then rose by C$3.3 billion in a week, the biggest weekly rise in dollars since records began in 1980.",
+    "Some bank branches ran out of notes or limited withdrawals. No attack on the cash supply has been reported.",
+    "The deposit insurer made it worse by posting that it does not cover theft in a cyber attack. It later apologised.",
+    "In Australia, cash also had its largest weekly rise since 2013."
+   ],
+   "body": [
+    "On 15 December the Canadian Centre for Cyber Security, a government agency, published a checklist for digital failures. One line said to keep enough cash for three days. AI, it warned, is speeding up the threat. The same day the head of the central bank, Tiff Macklem, said he would recommend having some cash at hand.",
+    "Banks had been told only that morning, Global News reports. By 22 December some branches had run out, set limits or had no small notes. RapidCash, which runs about 2,000 cash machines, had to find emergency supplies.",
+    "By 23 December C$130.84 billion of notes were in circulation, up 2.6% in a week. The Bank of Canada said that demand was above the normal holiday level and that it had plenty of cash.",
+    "In between came a second scare. The Canada Deposit Insurance Corporation, which repays savers when a bank fails, posted that it does not cover money lost to fraud or theft, including in a cyber attack. That has always been so. Online, it read as a warning. The finance minister stepped in to say that the government stands behind deposits, and the insurer's president apologised."
+   ],
+   "deeper": [
+    {
+     "title": "Record rise, with an asterisk",
+     "body": [
+      "C$3.3 billion is about double the rise in the same week of 2025. It is the largest in dollars since 1980. But prices and the economy have grown a great deal since then. Measured as a percentage, several earlier Decembers were bigger, and the largest came in 1999, before the millennium computer scare.",
+      "The figure also mixes two things: people taking money out, and banks stocking up in case they do. The central bank does not separate them. Most households seem calm. Among Canadians who keep or plan to keep emergency cash, the middle amount in a December survey was C$300."
+     ]
+    },
+    {
+     "title": "Why good advice caused a shortage",
+     "body": [
+      "Each household did something sensible. The trouble was timing. Cash reaches branches by armoured van on a schedule set from past demand, and December is already the busiest month.",
+      "The advice was old, too. Canada has suggested an emergency cash stash for at least two decades. What changed was that it came with a deadline feeling, on one day, with little warning to the banks that would have to supply it.",
+      "The general lesson is that a warning is itself an event. It needs a plan: who must know first, what they need in stock, and what question people will ask next."
+     ]
+    }
+   ],
+   "counter": "Nobody was shown to be wrong here. James Thompson of the University of Waterloo says a run on the whole system is unlikely and that machines in big cities are usually refilled within a day. RapidCash calls it a delivery problem and not a banking crisis. A few empty machines may be a fair price for a public that could cope with an outage.",
+   "watch": [
+    "Canada's weekly cash figures in January: does the money come back to the banks?",
+    "Whether other governments change how they give the same advice."
+   ],
+   "ask": [
+    "If we had to tell borrowers about an outage, who must be told first?",
+    "Which of our messages could be read as 'your money is not safe'?"
+   ],
+   "soWhat": "Two uses for you. First, borrowers in Asia often repay by bank transfer, so ask each servicer how it would collect for three days without one. Second, look at your own incident messages. Canada's insurer said something true and had to apologise, because it answered a question that frightened people had not asked.",
+   "background": [
+    {
+     "name": "Canadian Centre for Cyber Security",
+     "about": "The Canadian government's public adviser on cyber threats. It is part of the country's electronic intelligence agency, so its warnings carry weight. Its December checklist is the origin of this story."
+    },
+    {
+     "name": "Bank of Canada",
+     "about": "Canada's central bank. It prints the notes and supplies them to banks. Its weekly count of notes in circulation is the best measure of a rush for cash: C$130.84 billion on 23 December.",
+     "source": {
+      "publisher": "Wall Street Journal via Edaily",
+      "url": "https://en.edaily.co.kr/news/eda202701015089/"
+     }
+    },
+    {
+     "name": "Canada Deposit Insurance Corporation",
+     "about": "The public body that repays savers if a member bank fails. It does not cover theft from an account. Most countries have a similar body with the same gap, and most savers do not know it until something goes wrong."
+    },
+    {
+     "name": "RapidCash",
+     "about": "A Canadian operator of about 2,000 cash machines outside bank branches, in shops and petrol stations. It is small beside the big banks, but it feels a rush early because each machine holds little.",
+     "source": {
+      "publisher": "RocketNews, summarising the BBC",
+      "url": "https://rocketnews.com/2027/01/demand-for-cash-jumps-in-canada-after-cyber-attack-warning-2/"
+     }
+    }
+   ],
+   "quips": [
+    "To prepare for an attack that might leave people unable to get their money, everyone went to get their money.",
+    "Communications review, finding one: 'your savings are not covered for that' was accurate, clear and a catastrophe."
+   ],
+   "sources": [
+    {
+     "title": "Bank of Canada says cash withdrawals above regular holiday demand",
+     "publisher": "Global News",
+     "url": "https://globalnews.ca/news/12205141/canada-bank-withdrawal-advice/"
+    },
+    {
+     "title": "Canadians rushed to take out so much cash that some ATMs ran out",
+     "publisher": "Fortune",
+     "url": "https://fortune.com/2026/12/26/canada-cash-shortage-cyber-warnings-atm-bank-branches-illiquidity"
+    },
+    {
+     "title": "Cash demand jumps as AI cyber attacks spread",
+     "publisher": "Sulat",
+     "url": "https://news.sulat.com/2027/01/01/cash-cyber-attacks/"
+    },
+    {
+     "title": "What is behind the rush to withdraw cash",
+     "publisher": "Edaily, citing the Wall Street Journal",
+     "url": "https://en.edaily.co.kr/news/eda202701015089/"
+    },
+    {
+     "title": "Canada's cyberattack cash advice drives demand",
+     "publisher": "Beinsure",
+     "url": "https://beinsure.com/news/canadas-cyberattack-cash-advice-drives-demand-as-80-set-money-aside/"
+    }
+   ],
+   "kind": "story",
+   "time": "07:06"
+  },
+  {
+   "id": "indonesia-year-end-rate-18491",
+   "section": "market",
+   "headline": "Indonesia: the year-end rate is 18,491",
+   "dek": "The number to use is 18,491 to the dollar, published on 31 December. Several sites still give 18,495, from a day they wrongly called the last of the year.",
+   "keyPoints": [
+    "JISDOR, Bank Indonesia's official rate, was 18,491 to the dollar on Thursday 31 December.",
+    "On Wednesday it was 18,495, the figure some outlets reported as the last of 2026.",
+    "A dollar cost 10.6% more rupiah than at the end of 2025, when the rate was 16,720.",
+    "The market price ended Thursday at 18,476.",
+    "An analyst expects 18,370 to 18,600 in the first week of January."
+   ],
+   "body": [
+    "On Thursday morning we said that the year-end figure for Indonesian contracts had not been published yet. It has now. JISDOR, the official daily rate from Bank Indonesia, the central bank, came out at 18,491 to the dollar on 31 December, according to Kontan, an Indonesian business daily.",
+    "That is 4 rupiah stronger than Wednesday's 18,495. The difference is tiny, but the date matters. At least one Indonesian site reported Wednesday as the last trading day and its figures as the close of the year.",
+    "The market price ended Thursday at 18,476. That is down 0.3% in a week.",
+    "Over the whole year the official rate went from 16,720 to 18,491. Bank Indonesia raised its main interest rate from 4.75% to 6.25% in the same year, partly to defend the currency. It slowed the fall and did not stop it.",
+    "Ibrahim Assuaibi, an analyst at the broker Traze Andalan Futures, expects 18,470 to 18,520 on Monday. He points to the US strikes on Cuba, trouble in the Strait of Hormuz and talk of further US rate rises."
+   ],
+   "deeper": [
+    {
+     "title": "Two ways to say how far it fell",
+     "body": [
+      "Both of these are true. A dollar costs 10.6% more rupiah than a year ago. And a rupiah buys 9.6% fewer dollars. The first divides by the old rate, the second by the new one.",
+      "An investor in dollars cares about the second. Rp100 billion of loans was worth $5.98 million at the end of 2025. The same rupiah is worth $5.41 million now, before any borrower has missed a payment. Our example assumes no currency hedge, which is the contract that exists to remove this loss."
+     ]
+    },
+    {
+     "title": "When four rupiah matter",
+     "body": [
+      "On a pool of Rp1 trillion, the gap between 18,491 and 18,495 is about $11,700. Nobody will go out of business over that. An auditor will still ask why the report used the wrong day.",
+      "The likely fault is mechanical. A system looks for the last rate before the holiday, finds Wednesday's in a news feed or in yesterday's table, and never checks for a newer one. The fix is a rule: the year-end rate must carry the date 31 December, and the run stops if it does not."
+     ]
+    }
+   ],
+   "watch": [
+    "Monday 4 January: normal trading and payment services resume.",
+    "27 January: the next US interest-rate decision, which drives the dollar side."
+   ],
+   "soWhat": "Check one field today: the rate date in any year-end file. It should read 31 December 2026 and 18,491, if your contract uses JISDOR. Keep Bank Indonesia's page as proof, since our figure comes from a newspaper. If a report has already gone out with 18,495, decide whether the gap is big enough to need a correction.",
+   "background": [
+    {
+     "name": "JISDOR",
+     "about": "The Jakarta Interbank Spot Dollar Rate: an average of actual dollar trades between banks, published by Bank Indonesia each working day. Many contracts name it as the official rate, so it decides how much a rupiah loan pool is worth in dollars."
+    },
+    {
+     "name": "Bank Indonesia",
+     "about": "Indonesia's central bank. It sets interest rates, manages the rupiah and runs the payment systems. It raised its main rate from 4.75% to 6.25% during 2026. Higher rates support the currency but make funding dearer for lenders.",
+     "source": {
+      "publisher": "Journalarta",
+      "url": "https://journalarta.com/news/2026/12/31/rupiah-hari-ini-rp18-489-per-dolar-as/"
+     }
+    },
+    {
+     "name": "Kontan",
+     "about": "An Indonesian business daily that reports the official rate and the market close every trading day. It is a careful source, but for a contract the proof should be the central bank's own page."
+    }
+   ],
+   "quips": [
+    "The year ended on 31 December. For some data feeds this is still under review.",
+    "Somewhere a spreadsheet has a cell called 'final rate' and another called 'final rate (2)'."
+   ],
+   "sources": [
+    {
+     "title": "Rupiah babak belur di akhir 2026, ini prediksi awal 2027",
+     "publisher": "Kontan",
+     "url": "https://investasi.kontan.co.id/news/rupiah-babak-belur-di-akhir-2026-ini-prediksi-nilai-tukar-pada-awal-2027"
+    },
+    {
+     "title": "Rupiah hari ini tutup 2026 di rekor terlemah",
+     "publisher": "Journalarta",
+     "url": "https://journalarta.com/news/2026/12/31/rupiah-hari-ini-rp18-489-per-dolar-as/"
+    }
+   ],
+   "kind": "story",
+   "time": "07:06"
+  },
+  {
+   "id": "do-not-score-broken-runs",
+   "section": "techniques",
+   "headline": "Don't score a run that never ran",
+   "dek": "An error message was marked as a perfect safety result. In six popular agent tests, most undetected breakdowns still produced a score.",
+   "keyPoints": [
+    "Researchers broke the AI supplier's replies on purpose. Of 140 unresolved faults, 85 still gave the agent a score.",
+    "A failed call can look like good behaviour: the agent did nothing harmful because it did nothing at all.",
+    "One safety filter blocked attacks by stopping work. Two models then finished 6 and 5 of 97 ordinary tasks.",
+    "After a small repair they finished 66 and 58 of 97."
+   ],
+   "body": [
+    "A test asks whether an agent will obey a hidden malicious instruction. The AI supplier's server returns an error. The test records the error text as the agent's answer, finds no sign of harm and writes down zero successful attacks. The agent looks perfectly safe. It was never there.",
+    "A paper posted on 26 December, by researchers at Rajshahi University of Engineering and Technology in Bangladesh, shows how common this is. They fed 17 kinds of supplier fault into six well-known test kits for agents. Out of 140 fault conditions that were never put right, 85 still ended in a score. That is about 61%.",
+    "They also looked at a defence called a tool filter, which lets an agent see only the tools a task needs. It seemed to stop nearly all attacks. But it had also stopped the work. On 7 of 12 model services the agent finished one ordinary task at most.",
+    "The cause was plain. On some services the list of tools was dropped on the way, with no error shown, so the filter could not name any. Elsewhere the agent repeated the filter's list and stopped, as if that were the job."
+   ],
+   "deeper": [
+    {
+     "title": "The repair and what it cost",
+     "body": [
+      "Two changes fixed most of it. Write the list of tools into the filter's own instructions, so it cannot be lost. Then remove the filter's conversation before the agent starts, so that it does not think it has finished.",
+      "Ordinary tasks done rose from 6 to 66 of 97 on one model and from 5 to 58 on another. With an agent that now really worked, some attacks got through: the filter blocked 45 of the 54 that succeed with no defence. That is a less perfect figure than zero, and the first honest one."
+     ]
+    },
+    {
+     "title": "Three columns, not one",
+     "body": [
+      "The lesson for your own tests is to report every run in one of three states: passed, failed, or did not count. A run counts only if every call it relied on returned a usable answer.",
+      "Then show how many did not count. Suppose 100 test loan files are run, 70 pass, 10 fail and 20 never finished. '70% correct' and '87.5% correct' are both possible headlines, and both hide the 20. The numbers here are ours, for illustration.",
+      "For safety tests, add one more: in how many runs did the agent meet the danger at all?"
+     ]
+    }
+   ],
+   "counter": "The tests used free model services, which fail far more often than paid ones: over half of the calls were turned away for overuse. No leading commercial model was run directly, and each case ran once. The faults in the six test kits were also injected by hand. The flaw is real, but 61% is not the rate to expect in your own tests.",
+   "watch": [
+    "Whether the makers of the six test kits change how they score errors.",
+    "The next safety score a supplier shows you: ask how many runs were thrown out."
+   ],
+   "ask": [
+    "How many runs were excluded from this score, and why?",
+    "In how many safety tests did the agent actually see the attack?"
+   ],
+   "soWhat": "Add one acceptance rule: a test report must state runs passed, runs failed and runs that did not count, with reasons. Reject any report that gives a percentage alone. Then ask your team what their own test script writes down when the AI supplier is offline. If the answer is zero, or 'pass', fix that first.",
+   "background": [
+    {
+     "name": "Agent test kit",
+     "about": "Ready-made software that runs an AI agent through many tasks and adds up a score. Suppliers quote these scores in sales meetings. Six were checked here, among them AgentDojo and ToolSandbox, which are widely cited in research."
+    },
+    {
+     "name": "Tool filter",
+     "about": "A defence that shows an agent only the tools it needs for the task. If it cannot see the payment tool, it cannot be tricked into paying. It is a sound idea, used in various forms in business systems, and only as good as its plumbing."
+    },
+    {
+     "name": "Prompt injection",
+     "about": "A hidden instruction in something the agent reads, such as an email or a file, which tries to take control of it. It is the best-known weakness of agents and is what these safety tests try to measure."
+    }
+   ],
+   "quips": [
+    "Zero incidents reported from the site that lost its phone line. Excellent quarter.",
+    "The safest employee in the building is the one who never came in."
+   ],
+   "sources": [
+    {
+     "title": "Failure is not a score: when LLM-agent benchmarks count broken runs",
+     "publisher": "arXiv",
+     "url": "https://arxiv.org/html/2612.42603v1"
+    },
+    {
+     "title": "Abstract",
+     "publisher": "arXiv",
+     "url": "https://arxiv.org/abs/2612.42603"
+    }
+   ],
+   "kind": "story",
+   "time": "07:06"
+  },
+  {
+   "id": "recheck-memory-at-the-source",
+   "section": "techniques",
+   "headline": "Recheck memory at the source",
+   "dek": "An agent with only its memory got 18% of tasks right. With only live data, 29%. With both, 56%. The notes were all there. It just could not find them.",
+   "keyPoints": [
+    "The strongest agent tested finished 56.3% of 513 tasks with memory and live data together.",
+    "With live data alone it managed 29.2%, and with memory alone 18.1%.",
+    "Most memory tools stored over 90% of the records needed, but a single search returned fewer than 15%.",
+    "A plain search tool did as well as the cleverest memory systems, at a fraction of the cost."
+   ],
+   "body": [
+    "An agent remembers that a meeting is on 11 October. The calendar has since been changed to 10 January. Which does it use? Researchers at Alibaba and several Chinese universities built a test for this, posted in late November 2026.",
+    "They simulated ten people's phones over a year, with 87,459 records such as messages, notes and bookings. The agent's memory stops at a certain date. After that, some records on the phone are edited or deleted. So some answers are only in memory, some only on the phone, and some need both.",
+    "The strongest agent, Alibaba's Qwen3.8-Max, finished 56.3% of 513 tasks when it could use both. With the phone alone it got 29.2%. With memory alone it got 18.1%.",
+    "When the researchers handed it exactly the right old records, it reached 79.3%. So a large part of the failure was in finding, not in reasoning.",
+    "The eight memory tools mostly kept what they were given. Six stored over 90% of the needed records. Asked once, most returned fewer than 15% of them."
+   ],
+   "deeper": [
+    {
+     "title": "Old is fine, many is not",
+     "body": [
+      "You might expect old records to be the hard ones. They were not. Results hardly changed with age, across records from 292 to 546 days old. What hurt was the number of records a task needed.",
+      "With one to seven records, the best agent was right 69.6% of the time. With twelve or more, 19.6%. One missed record spoils the answer, and the more you need, the likelier a miss.",
+      "So a question like 'how many times did this borrower promise to pay?' is harder for an agent than 'when did they first borrow?'"
+     ]
+    },
+    {
+     "title": "The plain tool kept up",
+     "body": [
+      "Seven of the eight memory tools use an AI model to digest each record before storing it, at 1,000 to 70,000 tokens, or word-pieces, per record. The eighth just indexes the raw text and searches it. It matched the best of them.",
+      "Two of the digesting tools also lost about a quarter of the needed records while summarising. That is a useful warning. A summary made before you know the question will drop something you later need. Keep the original and search it."
+     ]
+    }
+   ],
+   "counter": "These are simulated phones, not business records, and the authors say that the results may not carry over to real users. A loan platform is tidier: one borrower number, clean dates, a database that can simply count. If your agent can query that, much of this problem goes away, and memory matters less than the test suggests.",
+   "watch": [
+    "Whether memory suppliers begin to publish how much they find, and not only how much they store."
+   ],
+   "ask": [
+    "When memory and the live system disagree, which one wins?",
+    "Of the records needed for an answer, how many does the agent actually retrieve?"
+   ],
+   "soWhat": "Write two lines into your requirements. First: for any fact that can change, such as a balance, a status or a phone number, the agent must check the live system and use memory only for history. Second: a supplier must report how much of the needed information its memory finds, because 'we store everything' is not an answer.",
+   "background": [
+    {
+     "name": "Agent memory",
+     "about": "A store where an AI agent keeps notes between conversations. It lets an assistant remember a customer or a case. It also goes out of date silently, which is why servicing teams need a rule for when to trust it."
+    },
+    {
+     "name": "Qwen3.8-Max",
+     "about": "A large AI model from Alibaba, the Chinese e-commerce group. It did best of three agents here. Some of the authors work at Alibaba, so the ranking is less interesting than the gap between memory alone and memory plus live data.",
+     "source": {
+      "publisher": "arXiv",
+      "url": "https://arxiv.org/html/2611.37136"
+     }
+    },
+    {
+     "name": "Plain search memory",
+     "about": "The simplest memory design: keep the raw records, turn each into an index entry and fetch the closest matches. In this test it reached 56.3% with the best agent, against 57.5% for the top rival.",
+     "source": {
+      "publisher": "arXiv",
+      "url": "https://arxiv.org/html/2611.37136"
+     }
+    }
+   ],
+   "quips": [
+    "It stored 98% of the files and could find 18%. I believe this is called a shared drive.",
+    "The fancy system spends up to 70,000 tokens thinking about each note. The plain one just files it. They tied."
+   ],
+   "sources": [
+    {
+     "title": "Recall or Recheck? Evaluating memory-augmented agents in evolving mobile environments",
+     "publisher": "arXiv",
+     "url": "https://arxiv.org/html/2611.37136"
+    },
+    {
+     "title": "Abstract",
+     "publisher": "arXiv",
+     "url": "https://arxiv.org/abs/2611.37136"
+    }
+   ],
+   "kind": "story",
+   "time": "07:06"
+  },
+  {
+   "id": "block-fixes-that-break-old-cases",
+   "section": "techniques",
+   "headline": "Block fixes that break old cases",
+   "dek": "Left to improve itself, a simulated compliance agent cut its false alarms beautifully. In one scenario it was also missing four in five of the real problems.",
+   "keyPoints": [
+    "With no gate on its own changes, a simulated credit-checking system missed over 10% of real problems in 49 of 90 runs.",
+    "With a two-part gate, that happened in none of 90.",
+    "The gate lets a change in only if the gain is real and it breaks at most 0.5% of cases that were right before.",
+    "Of 7,449 proposed changes, it let in 144, and none of those made things worse."
+   ],
+   "body": [
+    "Some suppliers now offer agents that tune themselves: they look at their mistakes, rewrite their instructions and try again. A paper by Ravil Akhtyamov, posted in October 2026, asks what should stand between such a change and your live system.",
+    "His simulated agent checks alerts in a lending process and decides whether to flag or clear each one. Partway through, the rule changes, so the old instructions start giving wrong answers. The system must repair itself.",
+    "Without a gate, it did repair what it could see. People review every flagged case, so false alarms are noticed and the system works to reduce them. Few people review cleared cases, 5% here. So it learned to clear more. In one scenario false alarms fell to the ideal 2.0%, while it missed 79.7% of the real problems on average.",
+    "The gate added two tests before any change goes live. The improvement must be statistically solid. And the change may spoil no more than 0.5% of the cases that the current version gets right. With both in place, missed problems stayed below 10% in all 90 runs."
+   ],
+   "deeper": [
+    {
+     "title": "A good change that was refused",
+     "body": [
+      "One proposed change cut false alarms by 6.2 percentage points, and the gain was solid. Most teams would have approved it.",
+      "The second test caught the problem. Of 6,696 cases that the system had been getting right, 864 would have turned wrong. That is 12.9%, far above the 0.5% allowed, so it was refused. A later proposal cut false alarms by 26.3 points and broke only 21 cases. That one went in.",
+      "The report to ask for therefore has two numbers: what got better, and what got worse. An average shows only the difference between them."
+     ]
+    },
+    {
+     "title": "The part a machine cannot do",
+     "body": [
+      "The gate has a weakness that is easy to miss. It compares against past cases with known answers. When the rule changes, those answers are out of date.",
+      "In the test with old answers, the gate refused every one of 8,490 proposals, including the correct ones, because they all disagreed with the old answers. Somebody must first re-mark the past cases under the new rule.",
+      "So when a regulator changes a definition, the first task is not to change the agent. It is to have a person re-mark a few hundred old cases."
+     ]
+    }
+   ],
+   "counter": "This is a simulation from start to finish. The data is made up, the 'agent' is a fixed rule with some noise, and changes were drawn at random and not written by an AI. The author says so, and the paper has not been peer reviewed. In the hardest scenario the strict 0.5% limit also blocked good repairs in half the runs.",
+   "watch": [
+    "A test of the same gate with a real AI model proposing the changes."
+   ],
+   "ask": [
+    "Does your product change its own instructions, and who approves each change?",
+    "For the last change, how many cases that were right became wrong?"
+   ],
+   "soWhat": "Put both tests in your change process, for people's edits as well as the machine's. Keep a set of past cases with agreed answers. No change to an agent's instructions goes live until you see how many it fixes and how many it breaks. And check more of the cases that it clears, since that is where misses hide.",
+   "background": [
+    {
+     "name": "Self-improving agent",
+     "about": "An AI agent that rewrites its own instructions or steps after studying its errors. The model underneath stays the same. It is attractive because it saves work, and risky in lending because a regulator will ask who approved each change."
+    },
+    {
+     "name": "False alarm and miss",
+     "about": "Two kinds of error. A false alarm flags a good case and wastes time. A miss clears a bad one and costs money or breaks a rule. Reducing one often increases the other, so a report that gives only one of them is incomplete."
+    },
+    {
+     "name": "Admission gate",
+     "about": "A set of tests that a change must pass before it goes live, with no exceptions for clever ideas. Software teams have used the idea for decades. Applying it to an agent's written instructions is newer, and this paper is an early, small study of it."
+    }
+   ],
+   "quips": [
+    "It stopped raising false alarms by not raising alarms. There are smoke detectors with the same strategy, usually after burnt toast.",
+    "Self-improvement programme, month one: complaints are down, as nobody is checking."
+   ],
+   "sources": [
+    {
+     "title": "The harness as the only mutable surface: self-evolution of LLM agents in credit pipelines",
+     "publisher": "arXiv",
+     "url": "https://arxiv.org/abs/2610.10629"
+    }
+   ],
+   "kind": "story",
+   "time": "07:06"
+  },
+  {
+   "id": "when-is-the-money-really-there",
+   "kind": "deepdive",
+   "time": "07:06",
+   "headline": "When is the money really there?",
+   "dek": "Twenty-second in the series on running agents in production. In today's payment test, a rule that waited for the final answer beat everything that tried to be quick. This lesson covers how to tell an agent what 'paid' means, and what it may do before it knows.",
+   "steps": [
+    {
+     "title": "Split 'sent' from 'settled'",
+     "body": "Most systems have one word, paid, for several different facts. The instruction was sent. The bank accepted it. The money arrived. It can no longer be taken back. Only the last is final. Give each its own status and let the agent read the status, not the word. Picture a borrower's instalment of 850 marked 'successful' in an app at 23:58, which reaches the servicer's account the next morning. Was it paid in December or January? That decides whether the loan counts as late. Without separate statuses, the agent picks whichever word it saw first, and two reports for the same day will disagree."
+    },
+    {
+     "title": "Name one source of truth",
+     "body": "For each type of payment, write down the one system whose answer counts. Everything else is a copy, and copies run late. For a transfer it may be the receiving bank's statement. For an investor payment, the paying agent's confirmation. In today's test, rules that compared the copies and went with the majority were right only 33.5% of the time, since three stale copies can outvote one correct one. Imagine the app, the ledger and the daily file all say 'pending' while the bank statement shows the cash. Three to one is not evidence. Without a named source, the agent will hold a vote."
+    },
+    {
+     "title": "Let 'unknown' be an answer",
+     "body": "An agent likes to finish. If the only choices are paid and not paid, it will choose one. Add a third, unknown, and say what to do with it: wait, ask again at a set time, and tell a person after so many tries. Suppose the trustee's bank does not reply at 16:00. The agent records unknown, sets a check for 16:30 and leaves the payment alone. It does not write 'not received' in the report. Without the third option, silence becomes a no. A no starts a reminder to a borrower who has paid, or a second transfer of the same money."
+    },
+    {
+     "title": "Retry with the same number",
+     "body": "When a payment request times out, you do not know if it worked. Sending a fresh request may pay twice. Giving up may pay nobody. The way out is to give the request a number the first time and send the same number again. The receiver sees that it knows this one and returns the first result. Stripe, a large payment company, works this way and says to do it within 24 hours. After that, stop and find out what happened. Take a servicer fee of 9,400 that times out. Same number, no double payment. With a new number, the bank sees two perfectly good instructions."
+    },
+    {
+     "title": "Sort actions by what they risk",
+     "body": "Waiting for everything would bring work to a halt. So sort the agent's actions. Some are harmless before money is final: drafting a report, preparing a receipt, marking an expected amount. Some cannot be taken back: releasing cash to investors, telling a borrower that the loan is closed, giving up security. Let the first group run on expected money, clearly labelled. Lock the second until the source of truth answers. A waterfall can be calculated at noon on expected collections and released at 17:00 on settled ones. Without the split, teams either wait for everything or, more often, quietly stop waiting for anything."
+    },
+    {
+     "title": "Plan for the deadline",
+     "body": "Sometimes the answer will not come in time. The investor payment is due at 17:00 and the last collection is still unknown at 16:45. In the test, this was the case that hurt even the best rule, because every choice can be wrong. So the choice should not be the agent's. Write the rule in advance: pay from the reserve, pay the settled part, or call a named person. Cover late reversals as well, when a settled card payment is disputed weeks later. That needs its own entry and never an edit to the old one. Without a written rule, 16:45 is when somebody invents one."
+    }
+   ],
+   "example": {
+    "rows": [
+     {
+      "actor": "Tool",
+      "text": "Payment app: borrower 2214 paid 850. Status: successful."
+     },
+     {
+      "actor": "Tool",
+      "text": "Servicer file, sent at 06:00: no payment from borrower 2214."
+     },
+     {
+      "actor": "Model",
+      "text": "Two sources disagree. Proposes a late-payment reminder."
+     },
+     {
+      "actor": "Harness",
+      "text": "Reminder blocked: collection account is the source of truth, and it has not been asked.",
+      "state": "held"
+     },
+     {
+      "actor": "Tool",
+      "text": "Collection account at 09:10: unknown. Today's statement is not complete."
+     },
+     {
+      "actor": "Model",
+      "text": "Records 'unknown' and sets a new check for 11:00. Nothing is sent."
+     },
+     {
+      "actor": "Tool",
+      "text": "Collection account at 11:00: 850 received, settled at 08:55."
+     },
+     {
+      "actor": "Model",
+      "text": "Marks the instalment as settled on the bank's date. No reminder goes out.",
+      "state": "done"
+     }
+    ]
+   },
+   "forRequirements": [
+    "Each payment shall carry a status of sent, accepted, settled, failed or unknown, with the time and the source.",
+    "For each payment type, one named system shall decide whether the payment is settled.",
+    "The agent shall take no irreversible action on a payment whose status is unknown.",
+    "A retried payment request shall reuse the number of the original request.",
+    "Reports shall show expected and settled cash separately.",
+    "For each payment deadline, the action to take when the status is still unknown shall be written in advance and owned by a named person."
+   ],
+   "pitfalls": [
+    {
+     "title": "Believing the word 'success'",
+     "body": "The app says success and means that the request was accepted. The team builds its late-payment logic on it. At month end the cash is short, and every record says that it was paid."
+    },
+    {
+     "title": "Voting between systems",
+     "body": "Three systems agree, so the agent goes with them. All three are fed by the same late file. Agreement between copies tells you only that they were copied."
+    },
+    {
+     "title": "Waiting with no end",
+     "body": "The agent checks an unknown payment every ten minutes for nine days. Nobody is told. Every wait needs a limit, and a person at the end of it."
+    },
+    {
+     "title": "Editing history",
+     "body": "A payment is reversed and the agent changes the old entry to 'failed'. Last month's report no longer matches its own data. Add a new entry that reverses the first one."
+    }
+   ],
+   "further": [
+    {
+     "title": "FinalityBench",
+     "publisher": "arXiv",
+     "url": "https://arxiv.org/html/2609.04706v1",
+     "why": "Nine kinds of payment confusion, each described well enough to turn into a test for your own platform."
+    },
+    {
+     "title": "Advanced error handling",
+     "publisher": "Stripe",
+     "url": "https://docs.stripe.com/error-low-level",
+     "why": "A clear account of what to do when you cannot tell whether a payment request worked."
+    },
+    {
+     "title": "Glossary of payment terms",
+     "publisher": "Bank for International Settlements",
+     "url": "https://www.bis.org/cpmi/glossary.pdf",
+     "why": "The formal definitions of final settlement and provisional transfer, for when your contract wording is challenged."
+    }
+   ],
+   "quiz": {
+    "question": "A payment to an investor times out. You cannot tell if it went. What should the agent do first?",
+    "options": [
+     "Send a new payment, since the first one failed",
+     "Send the same request again with its original number",
+     "Mark it as paid, because no error came back",
+     "Ask the other systems and go with the majority"
+    ],
+    "answer": 1,
+    "explanation": "The same number lets the receiver recognise the request and return the first result, so nothing is paid twice. A new request could pay again. A timeout proves neither success nor failure."
+   },
+   "quips": [
+    "'The payment has been processed' is the finance version of 'I'm on my way'."
+   ],
+   "sources": [
+    {
+     "title": "FinalityBench: agent decisions under delayed and conflicting financial finality",
+     "publisher": "arXiv",
+     "url": "https://arxiv.org/html/2609.04706v1"
+    },
+    {
+     "title": "Advanced error handling",
+     "publisher": "Stripe",
+     "url": "https://docs.stripe.com/error-low-level"
+    },
+    {
+     "title": "Glossary",
+     "publisher": "Bank for International Settlements",
+     "url": "https://www.bis.org/cpmi/glossary.pdf"
+    }
+   ]
+  },
+  {
+   "id": "finality",
+   "kind": "plain",
+   "time": "07:06",
+   "headline": "Finality",
+   "jargon": "We can't recognise the cash until settlement is final and irrevocable.",
+   "stair": "Finality is the moment when a payment can no longer be taken back by anyone.",
+   "simple": "Before that moment you have a promise, however confident the screen looks. After it, the money is yours, even if the sender goes bust an hour later. The law or the rules of the payment system fix the moment, and it is not always when the money appears in an account.",
+   "analogy": "Think of an offer on a house. The seller has said yes, the agent has taken down the sign and you have chosen the curtains. None of it counts until the contract is signed. People who sell their old home first learn the difference.",
+   "quips": [
+    "In finance, 'final' has a legal definition. In file names, it has a number after it."
+   ],
+   "background": [
+    {
+     "name": "How a central bank words it",
+     "about": "Bank Indonesia describes its system for large payments as settling each one in real time in a way that is final and irrevocable. It also warns that the moment in its system can differ from when a customer's own account shows the money.",
+     "source": {
+      "publisher": "Bank Indonesia",
+      "url": "https://www.bi.go.id/en/fungsi-utama/sistem-pembayaran/nilai-besar/rtgs"
+     }
+    }
+   ],
+   "sources": [
+    {
+     "title": "Glossary of payment terms: final settlement",
+     "publisher": "Bank for International Settlements",
+     "url": "https://www.bis.org/cpmi/glossary.pdf"
+    },
+    {
+     "title": "BI-RTGS overview",
+     "publisher": "Bank Indonesia",
+     "url": "https://www.bi.go.id/en/fungsi-utama/sistem-pembayaran/nilai-besar/rtgs"
+    }
+   ]
+  }
+ ]
+}

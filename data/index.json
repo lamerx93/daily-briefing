@@ -1,6 +1,48 @@
 {
   "days": [
     {
+      "date": "2027-01-02",
+      "poster": [
+        "Iran hit",
+        "again"
+      ],
+      "headline": "US and Israel reported to be striking Iran",
+      "ids": [
+        "us-israel-reported-striking-iran",
+        "five-us-states-ai-hacking-emergency",
+        "cambodia-bank-hack-500-dollar-cap",
+        "four-systems-disagree-on-the-money",
+        "bytedance-agent-tools-fix-arrives-late",
+        "philippines-digital-banks-lose-money",
+        "canada-cash-advice-empties-machines",
+        "indonesia-year-end-rate-18491",
+        "do-not-score-broken-runs",
+        "recheck-memory-at-the-source",
+        "block-fixes-that-break-old-cases",
+        "when-is-the-money-really-there",
+        "finality"
+      ],
+      "kinds": [
+        "world",
+        "agents",
+        "market",
+        "field",
+        "agents",
+        "market",
+        "field",
+        "market",
+        "techniques",
+        "techniques",
+        "techniques",
+        "deepdive",
+        "plain"
+      ],
+      "flair": [
+        "us-israel-reported-striking-iran",
+        "bytedance-agent-tools-fix-arrives-late"
+      ]
+    },
+    {
       "date": "2027-01-01",
       "poster": [
         "Oil jumps,",
