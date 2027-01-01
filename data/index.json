@@ -18,7 +18,8 @@
         "loan-ai-judges-the-neighbourhood",
         "list-borrow-first-and-ai-borrows-more",
         "what-an-approval-must-carry",
-        "risk-free-rate"
+        "risk-free-rate",
+        "claude-chat-titles-sent-to-sift"
       ],
       "kinds": [
         "world",
@@ -31,11 +32,13 @@
         "field",
         "field",
         "deepdive",
-        "plain"
+        "plain",
+        "agents"
       ],
       "flair": [
         "oil-90-us-yield-ends-2026-at-5-2",
-        "tie-each-approval-to-one-action"
+        "tie-each-approval-to-one-action",
+        "claude-chat-titles-sent-to-sift"
       ]
     },
     {

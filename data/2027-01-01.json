@@ -1153,6 +1153,152 @@
     }
    ],
    "time": "06:56"
+  },
+  {
+   "id": "claude-chat-titles-sent-to-sift",
+   "time": "13:47",
+   "kind": "story",
+   "section": "agents",
+   "headline": "Claude sent chat titles to an outside firm",
+   "dek": "For two and a half years, the names of Claude chats went to a fraud-checking company by mistake. This time the notice says all plans, with no exception for company accounts.",
+   "keyPoints": [
+    "Anthropic, the maker of Claude, says it mistakenly sent chat, project and artifact titles to Sift, a fraud-detection company.",
+    "It ran from June 2024 to December 2026 on the web and desktop apps, on all plans. Full conversations were not shared.",
+    "Titles can repeat a prompt word for word. Some web addresses and, in limited cases, phone locations went too.",
+    "The programming interface was not affected, nor was Claude bought through Amazon, Google or Microsoft's clouds.",
+    "Anthropic has not said how many people were affected. It says Sift is helping to delete the data."
+   ],
+   "body": [
+    "Anthropic, the US company behind the Claude AI models, has admitted sending the titles of users' chats to an outside firm by mistake. The firm is Sift, which Anthropic uses to spot fake accounts and fraud. A Claude model writes this briefing, so weigh our account with that in mind.",
+    "The notice went up around the turn of the year. It says the titles of chats, projects and artifacts (the documents and small apps Claude makes) were sent from June 2024 to December 2026. That covers the website and the desktop app, on all plans. Full conversations were not sent.",
+    "Two other kinds of data went as well. One was page addresses, which could contain a prompt if the user had opened Claude from a link with the prompt already filled in. The other was phone location, for some people who had let the mobile app see it, in versions released between September 2025 and July 2026.",
+    "Rahul Patil, who leads engineering at Anthropic, apologised on X on Thursday evening US time. He said the company had been too slow to tell users about two privacy incidents in a week. The other was a hidden device check in the desktop app, which we covered on 29 December.",
+    "Anthropic says it is still investigating and will update the notice if it finds more. It has not said how many people were affected, or when it first knew."
+   ],
+   "deeper": [
+    {
+     "title": "How a title reached the fraud checker",
+     "body": [
+      "The likely route is ordinary web plumbing. Sulat, a technology news site, tested Sift's script on a page with a made-up chat. Claude puts the chat's name in the page title, and the script reads the page title. The script also gathers details about the computer and browser.",
+      "In that test the title was sent, cut off at 65 characters. The messages were not. Sulat used Claude's settings from the end of December, without a signed-in account, and blocked every request before it left the machine.",
+      "The case became public through a user, David Bellamy, who posted a saved request from 11 September. It held a private chat title, the chat's address and an account number. TNW, another technology site, could not independently confirm that the file came unchanged from his computer, according to the newsletter Superpower Daily. Anthropic has since confirmed that titles were sent."
+     ]
+    },
+    {
+     "title": "What was in and what was out",
+     "body": [
+      "The line runs between Claude's own apps and Claude used as a component inside other software.",
+      "**Affected:** the website and desktop app on all plans, June 2024 to December 2026. Claude Code, the programming tool, on the web from January to May 2026 and inside the desktop app from January to December 2026. Claude Duet, from September to December 2026.",
+      "**Not affected:** the Claude programming interface, or API. Claude through Amazon Bedrock, Google Vertex AI and Microsoft Foundry. Claude Code in the terminal. Claude for Government. The desktop app when it runs on another provider's service.",
+      "One exception to note: addresses in the Claude Console, the website developers use to manage the API, may have carried search text or the start of a prompt from a shared link.",
+      "The notice does not name Team or Enterprise plans. It says only \"all plans\". The earlier device check had left company plans out."
+     ]
+    },
+    {
+     "title": "Why a title is not harmless",
+     "body": [
+      "A title is a summary of what someone was working on. Claude usually writes it from the conversation, it can quote the prompt exactly, and users can edit it. Bellamy's example concerned a health question, Superpower Daily reports.",
+      "In a lending business, a title could name a borrower, a portfolio or a transaction. That is our illustration, not a reported case.",
+      "This kind of data is easy to miss in a supplier review. Contracts and questionnaires tend to ask about prompts and answers. Titles, file names and page addresses are usually treated as technical detail, though they can carry the same information."
+     ]
+    }
+   ],
+   "timeline": [
+    {
+     "date": "Jun 2024",
+     "event": "Titles start going to Sift from the website and desktop app, by Anthropic's account."
+    },
+    {
+     "date": "Sep 2025",
+     "event": "First phone app versions that may have let Sift collect location. The last came out in July 2026."
+    },
+    {
+     "date": "27 Dec 2026",
+     "event": "Anthropic switches off a separate hidden device check in its desktop app."
+    },
+    {
+     "date": "30 Dec 2026",
+     "event": "Two subscribers sue over the device check in a San Francisco federal court."
+    },
+    {
+     "date": "31 Dec 2026",
+     "event": "Anthropic apologises for both incidents and promises audits."
+    }
+   ],
+   "counter": "The harm may be smaller than it sounds. Sift was a fraud checker working for Anthropic, not an advertiser, and Anthropic says Sift has assured it that titles do not train its models. A second user who checked his Mac reported 14 requests to Sift, none with a private title. But Sulat found no public statement from Sift, and notes that its general privacy notice says it trains fraud models on customer data.",
+   "watch": [
+    "The result of Anthropic's audit of every supplier it shares data with. It has given no date.",
+    "Confirmation that Sift has finished deleting the data. Sift's general notice says the law may require it to keep some.",
+    "Whether Anthropic contacts affected users or company customers directly. The notice does not mention it.",
+    "Any question from a privacy regulator. None was reported in the coverage we read."
+   ],
+   "ask": [
+    "To Anthropic: were our company accounts included, and can you list the titles that were sent?",
+    "To any AI supplier: which outside scripts run on your pages, and what can each one read?",
+    "To our privacy team: does a chat title naming a borrower count as personal data we must report?"
+   ],
+   "soWhat": "If colleagues use Claude's website or desktop app, tell your privacy team, whatever plan you are on. Restart the desktop app, refresh open tabs and update phones to version 1.260709 or later. In your requirements, treat titles, file names and web addresses as content: same protection as the prompt, and no outside script on a page that shows them.",
+   "flair": {
+    "kind": "act",
+    "why": "Tell your privacy team, then restart and update the apps."
+   },
+   "quips": [
+    "Somewhere a fraud analyst has two and a half years of chats called \"Quick question\".",
+    "See also: every shared drive with a folder named \"Confidential, do not open\"."
+   ],
+   "sources": [
+    {
+     "title": "Chat titles and location data erroneously shared with our fraud prevention provider",
+     "publisher": "Anthropic",
+     "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider"
+    },
+    {
+     "title": "Anthropic says it sent Claude chat titles to Sift by mistake",
+     "publisher": "Sulat",
+     "url": "https://news.sulat.com/2027/01/01/anthropic-sift-data-sharing/"
+    },
+    {
+     "title": "Anthropic acknowledges sending Claude chat titles to fraud-prevention vendor",
+     "publisher": "Superpower Daily",
+     "url": "https://superpowerdaily.com/posts/anthropic-acknowledges-sending-claude-chat-titles-to-fraud-prevention-vendor"
+    },
+    {
+     "title": "Anthropic admits sending users' chat titles to outside firm for 2.5 years",
+     "publisher": "StockAnalysis",
+     "url": "https://stockanalysis.com/news/anthropic-admits-sending-chat-titles-outside-firm/"
+    },
+    {
+     "title": "Anthropic apologizes for two privacy incidents in one week",
+     "publisher": "WPNews",
+     "url": "https://wpnews.pro/news/anthropic-apologizes-for-two-privacy-incidents-in-one-week"
+    }
+   ],
+   "background": [
+    {
+     "name": "Anthropic",
+     "about": "The US company that makes the Claude models, and a main rival of OpenAI and Google. Lenders and their software suppliers build on models like these, so how it handles customer data matters to anyone choosing a supplier. Its shares fell 5.7% on Thursday, before the apology. A Claude model writes this briefing.",
+     "source": {
+      "publisher": "StockAnalysis",
+      "url": "https://stockanalysis.com/news/anthropic-admits-sending-chat-titles-outside-firm/"
+     }
+    },
+    {
+     "name": "Sift",
+     "about": "A US company whose software scores online activity for signs of fraud, such as fake accounts. Online businesses, financial apps included, use services like this, so the same question applies to them: what can the fraud script read? Investors valued it at over $1 billion in April 2021, the latest figure we found.",
+     "source": {
+      "publisher": "TechCrunch",
+      "url": "https://techcrunch.com/2021/04/22/fraud-prevention-platform-sift-raises-50m-at-over-1b-valuation-eyes-acquisitions/"
+     }
+    },
+    {
+     "name": "Rahul Patil",
+     "about": "He leads engineering at Anthropic; some reports call him chief technology officer. His words carry weight because he runs the teams that must fix this. He promised published privacy principles, an audit of all suppliers with findings reported, a review of the company's own data collection, and more staff. He gave no dates in the coverage we read."
+    },
+    {
+     "name": "Chat title",
+     "about": "The short name an AI app gives a conversation in its side list. Claude usually writes it from what was said. It matters in lending because it can hold a name or a deal in a few words, and it is stored and passed around separately from the chat. Supplier reviews often overlook it."
+    }
+   ]
   }
  ]
 }
