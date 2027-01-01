@@ -19,7 +19,9 @@
         "list-borrow-first-and-ai-borrows-more",
         "what-an-approval-must-carry",
         "risk-free-rate",
-        "claude-chat-titles-sent-to-sift"
+        "claude-chat-titles-sent-to-sift",
+        "italy-supplier-switches-off-online-banking",
+        "us-sets-2027-cutoff-for-common-encryption"
       ],
       "kinds": [
         "world",
@@ -33,12 +35,15 @@
         "field",
         "deepdive",
         "plain",
+        "agents",
+        "field",
         "agents"
       ],
       "flair": [
         "oil-90-us-yield-ends-2026-at-5-2",
         "tie-each-approval-to-one-action",
-        "claude-chat-titles-sent-to-sift"
+        "claude-chat-titles-sent-to-sift",
+        "us-sets-2027-cutoff-for-common-encryption"
       ]
     },
     {

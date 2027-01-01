@@ -1299,6 +1299,373 @@
      "about": "The short name an AI app gives a conversation in its side list. Claude usually writes it from what was said. It matters in lending because it can hold a name or a deal in a few words, and it is stored and passed around separately from the chat. Supplier reviews often overlook it."
     }
    ]
+  },
+  {
+   "id": "italy-supplier-switches-off-online-banking",
+   "time": "19:51",
+   "kind": "story",
+   "section": "field",
+   "headline": "Italy: one supplier takes 200 banks offline",
+   "dek": "About five million Italians cannot open their banking apps until Monday. The company that runs them switched them off on purpose, fearing an attack while staff are on holiday.",
+   "keyPoints": [
+    "CSE, which runs computer systems for more than 200 Italian banks, shut their apps and online banking at 6pm on Thursday.",
+    "Service is due back at 7am on Monday 4 January, 85 hours later. Card payments should still work.",
+    "CSE was attacked over Christmas. It says no money or customer data was taken. Nobody outside has confirmed that.",
+    "At least 18 banks in six European countries limited online services in the past two weeks, some only as a precaution.",
+    "CSE's chief blames AI. No technical evidence has been published."
+   ],
+   "body": [
+    "CSE, a company near Bologna that runs computer systems for Italian banks, has switched off its clients' apps and online banking for the holiday weekend. The stop began at 6pm on Thursday and is due to end at 7am on Monday 4 January, Italian time.",
+    "More than 200 institutions depend on CSE; several reports say 223. Between them they have about five million online users. Most are small and regional, such as Cassa di Ravenna and Banca Popolare Pugliese. There is no official list of who is affected.",
+    "This is a precaution, not a new break-in. CSE was attacked over Christmas and its online services were down for several days then. Vittorio Lombardi, its chief executive, told Italian newspapers that the holidays are a wild time for attacks and that he did not want to take risks. CSE will use the pause to fix weak points.",
+    "Customers cannot check balances or make transfers online. Card payments should work, and several of the banks say their cash machines do too. Online purchases that need approval in the banking app may fail.",
+    "Italy is not alone. The Record, a cybersecurity news site, counted at least 18 banks in six European countries that have limited online services in two weeks. The Dutch BNG Bank, which handles payments for most of the country's town councils, took its portal down after a security incident. In one town, 116 people did not get their weekly allowance on time.",
+    "No authority has said the cases are linked. The Dutch cyber security centre says it is not clear whether even the Dutch ones are."
+   ],
+   "deeper": [
+    {
+     "title": "How one switch reaches 200 banks",
+     "body": [
+      "Small banks rarely build their own computer systems. They share one. CSE was set up on that model: in 2021 it said 22 banks owned part of the group, and it served more than 150 clients, including finance companies and payment firms. It also takes on whole office processes and runs call centres.",
+      "Sharing makes good systems affordable for a small bank. It also means that one decision, or one break-in, reaches every client at once.",
+      "This is a wider pattern. Frank Elderson, vice-chair of the European Central Bank's supervisory board, said in December that about 40% of the major incidents reported by large banks began at an outside supplier. Germany's Hanseatic Bank blamed a supplier, which it did not name, for a leak of some customers' data last week."
+     ]
+    },
+    {
+     "title": "How strong is the AI claim?",
+     "body": [
+      "It is plausible, but not shown. Lombardi told one newspaper that the attack came through AI, from sites in Singapore and the Far East. CSE has published no technical details. An attack can be routed through rented computers anywhere, so a location does not say who was behind it.",
+      "Italy's government makes the broader claim. It counted 1,422 cyber incidents from 1 October to 28 December, against 137 a year earlier, roughly ten times as many. Attacks that exploit a software flaw rose from 7.1% of the total to 60.6%. It says AI agents, which can find flaws in seconds, are driving this.",
+      "Those figures fit the story of faster attacks. They do not prove that AI was used against any one bank."
+     ]
+    },
+    {
+     "title": "Switching off as a planned defence",
+     "body": [
+      "Closing for a weekend buys time to repair systems when few people are on duty. It also moves the cost to customers. The first stop, at Christmas, came with little warning, according to the news site Fanpage.",
+      "What stayed on varied from bank to bank. Banca Popolare Pugliese kept cash machines and shop terminals running but closed online services for businesses and its free phone line. Sanfelice 1893, another small bank, also stopped phone support and password recovery.",
+      "We found no mention in the reports we read of what happens to standing orders, instant transfers or salary payments, or of any compensation. For a loan servicer, those are the first questions: a borrower who cannot open the app cannot pay from it. That last point is our reading, not something the banks have reported."
+     ]
+    }
+   ],
+   "timeline": [
+    {
+     "date": "24-25 Dec 2026",
+     "event": "CSE is attacked over Christmas. Its banks' online services go down for several days."
+    },
+    {
+     "date": "29 Dec 2026",
+     "event": "CSE confirms the attack."
+    },
+    {
+     "date": "30 Dec 2026",
+     "event": "Italy's government calls in its intelligence and cyber security agencies over the rise in attacks."
+    },
+    {
+     "date": "31 Dec 2026",
+     "event": "CSE switches off online banking again at 6pm, this time by choice."
+    },
+    {
+     "date": "4 Jan 2027",
+     "event": "Services are due to return at 7am."
+    }
+   ],
+   "counter": "Shutting down may be the responsible choice. Repairing systems while attackers are testing them, with half the team away, carries its own risk. The Dutch Banking Association points out that an offline system does not mean money is missing. The harder question is why a planned 85-hour stop was needed at all, and CSE has not explained what it is fixing.",
+   "watch": [
+    "Monday 4 January, 7am in Italy (2pm in Singapore): whether all the banks come back on time.",
+    "Whether CSE or Italy's cyber security agency publishes how the Christmas attack worked.",
+    "The plans Italian banks had to send the Bank of Italy by 31 December on strengthening their cyber defences.",
+    "The Bank of England's 2027 stress test, which will include a breakdown involving advanced AI."
+   ],
+   "ask": [
+    "To each critical supplier: could you switch us off without our consent, and how much notice would we get?",
+    "To your servicer: if the app is down for 85 hours, how do borrowers pay, and are late fees paused?",
+    "To your operations team: which payment dates could we still meet with no online banking at all?"
+   ],
+   "soWhat": "Write a requirement for the day a supplier switches itself off. It should say how much notice you get, which functions stay on, how due payments are made by another route, and how borrowers are treated if they cannot pay through an app. Then test it over a long weekend that includes a payment date.",
+   "quips": [
+    "Have you tried turning it off and leaving it off until Monday?",
+    "Business continuity plan, page one: stop the business, continue on Monday."
+   ],
+   "sources": [
+    {
+     "title": "European banks shut off online services as cyberattacks surge",
+     "publisher": "The Record",
+     "url": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears"
+    },
+    {
+     "title": "Attacco hacker banche: home banking e app spenti fino al 4 gennaio",
+     "publisher": "Il Fatto Quotidiano",
+     "url": "https://www.ilfattoquotidiano.it/2026/12/31/attacco-hacker-banche-home-banking-notizie/8616822/"
+    },
+    {
+     "title": "Home banking sospeso e app spente per rischio attacco informatico",
+     "publisher": "Il Sussidiario",
+     "url": "https://www.ilsussidiario.net/news/home-banking-sospeso-e-app-spente-per-rischio-attacco-informatico-fino-a-quando-e-per-quali-banche/3036501/"
+    },
+    {
+     "title": "Cyberattacks disrupt services of European banks",
+     "publisher": "Security Affairs",
+     "url": "https://securityaffairs.com/206979/cyber-crime/cyberattacks-disrupt-services-of-european-banks.html"
+    },
+    {
+     "title": "Banche, l'allarme hacker ferma l'home banking per 85 ore",
+     "publisher": "Economy Magazine",
+     "url": "https://www.economymagazine.it/banche-lallarme-hacker-ferma-lhome-banking-sospesi-i-servizi-di-5-milioni-di-utenti-per-85-ore/"
+    },
+    {
+     "title": "Da oggi 200 banche italiane bloccano le loro app fino al 4 gennaio",
+     "publisher": "Fanpage",
+     "url": "https://www.fanpage.it/innovazione/tecnologia/da-oggi-200-banche-italiane-bloccano-le-loro-app-fino-al-4-gennaio-rischio-attacchi-hacker/"
+    },
+    {
+     "title": "CSE suspends online banking for Italian banks until 4 January",
+     "publisher": "Pollar",
+     "url": "https://pollar.news/en/event/cse-halts-italian-bank-apps"
+    },
+    {
+     "title": "European banks shut online banking over AI cyberattacks",
+     "publisher": "TechJuice",
+     "url": "https://www.techjuice.pk/european-banks-shut-online-banking-ai-cyberattacks/"
+    },
+    {
+     "title": "At least 18 banks in six countries restrict online services",
+     "publisher": "The Factum",
+     "url": "https://thefactum.ai/articles/8fd45495-3685-4a80-9bd3-1e370731de13"
+    },
+    {
+     "title": "CBI, CSE and Nexi press release, 30 November 2021",
+     "publisher": "Nexi",
+     "url": "https://www.nexigroup.com/content/dam/corp/downloads/media/press-release/2021/2021-11-30-cs-CBI-CSE-Nexi.pdf"
+    }
+   ],
+   "background": [
+    {
+     "name": "CSE (Consorzio Servizi Bancari)",
+     "about": "An Italian company, over 50 years old, that runs banking software, call centres and office processes for smaller banks. It is the kind of shared supplier that lenders and servicers everywhere rely on. Its sales were about 178 million euros in 2024 by one company database; another site says 207 million. Few people outside Italian banking know its name.",
+     "source": {
+      "publisher": "Top Aziende",
+      "url": "https://topaziende.quotidiano.net/?p=104300"
+     }
+    },
+    {
+     "name": "Vittorio Lombardi",
+     "about": "Chief executive of CSE. He ordered the shutdown and is the only source for the claim that AI, and sites in Singapore and the Far East, were behind the Christmas attack. His account matters because CSE holds the evidence, but he is also defending his company's record, and no outside body has confirmed it.",
+     "source": {
+      "publisher": "The Record",
+      "url": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears"
+     }
+    },
+    {
+     "name": "BNG Bank",
+     "about": "A Dutch bank owned by the state and local councils. It lends to public bodies and handles allowance payments for about 95% of Dutch municipalities. It shows how a bank most people have never heard of can stop money reaching households. It is still checking whether anyone got in.",
+     "source": {
+      "publisher": "The Record",
+      "url": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears"
+     }
+    },
+    {
+     "name": "European Central Bank supervision",
+     "about": "The arm of the euro area's central bank that oversees its largest banks. Investors in consumer loan bonds often include banks it supervises, so its views on suppliers travel. Banks reported 90 cyber incidents to it in 2026, twice the number a year earlier, according to board member Anneli Tuominen.",
+     "source": {
+      "publisher": "The Record",
+      "url": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears"
+     }
+    }
+   ]
+  },
+  {
+   "id": "us-sets-2027-cutoff-for-common-encryption",
+   "time": "19:51",
+   "kind": "story",
+   "section": "agents",
+   "headline": "US: common encryption must go by end-2027",
+   "dek": "A code that helps secure much of the web had until 2035. After AI labs found weaknesses, the US standards body cut that to 31 December this year for new use.",
+   "keyPoints": [
+    "On 30 December NIST, the US standards body, set an end date for P-256 and Ed25519, two widely used digital-signature methods.",
+    "New signatures and keys that rely on them alone are disallowed after 31 December 2027. The earlier plan said 2035.",
+    "Why: research by US AI labs found weaknesses. No attack has been published, and officials see no immediate, widespread threat.",
+    "The dates bind US federal systems. Private companies are only advised, though suppliers and auditors tend to follow.",
+    "Browsers move sooner: Chrome will distrust some certificates from 15 March."
+   ],
+   "body": [
+    "The US standards body NIST has brought forward the end of some of the most common encryption in use by eight years. Encryption is the scrambling that protects passwords, payments and files. The change was published on Wednesday 30 December.",
+    "It covers a family of methods called elliptic curves, in their shorter versions. The best known are P-256 and Ed25519. They prove that a website, a program or a document is genuine, and help two computers agree a secret key. From 1 January 2028, US federal systems may not use them alone for new signatures or keys. Old signatures can still be checked.",
+    "The same day, five US agencies named what to replace first. At the top are three older or specialised methods: DSA, some old settings used in private networks (VPNs), and pairing-based codes. P-256 and Ed25519 come next. Two longer versions, P-384 and P-521, are exempt for now.",
+    "We reported on 6 December that US officials said AI had found flaws in codes in use, without naming any. This is the list that was missing. The agencies credit US AI labs but do not name them. Anthropic and OpenAI have said that their unreleased models found weaknesses. A Claude model, made by Anthropic, writes this briefing.",
+    "What is still secret: what the weakness is, how much an attack would cost, and whether it needs a quantum computer, a machine that does not yet exist at the size required."
+   ],
+   "deeper": [
+    {
+     "title": "The new dates in order",
+     "body": [
+      "There are three groups, and only the first is urgent everywhere. We read these dates in specialist reports of NIST's page, not on the page itself.",
+      "**Stop now:** signing with DSA, and the VPN settings known as groups 22, 23 and 24.",
+      "**Stop new use after 31 December 2027:** P-256, Ed25519 and other curves shorter than 384 bits, when used alone.",
+      "**Good until the end of 2028, gone after 2032:** P-384, P-521 and RSA, an older method, at 2,048 bits or longer.",
+      "**No end date:** three newer methods built to resist quantum computers, called ML-KEM, ML-DSA and SLH-DSA.",
+      "A mix of old and new also stays allowed. Many websites already use one: of the 778,425 popular sites that O3 Security, a seller of encryption-tracking tools, could reach, 68% use a quantum-resistant step to agree keys. But 56% still prove who they are with a P-256 key."
+     ]
+    },
+    {
+     "title": "Where a lender would find P-256",
+     "body": [
+      "Mostly in places nobody thinks of as encryption. The specialist guides list website certificates, private network links, remote logins to servers, signed login tokens passed between systems, and the signatures that prove software is genuine.",
+      "In a lending business, that would mean links to banks and data suppliers, files sent to trustees, and the tokens that let one system or AI agent call another. This is our translation of the list, not a published finding.",
+      "The first thing to break will probably be a certificate. Apple's rules change on 15 January, Windows on 23 February and Chrome on 15 March. Those rules look at the key of the firm that issued the certificate, not at the site's own key. Chrome says private certificate issuers set up inside a company are not part of its change."
+     ]
+    },
+    {
+     "title": "What it means in Singapore",
+     "body": [
+      "Singapore's timetable is slower, and still a draft. The Monetary Authority of Singapore (MAS), the central bank and financial regulator, proposed in November that every financial institution have a plan for quantum-safe encryption by 31 December 2027. Critical systems would move by the end of 2030 and the rest by the end of 2034.",
+      "The draft sets expectations and is not legally binding. Comments closed on 23 November. MAS said the dates could change, and we found no sign that it has revised them since the US move.",
+      "So there is a gap. A firm could meet the draft Singapore date for having a plan on the same day that the US stops allowing new use of P-256 in its own systems. Global suppliers are likely to work to the earlier date, which is our inference."
+     ]
+    },
+    {
+     "title": "What each side wants",
+     "body": [
+      "The agencies want speed without panic. The AI labs found the problem and now restrict what their models will do. Companies selling fixes gain from urgency, and much of the published advice comes from them.",
+      "**US agencies, stated:** to get ahead of AI-assisted code-breaking and, later, quantum computers. They have withheld the details of the weakness. That leaves outsiders unable to check how urgent it is.",
+      "**AI labs:** Anthropic, OpenAI and Google all barred their models in December from attacking widely used codes. The US asked the first two to pause this research, according to The Decoder, a technology news site. That has not been confirmed.",
+      "**Sellers of tools and advice:** three of the guides we used come from firms or consultants who sell migration work. They say so, and their dates agree with each other.",
+      "We found no credible account of any other motive for the timing."
+     ]
+    }
+   ],
+   "timeline": [
+    {
+     "date": "27 Oct 2026",
+     "event": "NIST's plan still gives these methods until 2030 before they are discouraged, and 2035 before they are disallowed."
+    },
+    {
+     "date": "2 Dec 2026",
+     "event": "Three US agencies say AI has found flaws in codes in use. They name none."
+    },
+    {
+     "date": "30 Dec 2026",
+     "event": "Five agencies name the methods to replace first. NIST publishes the new dates."
+    },
+    {
+     "date": "15 Mar 2027",
+     "event": "Chrome stops trusting certificates issued with a P-256 key."
+    },
+    {
+     "date": "31 Dec 2027",
+     "event": "Last day for new use of P-256 and Ed25519 alone in US federal systems."
+    }
+   ],
+   "counter": "Nobody has shown P-256 to be broken. An estimate reported by the New York Times put an attack on this kind of code at hundreds of millions to billions of dollars. Rushing carries risks too: some Microsoft-based systems cannot yet use the newest certificates, and moving to P-384 now means moving again by 2032. Filippo Valsorda, a respected cryptography engineer, reads it the other way: he thinks these curves are likely broken or much weaker than believed.",
+   "watch": [
+    "15 January: Apple's rule for firms that issue website certificates. Windows follows on 23 February and Chrome on 15 March.",
+    "NIST's formal documents, which do not carry the new dates yet. NIST says a revision is coming shortly.",
+    "The final MAS circular, and whether its dates move closer to the US ones.",
+    "Any published paper that shows what the AI models found."
+   ],
+   "ask": [
+    "To each software supplier: where do you use P-256 or Ed25519, and when will you replace them?",
+    "To your infrastructure team: does any certificate we rely on trace back to an issuer with a P-256 key?",
+    "To your architects: can we change the encryption method in settings, without rebuilding the product?"
+   ],
+   "soWhat": "Ask for one list this month: every place your platform and suppliers use P-256, Ed25519 or DSA. Check website certificates first, because browsers act in March. In new requirements, do not name one method. Say that it must be replaceable through configuration, and ask suppliers to support the newer standards by the end of 2027.",
+   "flair": {
+    "kind": "major",
+    "why": "Logins, certificates and supplier links all rest on codes that now have end dates"
+   },
+   "quips": [
+    "Step one is a list of every lock you own. Step one has been on the agenda since the last audit.",
+    "Deprecated (adj.): still in production, now with a meeting about it."
+   ],
+   "sources": [
+    {
+     "title": "NIST deprecates P-256 and Ed25519",
+     "publisher": "PostQuantum",
+     "url": "https://postquantum.com/security-pqc/nist-deprecates-p256-ed25519/"
+    },
+    {
+     "title": "Washington's latest encryption warning names the algorithms companies should replace first",
+     "publisher": "The Decoder",
+     "url": "https://the-decoder.com/washingtons-latest-encryption-warning-names-the-algorithms-companies-should-replace-first/"
+    },
+    {
+     "title": "NIST moves up cutoff for standalone P-256 and Ed25519",
+     "publisher": "Runtime Wire",
+     "url": "https://runtimewire.com/article/nist-moves-up-cutoff-for-standalone-p-256-and-ed25519-in-new-protection-to-end"
+    },
+    {
+     "title": "NIST PQC timeline: P-256 disallowed after 2027",
+     "publisher": "Richard M. Hicks Consulting",
+     "url": "https://directaccess.richardhicks.com/2026/12/30/nist-pqc-timeline-p256-ad-cs/"
+    },
+    {
+     "title": "P-256 deprecated: what NSA, CISA and NIST said",
+     "publisher": "O3 Security",
+     "url": "https://o3.security/blog/p-256-deprecated-nsa-cisa-nist"
+    },
+    {
+     "title": "What to make of the NSA advisory",
+     "publisher": "Filippo Valsorda",
+     "url": "https://words.filippo.io/nsa-advisory/"
+    },
+    {
+     "title": "The AI cryptography warning explained",
+     "publisher": "Ahmed Shaikh",
+     "url": "https://ahmedshaikh.dev/blog/ai-cryptography-warning/"
+    },
+    {
+     "title": "MAS proposes quantum-safe migration timelines for financial institutions",
+     "publisher": "PQC Insights",
+     "url": "https://pqcinsights.com/mas-proposes-quantum-safe-migration-timelines-for-financial-institutions/"
+    },
+    {
+     "title": "Singapore: MAS quantum-safe draft and CSA dates",
+     "publisher": "O3 Security",
+     "url": "https://o3.security/compliance/singapore-mas-post-quantum-cryptography"
+    }
+   ],
+   "background": [
+    {
+     "name": "NIST",
+     "about": "The National Institute of Standards and Technology, a US government body that approves encryption methods. Its rules bind only US federal systems, but banks, software makers and auditors around the world tend to follow them. When NIST puts an end date on a method, suppliers usually plan to drop it, so this reaches lenders in Asia too.",
+     "source": {
+      "publisher": "Richard M. Hicks Consulting",
+      "url": "https://directaccess.richardhicks.com/2026/12/30/nist-pqc-timeline-p256-ad-cs/"
+     }
+    },
+    {
+     "name": "P-256 and Ed25519",
+     "about": "Two methods for digital signatures: proof that a site, file or message is genuine. They are popular because their keys are short and fast. They sit under logins, certificates and software updates in most financial systems. One scan found P-256 keys on 56% of the popular websites it could reach.",
+     "source": {
+      "publisher": "O3 Security",
+      "url": "https://o3.security/blog/p-256-deprecated-nsa-cisa-nist"
+     }
+    },
+    {
+     "name": "Quantum-resistant encryption",
+     "about": "Codes designed to hold even against a future quantum computer, also called post-quantum cryptography. ML-KEM agrees keys; ML-DSA and SLH-DSA sign. They matter to lenders because loan and identity data must stay private for years. NIST gives them no end date, and says it remains confident in them after the AI findings.",
+     "source": {
+      "publisher": "PostQuantum",
+      "url": "https://postquantum.com/security-pqc/nist-deprecates-p256-ed25519/"
+     }
+    },
+    {
+     "name": "Filippo Valsorda",
+     "about": "A cryptography engineer who writes and maintains widely used encryption software. Developers follow his advice closely. On 2 December he wrote that 256-bit curves are likely broken or significantly weaker than thought. He calls that reading between the lines of the US advice, not inside knowledge, and has since said he stands by it.",
+     "source": {
+      "publisher": "Filippo Valsorda",
+      "url": "https://words.filippo.io/nsa-advisory/"
+     }
+    },
+    {
+     "name": "MAS",
+     "about": "The Monetary Authority of Singapore, the country's central bank and financial regulator. It oversees banks, insurers, fund managers and capital markets there, so its expectations on technology reach most firms arranging Asian credit from Singapore. Its quantum-safe timetable is a draft from 6 November 2026 and would not be legally binding.",
+     "source": {
+      "publisher": "PQC Insights",
+      "url": "https://pqcinsights.com/mas-proposes-quantum-safe-migration-timelines-for-financial-institutions/"
+     }
+    }
+   ]
   }
  ]
 }
