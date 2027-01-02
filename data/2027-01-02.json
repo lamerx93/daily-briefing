@@ -2677,6 +2677,195 @@
      "url": "https://financefeeds.com/gold-price-today-3579-saturday-week-ahead-iran-strikes-before-sunday-open-bull-3802-bear-3515/"
     }
    ]
+  },
+  {
+   "id": "hormuz-and-its-bypass-ports-seize-up",
+   "kind": "story",
+   "section": "world",
+   "time": "21:49",
+   "headline": "Ships appear to halt in Hormuz and beyond it",
+   "dek": "Ships appear to have stopped crossing the Strait of Hormuz. Loading also appears halted at two ports that lie outside it. A weekend oil contract has neared $100.",
+   "keyPoints": [
+    "Shipping through the Strait of Hormuz appeared to stop on Saturday, Bloomberg reports. No government has formally closed it.",
+    "Oil loading also appears suspended at Fujairah in the UAE and Sohar in Oman. Both lie outside the strait. Neither port had confirmed it.",
+    "Why: Iran threatened any terminal serving tankers after 21:30 Singapore time. The US says it cannot guarantee safety, and shipowners are cancelling voyages.",
+    "A round-the-clock Brent contract stood at $99.51 at 19:36 Singapore time, 10% above Thursday's close of $90.33. Trading is thin.",
+    "Saudi Arabia's Red Sea port of Yanbu is the main route Iran's order does not cover."
+   ],
+   "body": [
+    "Our 17:48 story said loading may have paused at two ports outside the Strait of Hormuz, the narrow way out of the Gulf. The picture is now firmer and wider. Ships appear to have stopped crossing the strait itself, and several shipowners told Bloomberg they had cancelled the day's voyages.",
+    "Lloyd's List, the shipping newspaper, reports that security advisers told ships in their care to stop and return to safe waiting areas. One adviser raised its threat level to critical.",
+    "Outside the strait, loading appears to have been suspended at Fujairah, the UAE's oil port on the Gulf of Oman, and at Sohar in Oman. Bloomberg's sources are people familiar with shipments there. We found no statement from either government.",
+    "Iran's order took effect at 21:30 Singapore time, shortly before this story was published. It bars oil tankers from docking at terminals in the Persian Gulf and the Gulf of Oman. In the reports we could read, we found none of a terminal being hit since then.",
+    "The toll in the Gulf has risen. Saudi Arabia's civil defence says 12 people were killed when debris from an interception fell south of Riyadh. Its defence ministry says two drones hit the US embassy in the capital and started a fire."
+   ],
+   "deeper": [
+    {
+     "title": "What each side wants",
+     "body": [
+      "Iran wants Gulf oil to stop while its own is blocked. Shipowners want to avoid losing ships. The Gulf states that own the ports have said little about today's stoppage.",
+      "**Iran:** it **states** that its order answers US and Israeli strikes on its bridges and power stations. But its parliament speaker had already said on 1 December that if Iran cannot export oil, no one else can. As our 15:46 story reported, military analyst Elijah Magnier **suggests** that Iran need not sink ships. It only has to convince owners that US promises of safety are unreliable.",
+      "**United States:** it reportedly **states** that it cannot guarantee the safety of ships or crews, and has given no restart date. Its military did not respond to questions about it. We found no named analyst explaining the decision.",
+      "**Shipowners:** those quoted spoke anonymously, and gave no detailed reasons in the reports we read. The money points one way. In December, war insurance for one crossing cost 6% to 10% of a ship's insured value, against about 0.25% before the war. That was before today's strikes.",
+      "**UAE and Oman:** we found no statement on the loading halts, so their reasons are not known."
+     ]
+    },
+    {
+     "title": "How markets moved",
+     "body": [
+      "The main markets reopen on Monday morning in Asia. The prices below come from Hyperliquid, a crypto trading venue, and weekend volumes are low. They are a hint, not a market price.",
+      "**Oil:** the Brent contract was at $99.51 at 19:36 Singapore time, against Thursday's close of $90.33. The US crude contract was at $92.27, up 14% from $80.87. Another report gave Brent at $97.10 with no time. The broker IG showed a smaller rise in US crude, of nearly 8%. The strikes, Iran's order and the port closures were all moving prices, so no single cause can be picked out.",
+      "**Bitcoin:** about $47,100 at 19:35 Singapore time, down 3.6%. That is slightly above this afternoon's level.",
+      "**Shares:** a contract following the S&P 500, the main US share index, was down 1.3%.",
+      "**Gold:** a similar contract was down 0.6%, so it has not acted as a refuge so far.",
+      "**Bonds and currencies:** closed. We found no reliable price."
+     ]
+    },
+    {
+     "title": "Why the way around matters",
+     "body": [
+      "For ten months, pipelines to ports outside the strait have kept oil flowing. The US Energy Information Administration, the government's energy statistics office, says three such ports shipped about 5.5 million barrels a day from March to November. In 2025 they shipped 2.4 million.",
+      "Yanbu, on Saudi Arabia's Red Sea coast, carried most of it: 3.6 million. Fujairah carried 1.7 million. Ceyhan in Turkey, which takes Iraqi oil, carried about 0.2 million.",
+      "Now set that against the strait. Kpler, a cargo tracker, counted 10.9 million barrels a day through Hormuz in the week to 29 December. Before the war it was 17.1 million. Our 15:46 story used another Kpler average for late December, 12.9 million, so treat both as estimates.",
+      "Yanbu cannot fill the gap. It can load at most 5 million barrels a day, which leaves about 1.4 million spare on those averages. That last figure is our own sum. Yanbu is also within reach of trouble: Iran has threatened the region's pipelines as well as its ports."
+     ]
+    },
+    {
+     "title": "What is still unknown",
+     "body": [
+      "**How complete the stop is.** Many ships switch off their tracking signals, so nobody can count crossings with confidence. We found no count for today.",
+      "**Whether ports obey or wait.** One Gulf national oil company had not halted crude loading, according to Discovery Alert, a markets site.",
+      "**How long stores last.** Oil that cannot be loaded goes into tanks. When tanks fill, wells must slow. We found no figure for how much room is left."
+     ]
+    }
+   ],
+   "timeline": [
+    {
+     "date": "28 Feb 2026",
+     "event": "War begins and the Strait of Hormuz closes."
+    },
+    {
+     "date": "Apr 2026",
+     "event": "Brent peaks above $126 a barrel."
+    },
+    {
+     "date": "Mar-Nov 2026",
+     "event": "Three ports outside the strait more than double their shipments, to about 5.5 million barrels a day."
+    },
+    {
+     "date": "Late Dec 2026",
+     "event": "Crossings with US support reach about 39 a day, the most in months."
+    },
+    {
+     "date": "2 Jan 2027",
+     "event": "The US suspends that support. Ships stop crossing, and loading appears to halt at Fujairah and Sohar."
+    }
+   ],
+   "counter": "This may be a pause of hours or days, not a closure. The evidence for Fujairah and Sohar rests on unnamed people, and Discovery Alert calls it weaker than Qatar's public notice. Owners often wait out the first day of an attack. Iran's order also covers docking at terminals, not every voyage.",
+   "watch": [
+    "22:00 Singapore time tonight: Trump's press conference, which had not begun when we published. Listen for any promise to protect ships again.",
+    "Sunday: ship-tracking reports showing whether tankers docked after Iran's deadline, and whether any terminal was hit.",
+    "Any word from Saudi Arabia on Yanbu and the pipeline that feeds it.",
+    "07:00 Singapore time on Monday: oil futures reopen with the first real prices."
+   ],
+   "ask": [
+    "Do our stress cases include oil above $100 for a month, and what do they assume for the rupiah, rupee and peso?",
+    "If hedges need more collateral on Monday, who approves it, and how fast can it move?"
+   ],
+   "soWhat": "Asia buys most of this oil, so this is the version of the shock that matters to your markets. Costlier oil tends to weaken the rupiah, rupee and peso, and raises living costs for borrowers. One test separates a scare from a shortage: whether tankers load at Fujairah on Sunday. Check that first, then the Monday 07:00 oil price.",
+   "background": [
+    {
+     "name": "Strait of Hormuz",
+     "about": "The narrow channel between Iran and Oman, and the only sea route out of the Gulf. About 17.1 million barrels of oil a day passed through before the war. Most of it goes to Asia, so a long stop would feed into fuel prices, inflation and currencies in nearly every market you follow.",
+     "source": {
+      "publisher": "International Business Times, citing Kpler",
+      "url": "https://www.ibtimes.com.au/strait-hormuz-shipping-halts-iran-oil-port-threats-1882768"
+     }
+    },
+    {
+     "name": "Fujairah",
+     "about": "The UAE's oil port on the Gulf of Oman, reached by a pipeline that avoids the strait. It shipped about 1.7 million barrels a day from March to November 2026, up from 1.0 million in 2025. Asian buyers came to rely on it in the war, so a halt here removes a backup.",
+     "source": {
+      "publisher": "The Edge, citing US EIA",
+      "url": "https://edgeconsultancykw.com/eia-crude-shipments-bypass-strait-of-hormuz-more-than-double/"
+     }
+    },
+    {
+     "name": "Sohar",
+     "about": "An industrial port in northern Oman, outside the Strait of Hormuz. It is smaller than Fujairah in oil. It matters today as a sign that ships no longer feel safe beyond the strait. Two sources told Reuters it had sent ships to international waters."
+    },
+    {
+     "name": "Yanbu",
+     "about": "Saudi Arabia's oil port on the Red Sea, fed by a pipeline across the country. It shipped about 3.6 million barrels a day from March to November 2026 and can load at most 5 million. It is now the most important Gulf export route outside Iran's order, and so the one to watch for Asian supply.",
+     "source": {
+      "publisher": "The Edge, citing US EIA",
+      "url": "https://edgeconsultancykw.com/eia-crude-shipments-bypass-strait-of-hormuz-more-than-double/"
+     }
+    },
+    {
+     "name": "Hyperliquid",
+     "about": "A crypto trading venue with contracts that follow the price of oil, shares and gold, open all week. No oil changes hands. It gets attention at weekends because the main markets are shut. Volumes are low, so its prices can jump on small trades. Do not use them to value a hedge.",
+     "source": {
+      "publisher": "ROIC.ai",
+      "url": "https://www.roic.ai/news/hormuz-shipping-freezes-as-us-suspends-security-support-oil-surges-01-02-2027"
+     }
+    },
+    {
+     "name": "Lloyd's List",
+     "about": "A London shipping newspaper that owners, insurers and banks rely on for news of attacks and cargoes. It counted at least 47 attacks on ships in December 2026, more than some other trackers. Its reports help show when owners are refusing to sail, which can stop trade without any formal closure.",
+     "source": {
+      "publisher": "International Business Times",
+      "url": "https://www.ibtimes.com.au/strait-hormuz-shipping-halts-iran-oil-port-threats-1882768"
+     }
+    }
+   ],
+   "sources": [
+    {
+     "title": "Strait of Hormuz latest: ships stop crossing as US suspends protection",
+     "publisher": "International Business Times",
+     "url": "https://www.ibtimes.com.au/strait-hormuz-shipping-halts-iran-oil-port-threats-1882768"
+    },
+    {
+     "title": "US suspends transit support for Strait of Hormuz as Iran strikes resume",
+     "publisher": "Bloomberg via Business Standard",
+     "url": "https://www.business-standard.com/amp/world-news/us-suspends-transit-support-for-strait-of-hormuz-as-iran-strikes-resume-127010200426_1.html"
+    },
+    {
+     "title": "US and Israel resume war on Iran, oil jumps in weekend trading",
+     "publisher": "Stock Analysis",
+     "url": "https://stockanalysis.com/news/us-israel-resume-iran-war-oil-jumps/"
+    },
+    {
+     "title": "Crude from three Hormuz bypass ports more than doubles",
+     "publisher": "The Edge, citing US EIA",
+     "url": "https://edgeconsultancykw.com/eia-crude-shipments-bypass-strait-of-hormuz-more-than-double/"
+    },
+    {
+     "title": "Gulf oil terminals under threat as Qatar halts key LNG ports",
+     "publisher": "Discovery Alert",
+     "url": "https://discoveryalert.com/news/gulf-oil-terminals-threat-qatar-lng-january-2027/"
+    },
+    {
+     "title": "Hormuz shipping freezes as US suspends security support",
+     "publisher": "ROIC.ai",
+     "url": "https://www.roic.ai/news/hormuz-shipping-freezes-as-us-suspends-security-support-oil-surges-01-02-2027"
+    },
+    {
+     "title": "Iran war live: 2 January 2027",
+     "publisher": "Pembrokeshire Herald",
+     "url": "https://pembrokeshire-herald.com/161610/iran-war-live-updates-us-israel-strikes-gulf-wales-2-january-2027/"
+    },
+    {
+     "title": "Iran war disrupts oil and gas shipments on both sides of Hormuz",
+     "publisher": "Iran International",
+     "url": "https://www.iranintl.com/en/202701021584"
+    },
+    {
+     "title": "Iran threatens oil pipelines and export terminals across the Gulf",
+     "publisher": "OilPrice.com",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Threatens-Oil-Pipelines-and-Export-Terminals-Across-the-Gulf.html"
+    }
+   ]
   }
  ]
 }
