@@ -23,7 +23,8 @@
         "finality",
         "trump-confirms-iran-strikes-iran-fires-back",
         "iran-missiles-reach-gulf-oil-states",
-        "indonesia-oil-90-budget-limit"
+        "indonesia-oil-90-budget-limit",
+        "iran-orders-tankers-out-of-gulf-oil-ports"
       ],
       "kinds": [
         "world",
@@ -41,7 +42,8 @@
         "plain",
         "world",
         "world",
-        "market"
+        "market",
+        "world"
       ],
       "flair": [
         "us-israel-reported-striking-iran",
