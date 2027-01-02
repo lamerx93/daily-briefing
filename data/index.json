@@ -20,7 +20,8 @@
         "recheck-memory-at-the-source",
         "block-fixes-that-break-old-cases",
         "when-is-the-money-really-there",
-        "finality"
+        "finality",
+        "trump-confirms-iran-strikes-iran-fires-back"
       ],
       "kinds": [
         "world",
@@ -35,11 +36,13 @@
         "techniques",
         "techniques",
         "deepdive",
-        "plain"
+        "plain",
+        "world"
       ],
       "flair": [
         "us-israel-reported-striking-iran",
-        "bytedance-agent-tools-fix-arrives-late"
+        "bytedance-agent-tools-fix-arrives-late",
+        "trump-confirms-iran-strikes-iran-fires-back"
       ]
     },
     {

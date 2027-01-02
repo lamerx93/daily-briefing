@@ -1467,6 +1467,204 @@
      "url": "https://www.bi.go.id/en/fungsi-utama/sistem-pembayaran/nilai-besar/rtgs"
     }
    ]
+  },
+  {
+   "id": "trump-confirms-iran-strikes-iran-fires-back",
+   "kind": "story",
+   "section": "world",
+   "time": "09:44",
+   "headline": "Trump confirms Iran strikes; Iran fires back",
+   "dek": "Iran has launched missiles at Israel. Israel's prime minister says the campaign may be prolonged. Bitcoin, one of the few big markets open today, is down more than 5%.",
+   "flair": {
+    "kind": "major",
+    "why": "The war is officially back on, with oil and Asian currencies reopening on Monday"
+   },
+   "keyPoints": [
+    "Trump and the Israeli military have both confirmed the strikes that we reported as unconfirmed at 07:06.",
+    "Iran fired missiles at Israel. Early reports gave no count of missiles and no injuries in Israel.",
+    "Why: both say they are stopping a nuclear programme. They struck two days before Trump's opponents take over Congress.",
+    "Trump says he will destroy Iran's energy industry if it attacks energy sites elsewhere in the region.",
+    "Bitcoin fell to about $46,600 by 09:00 Singapore time. Oil does not trade until Monday morning here."
+   ],
+   "body": [
+    "This updates our 07:06 story, when no government had confirmed anything. Trump has now said on his own social network that the US struck Iran with missiles, aircraft and drones. Israel's military says it is a joint operation, named True Alliance.",
+    "US Central Command, which runs American forces in the Middle East, says it has begun major combat operations against the Revolutionary Guard. That is the powerful force that answers to Iran's supreme leader. Israel says it hit commanders, missile launch sites and air defences in central and western Iran.",
+    "Iran answered within about an hour. Israel detected missiles, and sirens sounded in Jerusalem and across the country. Iran's joint military command called it the start of a decisive response. Early reports had no injuries in Israel.",
+    "Israel's prime minister, Gadi Eisenkot, said in a recorded address that the operation may be prolonged. Before the strikes, Israeli television had described a limited one.",
+    "Much is still unknown. Axios, a US news site, cites three sources saying that Israel tried to kill Iran's supreme leader, Mojtaba Khamenei, in the city of Mashhad. His condition is not known. Iranian state TV says two civilian buildings there were hit. No country has given a death toll.",
+    "None of the reports we opened said that an oil field or export terminal had been hit. Iranian media reported a blast at a petrochemical plant, cause unknown. A Russian news agency relayed a claim of Iranian fire at US bases in the Gulf. We saw only its headline and could not confirm it."
+   ],
+   "deeper": [
+    {
+     "title": "What each side wants",
+     "body": [
+      "The US and Israel say they are stopping a nuclear weapon and that talks had failed. Iran says it is answering an attack. We found no named analyst who had explained the timing yet, so treat early theories with care.",
+      "**United States:** Trump **states** several reasons: a renewed nuclear drive, plots to kill US officials, chemical weapons and the mining of the Strait of Hormuz. He says he has declassified intelligence that proves it. Alhurra, a US-funded broadcaster, said the White House had not released it when it published.",
+      "**United States, suggested:** the Associated Press points to the calendar. Democrats take control of Congress on Sunday and have promised a law to end the war. A US official told Axios that Trump decided on Thursday evening, against the advice of some aides.",
+      "**Israel:** it **states** that Iran was rebuilding its nuclear programme. Eisenkot also speaks of creating a new reality in the Middle East, which is a wider aim than destroying sites.",
+      "**Iran:** its security chief, Mohsen Rezaei, threatens an economic crisis for the whole world. The US naval blockade has already cut its oil income. Before the strikes it had stepped up attacks on tankers, which the Associated Press describes as a response to that blockade."
+     ]
+    },
+    {
+     "title": "How markets moved",
+     "body": [
+      "Only crypto has given a live verdict so far, and it is a poor guide to everything else. The other figures below are from Thursday, before the strikes.",
+      "**Bitcoin:** $46,635 at about 08:55 Singapore time, down 5.5% in 24 hours. Before the news it was near $49,600. In four hours, traders who had borrowed to bet on crypto had about $367 million of positions closed by force, mostly bets on a rise.",
+      "**Oil:** Brent, the world benchmark, settled at $90.33, up 7.1%. That rise was on reports that strikes were being considered.",
+      "**Bonds:** the 10-year US yield ended the year at about 5.2%.",
+      "**Currencies:** the dollar index, which tracks the dollar against other major currencies, ended the year above 107. Rising US interest rates were already lifting it.",
+      "**Shares and gold:** closed. We found no reliable price since the strikes."
+     ]
+    },
+    {
+     "title": "One bank's four oil scenarios",
+     "body": [
+      "DBS, a Singapore bank, set out its oil scenarios before the strikes. They were reported on 28 December. They are forecasts, not prices, but they give you a scale for Monday.",
+      "**Frozen conflict, 50% likely:** Brent at $85 to $95. This was its main case, and it is where oil ended the year.",
+      "**Calmer, 20%:** $75 to $85.",
+      "**Fighting escalates, 25%:** above $110.",
+      "**Severe escalation, 5%:** $120 to $140.",
+      "Today's news moves the world away from the first case. DBS has not published new odds that we could find. What separates a bad week from the last line is probably whether ships and oil sites are hit, not how many strikes land in Tehran."
+     ]
+    }
+   ],
+   "timeline": [
+    {
+     "date": "28 Feb 2026",
+     "event": "The US and Israel attack Iran. Supreme Leader Ali Khamenei is killed, and his son Mojtaba later takes his place."
+    },
+    {
+     "date": "8 Apr 2026",
+     "event": "A ceasefire is agreed. Talks follow."
+    },
+    {
+     "date": "8 Jul 2026",
+     "event": "The US strikes again after attacks on ships in the Strait of Hormuz."
+    },
+    {
+     "date": "31 Dec 2026",
+     "event": "Trump says in public that nothing is imminent. A US official later says he decided that evening."
+    },
+    {
+     "date": "2 Jan 2027",
+     "event": "Singapore time: the US and Israel strike Iran and confirm it. Iran fires missiles at Israel."
+    }
+   ],
+   "counter": "A bitcoin fall is weak evidence about Monday. Trading is thin over a holiday weekend, and forced selling makes drops bigger. Oil had already risen 7% on Thursday because traders expected this. If energy sites and shipping are left alone, part of that rise could fade, even with the fighting still going on.",
+   "watch": [
+    "Any confirmed hit on Gulf oil sites, US bases or ships. Trump has tied his biggest threat to it.",
+    "News of Mojtaba Khamenei. His death would leave it unclear who in Iran could agree to stop.",
+    "Sunday 3 January: the new US Congress is sworn in. A House bill to end the war is promised early next week.",
+    "Monday morning in Singapore: oil reopens first, then Asian currencies and shares."
+   ],
+   "ask": [
+    "If Brent opens above $100 on Monday, which of our hedges or payments cannot wait a week?",
+    "Which of our deals assume that the rupiah or peso stays near its year-end rate?"
+   ],
+   "soWhat": "This morning's advice stands, with one change: plan for weeks, not days. The link to you is oil, then the dollar, then the cost of hedging rupiah, pesos and rupees. Most of Asia imports its oil. If an investor writes this weekend, the honest answer is that the strikes are confirmed, no major oil site is confirmed hit, and there is no price until Monday.",
+   "background": [
+    {
+     "name": "Gadi Eisenkot",
+     "about": "Israel's prime minister and a former head of its army. He replaced Benjamin Netanyahu in December 2026. His words matter to markets because he speaks for one of the two attackers, and he is the one who says this could take a long time."
+    },
+    {
+     "name": "Mojtaba Khamenei",
+     "about": "Iran's supreme leader, who has the final say on war and peace. He took over after his father was killed in February 2026, in a strike that badly injured him too. Whether he is alive affects how long this lasts, and so how long oil stays expensive."
+    },
+    {
+     "name": "Revolutionary Guard (IRGC)",
+     "about": "Iran's most powerful military force, separate from its regular army. It runs the missile programme and much of the pressure on shipping. Trump called it a cancer that must be eradicated. For oil buyers in Asia, it is the force most able to disturb supply."
+    },
+    {
+     "name": "Strait of Hormuz",
+     "about": "The narrow sea passage out of the Gulf. In 2024 about 20 million barrels of oil and fuel a day went through it, around a fifth of what the world uses. Much of Asia's supply comes this way, so trouble here reaches Asian prices and currencies first.",
+     "source": {
+      "publisher": "Poland Insight, citing the US Energy Information Administration",
+      "url": "https://polandinsight.com/trump-confirms-renewed-us-strikes-iran-israel-reports-retaliation/"
+     }
+    },
+    {
+     "name": "DBS",
+     "about": "A Singapore bank and the largest in South-East Asia by assets. It lends and trades currencies across the region. Its oil scenarios are useful here because they were written from Asia, with odds attached, days before the strikes. They are still only one bank's opinion."
+    }
+   ],
+   "sources": [
+    {
+     "title": "U.S., Israel launch heavy strikes on Iran",
+     "publisher": "Associated Press via PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/world/iranian-state-media-reports-explosions-in-tehran-and-other-cities-as-u-s-iran-tensions-ratchet-up"
+    },
+    {
+     "title": "Iran live updates: Trump and IDF confirm strikes",
+     "publisher": "ABC News (Australia)",
+     "url": "https://www.abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110"
+    },
+    {
+     "title": "US, Israel launch major attack on Iran; Tehran fires missiles",
+     "publisher": "Alhurra",
+     "url": "https://alhurra.com/en/66284"
+    },
+    {
+     "title": "Eisenkot warns Iran operation may be prolonged",
+     "publisher": "Daily Beirut",
+     "url": "https://dailybeirut.com/en/world/eisenkot-operation-against-iran-may-be-prolonged/"
+    },
+    {
+     "title": "From $75 to $140: bank maps every oil scenario",
+     "publisher": "OilPrice.com via ZeroHedge",
+     "url": "https://www.zerohedge.com/energy/75-140-bank-maps-every-oil-scenario-iran-standoff"
+    },
+    {
+     "title": "US and Israel carry out new strikes, triggering retaliation",
+     "publisher": "dpa via Yahoo News",
+     "url": "https://www.yahoo.com/news/world/articles/us-israel-carry-strikes-iran-003329655.html"
+    },
+    {
+     "title": "Trump: US striking Iran over nuclear ambitions, assassination plots",
+     "publisher": "The Jerusalem Post",
+     "url": "https://jpost.com/middle-east/iran-news/article-920071"
+    },
+    {
+     "title": "US, Israel strike Iran a day after Trump said nothing was imminent",
+     "publisher": "Storm Media",
+     "url": "https://world.storm.mg/articles/1196738"
+    },
+    {
+     "title": "Strikes on Iran resume: what is known",
+     "publisher": "Nacionale",
+     "url": "https://www.nacionale.com/en/articles/strikes-on-iran-resume-us-israel-khamenei-fate"
+    },
+    {
+     "title": "Trump confirms renewed strikes as Israel reports retaliation",
+     "publisher": "Poland Insight",
+     "url": "https://polandinsight.com/trump-confirms-renewed-us-strikes-iran-israel-reports-retaliation/"
+    },
+    {
+     "title": "Eisenkot on the goal of the operation (also carries the US bases headline)",
+     "publisher": "TASS",
+     "url": "https://tass.com/world/2244203"
+    },
+    {
+     "title": "Bitcoin falls below $47,000",
+     "publisher": "ETHNews",
+     "url": "https://ethnews.com/bitcoin-falls-below-47000-as-u-s-iran-strikes-drag-crypto-lower/"
+    },
+    {
+     "title": "Bitcoin drops below $47,500",
+     "publisher": "UkrMedia",
+     "url": "https://ukrmedia.news/en/economics/bitcoin-drops-below-47500-iran-strikes-2027/"
+    },
+    {
+     "title": "Oil price forecast: WTI $80.87, Brent $90.33",
+     "publisher": "TradingNews",
+     "url": "https://www.tradingnews.com/news/oil-wti-80-87-brent-90-33-iran-strike-risk-86-11-wti-94-80-brent-usd-targets"
+    },
+    {
+     "title": "Explosions reported in Iran as US and Israel launch strikes",
+     "publisher": "The Jewish Chronicle",
+     "url": "https://www.thejc.com/news/world/explosions-reported-in-iran-as-us-and-israel-launch-strikes-against-terror-regime-v7ntn1ft"
+    }
+   ]
   }
  ]
 }
