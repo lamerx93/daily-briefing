@@ -1892,6 +1892,166 @@
      "url": "https://en.wikipedia.org/wiki/Kuwait_in_the_2026_Iran_war"
     }
    ]
+  },
+  {
+   "id": "indonesia-oil-90-budget-limit",
+   "kind": "story",
+   "section": "market",
+   "time": "13:43",
+   "headline": "Indonesia: oil at $90 tests the budget limit",
+   "dek": "Indonesia planned 2027 around oil at $75. A former finance minister worked out today that a year at $90 would push its deficit to about the 3% legal limit.",
+   "flair": {
+    "kind": "asked",
+    "why": "Investors may ask what the Iran strikes do to Indonesia's budget and currency"
+   },
+   "keyPoints": [
+    "Chatib Basri, a former finance minister, says oil averaging $90 in 2027 would take the deficit to about 3% of the economy.",
+    "The law caps the deficit at 3%. The 2027 plan is 2.4%, built on oil at $75 and 17,500 rupiah to the dollar.",
+    "Each extra dollar on oil adds about Rp8.5 trillion to the deficit, by the government's own budget note.",
+    "One analyst now sees the rupiah passing 18,600 next week. The last official rate was 18,491.",
+    "A promise not to raise fuel prices ended on 31 December. The new decision has no date."
+   ],
+   "body": [
+    "The strikes on Iran have started a new argument in Jakarta: how long Indonesia's 2027 budget can hold if oil stays dear. Chatib Basri, a former finance minister who sits on the National Economic Council, set out the sums on X on Saturday.",
+    "If Indonesia's oil price averages $90 a barrel this year, and the rupiah and government bond yields stay where they ended 2026, he puts the deficit at about 3% of the economy. Above $90, it could pass 3%. He calls this a simple simulation and not a forecast, and it leaves out anything the government would do in response.",
+    "The budget was built on easier numbers: oil at $75 and a dollar at 17,500 rupiah. The dollar ended the year at 18,491 on the official rate. Brent, the world oil benchmark, last settled at $90.33 on Thursday, before the strikes.",
+    "Ibrahim Assuaibi, a currency and commodities analyst, said on Saturday that the rupiah could pass 18,600 next week. If it does, he sees 18,700 as likely and 19,000 as possible by the end of March. The range reported before the strikes, for the first week of January, was 18,370 to 18,600.",
+    "We found no statement from the finance ministry, Bank Indonesia or Pertamina, the state oil company, since the strikes."
+   ],
+   "deeper": [
+    {
+     "title": "How $90 oil adds up to 3%",
+     "body": [
+      "You can rebuild the sum from the government's own figures. This is our arithmetic, and it lands where Basri does.",
+      "**Oil:** $90 is $15 above the plan. At Rp8.5 trillion for each dollar, that adds about Rp128 trillion.",
+      "**Rupiah:** 18,491 is about 990 weaker than the plan. At Rp3 trillion for each 100 rupiah, that adds about Rp30 trillion.",
+      "**Total:** the planned deficit is Rp671 trillion, or 2.4% of the economy. Add both and it is about Rp829 trillion, close to 3%.",
+      "Two more things would push it higher. Each 0.1 of a point on the government's 10-year borrowing cost adds Rp1.8 trillion. Each 0.1 of a point off growth adds Rp2.4 trillion. The 3% limit also covers regional governments' deficits, so the centre has less room than it seems."
+     ]
+    },
+    {
+     "title": "How it reaches a borrower",
+     "body": [
+      "The quickest route is the price of fuel. Pertalite, the everyday petrol, costs Rp10,000 a litre because the government sets it. Its promise not to raise fuel prices ran only to 31 December. Pertamina's chief said on Wednesday, before the strikes, that ministers would decide at a meeting. No date has been given.",
+      "So the state has an awkward choice. Hold the price, and the budget pays. Raise it, and households pay. Each extra $10 on a barrel adds about Rp1,160 to the crude oil in a litre, by the news site Periskop's sums. That is before refining, transport and tax.",
+      "For a lender, the second choice is the one to model. Dearer fuel leaves less cash for a loan instalment. Basri asks the government to protect the spending power of vulnerable groups. None of the reports we read estimates the effect on late loans."
+     ]
+    },
+    {
+     "title": "What dollar investors would notice",
+     "body": [
+      "The link from a budget to a loan pool runs through two prices: the rupiah and the yield on government bonds.",
+      "Basri says dear energy could push those yields up. It could also lead the US central bank to keep rates high, which would weigh on the rupiah. Both make it dearer to fund loans in rupiah and sell them to dollar investors.",
+      "The 3% limit matters as a signal. It is a rule investors can check, so getting near it invites questions even if it is never broken. Basri also warns about two tempting fixes. Paying fuel compensation late only moves the cost to next year. Using spare government cash cuts borrowing but not the deficit."
+     ]
+    }
+   ],
+   "timeline": [
+    {
+     "date": "6 Aug 2026",
+     "event": "A finance ministry official says plans exist for 2027 oil at $90 and above $100."
+    },
+    {
+     "date": "Oct 2026",
+     "event": "Indonesia's oil price averages $117.24 a barrel. In November it falls to $95.11."
+    },
+    {
+     "date": "28 Dec 2026",
+     "event": "Finance Minister Suahasil Nazara puts the 2026 average at about $95."
+    },
+    {
+     "date": "31 Dec 2026",
+     "event": "The fuel-price promise ends. The official rate closes the year at 18,491."
+    },
+    {
+     "date": "2 Jan 2027",
+     "event": "The US and Israel strike Iran. Basri publishes his sums."
+    }
+   ],
+   "counter": "Indonesia has just lived through this. Its oil price averaged about $95 in 2026, and the government still expected a deficit near 2.85%, under the limit. In August a ministry official also gave gentler figures: Rp6.8 trillion for each dollar on oil. On those, $90 oil would leave the deficit nearer 2.8%.",
+   "watch": [
+    "Monday 4 January: oil and the rupiah trade for the first time since the strikes. Ibrahim's line is 18,600.",
+    "The ministers' meeting on fuel prices. No date has been announced.",
+    "20 January: Bank Indonesia's next rate decision. Its main rate is 6.25%.",
+    "The final 2026 deficit figure, which shows how much room there was with oil at $95."
+   ],
+   "ask": [
+    "Do our Indonesian stress tests include a fuel-price rise, or only a weaker rupiah?",
+    "What happens to our hedging cost if a dollar costs 19,000 rupiah by March?"
+   ],
+   "soWhat": "If an investor asks about Indonesia on Monday, this is the short answer: the budget assumed $75 oil, $90 for a whole year takes the deficit to about 3%, and one week at $90 does not. Add two cases to your stress tests: a dollar at 19,000 rupiah, and a rise in the price of Pertalite. The first hits hedges, the second hits borrowers.",
+   "background": [
+    {
+     "name": "Chatib Basri",
+     "about": "An economist who was Indonesia's finance minister in 2013 and 2014 and now sits on the National Economic Council, which advises the president. Investors listen because he has run this budget himself. He is not in the finance ministry today, so these are his sums and not the government's."
+    },
+    {
+     "name": "The 3% deficit limit",
+     "about": "Indonesian law caps the yearly gap between government spending and income at 3% of the economy, counting regional governments too. Foreign holders of Indonesian bonds treat it as a promise of restraint. A breach could raise borrowing costs across the country, including for the lenders whose loans are packaged into bonds."
+    },
+    {
+     "name": "ICP (Indonesian Crude Price)",
+     "about": "The average price of Indonesia's own crude oil, set by the government each month. The budget uses it in place of Brent, the world benchmark. The two are close but not the same. It was $95.11 a barrel in November 2026, so one day of Brent at $90 tells you little about the year.",
+     "source": {
+      "publisher": "Periskop",
+      "url": "https://periskop.id/energi/20270102/dampak-perang-iran-ke-indonesia"
+     }
+    },
+    {
+     "name": "Ibrahim Assuaibi",
+     "about": "A currency and commodities analyst quoted in the Indonesian press almost every trading day. His ranges are a fair guide to local market talk. They are one person's view of a market that was closed when he spoke, so wait for Monday's trading before relying on them."
+    },
+    {
+     "name": "Pertamina and Pertalite",
+     "about": "Pertamina is Indonesia's state oil company, and Pertalite is its everyday petrol, sold at a price the government sets. Energy subsidies are budgeted at Rp261.5 trillion for 2027. A rise in Pertalite reaches household budgets at once, which is why consumer lenders should follow it.",
+     "source": {
+      "publisher": "Periskop",
+      "url": "https://periskop.id/energi/20270102/dampak-perang-iran-ke-indonesia"
+     }
+    }
+   ],
+   "sources": [
+    {
+     "title": "Chatib Basri warns strikes on Iran could press the rupiah and budget",
+     "publisher": "IDN Times",
+     "url": "https://www.idntimes.com/business/economy/chatib-basri-wanti-wanti-serangan-as-ke-iran-bisa-tekan-rupiah-apbn-00-84mpg-m9c1d3"
+    },
+    {
+     "title": "What the Iran war means for Indonesia: will fuel prices rise?",
+     "publisher": "Periskop",
+     "url": "https://periskop.id/energi/20270102/dampak-perang-iran-ke-indonesia"
+    },
+    {
+     "title": "Rupiah predicted to pass 18,600 next week",
+     "publisher": "Media Indonesia",
+     "url": "https://mediaindonesia.com/ekonomi/973679/geopolitik-bergejolak-lagi-rupiah-diprediksi-tembus-rp18600-per-dolar-as-pekan-depan"
+    },
+    {
+     "title": "New Middle East war seen darkening Indonesia's economy",
+     "publisher": "Tirto",
+     "url": "https://tirto.id/perang-timteng-awal-tahun-diprediksi-bikin-ekonomi-ri-kian-suram-ifhF"
+    },
+    {
+     "title": "2027 budget prepares for oil above $100 (August 2026)",
+     "publisher": "CNBC Indonesia",
+     "url": "https://www.cnbcindonesia.com/news/20260806164637-4-757200/apbn-2027-sudah-ancang-ancang-hadapi-harga-minyak-di-atas-us-100-barel"
+    },
+    {
+     "title": "Government aims to hold 2026 deficit near 2.85%",
+     "publisher": "JawaPos",
+     "url": "https://www.jawapos.com/ekonomi/2612290283/pemerintah-bidik-defisit-apbn-2026-tetap-di-sekitar-285-persen-pdb?page=all"
+    },
+    {
+     "title": "Rupiah on Saturday 2 January 2027",
+     "publisher": "Journalarta",
+     "url": "https://journalarta.com/news/2027/01/02/kurs-rupiah-hari-ini-sabtu-2-januari-2027-melemah/"
+    },
+    {
+     "title": "Rupiah at the end of 2026 and the outlook for early 2027",
+     "publisher": "Kontan",
+     "url": "https://investasi.kontan.co.id/news/rupiah-babak-belur-di-akhir-2026-ini-prediksi-nilai-tukar-pada-awal-2027"
+    }
+   ]
   }
  ]
 }
