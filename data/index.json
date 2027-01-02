@@ -21,7 +21,8 @@
         "block-fixes-that-break-old-cases",
         "when-is-the-money-really-there",
         "finality",
-        "trump-confirms-iran-strikes-iran-fires-back"
+        "trump-confirms-iran-strikes-iran-fires-back",
+        "iran-missiles-reach-gulf-oil-states"
       ],
       "kinds": [
         "world",
@@ -37,6 +38,7 @@
         "techniques",
         "deepdive",
         "plain",
+        "world",
         "world"
       ],
       "flair": [

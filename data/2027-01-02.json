@@ -1665,6 +1665,233 @@
      "url": "https://www.thejc.com/news/world/explosions-reported-in-iran-as-us-and-israel-launch-strikes-against-terror-regime-v7ntn1ft"
     }
    ]
+  },
+  {
+   "id": "iran-missiles-reach-gulf-oil-states",
+   "kind": "story",
+   "section": "world",
+   "time": "11:43",
+   "headline": "Iran's missiles reach the Gulf; oil bets hit $95",
+   "dek": "Saudi Arabia shot down five Iranian missiles, and Kuwait and Qatar say they are under attack. Dubai's Emirates has stopped check-in. A round-the-clock oil contract has passed $95.",
+   "keyPoints": [
+    "Saudi Arabia says it intercepted five ballistic missiles fired from Iran at al-Kharj, an area with an air base that hosts US forces.",
+    "Kuwait and Qatar say their air defences are fighting off attacks. The UAE had its first missile alert in 137 days.",
+    "No hit on a Gulf oil or gas site had been confirmed in the reports we read.",
+    "Why: Iran says it is retaliating. Analysts have long said it hits Gulf states so that they will press Washington to stop.",
+    "Trump told the New York Times he wants victory, not a deal, and that Iran's supreme leader may be dead."
+   ],
+   "body": [
+    "This follows our 09:44 story, when we could not confirm reports of Iranian fire towards the Gulf. Governments there have now confirmed it themselves.",
+    "Saudi Arabia's defence ministry says it shot down five ballistic missiles aimed at al-Kharj. The area is home to Prince Sultan Air Base, which hosts US forces. Kuwait's military said it was dealing with hostile Iranian missile attacks. Qatar's defence ministry said it was intercepting hostile air attacks.",
+    "The United Arab Emirates (UAE) also intercepted missiles, without saying who fired them. Its alert was later lifted, with no casualties reported. Bahrain told people to shelter, and Jordan said it was stopping missiles that crossed its airspace. None of the reports we read gave damage or deaths in these countries.",
+    "Travel is badly disrupted. Emirates, Dubai's main airline, suspended check-in for departures until further notice. The US now tells its citizens not to travel to seven countries, including Saudi Arabia, the UAE and Qatar.",
+    "In Iran, the Fars news agency says Saeed Jalili, a senior security official, was killed with his wife and son. Trump told the New York Times there was a \"50-50, maybe 70-30\" chance that the supreme leader, Mojtaba Khamenei, was killed too. Iran has not confirmed that. Trump expects to know within 24 to 48 hours."
+   ],
+   "deeper": [
+    {
+     "title": "What each side wants",
+     "body": [
+      "Iran says it is answering an attack. Analysts of its earlier strikes say the Gulf states are a way to reach Washington. The Gulf governments had asked Trump not to do this. The named analysts below wrote before today.",
+      "**Iran:** it **states** that this is retaliation, and says it is aiming at US bases. Khaled Atallah, a Jordanian analyst, wrote in December that Iran cannot break the US naval blockade, so it makes the blockade costly for its neighbours. In July, Abdullah Bandar al-Otaibi of Qatar University suggested another: satisfying opinion at home.",
+      "**United States:** Trump **states** that Iran was plotting against US officials and developing chemical weapons. The Associated Press says he gave no evidence for the plot. He now says he is not looking for a deal. Chuck Schumer, a leading Democrat, says Trump is trying to bomb his way out of a disaster he made.",
+      "**Israel:** it **states** that Iran was rebuilding its nuclear programme and developing unconventional weapons. Its prime minister says Washington had decided that diplomacy was over.",
+      "**Gulf states:** Saudi Arabia's crown prince and Qatar's emir both urged Trump to choose talks. The Associated Press says they fear attacks on their oil and other infrastructure. Abdullah al-Shayji of Kuwait University said in July that Trump had not consulted them before starting the war."
+     ]
+    },
+    {
+     "title": "How markets moved",
+     "body": [
+      "Most markets are still shut. The live prices come from crypto exchanges, where trading is thin, so treat them as a hint about Monday and no more.",
+      "**Oil:** a contract that tracks Brent, the world benchmark, traded at $95.42 at 09:51 Singapore time on Hyperliquid, a crypto exchange open all hours. Brent itself settled at $90.33 on Thursday. That makes the gap about 5.6%.",
+      "**Shares:** a similar contract tracking the S&P 500, the main US share index, was down about 0.9% over 24 hours.",
+      "**Bitcoin:** about $47,200 in a report updated at 10:45 Singapore time, down 4% in a day. It had touched $46,600.",
+      "**Bonds, currencies and gold:** closed. We found no reliable price since the strikes."
+     ]
+    },
+    {
+     "title": "Why Gulf ports matter more now",
+     "body": [
+      "The Strait of Hormuz, the sea route out of the Gulf, was already close to empty. In the week of 21 to 27 December, 17 ships were counted passing through, against 419 in the same week a year earlier. That count comes from PortWatch, a tracker run by the International Monetary Fund.",
+      "So oil has been going round it. Three ports outside the strait handled about 5.5 million barrels a day from March to November, up from about 2.4 million in 2025, according to US government figures. The two biggest are Yanbu in Saudi Arabia and Fujairah in the UAE.",
+      "Those two countries were both intercepting missiles this morning. That is why a hit on a port or pipeline there could matter more than another day of trouble in the strait. We found no report that either port had been hit.",
+      "There is a precedent. In March, attacks damaged a major Kuwaiti refinery and cut Qatar's capacity to export liquefied gas by 17%."
+     ]
+    }
+   ],
+   "timeline": [
+    {
+     "date": "28 Feb 2026",
+     "event": "The war starts. Iranian drones hit Kuwait's airport and an air base on the first day."
+    },
+    {
+     "date": "Mar 2026",
+     "event": "Oil and gas sites in Kuwait, Qatar, Bahrain and the UAE are damaged."
+    },
+    {
+     "date": "18 Aug 2026",
+     "event": "The UAE has its last missile alert until today."
+    },
+    {
+     "date": "22 Dec 2026",
+     "event": "Iran says it targeted a US missile defence system at a base in Kuwait."
+    },
+    {
+     "date": "2 Jan 2027",
+     "event": "Hours after new US and Israeli strikes, Saudi Arabia, Kuwait, Qatar and the UAE all intercept missiles."
+    }
+   ],
+   "counter": "Gulf states have been fired on many times since February, and most missiles were stopped. So far Iran says it is aiming at US bases, not oil. If that holds, $95 may be the fear and not the damage. It is also a price from a small crypto venue on a holiday, which Monday's real market could ignore.",
+   "watch": [
+    "Any confirmed hit on Yanbu, Fujairah, Ras Laffan in Qatar or a Kuwaiti refinery.",
+    "By about Monday: whether Iran's supreme leader is alive. Trump expects an answer within 24 to 48 hours.",
+    "When Emirates restarts check-in. It is a quick public sign of how safe the UAE thinks its skies are.",
+    "Monday morning in Singapore: the first real oil price, then Asian currencies."
+   ],
+   "ask": [
+    "Which investors, banks or staff do we have in the Gulf, and can they still approve and sign on Monday?",
+    "What happens to our cash flow if the currency hedges need extra collateral on Monday?"
+   ],
+   "soWhat": "Two things changed since 09:44. Oil producers are now being fired on, and there is a first rough oil price, about 5.6% up. Higher oil tends to hurt the rupiah, peso and rupee, because those countries import it. Today, check whether any investor, bank or colleague you need on Monday is in the Gulf or flying through it.",
+   "background": [
+    {
+     "name": "Prince Sultan Air Base",
+     "about": "A Saudi air base in al-Kharj that hosts US forces. Middle East Eye reports that Iran has attacked it repeatedly since the war began. It matters here because it lets Iran say it is aiming at America while firing into the territory of a major oil exporter.",
+     "source": {
+      "publisher": "Middle East Eye",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-defence-ministry-says-five-missiles-launched-iran-intercepted"
+     }
+    },
+    {
+     "name": "Emirates",
+     "about": "Dubai's state-owned airline, which connects Asia with Europe, Africa and the Americas through one hub. When it stops, business travel between Asia and much of the world is disrupted. Its decisions are also a useful public signal of how serious the danger is."
+    },
+    {
+     "name": "Hyperliquid",
+     "about": "A crypto exchange that trades all day, every day, including contracts that follow oil and share prices. No barrels change hands. Its Brent contract had about $204 million of open bets this morning, which is small for oil. It is useful only because the main markets are shut.",
+     "source": {
+      "publisher": "TokenPost",
+      "url": "https://www.tokenpost.com/news/investing/85262"
+     }
+    },
+    {
+     "name": "Yanbu and Fujairah",
+     "about": "Two oil ports that avoid the Strait of Hormuz. Yanbu, on Saudi Arabia's Red Sea coast, loaded about 3.6 million barrels a day from March to November 2026. Fujairah, in the UAE, exported about 1.7 million. Asia's fuel costs, and so its currencies, lean on them while the strait is blocked.",
+     "source": {
+      "publisher": "GlobalOilShock, citing the US Energy Information Administration",
+      "url": "https://globaloilshock.com/en/news/oil-price-week-53-2026/"
+     }
+    },
+    {
+     "name": "Mojtaba Khamenei",
+     "about": "Iran's supreme leader, with the final say on war and peace. He took over after his father was killed in February 2026. If he is dead, it may be unclear who in Iran could agree to stop, which would keep oil prices and Asian currencies unsettled for longer."
+    },
+    {
+     "name": "Saeed Jalili",
+     "about": "The supreme leader's representative on Iran's top security council, the body that coordinates defence policy. Iranian media say he was killed today. His death would show that the strikes are reaching political leaders as well as soldiers, which makes a quick return to talks harder."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Saudi defence ministry says five missiles launched from Iran intercepted",
+     "publisher": "Middle East Eye",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-defence-ministry-says-five-missiles-launched-iran-intercepted"
+    },
+    {
+     "title": "Qatar, Bahrain, UAE issue security warnings",
+     "publisher": "Middle East Eye",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/qatar-bahrain-uae-issue-security-warnings-emirates-suspends-check"
+    },
+    {
+     "title": "US and Israel launch joint campaign against Iran",
+     "publisher": "Associated Press via The Korea Times",
+     "url": "https://www.koreatimes.co.kr/world/20270102/us-and-israel-launch-joint-campaign-against-iran-as-unpopular-war-intensifies-anew"
+    },
+    {
+     "title": "Hyperliquid Brent crude contract climbs above $95",
+     "publisher": "TokenPost",
+     "url": "https://www.tokenpost.com/news/investing/85262"
+    },
+    {
+     "title": "Iran expected to target Gulf oil facilities",
+     "publisher": "IntelliNews via Yahoo News",
+     "url": "https://www.yahoo.com/news/world/articles/iran-expected-target-gulf-oil-010615270.html"
+    },
+    {
+     "title": "Saudi Arabia intercepts five missiles from Iran",
+     "publisher": "The Thursday Times",
+     "url": "https://thursdaytimes.com/2027/01/02/news/international/saudi-arabia-intercepts-five-missiles-from-iran-defence-ministry-says/"
+    },
+    {
+     "title": "Iran strikes back as missiles target Gulf states",
+     "publisher": "IANS via Mangalorean",
+     "url": "https://www.mangalorean.com/iran-strikes-back-as-missiles-target-gulf-states/"
+    },
+    {
+     "title": "Saudi, Kuwait report interceptions",
+     "publisher": "Khaama Press",
+     "url": "https://www.khaama.com/iran-missile-attack-saudi-kuwait-interceptions/"
+    },
+    {
+     "title": "Emirates suspends check-in for Dubai departures",
+     "publisher": "Gulf News",
+     "url": "https://gulfnews.com/business/aviation/emirates-temporarily-suspends-check-in-for-all-flights-departing-dubai-1.500802983"
+    },
+    {
+     "title": "Live: UAE issues missile warnings",
+     "publisher": "Gulf News",
+     "url": "https://gulfnews.com/uae/middle-east-war-us-drops-mother-of-all-bombs-on-iran-uae-issues-missile-warnings-1.500802959"
+    },
+    {
+     "title": "Emirates suspends check-in; first UAE alerts since August",
+     "publisher": "Khaleej Times",
+     "url": "https://www.khaleejtimes.com/business/aviation/emirates-suspends-check-in-flights-departing-dubai-january-2"
+    },
+    {
+     "title": "US raises seven countries to Do Not Travel",
+     "publisher": "GSM Global News",
+     "url": "https://gsmglobalnews.com/article/d20270101-irantravel1.html"
+    },
+    {
+     "title": "Trump tells NYT Khamenei may have been killed",
+     "publisher": "Clash Report",
+     "url": "https://clashreport.com/world/articles/trump-tells-nyt-khamenei-and-vahidi-may-have-been-killed-in-u-s-strike-rx59noze3lr"
+    },
+    {
+     "title": "Trump sees '50-50, maybe 70-30' chance",
+     "publisher": "Türkiye Today",
+     "url": "https://www.turkiyetoday.com/region/trump-sees-50-50-maybe-70-30-chance-irans-supreme-leader-was-killed-in-new-strikes-3235705"
+    },
+    {
+     "title": "Bitcoin sinks to $47,000",
+     "publisher": "CoinDesk",
+     "url": "https://www.coindesk.com/markets/2027/01/01/bitcoin-sinks-to-usd47-000-as-u-s-unleashes-fresh-attacks-on-iran"
+    },
+    {
+     "title": "Oil price situation, week 53 of 2026",
+     "publisher": "GlobalOilShock",
+     "url": "https://globaloilshock.com/en/news/oil-price-week-53-2026/"
+    },
+    {
+     "title": "Why is Iran bombing Gulf states? (July 2026)",
+     "publisher": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/7/20/why-is-iran-bombing-gulf-states-while-avoiding-us-naval-assets-and-israel"
+    },
+    {
+     "title": "Will Iran squeeze the Gulf states? (opinion, December 2026)",
+     "publisher": "Eurasia Review",
+     "url": "https://www.eurasiareview.com/11122026-will-iran-squeeze-the-gulf-states-to-break-the-us-blockade-oped/"
+    },
+    {
+     "title": "Gulf allies brace as Trump widens Iran war",
+     "publisher": "ENM News",
+     "url": "https://enmnews.com/2027/01/01/gulf-allies-brace-trump-widens-iran-war"
+    },
+    {
+     "title": "Kuwait in the 2026 Iran war",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Kuwait_in_the_2026_Iran_war"
+    }
+   ]
   }
  ]
 }
