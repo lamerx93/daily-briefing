@@ -2276,6 +2276,210 @@
      "url": "https://newscord.org/article/irgc-bans-tankers-from-gulf-and-gulf-of-oman-oil-terminals--Story_20270102_Iranannouncesbanonoi585a76a2"
     }
    ]
+  },
+  {
+   "id": "qatar-shuts-gas-ports-us-stops-hormuz-help",
+   "kind": "story",
+   "section": "world",
+   "time": "17:48",
+   "headline": "Qatar clears its gas ports; US pulls ship help",
+   "dek": "Every ship was told to leave Qatar's main gas port at once. The US military has also stopped helping ships through the Strait of Hormuz, Bloomberg reports.",
+   "keyPoints": [
+    "QatarEnergy, the state energy company, suspended all operations at its Ras Laffan and Mesaieed ports this afternoon, until further notice.",
+    "Qatar shipped just under 20% of the world's liquefied gas in 2025. About 90% of its gas goes to Asia.",
+    "The US military told shipping firms it cannot guarantee safety in the Strait of Hormuz and has suspended its support, Bloomberg reports.",
+    "Why: Qatar cites a direct threat to ports. Iran had warned that Gulf oil terminals receiving tankers after 21:30 Singapore time would be targets.",
+    "Only the ports are closed. We found no report that gas production has stopped or that the ports were hit."
+   ],
+   "body": [
+    "Our 15:46 story covered Iran's order that no oil tanker may dock at Gulf terminals from 21:30 Singapore time tonight. Qatar has now cleared its ports more than four hours before that deadline.",
+    "QatarEnergy announced it at about 16:56 Singapore time. It told all vessels, oil and gas carriers included, to leave Ras Laffan and Mesaieed immediately. It gave the reason as a direct threat to regional ports, and no date for reopening. Ras Laffan is where Qatar cools natural gas into a liquid, known as LNG, and loads it onto ships.",
+    "The US military has stepped back too. It told shipping companies today that it has suspended security support for ships crossing the Strait of Hormuz, the narrow way out of the Gulf. Reuters carried the news, citing a Bloomberg report based on people who ship oil and gas there. We found no public US statement.",
+    "Oman's Sohar port, which lies outside the strait, told ships to move to international waters, according to two sources cited by Reuters. Bloomberg's report says loading may also have paused there and at Fujairah in the UAE. Neither port had confirmed it in the reports we read.",
+    "The fighting has spread in other ways. The US embassy in Riyadh, the Saudi capital, was hit at least twice and caught fire, according to US media reports gathered by Iran International, an opposition news site. Israel's military confirmed that it targeted Iran's supreme leader, and did not say whether he survived."
+   ],
+   "deeper": [
+    {
+     "title": "What each side wants",
+     "body": [
+      "Qatar says it is protecting people and ships. Iran wants Gulf trade to stop while its own is blocked. Nobody we read has explained in detail why Washington withdrew its help.",
+      "**Qatar:** it **states** that ports face a direct threat. The evidence supports caution: its interior ministry says a drone hit a logistics area today, causing damage but no injuries. Qatar's emir had urged Trump to keep talking. We found no named analyst offering another motive for the closure.",
+      "**Iran:** it **states** that its tanker order answers strikes on its bridges and power stations. Elijah Magnier, a military analyst, **suggested**, as our 15:46 story reported, that Iran does not need to sink every ship. It only has to convince owners and insurers that US promises of safety are unreliable. Today's US withdrawal helps that argument.",
+      "**United States:** it reportedly **states** that it cannot guarantee the safety of ships or crews. It has given no date for resuming. Whether this is a short pause during the strikes or a longer choice is not known."
+     ]
+    },
+    {
+     "title": "How markets moved",
+     "body": [
+      "There is no proper market price for this yet. The main gas, oil, share, bond and gold markets are shut for the weekend, and the prices below were all read before Qatar's announcement.",
+      "**Oil:** Brent, the world benchmark, settled at $90.33 on Thursday. A round-the-clock contract on a crypto exchange touched $97.60 at about 13:24 Singapore time, after Iran's tanker order.",
+      "**Bitcoin:** about $46,800 at around 16:44 Singapore time, down about 5% in a day. That fall followed the strikes, not the port closure.",
+      "**Gas:** the Asian LNG benchmark was in the mid-$21s per million British thermal units, the standard unit for gas, on 22 December. It had been about $26 in early December, and eased as Qatar's supply recovered. We found no newer figure.",
+      "**Shares, bonds, currencies and gold:** closed. We found no reliable price since the announcement."
+     ]
+    },
+    {
+     "title": "Why gas is different from oil",
+     "body": [
+      "Oil has ways round the strait. Qatar's gas mostly does not. About 93% of it passes through Hormuz, by the International Energy Agency's figures.",
+      "Supply was already reduced. Missile damage in March knocked out 17% of Qatar's capacity, and the company expects repairs to last until mid or late 2029. The rest was coming back. By mid-December about two cargoes a day were leaving, against three before the war.",
+      "South Asia is the most exposed. India, Pakistan and Bangladesh took nearly two-thirds of their LNG through Hormuz in 2025, the same agency says. India's biggest gas importer, Petronet, told its customers on Thursday that it could not promise January supplies, because Qatar had sent no loading schedule. That was before the strikes."
+     ]
+    },
+    {
+     "title": "What is still unknown",
+     "body": [
+      "**How long it lasts.** A few days would delay cargoes. A few weeks would mean lost supply. The notice says only \"until further notice\".",
+      "**Whether the gas plants keep running.** The statement covers ports only. In March, the company stopped production itself after attacks on both sites.",
+      "**How many ships had to leave.** None of the reports we read gives a number.",
+      "**Whether others follow.** We found no similar order from Saudi Arabia, Kuwait or Iraq. Bloomberg says US-supported crossings had reached 39 a day by late December, so the loss of that help could be felt quickly."
+     ]
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2 Mar 2026",
+     "event": "Qatar stops LNG production after attacks on Ras Laffan and Mesaieed."
+    },
+    {
+     "date": "Mar 2026",
+     "event": "Iranian missiles damage two of Ras Laffan's 14 production units, cutting capacity by 17%."
+    },
+    {
+     "date": "Jun 2026",
+     "event": "The US Navy begins helping commercial ships through the strait, with air cover and threat warnings."
+    },
+    {
+     "date": "14 Dec 2026",
+     "event": "Satellite images suggest 11 of the 12 undamaged units are running again."
+    },
+    {
+     "date": "2 Jan 2027",
+     "event": "Qatar clears both ports. The US reportedly suspends its help for ships."
+    }
+   ],
+   "counter": "This may be a short precaution. Marketcalls, an Indian markets site, notes that Qatar's interior ministry sounded the all-clear on a missile alert two minutes before the port notice. No damage to either port has been reported. Ships at sea are also harder to hit than ships at a berth, so clearing them now could make a quick restart easier.",
+   "watch": [
+    "21:30 Singapore time tonight: Iran's tanker order takes effect. Whether Saudi, Kuwaiti and Iraqi ports keep loading is the next test.",
+    "22:00 Singapore time tonight: Trump's press conference. Listen for any promise to protect ships again.",
+    "Any QatarEnergy notice that production has stopped, or that it cannot meet contracts.",
+    "Monday 4 January: the first real oil and gas prices, and trading in the rupee."
+   ],
+   "ask": [
+    "Do our India and South Asia loss assumptions include higher power and gas bills, or only higher petrol prices?",
+    "If oil and gas both jump on Monday, which currencies in our portfolio are least protected?"
+   ],
+   "soWhat": "Your oil question now has a gas half. Dearer gas can reach households through power bills and factory hours, and it weighs most on India, Pakistan and Bangladesh. That makes the rupee worth watching alongside the rupiah on Monday. The link to loan repayments is slower and less certain. Note the exposure today, and wait for real prices before changing any assumption.",
+   "background": [
+    {
+     "name": "QatarEnergy",
+     "about": "Qatar's state-owned energy company and one of the largest sellers of liquefied gas. It shipped about 82 million tonnes in 2025, just under a fifth of world exports and second only to the United States. Much of it goes to Asia on long contracts, so its notices affect power costs across the region.",
+     "source": {
+      "publisher": "S&P Global",
+      "url": "https://www.spglobal.com/energy/en/news-research/latest-news/shipping/030226-qatarenergy-suspends-lng-production-after-military-attacks"
+     }
+    },
+    {
+     "name": "Ras Laffan and Mesaieed",
+     "about": "Qatar's two industrial ports. Ras Laffan holds all 14 of the country's gas-cooling units, with capacity of about 77 million tonnes a year. Having one site is efficient in peace and a weakness in war. Asian gas buyers, and the currencies of their countries, are exposed to what happens there.",
+     "source": {
+      "publisher": "Energy News Beat",
+      "url": "https://energynewsbeat.co/lng/qatars-17-lng-loss-lasts-until-2029-and-hormuz-is-delaying-its-expansion/"
+     }
+    },
+    {
+     "name": "LNG (liquefied natural gas)",
+     "about": "Natural gas cooled until it becomes liquid, so that it can travel by ship. Countries without enough gas of their own use it for power stations, factories and fertiliser. When it gets dearer, electricity and food costs can follow, which is how it reaches household budgets and loan repayments."
+    },
+    {
+     "name": "US support for ships in Hormuz",
+     "about": "Since June, the US Navy has given merchant ships air cover and warnings of drones and missiles. Crossings with that help had reached 39 a day by late December. Gulf exports recovered while it ran, and Asia buys most of them, so its return is worth watching.",
+     "source": {
+      "publisher": "my.ua, citing Bloomberg",
+      "url": "https://my.ua/en/news/cluster/2027-01-02-bloomberg-us-suspends-security-support-for-ships-in-strait-of-hormuz-after-iran-strikes"
+     }
+    },
+    {
+     "name": "Petronet LNG",
+     "about": "India's biggest importer of liquefied gas, supplying large distributors such as GAIL and Indian Oil. It has a contract with Qatar for 7.5 million tonnes a year, already cut by a third for 2027. Its notices show early how a Gulf shutdown reaches Indian industry and the rupee.",
+     "source": {
+      "publisher": "Discovery Alert",
+      "url": "https://discoveryalert.com/news/petronet-lng-force-majeure-january-2027/"
+     }
+    }
+   ],
+   "sources": [
+    {
+     "title": "QatarEnergy halts Ras Laffan, Mesaieed ports",
+     "publisher": "Türkiye Today",
+     "url": "https://www.turkiyetoday.com/region/qatarenergy-halts-ras-laffan-mesaieed-ports-orders-all-vessels-out-3235738"
+    },
+    {
+     "title": "QatarEnergy suspends all port operations",
+     "publisher": "Doha News",
+     "url": "https://dohanews.co/qatarenergy-suspends-all-port-operations-amid-renewed-u-s-israel-war-on-iran/"
+    },
+    {
+     "title": "US military suspends Hormuz transit support, Bloomberg reports",
+     "publisher": "Reuters via Al-Monitor",
+     "url": "https://www.al-monitor.com/originals/2027/01/us-military-suspends-hormuz-transit-support-shipping-companies-bloomberg-news"
+    },
+    {
+     "title": "QatarEnergy port operations suspended: timings",
+     "publisher": "Marketcalls",
+     "url": "https://www.marketcalls.in/commodities/qatarenergy-suspends-port-operations-at-ras-laffan-and-mesaieed.html"
+    },
+    {
+     "title": "Live blog, 2 January 2027",
+     "publisher": "Iran International",
+     "url": "https://www.iranintl.com/en/liveblog/202701023937"
+    },
+    {
+     "title": "US suspends security support for ships in Hormuz",
+     "publisher": "my.ua, citing Bloomberg",
+     "url": "https://my.ua/en/news/cluster/2027-01-02-bloomberg-us-suspends-security-support-for-ships-in-strait-of-hormuz-after-iran-strikes"
+    },
+    {
+     "title": "Qatar's 17% LNG loss lasts until 2029 (5 Dec 2026)",
+     "publisher": "Energy News Beat",
+     "url": "https://energynewsbeat.co/lng/qatars-17-lng-loss-lasts-until-2029-and-hormuz-is-delaying-its-expansion/"
+    },
+    {
+     "title": "11 of Qatar's 12 operable LNG trains are running (15 Dec 2026)",
+     "publisher": "IntelliNews",
+     "url": "https://www.intellinews.com/satellite-data-suggest-11-of-qatars-12-operable-lng-trains-are-running/"
+    },
+    {
+     "title": "Qatar LNG recovery improves gas supply outlook (15 Dec 2026)",
+     "publisher": "Oil & Gas Journal",
+     "url": "https://www.ogj.com/general-interest/economics-markets/news/55425289/qatar-lng-recovery-strong-european-imports-improve-gas-supply-outlook"
+    },
+    {
+     "title": "Petronet LNG declares force majeure (1 Jan 2027)",
+     "publisher": "Discovery Alert",
+     "url": "https://discoveryalert.com/news/petronet-lng-force-majeure-january-2027/"
+    },
+    {
+     "title": "QatarEnergy suspends LNG production (2 Mar 2026)",
+     "publisher": "S&P Global",
+     "url": "https://www.spglobal.com/energy/en/news-research/latest-news/shipping/030226-qatarenergy-suspends-lng-production-after-military-attacks"
+    },
+    {
+     "title": "How long can US hold out in Hormuz? (18 Dec 2026)",
+     "publisher": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/18/how-long-can-us-hold-out-in-hormuz-as-iran-pushes-back-against-blockade"
+    },
+    {
+     "title": "US-Israel strikes on Iran hit crypto with Wall Street closed",
+     "publisher": "Coindoo",
+     "url": "https://coindoo.com/us-israel-strikes-on-iran-hit-crypto-with-wall-street-closed/"
+    },
+    {
+     "title": "Bitcoin and altcoins: market overview, 2 January 2027",
+     "publisher": "Koin Bülteni",
+     "url": "https://koinbulteni.com/en/bitcoin-and-altcoins-market-overview-january-2-2027-297490.html"
+    }
+   ]
   }
  ]
 }
